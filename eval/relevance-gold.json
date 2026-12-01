@@ -1,0 +1,1205 @@
+{
+ "description": "食安事件相關性評分基準：從 2026-12-01 快照以 seed 20261201 隨機抽 200 筆人工標註。keep=具體食安事件或官方處置/抽驗結果；drop=非食品、生活衛教、評論/政治、行銷；borderline=不計分。",
+ "items": [
+  {
+   "id": "cti-news-hetsc2",
+   "title": "李多慧武嶺拍片遭檢舉！攀岩、車內煮食違規開罰 韓方團隊道歉了",
+   "source": "中天新聞網",
+   "label": "drop"
+  },
+  {
+   "id": "setn-news-15eypll",
+   "title": "疑誤食油桐子！北市私校驚傳食物中毒 14學生身體不適急送醫",
+   "source": "三立新聞網",
+   "label": "keep"
+  },
+  {
+   "id": "food-safety-news-152c9wg",
+   "title": "FDA 對冷燻魚發出​​警告，因為有肉毒桿菌中毒風險；該公司拒絕召回產品",
+   "source": "Food Safety News",
+   "label": "keep"
+  },
+  {
+   "id": "yahoo-taiwan-news-fuk487",
+   "title": "宜蘭衛生局加強查核 督促384家食安業者重新投保",
+   "source": "Yahoo 奇摩新聞",
+   "label": "borderline"
+  },
+  {
+   "id": "food-safety-news-i3g75h",
+   "title": "歐盟範圍內季節性沙門氏菌疫情再次爆發",
+   "source": "Food Safety News",
+   "label": "keep"
+  },
+  {
+   "id": "cti-news-mf2p1p",
+   "title": "宜家家居「紙杯烤模」溶出值超標7倍！兩批商品將退運銷毀",
+   "source": "中天新聞網",
+   "label": "keep"
+  },
+  {
+   "id": "yahoo-taiwan-news-1ln0sl5",
+   "title": "環境永續 維護健康 國光生技開發不含毒化物分析方法獲TFDA核准",
+   "source": "Yahoo 奇摩新聞",
+   "label": "drop"
+  },
+  {
+   "id": "ebc-news-1fdtha9",
+   "title": "155人食物中毒！桃檢起訴上野烤肉飯內壢店負責人",
+   "source": "東森新聞",
+   "label": "keep"
+  },
+  {
+   "id": "afa-agriculture-news-t8eex",
+   "title": "稻米食安最前線 四道防線全面把關",
+   "source": "農業部農糧署",
+   "label": "borderline"
+  },
+  {
+   "id": "cti-news-qsid5i",
+   "title": "北市湯包名店爆回收剩食、鼠蟑橫行 老闆反駁：烏龍爆料",
+   "source": "中天新聞網",
+   "label": "keep"
+  },
+  {
+   "id": "msn-taiwan-news-1uglzy7",
+   "title": "成淵國中部87人狂拉肚子!檢驗結果出爐",
+   "source": "MSN 新聞",
+   "label": "keep"
+  },
+  {
+   "id": "taipei-health-food-safety-1pjogib",
+   "title": "臺北市政府衛生局公布115年度水產品及其製品品質監測計畫抽驗結果",
+   "source": "臺北市政府衛生局",
+   "label": "keep"
+  },
+  {
+   "id": "setn-news-1gjaqd3",
+   "title": "基隆廟口泡泡冰驚見「蟑螂腳」 業者承認出包自主停業2天",
+   "source": "三立新聞網",
+   "label": "keep"
+  },
+  {
+   "id": "setn-news-13m5win",
+   "title": "不只加工肉品！營養師點名「5大致癌物」：有些藏在日常生活裡",
+   "source": "三立新聞網",
+   "label": "drop"
+  },
+  {
+   "id": "msn-taiwan-news-ivhpro",
+   "title": "泰山企業銷毀10公噸問題油品 確保不再流入食品鏈",
+   "source": "MSN 新聞",
+   "label": "keep"
+  },
+  {
+   "id": "ebc-news-1pimn1g",
+   "title": "觀光署公布旅行社黑名單 12家遭廢照、40家停業",
+   "source": "東森新聞",
+   "label": "drop"
+  },
+  {
+   "id": "yahoo-taiwan-news-1sbvofa",
+   "title": "「這類食物」最忌DIY！譚敦慈：容易中毒或吞進致癌物",
+   "source": "Yahoo 奇摩新聞",
+   "label": "drop"
+  },
+  {
+   "id": "ebc-news-at9vf4",
+   "title": "吃錯一餐毀器官？醫揭食物中毒自救法",
+   "source": "東森新聞",
+   "label": "drop"
+  },
+  {
+   "id": "yahoo-taiwan-news-1w5ibw1",
+   "title": "嚴格把關顧食安！油品申請重新上架 台中食安處抽驗全數合格",
+   "source": "Yahoo 奇摩新聞",
+   "label": "keep"
+  },
+  {
+   "id": "setn-news-5c9ghq",
+   "title": "涉嫌車內毆打女友遭逮！timelesz猪俣周杜廣告全下架 恐面臨高額違約金",
+   "source": "三立新聞網",
+   "label": "drop"
+  },
+  {
+   "id": "ebc-news-1s1g4os",
+   "title": "美下架墨西哥環孢子蟲萵苣 食藥署：台灣近3年無輸入紀錄",
+   "source": "東森新聞",
+   "label": "keep"
+  },
+  {
+   "id": "food-safety-news-1y3u3l1",
+   "title": "國人5人因吃魚而患罕見疾病",
+   "source": "Food Safety News",
+   "label": "keep"
+  },
+  {
+   "id": "food-safety-news-s1fl5s",
+   "title": "哺乳期格蘭諾拉麥片因沙門氏菌被召回",
+   "source": "Food Safety News",
+   "label": "keep"
+  },
+  {
+   "id": "yahoo-taiwan-news-moax3m",
+   "title": "曾大談「做食品要有良心」！金蘭第四代賣黑心康普茶 桃檢起訴求重刑",
+   "source": "Yahoo 奇摩新聞",
+   "label": "keep"
+  },
+  {
+   "id": "ebc-news-145ftr9",
+   "title": "烤肉焦黑處別吃！除了致癌風險 你還該注意這些隱形殺手",
+   "source": "東森新聞",
+   "label": "drop"
+  },
+  {
+   "id": "ebc-news-zcv8kw",
+   "title": "一開冷氣就狂咳？冷氣這兩處藏過敏原",
+   "source": "東森新聞",
+   "label": "drop"
+  },
+  {
+   "id": "food-safety-news-13yw0qv",
+   "title": "義大利甲型肝炎爆發的詳細資料浮出水面",
+   "source": "Food Safety News",
+   "label": "keep"
+  },
+  {
+   "id": "yahoo-taiwan-news-16lgi9l",
+   "title": "新聞眼／毒油案向上延燒⋯食安治理零容忍變切香腸 在保護誰？",
+   "source": "Yahoo 奇摩新聞",
+   "label": "drop"
+  },
+  {
+   "id": "food-safety-news-os7g7",
+   "title": "確認更多環孢子蟲感染",
+   "source": "Food Safety News",
+   "label": "keep"
+  },
+  {
+   "id": "hsinchu-city-health-news-1itkcr1",
+   "title": "接獲中央公布流向即啟動稽查！竹市全面追查問題油品 累計下架近3萬公斤、全力守護食安",
+   "source": "新竹市衛生局",
+   "label": "keep"
+  },
+  {
+   "id": "yahoo-taiwan-news-g4z6qf",
+   "title": "吳焜裕：食安受害者往往是弱勢族群、政府別用文宣要消費者別恐慌",
+   "source": "Yahoo 奇摩新聞",
+   "label": "drop"
+  },
+  {
+   "id": "setn-news-o2e9fc",
+   "title": "雲林羊肉戴奧辛超標爆「冒用牧場名義」送宰 黑心飼主送辦",
+   "source": "三立新聞網",
+   "label": "keep"
+  },
+  {
+   "id": "cti-news-tsersn",
+   "title": "印度降血壓藥出包！FDA強制回收逾萬瓶 食藥署：國內未進口",
+   "source": "中天新聞網",
+   "label": "drop"
+  },
+  {
+   "id": "aphia-news-4ob62y",
+   "title": "防範非洲豬瘟入侵 農業部陳駿季部長於中秋節前赴北臺灣郵件作業中心視察國際郵包查驗管制措施",
+   "source": "農業部動植物防疫檢疫署",
+   "label": "borderline"
+  },
+  {
+   "id": "msn-taiwan-news-8o46n9",
+   "title": "憂中國甲醛白菜「洗產地」流入! 食藥署出手了",
+   "source": "MSN 新聞",
+   "label": "keep"
+  },
+  {
+   "id": "tfda-31685",
+   "title": "食藥署主動公開7月4日中聯大豆沙拉油案專家會議資料與紀錄",
+   "source": "衛生福利部食品藥物管理署",
+   "label": "borderline"
+  },
+  {
+   "id": "cti-news-sgngrd",
+   "title": "網購破壞袋不能回收！環保局揪「9大NG包裝」 丟錯罰6000",
+   "source": "中天新聞網",
+   "label": "drop"
+  },
+  {
+   "id": "setn-news-1swoszj",
+   "title": "戴奧辛羊肉案有新進展 污染來源逐步浮現、中央揭最新進度",
+   "source": "三立新聞網",
+   "label": "keep"
+  },
+  {
+   "id": "cti-news-o3cmwu",
+   "title": "印尼蝦餅驗出甜味劑、泰國芒果捲片二氧化硫超標！全退運銷毀",
+   "source": "中天新聞網",
+   "label": "keep"
+  },
+  {
+   "id": "yahoo-taiwan-news-5rv3zb",
+   "title": "宜蘭縣公布115年中元節食品抽驗結果93件全數合格",
+   "source": "Yahoo 奇摩新聞",
+   "label": "keep"
+  },
+  {
+   "id": "food-safety-news-1t2fhcz",
+   "title": "週日版：抗生素",
+   "source": "Food Safety News",
+   "label": "drop"
+  },
+  {
+   "id": "food-safety-news-1nndonn",
+   "title": "儘管遵循了協議，生病的食品處理人員還是導致了疫情爆發",
+   "source": "Food Safety News",
+   "label": "keep"
+  },
+  {
+   "id": "tfda-31722",
+   "title": "針對徐姓立委今（2）日臉書貼文內容，與事實明顯不符，衛生福利部嚴正駁斥，以正視聽，說明如下：",
+   "source": "衛生福利部食品藥物管理署",
+   "label": "drop"
+  },
+  {
+   "id": "us-fda-food-recalls-1u6m0v",
+   "title": "水產品因未標示牛奶過敏原宣布回收",
+   "source": "U.S. Food & Drug Administration",
+   "label": "keep"
+  },
+  {
+   "id": "ebc-news-10lyv8c",
+   "title": "雲林羊肉驗出戴奧辛超標 飼養場8羊已銷毀",
+   "source": "東森新聞",
+   "label": "keep"
+  },
+  {
+   "id": "msn-taiwan-news-1g51kpi",
+   "title": "苯駢芘超標油品回收67萬公斤 中市跨局處查核逾2千家次",
+   "source": "MSN 新聞",
+   "label": "keep"
+  },
+  {
+   "id": "cti-news-klvo70",
+   "title": "食藥署稽查可可製品 巧克力雲莊查獲逾期原料遭罰",
+   "source": "中天新聞網",
+   "label": "keep"
+  },
+  {
+   "id": "yahoo-taiwan-news-1x1ran",
+   "title": "中市食安處把關中秋食安擴大專案稽查 抽驗188件應景食品全數合格",
+   "source": "Yahoo 奇摩新聞",
+   "label": "keep"
+  },
+  {
+   "id": "setn-news-19tkeh9",
+   "title": "耳內滿滿「發霉螞蟻蛋」！台中女2同事也中鏢「共用1物」惹禍",
+   "source": "三立新聞網",
+   "label": "drop"
+  },
+  {
+   "id": "ebc-news-92bawl",
+   "title": "延遲通報必要抗癌藥短缺 食藥署開罰藥商30萬元",
+   "source": "東森新聞",
+   "label": "drop"
+  },
+  {
+   "id": "setn-news-jzm5bf",
+   "title": "台中水產品抽檢驗出「違規添加物」！不合格名單曝…旗魚腹肉重金屬超標",
+   "source": "三立新聞網",
+   "label": "keep"
+  },
+  {
+   "id": "yahoo-taiwan-news-9zowhw",
+   "title": "成淵高中87學生疑食物中毒 衛生局揪熟食部5缺失勒令停業",
+   "source": "Yahoo 奇摩新聞",
+   "label": "keep"
+  },
+  {
+   "id": "food-safety-news-1cl2hmq",
+   "title": "法案將要求食品標籤上透明的營養訊息",
+   "source": "Food Safety News",
+   "label": "borderline"
+  },
+  {
+   "id": "food-safety-news-1yblidb",
+   "title": "FDA 發布兩項疫情調查的執行摘要",
+   "source": "Food Safety News",
+   "label": "keep"
+  },
+  {
+   "id": "yahoo-taiwan-news-2bg4f1",
+   "title": "北市學校又傳疑似食安事件 教育局證實天母國中8名學生出現身體不適",
+   "source": "Yahoo 奇摩新聞",
+   "label": "keep"
+  },
+  {
+   "id": "msn-taiwan-news-12v2txs",
+   "title": "北市驗81件中秋食品食材 豆乾菜蔬各2件違規下架",
+   "source": "MSN 新聞",
+   "label": "keep"
+  },
+  {
+   "id": "food-safety-news-ywav8d",
+   "title": "審計成本、時間和資源是調查中關注的主要問題",
+   "source": "Food Safety News",
+   "label": "drop"
+  },
+  {
+   "id": "yahoo-taiwan-news-1wg3oxd",
+   "title": "韓國爆紅伴手禮出事了！「韓貞仙這款麻糬」大腸桿菌超標 業者急下架回收",
+   "source": "Yahoo 奇摩新聞",
+   "label": "keep"
+  },
+  {
+   "id": "afa-agriculture-news-3lspg8",
+   "title": "爭取行政院支持農機與設施中程計畫 農業部雙軌併進打造智慧韌性新農業",
+   "source": "農業部農糧署",
+   "label": "drop"
+  },
+  {
+   "id": "msn-taiwan-news-1x3ouew",
+   "title": "高雄持續大雨「路邊長野菇」1家3口採來吃 上吐下瀉中毒送醫",
+   "source": "MSN 新聞",
+   "label": "keep"
+  },
+  {
+   "id": "yahoo-taiwan-news-1tvkgij",
+   "title": "成淵高中「自設廚房」疑爆食物中毒！衛生局擴大稽查6校、揪9缺失",
+   "source": "Yahoo 奇摩新聞",
+   "label": "keep"
+  },
+  {
+   "id": "msn-taiwan-news-1owk7vu",
+   "title": "防食安風暴! 營養師輕食親把關建立\"831項安全檢驗\"",
+   "source": "MSN 新聞",
+   "label": "drop"
+  },
+  {
+   "id": "yahoo-taiwan-news-se0rnm",
+   "title": "成淵國中部87人狂拉肚子！檢驗結果出爐",
+   "source": "Yahoo 奇摩新聞",
+   "label": "keep"
+  },
+  {
+   "id": "cti-news-xdjgeu",
+   "title": "竹市16家米粉廠抽驗甲醛 預計7/31公布結果",
+   "source": "中天新聞網",
+   "label": "keep"
+  },
+  {
+   "id": "msn-taiwan-news-1a7w8we",
+   "title": "金門跨局處查問題油品! 下架回收3636公斤 全面防堵流入市面",
+   "source": "MSN 新聞",
+   "label": "keep"
+  },
+  {
+   "id": "msn-taiwan-news-727cjl",
+   "title": "成淵高中87名國三生疑食物中毒 衛生局勒令停餐",
+   "source": "MSN 新聞",
+   "label": "keep"
+  },
+  {
+   "id": "setn-news-19a9h6w",
+   "title": "吃完午餐急送榮總打針！北市某國中5生身體不適 投訴者憂遭壓掉",
+   "source": "三立新聞網",
+   "label": "keep"
+  },
+  {
+   "id": "msn-taiwan-news-1uqx7sf",
+   "title": "北市校園連爆食安爭議 6校查驗結果出爐",
+   "source": "MSN 新聞",
+   "label": "keep"
+  },
+  {
+   "id": "taipei-health-food-safety-1dxywp3",
+   "title": "臺北市衛生局公布115年度紅麴產品抽驗結果",
+   "source": "臺北市政府衛生局",
+   "label": "keep"
+  },
+  {
+   "id": "cti-news-9nj10f",
+   "title": "日本哈密瓜農藥超標7倍 食藥署啟動逐批查驗",
+   "source": "中天新聞網",
+   "label": "keep"
+  },
+  {
+   "id": "setn-news-1579xfx",
+   "title": "胡錦濤一家「中毒身亡」是真的？遭指稱爆料的秦楓回應了",
+   "source": "三立新聞網",
+   "label": "drop"
+  },
+  {
+   "id": "yahoo-taiwan-news-l4l7ti",
+   "title": "成淵高中87學生腹瀉 北市稽查出爐！5衛生缺失、勒令停業",
+   "source": "Yahoo 奇摩新聞",
+   "label": "keep"
+  },
+  {
+   "id": "taipei-health-food-safety-13oemnx",
+   "title": "第四波油品擴大抽驗 2件黑麻油、2件特級胡麻油產品苯駢芘超標 前已要求預防性下架",
+   "source": "臺北市政府衛生局",
+   "label": "keep"
+  },
+  {
+   "id": "tfda-t634414",
+   "title": "衛福部說明緊急事後避孕藥管理政策",
+   "source": "衛生福利部食品藥物管理署",
+   "label": "drop"
+  },
+  {
+   "id": "setn-news-1e3n5hj",
+   "title": "洗過再冰超致命！一家3口吃炒蛋集體中毒 專家：毀了保護膜 細菌全滲入",
+   "source": "三立新聞網",
+   "label": "borderline"
+  },
+  {
+   "id": "cti-news-19xztsj",
+   "title": "早安！重磅頭條：不可思議的食安漏洞震撼曝光",
+   "source": "中天新聞網",
+   "label": "drop"
+  },
+  {
+   "id": "setn-news-11x45qf",
+   "title": "7家苦茶油陷致癌危機！食藥署南下輔導60業者 揭焙炒控制「180度」紅線",
+   "source": "三立新聞網",
+   "label": "keep"
+  },
+  {
+   "id": "yahoo-taiwan-news-1284ylw",
+   "title": "羊驗出戴奧辛 雲林追查污染源疑鎖定牧草",
+   "source": "Yahoo 奇摩新聞",
+   "label": "keep"
+  },
+  {
+   "id": "ebc-news-1x3tpqy",
+   "title": "大稻埕知名青草茶出包！腸桿菌科超標17倍 挨罰3萬",
+   "source": "東森新聞",
+   "label": "keep"
+  },
+  {
+   "id": "taipei-health-food-safety-1y95s1k",
+   "title": "臺北市衛生局擴大稽查銷售通路 啟動市售米（炊）粉抽驗專案",
+   "source": "臺北市政府衛生局",
+   "label": "keep"
+  },
+  {
+   "id": "ebc-news-10y42zv",
+   "title": "接「萬元外送單」盼顧客「直接門市訂」 店家恐違規",
+   "source": "東森新聞",
+   "label": "drop"
+  },
+  {
+   "id": "yahoo-taiwan-news-n2ja79",
+   "title": "中國爆「甲醛白菜」小心「洗產地」流入台中",
+   "source": "Yahoo 奇摩新聞",
+   "label": "drop"
+  },
+  {
+   "id": "msn-taiwan-news-171ybdn",
+   "title": "Costco爆食安疑慮!疑遭清潔劑污染 美國12州緊急召回",
+   "source": "MSN 新聞",
+   "label": "keep"
+  },
+  {
+   "id": "cti-news-1stjop8",
+   "title": "華元進口美國馬鈴薯「龍葵鹼超標」 食藥署：未進入國內",
+   "source": "中天新聞網",
+   "label": "keep"
+  },
+  {
+   "id": "taipei-health-food-safety-1grbg5w",
+   "title": "臺北市政府衛生局公布115年速食麵抽驗結果",
+   "source": "臺北市政府衛生局",
+   "label": "keep"
+  },
+  {
+   "id": "yahoo-taiwan-news-1933vkn",
+   "title": "能不能給狗狗吃堅果？當心引發神經中毒！必看危險清單與誤食症狀",
+   "source": "Yahoo 奇摩新聞",
+   "label": "drop"
+  },
+  {
+   "id": "msn-taiwan-news-zc5fss",
+   "title": "影音／陸牛蛙年吃20億隻爆食安黑幕! 抗生素超標「換標籤照賣」",
+   "source": "MSN 新聞",
+   "label": "keep"
+  },
+  {
+   "id": "tfda-31597",
+   "title": "食藥署嚴正駁斥，未定蘋果芬普尼標準，散播謠言依法究辦",
+   "source": "衛生福利部食品藥物管理署",
+   "label": "borderline"
+  },
+  {
+   "id": "yahoo-taiwan-news-1o83l9v",
+   "title": "成淵高中食物中毒事件 校方公布賠償方案",
+   "source": "Yahoo 奇摩新聞",
+   "label": "keep"
+  },
+  {
+   "id": "yahoo-taiwan-news-at9yo",
+   "title": "新北市抽驗中元節應景食品95件均合格",
+   "source": "Yahoo 奇摩新聞",
+   "label": "keep"
+  },
+  {
+   "id": "food-safety-news-1okdunu",
+   "title": "墨西哥捲餅因未申報大豆而被召回",
+   "source": "Food Safety News",
+   "label": "keep"
+  },
+  {
+   "id": "yahoo-taiwan-news-1p50n90",
+   "title": "毒油調查結束...食安危機未落幕？消基會：制度早已存在 真正漏洞在「執行」",
+   "source": "Yahoo 奇摩新聞",
+   "label": "drop"
+  },
+  {
+   "id": "yahoo-taiwan-news-10pahtt",
+   "title": "全民共同把關 終結食安悲歌",
+   "source": "Yahoo 奇摩新聞",
+   "label": "drop"
+  },
+  {
+   "id": "yahoo-taiwan-news-1opb6sh",
+   "title": "用到異常油！「曾拌麵」2款商品緊急回收 業者開放退費",
+   "source": "Yahoo 奇摩新聞",
+   "label": "keep"
+  },
+  {
+   "id": "udn-news-16onm6e",
+   "title": "捲毒油案福壽沙鹿廠今火警挨轟：滅證嗎？中市府稽查：最重罰500萬",
+   "source": "聯合新聞網",
+   "label": "borderline"
+  },
+  {
+   "id": "taipei-health-food-safety-1p9yor5",
+   "title": "外界稱北市仍有店家用問題油品 衛生局：已多次稽查均未查有使用情形，倘有違規將依法重罰",
+   "source": "臺北市政府衛生局",
+   "label": "borderline"
+  },
+  {
+   "id": "msn-taiwan-news-17p8jvj",
+   "title": "快訊／成淵高中食物中毒 便當驗出「金黃色葡萄球菌腸毒素B」",
+   "source": "MSN 新聞",
+   "label": "keep"
+  },
+  {
+   "id": "yahoo-taiwan-news-1jqjevq",
+   "title": "南台灣水產品牌國際評鑑星級加持 食安風暴下買氣逆勢成長",
+   "source": "Yahoo 奇摩新聞",
+   "label": "drop"
+  },
+  {
+   "id": "yahoo-taiwan-news-1361o9k",
+   "title": "三媽「臭臭勾」？外帶鴨血豆腐鍋回家撈出勾子",
+   "source": "Yahoo 奇摩新聞",
+   "label": "keep"
+  },
+  {
+   "id": "food-safety-news-1hbr0un",
+   "title": "全國沃爾瑪商店出售的義大利麵因李斯特菌被召回",
+   "source": "Food Safety News",
+   "label": "keep"
+  },
+  {
+   "id": "food-safety-news-1ytcx6u",
+   "title": "澳洲婦女在蘑菇中毒案中謀殺上訴失敗",
+   "source": "Food Safety News",
+   "label": "borderline"
+  },
+  {
+   "id": "cti-news-1ete6cb",
+   "title": "SUBWAY爆隱瞞麵包成分違規！網怒轟：沒被爆就不講",
+   "source": "中天新聞網",
+   "label": "keep"
+  },
+  {
+   "id": "setn-news-1il9f0u",
+   "title": "進口白蘿蔔農藥超標！200公斤遭攔截銷毀 最高可開罰2億",
+   "source": "三立新聞網",
+   "label": "keep"
+  },
+  {
+   "id": "msn-taiwan-news-3vxa1l",
+   "title": "員工爬輸送帶嬉鬧!壽司郎陷食安輿論 網怒：到底誰敢吃?",
+   "source": "MSN 新聞",
+   "label": "keep"
+  },
+  {
+   "id": "taipei-health-food-safety-180yjkk",
+   "title": "臺北市政府衛生局公布115年涼麵食品抽驗結果",
+   "source": "臺北市政府衛生局",
+   "label": "keep"
+  },
+  {
+   "id": "food-safety-news-ei2nok",
+   "title": "週日版：狩獵季節",
+   "source": "Food Safety News",
+   "label": "drop"
+  },
+  {
+   "id": "ebc-news-bopklx",
+   "title": "日本海蘊驗出「無機砷超標」 中國蝦仁也驗出藥物殘留",
+   "source": "東森新聞",
+   "label": "keep"
+  },
+  {
+   "id": "us-fda-food-recalls-1rvgjp3",
+   "title": "愛達荷州博伊西的 WinCo Foods 正在召回以下薩爾薩豆蘸醬托盤，因為其中含有來自 G.L. Mezzetta 的召回 Peperoncini",
+   "source": "U.S. Food & Drug Administration",
+   "label": "keep"
+  },
+  {
+   "id": "yahoo-taiwan-news-k4le8y",
+   "title": "王老五鴨賞包裝撕開見「過期標籤」 宜縣衛生局：業者回收4百包",
+   "source": "Yahoo 奇摩新聞",
+   "label": "keep"
+  },
+  {
+   "id": "ebc-news-1b47v6t",
+   "title": "中聯致癌油案偵結！15人遭起訴 8.8億不法所得曝光",
+   "source": "東森新聞",
+   "label": "keep"
+  },
+  {
+   "id": "taipei-health-food-safety-1eips38",
+   "title": "臺北市政府衛生局公布115年度網購醃漬食品抽驗結果",
+   "source": "臺北市政府衛生局",
+   "label": "keep"
+  },
+  {
+   "id": "food-safety-news-vu09bi",
+   "title": "週日版：泰勒農場",
+   "source": "Food Safety News",
+   "label": "drop"
+  },
+  {
+   "id": "setn-news-1xdwsfg",
+   "title": "延平中學「21生食物中毒」北市教育局證實:11人發燒、已送驗 不排除諾羅",
+   "source": "三立新聞網",
+   "label": "keep"
+  },
+  {
+   "id": "udn-news-izpet3",
+   "title": "福壽廠房失火 民眾憂「滅證」",
+   "source": "聯合新聞網",
+   "label": "borderline"
+  },
+  {
+   "id": "cti-news-j8miwt",
+   "title": "雲林羊肉草料驗出「世紀之毒戴奧辛超標」 持續追查來源",
+   "source": "中天新聞網",
+   "label": "keep"
+  },
+  {
+   "id": "yahoo-taiwan-news-1l20757",
+   "title": "怕吃到甲醛娃娃菜？營養師授4步洗法降殘留 聞到異味別吃",
+   "source": "Yahoo 奇摩新聞",
+   "label": "drop"
+  },
+  {
+   "id": "taipei-health-food-safety-co8hz7",
+   "title": "駁斥外界不實說法 衛生局採驗「午餐留樣、環境檢體」！",
+   "source": "臺北市政府衛生局",
+   "label": "borderline"
+  },
+  {
+   "id": "setn-news-1tz0g3c",
+   "title": "居家「5類用品」藏致癌風險！醫喊：我家絕不會出現",
+   "source": "三立新聞網",
+   "label": "drop"
+  },
+  {
+   "id": "food-safety-news-1vvq3jr",
+   "title": "又有一人死於禽流感",
+   "source": "Food Safety News",
+   "label": "borderline"
+  },
+  {
+   "id": "msn-taiwan-news-1sxxoyv",
+   "title": "造謠高雄「多人吃馬鈴薯中毒」桃園男認罪 食安法判拘10天",
+   "source": "MSN 新聞",
+   "label": "borderline"
+  },
+  {
+   "id": "yahoo-taiwan-news-1bd714o",
+   "title": "改用「中國設備」成關鍵？中聯毒油案「黑心內幕」曝光 為了飼料利益賠掉食安",
+   "source": "Yahoo 奇摩新聞",
+   "label": "borderline"
+  },
+  {
+   "id": "setn-news-1qv9vzc",
+   "title": "被女友「種草莓」！男竟口吐白沫喪命 醫親曝原因：要適可而止",
+   "source": "三立新聞網",
+   "label": "drop"
+  },
+  {
+   "id": "yahoo-taiwan-news-1gak4v3",
+   "title": "韓超商爆紅「麻糬伴手禮」大腸桿菌超標！ 業者急下架召回",
+   "source": "Yahoo 奇摩新聞",
+   "label": "keep"
+  },
+  {
+   "id": "yahoo-taiwan-news-1lgpqnc",
+   "title": "回收過期蛋退貨蛋混入新鮮盒裝蛋重包虛偽打印出售 二審減刑2月",
+   "source": "Yahoo 奇摩新聞",
+   "label": "keep"
+  },
+  {
+   "id": "food-safety-news-1338a5d",
+   "title": "FDA 指出麵條製造商和補充劑公司有衛生、過敏原和標籤問題",
+   "source": "Food Safety News",
+   "label": "keep"
+  },
+  {
+   "id": "msn-taiwan-news-1bj7thd",
+   "title": "去年逾5600人食品中毒 餐飲業責任險這樣保",
+   "source": "MSN 新聞",
+   "label": "drop"
+  },
+  {
+   "id": "hong-kong-cfs-food-alerts-4yg8tf",
+   "title": "食安中心呼籲市民不要食用三批可能受李斯特菌污染的法國芝士",
+   "source": "香港食物安全中心",
+   "label": "keep"
+  },
+  {
+   "id": "udn-news-1ewsv2j",
+   "title": "中央放行也不賣！福壽油品全數回收不重新上架 訂日本設備逐批檢驗",
+   "source": "聯合新聞網",
+   "label": "keep"
+  },
+  {
+   "id": "setn-news-1wzoopz",
+   "title": "拿鐵喝到「加料小強」反胃狂吐！店員竟笑著道歉 顧客氣炸公開錄音",
+   "source": "三立新聞網",
+   "label": "keep"
+  },
+  {
+   "id": "msn-taiwan-news-17oidsf",
+   "title": "高雄「島語」驚爆食物中毒! 多人上吐下瀉 衛生局揪2缺失",
+   "source": "MSN 新聞",
+   "label": "keep"
+  },
+  {
+   "id": "yahoo-taiwan-news-o79t3c",
+   "title": "致癌油風暴延燒！中聯油脂遞件申請復工 中市府「1原因」駁回",
+   "source": "Yahoo 奇摩新聞",
+   "label": "keep"
+  },
+  {
+   "id": "yahoo-taiwan-news-i4c3ye",
+   "title": "高雄內門集體食物中毒！咖哩飯加自採「大苦薯」疑成毒源",
+   "source": "Yahoo 奇摩新聞",
+   "label": "keep"
+  },
+  {
+   "id": "setn-news-7ryr8m",
+   "title": "「500姐」重出江湖！拗餐爽拿退款 騙錢新手法曝光",
+   "source": "三立新聞網",
+   "label": "drop"
+  },
+  {
+   "id": "tfda-t634544",
+   "title": "食藥署公布中聯油脂事件第三方獨立調查結果 修法強化製程管理、品質管理及數位治理",
+   "source": "衛生福利部食品藥物管理署",
+   "label": "keep"
+  },
+  {
+   "id": "yahoo-taiwan-news-1qc2v24",
+   "title": "SUBWAY遭前員工爆料「麵包檢出違禁品、千島醬有致癌油」業者全認了！",
+   "source": "Yahoo 奇摩新聞",
+   "label": "keep"
+  },
+  {
+   "id": "setn-news-qk330u",
+   "title": "家中冒出蟑螂「能等牠們自行離開？」 除蟲業者解答了",
+   "source": "三立新聞網",
+   "label": "drop"
+  },
+  {
+   "id": "yahoo-taiwan-news-1gh2uwh",
+   "title": "保障中元節普渡食品安全 高市衛生局專案抽驗計4件防腐劑超量",
+   "source": "Yahoo 奇摩新聞",
+   "label": "keep"
+  },
+  {
+   "id": "yahoo-taiwan-news-1nimhaq",
+   "title": "夏日童玩樂無限 食品安全最優先",
+   "source": "Yahoo 奇摩新聞",
+   "label": "drop"
+  },
+  {
+   "id": "yahoo-taiwan-news-1pt4uq1",
+   "title": "食安快訊》北市抽驗揪出OK超商「豪華海陸總匯涼麵」沙門氏桿菌",
+   "source": "Yahoo 奇摩新聞",
+   "label": "keep"
+  },
+  {
+   "id": "yahoo-taiwan-news-17rrsdh",
+   "title": "治痘產品喊「台中榮總IRB認證」？院方斥社群廣告踩大雷 食安處：最高罰500萬元",
+   "source": "Yahoo 奇摩新聞",
+   "label": "drop"
+  },
+  {
+   "id": "cti-news-2r7o8d",
+   "title": "SUBWAY爆「麵包藏違禁成分、醬料致癌」 業者認了：已下架",
+   "source": "中天新聞網",
+   "label": "keep"
+  },
+  {
+   "id": "udn-news-1h9thcw",
+   "title": "批千億「食品雲」形同虛設 台灣前進陣線：追毒油靠60人打電話問",
+   "source": "聯合新聞網",
+   "label": "drop"
+  },
+  {
+   "id": "msn-taiwan-news-1950zbr",
+   "title": "食安不能只靠宣導！劉建國：推動《食安法》修法 導入專業人力",
+   "source": "MSN 新聞",
+   "label": "drop"
+  },
+  {
+   "id": "cti-news-n8rsz9",
+   "title": "致癌油專家會議「先有結論再找證據」 陳宏達批：存在3大問題",
+   "source": "中天新聞網",
+   "label": "drop"
+  },
+  {
+   "id": "food-safety-news-6lnk1",
+   "title": "國際食品安全稽查與調查進度更新",
+   "source": "Food Safety News",
+   "label": "borderline"
+  },
+  {
+   "id": "setn-news-1kpt2ab",
+   "title": "越南春捲裹肥蟲！苦主吃2個崩潰：「怕全家族已下肚」 稽查結果曝光",
+   "source": "三立新聞網",
+   "label": "keep"
+  },
+  {
+   "id": "msn-taiwan-news-rju0ni",
+   "title": "高雄團膳涉中聯油風波 佳琪食品聲明7/1接獲通知即停用並全力配合調查",
+   "source": "MSN 新聞",
+   "label": "keep"
+  },
+  {
+   "id": "setn-news-u83mu1",
+   "title": "邊境4違規曝！700公斤「印尼蝦餅」驗出禁藥甜味劑 食藥署實施全面查驗",
+   "source": "三立新聞網",
+   "label": "keep"
+  },
+  {
+   "id": "food-safety-news-1qirgnu",
+   "title": "蛋類產品因可能受到污染宣布回收",
+   "source": "Food Safety News",
+   "label": "keep"
+  },
+  {
+   "id": "setn-news-1sg5x5q",
+   "title": "開罰15萬！3年揪5件金針乾製品「氧化硫超標」食藥署長親赴花蓮訪查",
+   "source": "三立新聞網",
+   "label": "keep"
+  },
+  {
+   "id": "setn-news-11y757z",
+   "title": "食藥署稽查冰品「多家業者違規」共罰45萬 台糖也上榜",
+   "source": "三立新聞網",
+   "label": "keep"
+  },
+  {
+   "id": "msn-taiwan-news-1rvep7v",
+   "title": "彰化60年肉圓老店爆食安!內餡藏「蟑螂全屍」苦主咬斷蟲身⋯崩潰刷牙",
+   "source": "MSN 新聞",
+   "label": "keep"
+  },
+  {
+   "id": "ebc-news-1ogne5r",
+   "title": "爭鮮進口海膽卵「鎘」超標 食藥署：依法退運或銷毀",
+   "source": "東森新聞",
+   "label": "keep"
+  },
+  {
+   "id": "food-safety-news-1tklovz",
+   "title": "源自蛤蜊的甲型肝炎疫情仍在持續",
+   "source": "Food Safety News",
+   "label": "keep"
+  },
+  {
+   "id": "food-safety-news-17xduk4",
+   "title": "大腸桿菌群聚感染事件持續調查",
+   "source": "Food Safety News",
+   "label": "keep"
+  },
+  {
+   "id": "us-fda-food-recalls-5nkpta",
+   "title": "水晶誘惑對巧克力眼球中未申報的牛奶發出過敏警報",
+   "source": "U.S. Food & Drug Administration",
+   "label": "keep"
+  },
+  {
+   "id": "setn-news-low7ae",
+   "title": "問題油案延燒！瓦城集團：油品完成預防性全面更換、兩款冷凍商品可退費",
+   "source": "三立新聞網",
+   "label": "keep"
+  },
+  {
+   "id": "udn-news-1sdqm8t",
+   "title": "中聯油脂案調查報告出爐 中聯：尊重調查結果",
+   "source": "聯合新聞網",
+   "label": "keep"
+  },
+  {
+   "id": "food-safety-news-1ktlx5r",
+   "title": "歐盟國家測試植物性產品的安全性",
+   "source": "Food Safety News",
+   "label": "borderline"
+  },
+  {
+   "id": "setn-news-gje5sh",
+   "title": "南部下到發霉！8月累積雨量「一片深灰黑」 大票嘆：真的是惡夢",
+   "source": "三立新聞網",
+   "label": "drop"
+  },
+  {
+   "id": "setn-news-28ea93",
+   "title": "彰化60年肉圓老店爆食安！內餡藏「蟑螂全屍」 苦主咬斷蟲身⋯崩潰刷牙",
+   "source": "三立新聞網",
+   "label": "keep"
+  },
+  {
+   "id": "yahoo-taiwan-news-1bn0gjq",
+   "title": "中檢偵結中聯毒油案！董總蔡清松、余凌冲15人全被起訴求重刑 查扣4公司8.8億",
+   "source": "Yahoo 奇摩新聞",
+   "label": "keep"
+  },
+  {
+   "id": "food-safety-news-8uaaai",
+   "title": "蛋類產品因未標示過敏原宣布回收",
+   "source": "Food Safety News",
+   "label": "keep"
+  },
+  {
+   "id": "food-safety-news-uged65",
+   "title": "川普將奧弗頓從 FDA 專員的考慮中剔除",
+   "source": "Food Safety News",
+   "label": "drop"
+  },
+  {
+   "id": "msn-taiwan-news-1knbis0",
+   "title": "嘉縣「食安優先 營養滿點」讓健康餐食吃得更安心",
+   "source": "MSN 新聞",
+   "label": "drop"
+  },
+  {
+   "id": "food-safety-news-145gf62",
+   "title": "美國農業部擴大熟食肉類加工商的測試",
+   "source": "Food Safety News",
+   "label": "borderline"
+  },
+  {
+   "id": "food-safety-news-1dxcc7u",
+   "title": "FDA 疫情表顯示 17 項正在進行的調查",
+   "source": "Food Safety News",
+   "label": "borderline"
+  },
+  {
+   "id": "setn-news-5cwciu",
+   "title": "6人嚴重腹絞痛！14學生誤食油桐子中毒 華興高中：好奇心驅使",
+   "source": "三立新聞網",
+   "label": "keep"
+  },
+  {
+   "id": "yahoo-taiwan-news-1xv3woj",
+   "title": "屏東稽查七批號問題油品 下架回收約八十五公噸",
+   "source": "Yahoo 奇摩新聞",
+   "label": "keep"
+  },
+  {
+   "id": "yahoo-taiwan-news-napsif",
+   "title": "高雄知名吃到飽餐廳疑食物中毒 衛生局兩次稽查揪缺失",
+   "source": "Yahoo 奇摩新聞",
+   "label": "keep"
+  },
+  {
+   "id": "msn-taiwan-news-12nhcw3",
+   "title": "成淵87名學生午餐後腹瀉!衛生局擴大查6校「全有缺失」4校由同業者供餐",
+   "source": "MSN 新聞",
+   "label": "keep"
+  },
+  {
+   "id": "food-safety-news-w7u789",
+   "title": "FDA任命生產安全總監",
+   "source": "Food Safety News",
+   "label": "drop"
+  },
+  {
+   "id": "ebc-news-30l45z",
+   "title": "吃「煮熟海鮮」仍臉紅發癢 醫示警：恐是組織胺中毒",
+   "source": "東森新聞",
+   "label": "drop"
+  },
+  {
+   "id": "setn-news-1mihiuw",
+   "title": "愛用漱口水竟「舌頭長黑毛」發霉！醫師警告：口腔過度清潔恐害發炎",
+   "source": "三立新聞網",
+   "label": "drop"
+  },
+  {
+   "id": "udn-news-uao1n9",
+   "title": "中聯5批問題油流向曝光 台中瓦城、好樂迪、時時香、大買家中鏢",
+   "source": "聯合新聞網",
+   "label": "keep"
+  },
+  {
+   "id": "yahoo-taiwan-news-145q3ro",
+   "title": "SUBWAY巴馬乾酪爆違規！「神祕成分」曝光 官方認了道歉",
+   "source": "Yahoo 奇摩新聞",
+   "label": "keep"
+  },
+  {
+   "id": "cti-news-1pghecb",
+   "title": "食藥署公布中聯油脂「重新上架3原則」 不包含5批致癌油",
+   "source": "中天新聞網",
+   "label": "keep"
+  },
+  {
+   "id": "setn-news-6wdjeu",
+   "title": "中山女高爆食安！學生吃甜不辣腹痛住院 衛生局急稽查「揪出2缺失」",
+   "source": "三立新聞網",
+   "label": "keep"
+  },
+  {
+   "id": "yahoo-taiwan-news-197p5cf",
+   "title": "353箱豬排「過期兩年改標重賣」！黑心業者判1年4月定讞「要入獄」",
+   "source": "Yahoo 奇摩新聞",
+   "label": "keep"
+  },
+  {
+   "id": "food-safety-news-11wei19",
+   "title": "FDA 加大對貝類、羅望子和罐頭食品進口規定的執行力度",
+   "source": "Food Safety News",
+   "label": "borderline"
+  },
+  {
+   "id": "yahoo-taiwan-news-13ohdnv",
+   "title": "爆大腸桿菌污染！美急回收2大品牌莓果 食藥署揭「台灣輸入紀錄」",
+   "source": "Yahoo 奇摩新聞",
+   "label": "keep"
+  },
+  {
+   "id": "msn-taiwan-news-1a4wiby",
+   "title": "陸小學生瘋「可食用課本」 官方示警食安風險",
+   "source": "MSN 新聞",
+   "label": "borderline"
+  },
+  {
+   "id": "food-safety-news-nnq5uz",
+   "title": "因未申報花生 飯糰被召回",
+   "source": "Food Safety News",
+   "label": "keep"
+  },
+  {
+   "id": "msn-taiwan-news-1p50a48",
+   "title": "卓揆召開中聯油品案進度會議 預告本週四提《食安法》修法草案",
+   "source": "MSN 新聞",
+   "label": "keep"
+  },
+  {
+   "id": "udn-news-1b5l2ss",
+   "title": "中市北區兩名店家爆食安疑慮 食安處：錄案稽查",
+   "source": "聯合新聞網",
+   "label": "keep"
+  },
+  {
+   "id": "yahoo-taiwan-news-2do9wc",
+   "title": "中市食安抽驗三件違規 白蝦仁磷酸鹽超標、旗魚鎘超標",
+   "source": "Yahoo 奇摩新聞",
+   "label": "keep"
+  },
+  {
+   "id": "aphia-news-x9uimo",
+   "title": "全面推動廚餘養豬轉型、完備循環原料飼料法規與輔導機制，持續守護非疫家園",
+   "source": "農業部動植物防疫檢疫署",
+   "label": "drop"
+  },
+  {
+   "id": "udn-news-1l9ewod",
+   "title": "好市多紐西蘭草莓檢出2農藥超標 逾1.1公噸遭邊境攔截、退運",
+   "source": "聯合新聞網",
+   "label": "keep"
+  },
+  {
+   "id": "food-safety-news-om3dur",
+   "title": "食品染料監管徵求意見截止日期將近",
+   "source": "Food Safety News",
+   "label": "drop"
+  },
+  {
+   "id": "msn-taiwan-news-1gsbysz",
+   "title": "食安事件後 調味料採購該看什麼? 從原料來源到供應穩定的4項檢視",
+   "source": "MSN 新聞",
+   "label": "drop"
+  },
+  {
+   "id": "us-fda-food-recalls-hjy4g5",
+   "title": "Lidl US 召回帶有巧克力松露塗層和杏子餡的 Eridanous 脆餅，因未申報含有小麥、大豆、牛奶和雞蛋",
+   "source": "U.S. Food & Drug Administration",
+   "label": "keep"
+  },
+  {
+   "id": "tfda-t634701",
+   "title": "食藥署舉辦「2026國際醫療器材法規研討會」",
+   "source": "衛生福利部食品藥物管理署",
+   "label": "drop"
+  },
+  {
+   "id": "yahoo-taiwan-news-f05a07",
+   "title": "北市校園食安危機連環爆？中山女高生吃甜不辣腹痛送醫 衛生局揪2缺失",
+   "source": "Yahoo 奇摩新聞",
+   "label": "keep"
+  },
+  {
+   "id": "msn-taiwan-news-5kz0d0",
+   "title": "北市無預警稽查7校熱食部 「大同高中國中部」供餐業者被抓4缺失",
+   "source": "MSN 新聞",
+   "label": "keep"
+  },
+  {
+   "id": "msn-taiwan-news-1ufqz1h",
+   "title": "知名湯包店遭爆「剩食回收再出餐」! 噁照流出 網轟：老鼠竄腳邊",
+   "source": "MSN 新聞",
+   "label": "keep"
+  },
+  {
+   "id": "yahoo-taiwan-news-1opdnjf",
+   "title": "扯！五星飯店食安稽查6家違規 台糖長榮「金箔食材過期」5缺失罰22萬",
+   "source": "Yahoo 奇摩新聞",
+   "label": "keep"
+  },
+  {
+   "id": "setn-news-1clnoge",
+   "title": "又有苦茶油出包！永豐餘「苦茶油」自主檢查驗出苯駢芘超標 流向曝光",
+   "source": "三立新聞網",
+   "label": "keep"
+  },
+  {
+   "id": "food-safety-news-sloavl",
+   "title": "巴西預計歐盟家禽出口將在審核後恢復",
+   "source": "Food Safety News",
+   "label": "drop"
+  },
+  {
+   "id": "yahoo-taiwan-news-e41s5i",
+   "title": "台中再揪「苯駢芘」超標苦茶油 44瓶已售出、業者公告退貨",
+   "source": "Yahoo 奇摩新聞",
+   "label": "keep"
+  },
+  {
+   "id": "food-safety-news-1jn2ndi",
+   "title": "水產品因沙門氏菌污染風險宣布回收",
+   "source": "Food Safety News",
+   "label": "keep"
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+import assert from "node:assert/strict";
+import test from "node:test";
+import { isPublishableFoodSafetyNews, offTopicReason } from "../app/crawlers/news-filter.ts";
+import { clusterEventKeys } from "../app/crawlers/event-clustering.ts";
+import { extractStructuredFacts } from "../app/crawlers/event-intelligence.ts";
+import { ensureTraditionalChineseTitle, isConsentBoilerplate, localizeTitle } from "../app/crawlers/content-utils.ts";
+
+const media = "國內媒體";
+
+test("removes items that only share food-safety vocabulary", () => {
+  const excluded = [
+    ["保麗龍是回收還垃圾？環境部揭正確3步驟 丟錯恐噴6千元", media],
+    ["蘋果獨力撐盤！10月二手機回收市占狂飆65.2% 新機貴到逼出惜售潮", media],
+    ["高血壓藥恐影響藥效！食藥署急回收8.7萬錠", media],
+    ["食藥署舉辦「2026國際醫療器材法規研討會」", "國內政府"],
+    ["觀光署公布旅行社黑名單 12家遭廢照、40家停業", media],
+    ["吃錯一餐毀器官？醫揭食物中毒自救法", media],
+    ["烤肉焦黑處別吃！除了致癌風險 你還該注意這些隱形殺手", media],
+    ["新聞眼／毒油案向上延燒⋯食安治理零容忍變切香腸 在保護誰？", media],
+    ["致癌油專家會議「先有結論再找證據」 陳宏達批：存在3大問題", media],
+    ["去年逾5600人食品中毒 餐飲業責任險這樣保", media],
+    ["週日版：抗生素", "國際媒體"],
+    ["FDA任命生產安全總監", "國際媒體"],
+    ["爭取行政院支持農機與設施中程計畫 農業部雙軌併進打造智慧韌性新農業", "國內政府"],
+    ["針對徐姓立委今（2）日臉書貼文內容，與事實明顯不符，衛生福利部嚴正駁斥", "國內政府"],
+  ];
+  for (const [title, sourceType] of excluded) {
+    assert.equal(isPublishableFoodSafetyNews(title, "", sourceType), false, title);
+  }
+  assert.equal(
+    isPublishableFoodSafetyNews("嘉縣「食安優先」讓健康餐食吃得更安心", "(中央社訊息服務20260903 15:40:49)健康餐食不只要吃得健康", media),
+    false,
+  );
+});
+
+test("keeps similar-looking but concrete food-safety events", () => {
+  const kept = [
+    ["用到異常油！「曾拌麵」2款商品緊急回收 業者開放退費", media],
+    ["爭鮮進口海膽卵「鎘」超標 食藥署：依法退運或銷毀", media],
+    ["宜家家居「紙杯烤模」溶出值超標7倍！兩批商品將退運銷毀", media],
+    ["清六食堂蒸烤蛋害176人中毒！醫：這種隔夜蛋別吃", media],
+    ["天母國中營養午餐害8學生中毒！醫示警：「1食物」容易引爆", media],
+    ["「化痰藥」撒地瓜球 恐觸藥事法連鎖店急下架", media],
+    ["新北爆營養午餐蔬果農藥殘留不合格 劉美芳質疑：孩子吃下前攔得住嗎？", media],
+    ["SUBWAY爆隱瞞麵包成分違規！網怒轟：沒被爆就不講", media],
+    ["成淵高中爆87國中生狂拉肚子! 北市勒令停業", media],
+    ["麥當勞自主通報蝦排檢出動物用藥 臺北市衛生局啟動查核", "國內政府"],
+    ["水晶誘惑對巧克力眼球中未申報的牛奶發出過敏警報", "國際機構"],
+    ["韓國衛生機構警告諾羅病毒風險上升", "國際媒體"],
+  ];
+  for (const [title, sourceType] of kept) {
+    assert.equal(offTopicReason(title, "", sourceType), null, title);
+  }
+  assert.equal(
+    offTopicReason("嘉縣中秋食安專案抽驗結果出爐 59件應景食品檢驗全數合格", "(中央社訊息服務20260930)嘉義縣衛生局", media),
+    null,
+  );
+});
+
+function report(title, publishedAt, key) {
+  return { id: key, title, publishedAt, sourceUrl: `https://example.test/${key}`, eventKey: `event-${key}` };
+}
+
+test("merges different outlets' headlines about the same incident", () => {
+  const keys = clusterEventKeys([
+    report("SUBWAY爆「麵包藏違禁成分、醬料致癌」 業者認了：已下架", "2026-09-17T02:00:00Z", "a"),
+    report("SUBWAY遭前員工爆料「麵包檢出違禁品、千島醬有致癌油」業者全認了！", "2026-09-17T05:00:00Z", "b"),
+    report("好市多紐西蘭草莓檢出2農藥超標 逾1.1公噸遭邊境攔截、退運", "2026-11-24T05:00:00Z", "c"),
+    report("好市多「紐西蘭草莓」檢出2農藥超標！1.1噸遭攔截", "2026-11-24T06:00:00Z", "d"),
+  ]);
+  assert.equal(keys[0], keys[1]);
+  assert.equal(keys[2], keys[3]);
+  assert.notEqual(keys[0], keys[2]);
+});
+
+test("does not merge different events that share template wording", () => {
+  const pairs = [
+    ["花生因沙門氏菌污染被召回", "蛋類產品因沙門氏菌污染風險宣布回收"],
+    ["臺北市政府衛生局公布115年速食麵抽驗結果", "臺北市政府衛生局公布115年度素食食品抽驗結果"],
+    ["不要食用一批可能受李斯特菌污染的進口塗抹醬產品", "不要食用一批可能受李斯特菌污染的法國芝士"],
+    ["發布者平台：食品安全教育月今天開始", "相關食品產品發布食品安全警示"],
+  ];
+  for (const [a, b] of pairs) {
+    const keys = clusterEventKeys([report(a, "2026-10-01T00:00:00Z", "a"), report(b, "2026-10-01T01:00:00Z", "b")]);
+    assert.notEqual(keys[0], keys[1], `${a} / ${b}`);
+  }
+});
+
+test("does not chain the same headline across more than a week", () => {
+  const title = "雲林羊肉驗出戴奧辛超標 飼養場8羊已銷毀";
+  const keys = clusterEventKeys([
+    report(title, "2026-07-01T00:00:00Z", "a"),
+    report(title, "2026-07-04T00:00:00Z", "b"),
+    report(title, "2026-07-07T00:00:00Z", "c"),
+    report(title, "2026-07-10T00:00:00Z", "d"),
+  ]);
+  assert.equal(keys[0], keys[1]);
+  assert.notEqual(keys[0], keys[3]);
+});
+
+test("extracts substances, not sentence fragments or legal limits", () => {
+  const text = "紐西蘭鮮草莓檢出殺菌劑Fenhexamid 0.03 ppm，超過不得檢出的規定；越南西芹檢出待克利0.05 ppm，也超過法規容許值0.01 ppm。秘魯黑藜麥檢出鎘0.2 mg/kg，超過規定的0.1 mg/kg。中聯大豆油檢出苯(a)駢芘含量為12 ppb。";
+  const results = extractStructuredFacts(text).testResults;
+  assert.deepEqual(results.map((result) => [result.analyte, result.value]), [
+    ["Fenhexamid", "0.03"],
+    ["待克利", "0.05"],
+    ["鎘", "0.2"],
+    ["苯駢芘", "12"],
+  ]);
+});
+
+test("detects cookie consent pages captured as article text", () => {
+  assert.equal(isConsentBoilerplate("Your privacy is important to us If you would like to customise your choices"), true);
+  assert.equal(isConsentBoilerplate("台北市衛生局今日公布抽驗結果，共4件不合格。"), false);
+});
+
+test("keeps the company name when an English recall headline cannot be translated", () => {
+  assert.equal(
+    ensureTraditionalChineseTitle("Lidl US Recalls Eridanous crackers due to undeclared wheat and milk"),
+    "Lidl US 零食產品因未標示牛奶過敏原宣布回收",
+  );
+  assert.deepEqual(localizeTitle("美國食品藥物管理局宣布回收可能受沙門氏菌污染的食品"), {
+    title: "美國食品藥物管理局宣布回收可能受沙門氏菌污染的食品",
+    fallback: false,
+  });
+  assert.equal(localizeTitle("Rice balls recalled due to undeclared milk").fallback, true);
+});

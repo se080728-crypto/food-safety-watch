@@ -1,0 +1,67 @@
+# 食安哨站（Food Safety Watch Taiwan）
+
+網站：<https://se080728-crypto.github.io/food-safety-watch/>
+
+每天自動彙整台灣與國際的食品安全事件，產生繁體中文標題與摘要，排除雜訊、合併同一事件的多家報導、依員工餐飲相關度分級風險，並保留 5 年可搜尋的事件庫。
+
+整個網站不需要伺服器或資料庫，全部在 GitHub 上免費運作。
+
+## 運作方式
+
+```text
+GitHub Actions（台北 08:00、11:00、13:00、17:00，另有每小時補跑檢查）
+  │  npm run crawl：抓 19 個監測管道 → 篩選、翻譯、摘要、抽取產品資訊、評分
+  ▼
+data/（JSON 檔，取代資料庫，每輪變動都留在 Git 歷史）
+  │  npm run build：篩選雜訊、合併事件，產生整個網站的靜態網頁
+  ▼
+GitHub Pages（免費網頁空間）
+```
+
+- 排程與發布都寫在 `.github/workflows/crawl-and-deploy.yml`。
+- 把程式推上 `main` 會自動重新建置並發布網站，但不會抓新聞。
+- 想立刻抓一輪：到 GitHub 專案的 **Actions → Crawl and deploy → Run workflow**，勾選「不管排程，立刻抓一輪新聞」。
+
+## 資料夾
+
+| 位置 | 內容 |
+| --- | --- |
+| `app/` | 網頁（Next.js 靜態匯出）：首頁、`archive/` 事件庫、`news/[id]/` 事件詳情 |
+| `app/crawlers/` | 來源設定與解析、篩選、翻譯、摘要、事件合併、風險評分 |
+| `lib/store.ts` | 讀寫 `data/` 的資料層 |
+| `scripts/crawl.ts` | 每輪監測的主程式 |
+| `data/reports/YYYY-MM.json` | 每則來源報導一筆，以原文網址為唯一鍵 |
+| `data/daily-summaries.json` | 每日總覽 |
+| `data/monitor-runs.json` | 最近約兩週的每輪監測紀錄 |
+| `tests/` | 自動測試與誤判回歸案例 |
+| `eval/` | 內容品質評分基準（見 `eval/README.md`） |
+| `handover-data/` | 舊網站（OpenAI Sites）2026-12-01 的資料快照，`scripts/import-handover.ts` 用它建立了最初的 `data/` |
+
+## 本機指令
+
+需要 Node.js 22.13 以上。
+
+```bash
+npm ci               # 安裝套件
+npm run dev          # 本機預覽 http://localhost:3000
+npm run crawl        # 抓新聞（只在有到期時段時執行；加 -- --force 強制執行）
+npm test             # 自動測試
+npm run eval         # 內容品質評分
+npm run check        # lint + 測試 + 建置，修改後必跑
+```
+
+## 修改規則時
+
+- **篩選（`app/crawlers/news-filter.ts`）**：在 `tests/content-quality.test.mjs` 或 `tests/news-filter.test.mjs` 加入「應排除的真實標題」和「相似但應保留的標題」，再跑 `npm run eval` 確認分數沒有退步。
+- **事件合併（`app/crawlers/event-clustering.ts`）**：調整門檻後，除了跑評分，也要抽查評分樣本以外的合併結果。資料量明顯增加時，可用 `node scripts/build-title-bigram-df.mjs` 更新常見字詞表。
+- **新增來源（`app/crawlers/structured-feeds.ts`）**：優先使用官方 RSS、JSON、Open Data 或 sitemap，不要拿首頁當來源；在 `tests/new-source-parsers.test.mjs` 放一小段固定範例。英文來源設 `language: "en"`。
+- 篩選與合併都在建置時套用，所以改完規則推上 `main`，舊資料也會立刻照新規則顯示。
+
+## 已知限制
+
+- 台中市衛生局、TVBS 的來源目前抓不到資料（舊網站就已經如此），需要找新的 feed。
+- GitHub 的排程在尖峰時段可能延遲幾分鐘到幾十分鐘；漏掉的時段會由每小時的補跑檢查補上。
+- 公開專案的排程若 60 天沒有任何活動會被 GitHub 暫停。正常運作時每輪都會提交資料，不會發生；若網站長期停更，到 Actions 頁面重新啟用即可。
+- 每個事件約佔 75 KB 的靜態網頁。GitHub Pages 建議網站不超過 1 GB，依目前的事件量約可容納 4～5 年；接近上限時，應把較舊的事件改成按需載入的詳情頁。
+- 翻譯使用 Google Translate 公開端點，沒有服務保證；失敗時改用規則式的中文標題，並保留公司名稱。
+- 風險、分類、摘要與事件合併都是規則式判斷，不是人工審稿。

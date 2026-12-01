@@ -1,0 +1,87 @@
+# 食安哨站的自動化：定時抓新聞 → 存入 data/ → 建置靜態網站 → 發布到 GitHub Pages。
+name: Crawl and deploy
+
+on:
+  schedule:
+    # 台北時間 08:02、11:02、13:02、17:02 的正式監測時段（GitHub 使用 UTC）。
+    - cron: "2 0,3,5,9 * * *"
+    # 每小時補跑檢查：只有在最近 72 小時有漏掉的時段時才會真的抓新聞。
+    - cron: "37 * * * *"
+  # 程式更新推上 main 時，重新建置並發布網站（不抓新聞）。
+  push:
+    branches: [main]
+  # 在 GitHub 的 Actions 頁面可手動執行。
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "不管排程，立刻抓一輪新聞"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: crawl-and-deploy
+  cancel-in-progress: false
+
+jobs:
+  crawl-and-build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      built: ${{ steps.build.outcome == 'success' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - name: Crawl news
+        id: crawl
+        if: github.event_name != 'push'
+        env:
+          CRAWL_TRIGGER: ${{ github.event_name == 'schedule' && 'github-schedule' || 'manual' }}
+        run: npm run crawl -- ${{ inputs.force && '--force' || '' }}
+
+      - name: Save crawled data
+        if: steps.crawl.outputs.crawled == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "data: 監測更新 $(TZ=Asia/Taipei date '+%Y-%m-%d %H:%M')"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+      - name: Build site
+        id: build
+        if: github.event_name == 'push' || steps.crawl.outputs.crawled == 'true'
+        env:
+          NEXT_PUBLIC_BASE_PATH: /${{ github.event.repository.name }}
+          NEXT_PUBLIC_SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+          NEXT_TELEMETRY_DISABLED: 1
+        run: npm run build
+
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.build.outcome == 'success'
+        with:
+          path: out
+
+  deploy:
+    needs: crawl-and-build
+    if: needs.crawl-and-build.outputs.built == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

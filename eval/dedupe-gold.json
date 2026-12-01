@@ -1,0 +1,545 @@
+{
+ "description": "事件去重評分基準：快照中 4 天內標題 bigram Jaccard>=0.2 的 783 組候選中，以 seed 7 抽 90 組人工標註是否為同一事件（同一起事件，不論後續進展）。",
+ "pairs": [
+  {
+   "a": "setn-news-djq6o5",
+   "b": "ebc-news-qggeh8",
+   "titleJaccard": 0.42,
+   "sameEvent": true
+  },
+  {
+   "a": "msn-taiwan-news-17oidsf",
+   "b": "yahoo-taiwan-news-hqd2ij",
+   "titleJaccard": 1.0,
+   "sameEvent": true
+  },
+  {
+   "a": "yahoo-taiwan-news-1yoej1h",
+   "b": "msn-taiwan-news-1n4mwce",
+   "titleJaccard": 0.21,
+   "sameEvent": true
+  },
+  {
+   "a": "cti-news-bxltg2",
+   "b": "yahoo-taiwan-news-3vnf3o",
+   "titleJaccard": 1.0,
+   "sameEvent": true
+  },
+  {
+   "a": "cti-news-1y1ao9q",
+   "b": "setn-news-7ia835",
+   "titleJaccard": 0.23,
+   "sameEvent": true
+  },
+  {
+   "a": "setn-news-16gp7x7",
+   "b": "tvbs-news-6s6vur",
+   "titleJaccard": 0.3,
+   "sameEvent": true
+  },
+  {
+   "a": "taipei-health-food-safety-101fcna",
+   "b": "taipei-health-food-safety-1nnbo66",
+   "titleJaccard": 0.52,
+   "sameEvent": false
+  },
+  {
+   "a": "ebc-news-10lyv8c",
+   "b": "tvbs-news-3cy2w3",
+   "titleJaccard": 0.29,
+   "sameEvent": true
+  },
+  {
+   "a": "yahoo-taiwan-news-l4l7ti",
+   "b": "yahoo-taiwan-news-tpgwy",
+   "titleJaccard": 0.27,
+   "sameEvent": true
+  },
+  {
+   "a": "food-safety-news-1pwmed9",
+   "b": "food-safety-news-vg0xyd",
+   "titleJaccard": 0.25,
+   "sameEvent": false
+  },
+  {
+   "a": "ebc-news-1u7fr43",
+   "b": "yahoo-taiwan-news-1wfoxii",
+   "titleJaccard": 0.28,
+   "sameEvent": true
+  },
+  {
+   "a": "setn-news-9zsfaf",
+   "b": "yahoo-taiwan-news-1ebcbfy",
+   "titleJaccard": 1.0,
+   "sameEvent": true
+  },
+  {
+   "a": "yahoo-taiwan-news-1pt4uq1",
+   "b": "ebc-news-178i1aj",
+   "titleJaccard": 0.21,
+   "sameEvent": true
+  },
+  {
+   "a": "yahoo-taiwan-news-1ppw4rw",
+   "b": "yahoo-taiwan-news-117gcub",
+   "titleJaccard": 0.22,
+   "sameEvent": false
+  },
+  {
+   "a": "udn-news-qhbalg",
+   "b": "msn-taiwan-news-1mafls1",
+   "titleJaccard": 0.22,
+   "sameEvent": true
+  },
+  {
+   "a": "msn-taiwan-news-t02a02",
+   "b": "msn-taiwan-news-njp6r8",
+   "titleJaccard": 0.46,
+   "sameEvent": true
+  },
+  {
+   "a": "msn-taiwan-news-5kz0d0",
+   "b": "yahoo-taiwan-news-15aqttd",
+   "titleJaccard": 0.21,
+   "sameEvent": true
+  },
+  {
+   "a": "udn-news-drk6lu",
+   "b": "ebc-news-10lyv8c",
+   "titleJaccard": 0.24,
+   "sameEvent": true
+  },
+  {
+   "a": "hong-kong-cfs-food-alerts-bq7tgf",
+   "b": "hong-kong-cfs-food-alerts-1q6i1vs",
+   "titleJaccard": 0.58,
+   "sameEvent": false
+  },
+  {
+   "a": "setn-news-17knmp3",
+   "b": "udn-news-11abpxy",
+   "titleJaccard": 0.2,
+   "sameEvent": true
+  },
+  {
+   "a": "msn-taiwan-news-1oi98cw",
+   "b": "yahoo-taiwan-news-1qu5dtd",
+   "titleJaccard": 0.26,
+   "sameEvent": true
+  },
+  {
+   "a": "food-safety-news-1gw5pmo",
+   "b": "food-safety-news-1aqvmdp",
+   "titleJaccard": 0.29,
+   "sameEvent": false
+  },
+  {
+   "a": "ebc-news-1u7fr43",
+   "b": "cti-news-962bra",
+   "titleJaccard": 0.28,
+   "sameEvent": true
+  },
+  {
+   "a": "yahoo-taiwan-news-1qlsf6z",
+   "b": "yahoo-taiwan-news-1opdnjf",
+   "titleJaccard": 0.36,
+   "sameEvent": true
+  },
+  {
+   "a": "ebc-news-fu2n4i",
+   "b": "cti-news-9epdbn",
+   "titleJaccard": 0.31,
+   "sameEvent": true
+  },
+  {
+   "a": "food-safety-news-x3u52m",
+   "b": "us-fda-food-recalls-bkgcrn",
+   "titleJaccard": 0.58,
+   "sameEvent": false
+  },
+  {
+   "a": "setn-news-1fcdz0o",
+   "b": "msn-taiwan-news-13hezim",
+   "titleJaccard": 0.33,
+   "sameEvent": true
+  },
+  {
+   "a": "taipei-health-food-safety-162yj4c",
+   "b": "taipei-health-food-safety-1dxywp3",
+   "titleJaccard": 0.44,
+   "sameEvent": false
+  },
+  {
+   "a": "taipei-health-food-safety-wuvqa4",
+   "b": "taipei-health-food-safety-1ebjsiz",
+   "titleJaccard": 0.52,
+   "sameEvent": false
+  },
+  {
+   "a": "setn-news-6gxajb",
+   "b": "ebc-news-1d2xqmm",
+   "titleJaccard": 0.29,
+   "sameEvent": true
+  },
+  {
+   "a": "yahoo-taiwan-news-kkpaf8",
+   "b": "msn-taiwan-news-gb46ye",
+   "titleJaccard": 0.26,
+   "sameEvent": true
+  },
+  {
+   "a": "msn-taiwan-news-hw12p",
+   "b": "yahoo-taiwan-news-1jho75q",
+   "titleJaccard": 0.2,
+   "sameEvent": true
+  },
+  {
+   "a": "yahoo-taiwan-news-1yoej1h",
+   "b": "yahoo-taiwan-news-115vdt8",
+   "titleJaccard": 0.27,
+   "sameEvent": true
+  },
+  {
+   "a": "setn-news-xh1ouq",
+   "b": "msn-taiwan-news-gi1rzb",
+   "titleJaccard": 0.2,
+   "sameEvent": true
+  },
+  {
+   "a": "cti-news-24b1nz",
+   "b": "ebc-news-1duidp2",
+   "titleJaccard": 0.29,
+   "sameEvent": true
+  },
+  {
+   "a": "msn-taiwan-news-p45eh3",
+   "b": "msn-taiwan-news-1g51kpi",
+   "titleJaccard": 0.4,
+   "sameEvent": true
+  },
+  {
+   "a": "cti-news-xqz8xg",
+   "b": "yahoo-taiwan-news-1qu5dtd",
+   "titleJaccard": 0.41,
+   "sameEvent": true
+  },
+  {
+   "a": "ebc-news-54pv6x",
+   "b": "udn-news-s5soex",
+   "titleJaccard": 0.44,
+   "sameEvent": true
+  },
+  {
+   "a": "setn-news-zdtyd1",
+   "b": "msn-taiwan-news-5eoe7c",
+   "titleJaccard": 0.2,
+   "sameEvent": true
+  },
+  {
+   "a": "cti-news-24hrbm",
+   "b": "yahoo-taiwan-news-15aqttd",
+   "titleJaccard": 0.22,
+   "sameEvent": true
+  },
+  {
+   "a": "msn-taiwan-news-a90bqu",
+   "b": "yahoo-taiwan-news-q5754u",
+   "titleJaccard": 0.3,
+   "sameEvent": true
+  },
+  {
+   "a": "hsinchu-city-health-news-1oh451i",
+   "b": "msn-taiwan-news-1th2u2p",
+   "titleJaccard": 0.5,
+   "sameEvent": true
+  },
+  {
+   "a": "udn-news-1neu9qp",
+   "b": "tvbs-news-3cy2w3",
+   "titleJaccard": 0.42,
+   "sameEvent": true
+  },
+  {
+   "a": "msn-taiwan-news-u943io",
+   "b": "setn-news-kyjuhf",
+   "titleJaccard": 1.0,
+   "sameEvent": true
+  },
+  {
+   "a": "yahoo-taiwan-news-17fkkc2",
+   "b": "ebc-news-15ysu0h",
+   "titleJaccard": 0.3,
+   "sameEvent": true
+  },
+  {
+   "a": "cti-news-klvo70",
+   "b": "yahoo-taiwan-news-14r9gcd",
+   "titleJaccard": 0.29,
+   "sameEvent": true
+  },
+  {
+   "a": "yahoo-taiwan-news-1uokwaq",
+   "b": "cti-news-85sr6c",
+   "titleJaccard": 0.29,
+   "sameEvent": true
+  },
+  {
+   "a": "msn-taiwan-news-vise5h",
+   "b": "setn-news-10has8o",
+   "titleJaccard": 1.0,
+   "sameEvent": true
+  },
+  {
+   "a": "cti-news-1ma6csn",
+   "b": "msn-taiwan-news-1mafls1",
+   "titleJaccard": 0.56,
+   "sameEvent": true
+  },
+  {
+   "a": "yahoo-taiwan-news-1jpg1e2",
+   "b": "cti-news-1l947m7",
+   "titleJaccard": 1.0,
+   "sameEvent": true
+  },
+  {
+   "a": "us-fda-food-recalls-hbwrza",
+   "b": "food-safety-news-1jn2ndi",
+   "titleJaccard": 0.4,
+   "sameEvent": false
+  },
+  {
+   "a": "msn-taiwan-news-da3220",
+   "b": "yahoo-taiwan-news-1262s2r",
+   "titleJaccard": 0.21,
+   "sameEvent": true
+  },
+  {
+   "a": "yahoo-taiwan-news-3t844v",
+   "b": "yahoo-taiwan-news-17mc0t8",
+   "titleJaccard": 0.22,
+   "sameEvent": true
+  },
+  {
+   "a": "msn-taiwan-news-1rb7win",
+   "b": "yahoo-taiwan-news-1rvg3li",
+   "titleJaccard": 0.2,
+   "sameEvent": true
+  },
+  {
+   "a": "ebc-news-10lyv8c",
+   "b": "cti-news-j8miwt",
+   "titleJaccard": 0.25,
+   "sameEvent": true
+  },
+  {
+   "a": "yahoo-taiwan-news-1szpmlp",
+   "b": "msn-taiwan-news-ek767t",
+   "titleJaccard": 0.26,
+   "sameEvent": true
+  },
+  {
+   "a": "yahoo-taiwan-news-1wfoxii",
+   "b": "cti-news-962bra",
+   "titleJaccard": 1.0,
+   "sameEvent": true
+  },
+  {
+   "a": "msn-taiwan-news-17ywdhi",
+   "b": "yahoo-taiwan-news-1qad82s",
+   "titleJaccard": 0.44,
+   "sameEvent": true
+  },
+  {
+   "a": "tvbs-news-1k9web",
+   "b": "tvbs-news-1lq0onm",
+   "titleJaccard": 0.23,
+   "sameEvent": true
+  },
+  {
+   "a": "food-safety-news-1kzpmxc",
+   "b": "food-safety-news-6lnk1",
+   "titleJaccard": 0.25,
+   "sameEvent": false
+  },
+  {
+   "a": "cti-news-1m4epoj",
+   "b": "setn-news-1hcg3ln",
+   "titleJaccard": 0.26,
+   "sameEvent": true
+  },
+  {
+   "a": "yahoo-taiwan-news-1r2d6l9",
+   "b": "yahoo-taiwan-news-145q3ro",
+   "titleJaccard": 0.23,
+   "sameEvent": true
+  },
+  {
+   "a": "yahoo-taiwan-news-f74llu",
+   "b": "yahoo-taiwan-news-zqv6k0",
+   "titleJaccard": 0.22,
+   "sameEvent": true
+  },
+  {
+   "a": "cti-news-1gas5nn",
+   "b": "setn-news-cyohg6",
+   "titleJaccard": 0.34,
+   "sameEvent": true
+  },
+  {
+   "a": "yahoo-taiwan-news-2haryv",
+   "b": "yahoo-taiwan-news-1xn0mfd",
+   "titleJaccard": 0.33,
+   "sameEvent": true
+  },
+  {
+   "a": "taipei-health-food-safety-189s8nh",
+   "b": "ebc-news-15ysu0h",
+   "titleJaccard": 0.4,
+   "sameEvent": true
+  },
+  {
+   "a": "msn-taiwan-news-1nguqgt",
+   "b": "msn-taiwan-news-lwgx4q",
+   "titleJaccard": 0.21,
+   "sameEvent": true
+  },
+  {
+   "a": "yahoo-taiwan-news-1e3ty6y",
+   "b": "yahoo-taiwan-news-12itdc6",
+   "titleJaccard": 0.44,
+   "sameEvent": true
+  },
+  {
+   "a": "yahoo-taiwan-news-f05a07",
+   "b": "msn-taiwan-news-wgp1bj",
+   "titleJaccard": 0.33,
+   "sameEvent": true
+  },
+  {
+   "a": "yahoo-taiwan-news-l4l7ti",
+   "b": "yahoo-taiwan-news-1rvg3li",
+   "titleJaccard": 0.23,
+   "sameEvent": true
+  },
+  {
+   "a": "yahoo-taiwan-news-1a61ww1",
+   "b": "yahoo-taiwan-news-1jz2q8",
+   "titleJaccard": 0.24,
+   "sameEvent": true
+  },
+  {
+   "a": "msn-taiwan-news-1tvi0bl",
+   "b": "yahoo-taiwan-news-1rhq3t5",
+   "titleJaccard": 0.58,
+   "sameEvent": true
+  },
+  {
+   "a": "udn-news-19jeoio",
+   "b": "yahoo-taiwan-news-9smkhq",
+   "titleJaccard": 0.2,
+   "sameEvent": true
+  },
+  {
+   "a": "yahoo-taiwan-news-nsl9rx",
+   "b": "yahoo-taiwan-news-1rhq3t5",
+   "titleJaccard": 0.24,
+   "sameEvent": true
+  },
+  {
+   "a": "udn-news-1l06qed",
+   "b": "tvbs-news-3cy2w3",
+   "titleJaccard": 0.2,
+   "sameEvent": true
+  },
+  {
+   "a": "msn-taiwan-news-1waxud2",
+   "b": "yahoo-taiwan-news-1jpg1e2",
+   "titleJaccard": 0.43,
+   "sameEvent": true
+  },
+  {
+   "a": "yahoo-taiwan-news-1a61ww1",
+   "b": "cti-news-1tr6p3d",
+   "titleJaccard": 0.2,
+   "sameEvent": true
+  },
+  {
+   "a": "taipei-health-food-safety-1grbg5w",
+   "b": "taipei-health-food-safety-1nnbo66",
+   "titleJaccard": 0.62,
+   "sameEvent": false
+  },
+  {
+   "a": "msn-taiwan-news-xgn4ym",
+   "b": "yahoo-taiwan-news-ub0yzv",
+   "titleJaccard": 0.21,
+   "sameEvent": true
+  },
+  {
+   "a": "yahoo-taiwan-news-118xh02",
+   "b": "yahoo-taiwan-news-mq7das",
+   "titleJaccard": 0.22,
+   "sameEvent": true
+  },
+  {
+   "a": "msn-taiwan-news-3njfan",
+   "b": "setn-news-6wdjeu",
+   "titleJaccard": 0.2,
+   "sameEvent": true
+  },
+  {
+   "a": "ebc-news-jpsewu",
+   "b": "ebc-news-1hapsce",
+   "titleJaccard": 0.34,
+   "sameEvent": true
+  },
+  {
+   "a": "food-safety-news-1qw196l",
+   "b": "food-safety-news-n64e91",
+   "titleJaccard": 0.29,
+   "sameEvent": false
+  },
+  {
+   "a": "udn-news-b3j9c6",
+   "b": "cti-news-l0acps",
+   "titleJaccard": 0.25,
+   "sameEvent": true
+  },
+  {
+   "a": "us-fda-food-recalls-hbwrza",
+   "b": "food-safety-news-1kj8rt5",
+   "titleJaccard": 0.26,
+   "sameEvent": false
+  },
+  {
+   "a": "yahoo-taiwan-news-a4pf8k",
+   "b": "msn-taiwan-news-dfrpal",
+   "titleJaccard": 0.24,
+   "sameEvent": true
+  },
+  {
+   "a": "hong-kong-cfs-food-alerts-mc7shy",
+   "b": "hong-kong-cfs-food-alerts-1nwp72x",
+   "titleJaccard": 0.76,
+   "sameEvent": true
+  },
+  {
+   "a": "setn-news-ick78w",
+   "b": "setn-news-1579xfx",
+   "titleJaccard": 0.26,
+   "sameEvent": true
+  },
+  {
+   "a": "yahoo-taiwan-news-118xh02",
+   "b": "yahoo-taiwan-news-1xj9k2e",
+   "titleJaccard": 0.24,
+   "sameEvent": true
+  },
+  {
+   "a": "msn-taiwan-news-17oidsf",
+   "b": "yahoo-taiwan-news-q5754u",
+   "titleJaccard": 0.31,
+   "sameEvent": true
+  }
+ ]
+}
