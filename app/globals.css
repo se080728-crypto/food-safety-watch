@@ -1,5 +1,5 @@
 /*
- * 食安哨站視覺系統
+ * 食先知視覺系統
  * 方向：大字、留白、柔和的灰階底色與大圓角內容區塊；顏色只用在風險等級與互動元素上。
  */
 
@@ -445,4 +445,75 @@ main { display: block; }
   .article-lede { font-size: 19px; }
   .footer-grid { grid-template-columns: 1fr; }
   .article-next { flex-direction: column; align-items: center; gap: 16px; }
+}
+
+/* ---------- 首頁訊號主視覺 ---------- */
+
+.signal-hero { padding-top: 72px; }
+.signal-hero .eyebrow { color: var(--muted); }
+.signal { --tone: var(--ok); position: relative; width: 168px; height: 168px; margin: 0 auto 32px; display: grid; place-items: center; }
+.signal-high { --tone: var(--high); }
+.signal-critical { --tone: var(--critical); }
+.signal i { position: absolute; inset: 0; border-radius: 50%; border: 2px solid var(--tone); opacity: 0.12; }
+.signal i:nth-child(2) { inset: 22px; opacity: 0.22; }
+.signal i:nth-child(3) { inset: 44px; opacity: 1; border: 0; background: var(--tone); box-shadow: 0 12px 40px color-mix(in srgb, var(--tone) 40%, transparent); }
+.signal strong { position: relative; color: #fff; font-family: var(--font-display); font-size: 40px; font-weight: 700; letter-spacing: -0.02em; }
+@media (prefers-reduced-motion: no-preference) {
+  .signal i:nth-child(1), .signal i:nth-child(2) { animation: pulse 3.2s ease-out infinite; }
+  .signal i:nth-child(2) { animation-delay: 0.6s; }
+}
+@keyframes pulse { 0% { transform: scale(0.86); opacity: 0.35; } 100% { transform: scale(1.08); opacity: 0; } }
+
+.action-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; max-width: 980px; margin: 40px auto 0; text-align: left; }
+.action-card {
+  display: flex; flex-direction: column; gap: 10px; padding: 22px 24px; border-radius: var(--radius-md);
+  background: var(--bg-alt); border-top: 3px solid var(--low); transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.action-card:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08); }
+.level-card-critical { border-top-color: var(--critical); }
+.level-card-high { border-top-color: var(--high); }
+.action-card strong { font-size: 17px; line-height: 1.4; font-weight: 600; }
+.action-card > span:last-child { font-size: 12px; color: var(--faint); }
+
+/* ---------- 處置等級矩陣 ---------- */
+
+.matrix-tile { padding: 12px; overflow-x: auto; margin-bottom: 20px; }
+.matrix { width: 100%; border-collapse: separate; border-spacing: 6px; font-size: 14px; }
+.matrix th { padding: 10px 8px; font-weight: 600; color: var(--ink-2); text-align: left; white-space: nowrap; }
+.matrix thead th { font-size: 13px; color: var(--muted); text-align: center; }
+.matrix thead th:first-child { text-align: left; }
+.matrix td { padding: 14px 8px; border-radius: 10px; text-align: center; font-weight: 600; white-space: nowrap; }
+.cell-critical { background: var(--critical); color: #fff; }
+.cell-high { background: #ffe3cf; color: #b34700; }
+.cell-medium { background: #fbf0cc; color: #7a5a00; }
+.cell-low { background: #fff; color: var(--faint); font-weight: 500 !important; }
+
+/* ---------- 詳情頁：AI 報告與評級說明 ---------- */
+
+.report > div { padding-top: 40px; }
+.report > div:first-of-type { padding-top: 0; }
+.report-note { margin-bottom: 32px; padding: 14px 18px; border-radius: var(--radius-sm); background: var(--bg-alt); font-size: 14px; line-height: 1.6; color: var(--muted); }
+.report h2 { font-size: 24px; margin-bottom: 14px; }
+.report p { font-size: 17px; line-height: 1.8; color: var(--ink-2); }
+.report p + p { margin-top: 14px; }
+
+.score-head .level { font-family: var(--font-display); font-size: 28px; font-weight: 700; letter-spacing: -0.02em; color: var(--low); }
+.score-head .level-critical { color: var(--critical); }
+.score-head .level-high { color: var(--high); }
+.score-head .level-medium { color: var(--medium); }
+.score-head strong { font-size: 32px; color: var(--muted); }
+.rating { margin: 0 0 20px; border-top: 1px solid var(--line); }
+.rating div { display: grid; grid-template-columns: 110px 1fr; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.rating dt { font-size: 14px; color: var(--muted); }
+.rating dd { margin: 0; }
+.rating strong { display: block; font-size: 16px; font-weight: 600; }
+.rating span { display: block; margin-top: 2px; font-size: 14px; line-height: 1.55; color: var(--muted); }
+
+@media (max-width: 734px) {
+  .signal { width: 132px; height: 132px; }
+  .signal i:nth-child(2) { inset: 17px; }
+  .signal i:nth-child(3) { inset: 34px; }
+  .signal strong { font-size: 32px; }
+  .rating div { grid-template-columns: 1fr; gap: 4px; }
+  .matrix { font-size: 12px; }
 }

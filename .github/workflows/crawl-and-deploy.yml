@@ -48,6 +48,10 @@ jobs:
         if: github.event_name != 'push'
         env:
           CRAWL_TRIGGER: ${{ github.event_name == 'schedule' && 'github-schedule' || 'manual' }}
+          # 選用：設定後才會產生 AI 事件報告（Settings → Secrets and variables → Actions）。
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL }}
+          AI_MAX_EVENTS_PER_RUN: ${{ vars.AI_MAX_EVENTS_PER_RUN }}
         run: npm run crawl -- ${{ inputs.force && '--force' || '' }}
 
       - name: Save crawled data

@@ -14,10 +14,17 @@ import {
   sourceGroups,
 } from "./data";
 import { RiskBadge, SiteFooter, SiteNav } from "./ui";
+import { actionMatrix, exposureLabels, levelToRisk, severityLabels } from "./crawlers/risk-model";
 
 const riskOrder: RiskLevel[] = ["critical", "high", "medium", "low"];
 const scanTimes = ["08:00", "11:00", "13:00", "17:00"];
 const PAGE_SIZE = 12;
+
+const matrixExposure = ([0, 1, 2, 3] as const).map((level) => `E${level} ${exposureLabels[level]}`);
+const matrixRows = ([4, 3, 2, 1, 0] as const).map((severity) => [
+  `S${severity} ${severityLabels[severity]}`,
+  ([0, 1, 2, 3] as const).map((exposure) => levelToRisk[actionMatrix[severity][exposure]]),
+] as const);
 
 function subscribeToNothing() {
   return () => {};
@@ -110,6 +117,7 @@ function NewsCard({ item }: { item: NewsItem }) {
 
 export default function Dashboard({
   initialNews,
+  actionNeeded = [],
   regulations = [],
   dashboardStats,
   isLive = false,
@@ -118,6 +126,7 @@ export default function Dashboard({
   monitoringHealth,
 }: {
   initialNews: NewsItem[];
+  actionNeeded?: NewsItem[];
   regulations?: NewsItem[];
   dashboardStats?: DashboardStats;
   isLive?: boolean;
@@ -152,26 +161,47 @@ export default function Dashboard({
   // Read the clock only in the browser: the static page is built hours earlier.
   const nextScan = useSyncExternalStore(subscribeToNothing, nextScanLabel, () => "");
 
-  const headline = counts.critical > 0
-    ? `${counts.critical} 個重大風險事件，需要立即關注。`
-    : counts.high > 0
-      ? `近 30 天有 ${counts.high} 個高風險事件，建議優先查核。`
-      : "近 30 天未見重大食安警示。";
+  const headline = `近 30 天共 ${totalEvents} 個事件，${counts.critical + counts.high} 個需要公司查核或處置。`;
 
   const latestRun = monitorSummaries[0];
+  const urgentCount = actionNeeded.filter((item) => item.risk === "critical").length;
+  const heroLevel = urgentCount > 0 ? "critical" : actionNeeded.length > 0 ? "high" : "calm";
+  const heroHeadline = urgentCount > 0
+    ? `${urgentCount} 件事，今天需要處置。`
+    : actionNeeded.length > 0
+      ? `${actionNeeded.length} 件事，建議今天查核。`
+      : "近 7 天，沒有需要處置的事件。";
+  const heroSub = actionNeeded.length > 0
+    ? `近 7 天有 ${urgentCount} 件「立即處置」、${actionNeeded.length - urgentCount} 件「今日查核」，可能涉及公司的供應鏈或相同的供餐型態。`
+    : "近 7 天的事件都與公司供應鏈關聯有限。食先知會在每天 08:00、11:00、13:00、17:00 持續監測。";
   const setFilterRisk = (level: RiskLevel | "all") => { setRisk(level); setVisibleCount(PAGE_SIZE); };
 
   return (
     <>
       <SiteNav health={monitoringHealth} current="home" />
       <main>
-        <section className="hero">
-          <p className="eyebrow">食品安全風險監測</p>
-          <h1>食安風險，<br />在上桌前看見。</h1>
-          <p className="hero-sub">每天四次彙整國內外政府機關與媒體的食安事件，排除雜訊、合併重複報導，依員工餐飲相關度分級。</p>
+        <section className="hero signal-hero">
+          <div className={`signal signal-${heroLevel}`} aria-hidden="true">
+            <i /><i /><i />
+            <strong>{actionNeeded.length}</strong>
+          </div>
+          <p className="eyebrow">食先知・近 7 天</p>
+          <h1>{heroHeadline}</h1>
+          <p className="hero-sub">{heroSub}</p>
+          {actionNeeded.length > 0 && (
+            <div className="action-strip">
+              {actionNeeded.slice(0, 3).map((item) => (
+                <Link href={`/news/${item.id}`} className={`action-card level-card-${item.risk}`} key={item.id}>
+                  <RiskBadge risk={item.risk} />
+                  <strong>{item.title}</strong>
+                  <span>{item.riskBreakdown?.exposure.label ?? item.category}・{formatDateTime(item.publishedAt)}</span>
+                </Link>
+              ))}
+            </div>
+          )}
           <div className="hero-links">
             <a href="#news" className="button">查看近 30 天快訊</a>
-            <Link href="/archive" className="text-link">探索 5 年事件庫</Link>
+            <a href="#method" className="text-link">處置等級怎麼判斷</a>
           </div>
           <p className="hero-meta">
             {dashboardStats?.lastUpdatedAt ? `資料更新於 ${formatDateTime(dashboardStats.lastUpdatedAt)}` : "等待第一輪資料"}
@@ -293,16 +323,30 @@ export default function Dashboard({
 
         <section className="section" id="method">
           <div className="section-head">
-            <p className="eyebrow">分級方式</p>
-            <h2>透明、可解釋的風險分數。</h2>
-            <p className="section-sub">以員工餐飲相關度為核心，綜合危害嚴重度、影響範圍、證據具體度與來源可信度計算 0–100 分。每則事件的詳情頁都列出各項加減分。</p>
+            <p className="eyebrow">處置等級</p>
+            <h2>兩個問題，決定要不要動。</h2>
+            <p className="section-sub">站在公司把關食安的角度，每起事件先判斷「吃到會有多嚴重」與「這批東西有多大機會已在我們的供應鏈」，再對照下表決定處置等級。司法後續與尚未證實的爆料會降一級。</p>
+          </div>
+          <div className="tile matrix-tile">
+            <table className="matrix">
+              <thead>
+                <tr><th scope="col">危害嚴重度 ＼ 供應鏈關聯</th>{matrixExposure.map((label) => <th scope="col" key={label}>{label}</th>)}</tr>
+              </thead>
+              <tbody>
+                {matrixRows.map(([label, cells]) => (
+                  <tr key={label}>
+                    <th scope="row">{label}</th>
+                    {cells.map((level, index) => <td key={index} className={`cell-${level}`}>{riskMeta[level].short}</td>)}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
           </div>
           <div className="method-grid">
             {riskOrder.map((level) => (
               <div className="tile method" key={level}>
                 <span className={`dot dot-lg risk-${level}`} />
                 <strong>{riskMeta[level].label}</strong>
-                <span className="method-range">{level === "critical" ? "85–100" : level === "high" ? "70–84" : level === "medium" ? "45–69" : "0–44"} 分</span>
                 <p>{riskMeta[level].description}</p>
               </div>
             ))}

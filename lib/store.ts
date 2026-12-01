@@ -12,6 +12,7 @@ import { join } from "node:path";
 import {
   buildDailyNewsSummary,
   groupNewsEvents,
+  type AiReport,
   type DailySummary,
   type DashboardStats,
   type MonitoringHealth,
@@ -20,7 +21,8 @@ import {
 } from "../app/data";
 import { ensureTraditionalChineseTitle, isConsentBoilerplate, summarizeNewsText } from "../app/crawlers/content-utils";
 import { clusterEventKeys } from "../app/crawlers/event-clustering";
-import { assessRisk, deriveEventKey, extractStructuredFacts } from "../app/crawlers/event-intelligence";
+import { deriveEventKey, extractStructuredFacts } from "../app/crawlers/event-intelligence";
+import { assessRisk, rateRisk } from "../app/crawlers/risk-model";
 import { getLatestMonitoringSlot, MONITORING_GRACE_MS } from "../app/crawlers/monitoring-schedule";
 import { isPublishableFoodSafetyNews } from "../app/crawlers/news-filter";
 import { monitoredChannelCount } from "../app/crawlers/structured-feeds";
@@ -112,7 +114,8 @@ export function saveNewsItems(items: NewsItem[], now = new Date()): number {
       titleIsFallback: keepPrevious ? false : item.titleIsFallback,
       eventKey: item.eventKey ?? deriveEventKey(item),
       facts: item.facts ?? extractStructuredFacts(`${item.title} ${item.summary} ${item.details ?? ""}`),
-      riskBreakdown: item.riskBreakdown ?? assessRisk({ text: `${item.title} ${item.summary} ${item.details ?? ""}`, sourceType: item.sourceType }).breakdown,
+      riskBreakdown: item.riskBreakdown ?? assessRisk({ title: item.title, text: `${item.title} ${item.summary} ${item.details ?? ""}`, sourceType: item.sourceType, category: item.category }).breakdown,
+      ai: previous?.ai,
       fetchedAt,
     });
   }
@@ -129,19 +132,27 @@ function normalizeReport(report: StoredReport): NewsItem {
   const summary = consentPage ? summarizeNewsText("", title) : report.summary;
   const details = consentPage || isConsentBoilerplate(report.details ?? "") ? summary : report.details ?? "";
   const text = `${title} ${summary} ${details}`;
-  // Re-extract on every build so improvements to the extraction rules also apply to older reports.
-  const facts = extractStructuredFacts(text);
-  const assessment = report.riskBreakdown?.modelVersion ? null : assessRisk({ text, sourceType: report.sourceType });
+  // Re-extract and re-rate on every build so rule improvements also apply to older reports.
+  const facts = report.ai?.facts ?? extractStructuredFacts(text);
+  const rated = report.ai
+    ? rateRisk({
+      severity: report.ai.severity,
+      severityReason: report.ai.severityReason,
+      exposure: report.ai.exposure,
+      exposureReason: report.ai.exposureReason,
+      status: report.ai.status,
+    }, facts, "ai")
+    : assessRisk({ title, text, sourceType: report.sourceType, category: report.category, facts });
   const item: NewsItem = {
     ...report,
     title,
     summary,
     details,
     facts,
-    risk: assessment?.risk ?? report.risk,
-    riskScore: assessment?.riskScore ?? report.riskScore,
-    relevance: assessment?.relevance ?? report.relevance,
-    riskBreakdown: assessment?.breakdown ?? report.riskBreakdown,
+    risk: rated.risk,
+    riskScore: rated.riskScore,
+    relevance: Math.round((rated.breakdown.exposure.level / 3) * 100),
+    riskBreakdown: rated.breakdown,
   };
   item.eventKey = report.eventKey || deriveEventKey(item, facts);
   return item;
@@ -160,6 +171,44 @@ export function visibleNews(items: NewsItem[]) {
 
 let visibleCache: NewsItem[] | null = null;
 
+/** Gives a report the event's AI report: its title, summary, facts and AI-based rating. */
+function withAi(item: NewsItem, ai: AiReport): NewsItem {
+  const rated = rateRisk({
+    severity: ai.severity,
+    severityReason: ai.severityReason,
+    exposure: ai.exposure,
+    exposureReason: ai.exposureReason,
+    status: ai.status,
+  }, ai.facts, "ai");
+  return {
+    ...item,
+    ai,
+    title: ai.title || item.title,
+    summary: ai.summary || item.summary,
+    facts: ai.facts,
+    risk: rated.risk,
+    riskScore: rated.riskScore,
+    relevance: Math.round((ai.exposure / 3) * 100),
+    riskBreakdown: rated.breakdown,
+  };
+}
+
+/** Shares the newest AI report of each event with all of its reports, and drops events AI judged off-topic. */
+function applyAiReports(items: NewsItem[]) {
+  const latest = new Map<string, AiReport>();
+  for (const item of items) {
+    if (!item.ai || !item.eventKey) continue;
+    const current = latest.get(item.eventKey);
+    if (!current || item.ai.generatedAt > current.generatedAt) latest.set(item.eventKey, item.ai);
+  }
+  return items
+    .map((item) => {
+      const ai = item.eventKey ? latest.get(item.eventKey) : undefined;
+      return ai ? withAi(item, ai) : item;
+    })
+    .filter((item) => item.ai?.isFoodSafetyEvent !== false);
+}
+
 /** All publishable reports from the last five years, newest first. */
 export function listReports(days = ARCHIVE_DAYS, now = new Date()): NewsItem[] {
   if (!visibleCache) {
@@ -167,7 +216,7 @@ export function listReports(days = ARCHIVE_DAYS, now = new Date()): NewsItem[] {
     const recent = readReports()
       .filter((report) => Date.parse(report.publishedAt) >= cutoff)
       .map(normalizeReport);
-    visibleCache = visibleNews(recent).sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+    visibleCache = applyAiReports(visibleNews(recent)).sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
   }
   const cutoff = now.getTime() - days * DAY_MS;
   return visibleCache.filter((item) => Date.parse(item.publishedAt) >= cutoff);
@@ -226,6 +275,44 @@ export function getDashboardStats(days = 30, now = new Date()): DashboardStats {
 
 export function taipeiDateKey(iso: string) {
   return new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Taipei", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date(iso));
+}
+
+// ---------- AI 事件報告 ----------
+
+/**
+ * Events that need an AI report, most useful first: recent events (newest and
+ * highest rule-based level first), then older ones for the archive backfill.
+ * An event whose report predates newly added sources is refreshed while it is within a week.
+ */
+export function eventsNeedingAi(now = new Date()): NewsItem[][] {
+  const byKey = new Map<string, NewsItem[]>();
+  for (const report of listReports(ARCHIVE_DAYS, now)) {
+    const key = report.eventKey ?? report.id;
+    byKey.set(key, [...(byKey.get(key) ?? []), report]);
+  }
+  const official = (item: NewsItem) => (item.sourceType === "國內政府" || item.sourceType === "國際機構" ? 1 : 0);
+  const rank = { critical: 3, high: 2, medium: 1, low: 0 } as const;
+  const pending = [...byKey.values()].filter((group) => {
+    const ai = group.find((item) => item.ai)?.ai;
+    if (!ai) return true;
+    const fresh = now.getTime() - Date.parse(group[0].publishedAt) < 7 * DAY_MS;
+    return fresh && group.some((item) => !ai.sourceUrls.includes(item.sourceUrl));
+  }).map((group) => [...group].sort((a, b) => official(b) - official(a) || b.riskScore - a.riskScore));
+  const recentCutoff = now.getTime() - 30 * DAY_MS;
+  return pending.sort((a, b) => {
+    const recentA = Date.parse(a[0].publishedAt) >= recentCutoff ? 1 : 0;
+    const recentB = Date.parse(b[0].publishedAt) >= recentCutoff ? 1 : 0;
+    return recentB - recentA
+      || (recentA ? rank[b[0].risk] - rank[a[0].risk] : 0)
+      || b[0].publishedAt.localeCompare(a[0].publishedAt);
+  });
+}
+
+/** Stores an AI report on every report it was written from. */
+export function saveAiReport(ai: AiReport) {
+  const urls = new Set(ai.sourceUrls);
+  const reports = readReports().map((report) => (urls.has(report.sourceUrl) ? { ...report, ai } : report));
+  writeReports(reports);
 }
 
 // ---------- 每日總覽 ----------

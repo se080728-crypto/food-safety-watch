@@ -1,4 +1,4 @@
-import type { NewsItem, RiskBreakdown, StructuredFacts } from "../data";
+import type { NewsItem, StructuredFacts } from "../data";
 
 const productTerms = /苦茶油|食用油|沙拉油|調合油|辣椒(?:粉)?|冷凍藍莓|藍莓|嬰兒配方奶粉|配方奶|牛奶|乳酪|雞肉|豬肉|牛肉|蛋品|雞蛋|水產品|海鮮|蔬菜|水果|便當|餐盒|飲料|食品產品/gi;
 const productTermCheck = /苦茶油|食用油|沙拉油|調合油|辣椒|藍莓|配方奶|牛奶|乳酪|雞肉|豬肉|牛肉|蛋品|雞蛋|水產品|海鮮|蔬菜|水果|便當|餐盒|飲料|食品/;
@@ -82,30 +82,4 @@ export function deriveEventKey(item: Pick<NewsItem, "title" | "summary" | "detai
     .replace(/[^\u3400-\u9fffA-Za-z0-9]/g, "")
     .slice(0, 52);
   return `event-${stableHash(`${normalizedTitle}|${item.category}|${item.region}`)}`;
-}
-
-export function assessRisk(input: { text: string; sourceType: NewsItem["sourceType"] }): { relevance: number; riskScore: number; risk: NewsItem["risk"]; breakdown: RiskBreakdown } {
-  const facts = extractStructuredFacts(input.text);
-  const points: RiskBreakdown = {
-    modelVersion: "rules-v2.0",
-    employeeDining: /團膳|員工餐廳|餐盒|便當|餐飲|食用油|肉品|蛋品|乳品|蔬果|水產|restaurant|catering/i.test(input.text) ? 26 : 12,
-    severity: /死亡|住院|群聚|中毒|致病菌|沙門|李斯特|大腸桿菌|death|hospital|outbreak/i.test(input.text) ? 23 : /超標|污染|回收|下架|recall|contamin/i.test(input.text) ? 16 : 7,
-    scope: /全台|多家|下游|供應|流向|nationwide|multiple states|distributed/i.test(input.text) ? 13 : 5,
-    evidenceSpecificity: Math.min(15, (facts.brands.length ? 4 : 0) + (facts.batchNumbers.length ? 5 : 0) + (facts.expiryDates.length ? 3 : 0) + (facts.testResults.length ? 5 : 0)),
-    sourceCredibility: input.sourceType === "國內政府" || input.sourceType === "國際機構" ? 15 : 10,
-    missingDataPenalty: 0,
-    manualAdjustment: 0,
-    total: 0,
-    notes: [],
-  };
-  if (!facts.brands.length && !facts.batchNumbers.length && !facts.testResults.length) {
-    points.missingDataPenalty = -10;
-    points.notes.push("缺少可核對的品牌、批號或檢驗值");
-  }
-  if (facts.batchNumbers.length) points.notes.push("包含可比對批號");
-  if (facts.testResults.length) points.notes.push("包含具體檢驗結果");
-  points.notes.push("目前無人工調整");
-  points.total = Math.max(0, Math.min(100, points.employeeDining + points.severity + points.scope + points.evidenceSpecificity + points.sourceCredibility + points.missingDataPenalty + points.manualAdjustment));
-  const risk = points.total >= 85 ? "critical" : points.total >= 70 ? "high" : points.total >= 45 ? "medium" : "low";
-  return { relevance: Math.min(100, Math.round(points.employeeDining / 30 * 100)), riskScore: points.total, risk, breakdown: points };
 }

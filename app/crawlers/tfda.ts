@@ -1,6 +1,7 @@
 import type { NewsItem } from "../data";
 import { buildArticleDetails, chooseNewsImage, fetchArticleExcerpt, summarizeNewsText } from "./content-utils";
-import { assessRisk, deriveEventKey, extractStructuredFacts } from "./event-intelligence";
+import { deriveEventKey, extractStructuredFacts } from "./event-intelligence";
+import { assessRisk } from "./risk-model";
 
 const RSS_URL = "https://www.fda.gov.tw/Tc/rssNews.ashx";
 const RSS_REQUEST_TIMEOUT_MS = 7_000;
@@ -115,7 +116,7 @@ export async function crawlTfda(): Promise<NewsItem[]> {
       const description = await fetchArticleExcerpt(sourceUrl, item.description);
       const combined = `${item.title} ${description}`;
       const category = categoryFor(combined);
-      const { relevance, riskScore, risk, breakdown: riskBreakdown } = assessRisk({ text: combined, sourceType: "國內政府" });
+      const { relevance, riskScore, risk, breakdown: riskBreakdown } = assessRisk({ title: item.title, text: combined, sourceType: "國內政府", category });
       const [image, imageAlt] = chooseNewsImage(category, sourceUrl);
       const guidance = guidanceFor(category);
       const tags = foodKeywords.filter((keyword) => combined.includes(keyword)).slice(0, 5);

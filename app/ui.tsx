@@ -13,16 +13,16 @@ export function SiteNav({ health, current }: { health?: MonitoringHealth; curren
   return (
     <header className="nav">
       <div className="nav-inner">
-        <Link href="/" className="nav-brand" aria-label="食安哨站首頁">
+        <Link href="/" className="nav-brand" aria-label="食先知首頁">
           <span className="nav-mark" aria-hidden="true" />
-          食安哨站
+          食先知
         </Link>
         <nav className="nav-links" aria-label="主要導覽">
           <Link href="/#news" className={current === "home" ? "is-current" : undefined}>快訊</Link>
           <Link href="/#brief">每日總覽</Link>
           <Link href="/#regulations">法規更新</Link>
           <Link href="/archive" className={current === "archive" ? "is-current" : undefined}>事件庫</Link>
-          <Link href="/#method">分級方式</Link>
+          <Link href="/#method">處置等級</Link>
         </nav>
         <span className={`nav-status is-${status}`} title={health ? `最近排程 ${health.latestSlotLabel}` : undefined}>
           <i aria-hidden="true" />{healthLabel[status]}
@@ -38,8 +38,8 @@ export function SiteFooter({ note }: { note?: string }) {
       <div className="footer-inner">
         <div className="footer-grid">
           <div>
-            <strong>食安哨站</strong>
-            <p>彙整國內外政府機關與媒體的食品安全事件，依員工餐飲相關度分級，協助採購、餐飲與職安團隊更早採取行動。</p>
+            <strong>食先知</strong>
+            <p>食安風險，先一步知道。彙整國內外政府機關與媒體的食品安全事件，依「危害嚴重度 × 供應鏈關聯」判斷處置等級，協助採購、員工餐廳與職安團隊更早行動。</p>
           </div>
           <div>
             <strong>瀏覽</strong>
@@ -50,7 +50,7 @@ export function SiteFooter({ note }: { note?: string }) {
           </div>
           <div>
             <strong>關於資料</strong>
-            <Link href="/#method">風險分級方式</Link>
+            <Link href="/#method">處置等級怎麼判斷</Link>
             <Link href="/#sources">監測來源與排程</Link>
           </div>
         </div>

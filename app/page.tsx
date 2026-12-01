@@ -5,6 +5,11 @@ export const dynamic = "force-static";
 
 export default function Home() {
   const items = listEvents(30);
+  const rank = { critical: 2, high: 1, medium: 0, low: 0 } as const;
+  // The hero lists what needs action this week, most urgent first.
+  const actionNeeded = listEvents(7)
+    .filter((event) => event.risk === "critical" || event.risk === "high")
+    .sort((a, b) => rank[b.risk] - rank[a.risk] || b.riskScore - a.riskScore || b.publishedAt.localeCompare(a.publishedAt));
   // Regulation feeds update rarely, so look back a year for the latest food rule changes.
   const regulations = listEvents(365).filter((event) => event.category === "法規更新").slice(0, 8);
   const eventIds = eventIdByReportId();
@@ -18,6 +23,7 @@ export default function Home() {
   return (
     <Dashboard
       initialNews={items}
+      actionNeeded={actionNeeded}
       regulations={regulations}
       dashboardStats={getDashboardStats(30)}
       isLive={items.length > 0}

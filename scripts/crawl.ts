@@ -12,14 +12,40 @@ import { buildMonitorNewsDigest, buildMonitorSummaryText, type NewsItem } from "
 import { getDueMonitoringSlots, getLatestMonitoringSlot } from "../app/crawlers/monitoring-schedule";
 import { crawlStructuredFeed, structuredFeedConfigs } from "../app/crawlers/structured-feeds";
 import { crawlTfda } from "../app/crawlers/tfda";
+import { AI_MODEL, aiEnabled, writeIncidentReport } from "../lib/ai-editor";
 import {
   backfillDailySummaries,
   completedSlotKeys,
+  eventsNeedingAi,
+  saveAiReport,
   recordMonitorRun,
   saveNewsItems,
   upsertDailySummaryForDate,
   type MonitorRun,
 } from "../lib/store";
+
+/** Writes AI incident reports for the events that still need one, within this round's budget. */
+async function writeAiReports(): Promise<number> {
+  const budget = Number(process.env.AI_MAX_EVENTS_PER_RUN || 25);
+  const queue = eventsNeedingAi().slice(0, budget);
+  if (queue.length === 0) return 0;
+  console.log(`AI (${AI_MODEL}): writing ${queue.length} incident reports…`);
+  let written = 0;
+  const workers = Array.from({ length: 3 }, async () => {
+    while (queue.length > 0) {
+      const group = queue.shift()!;
+      try {
+        const ai = await writeIncidentReport(group);
+        if (ai) { saveAiReport(ai); written += 1; }
+      } catch (error) {
+        console.warn(`  AI failed for ${group[0].id}: ${error instanceof Error ? error.message : error}`);
+      }
+    }
+  });
+  await Promise.all(workers);
+  console.log(`AI: ${written} reports written.`);
+  return written;
+}
 
 function setOutput(name: string, value: string) {
   if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, `${name}=${value}\n`);
@@ -35,8 +61,10 @@ async function main() {
     : getDueMonitoringSlots(now).filter((slot) => !done.has(slot.slotKey));
 
   if (dueSlots.length === 0) {
-    console.log("All monitoring slots in the recovery window are already complete. Nothing to do.");
-    setOutput("crawled", "false");
+    console.log("All monitoring slots in the recovery window are already complete.");
+    // Use the quiet hourly runs to work through events that still lack an AI report.
+    const written = aiEnabled() ? await writeAiReports() : 0;
+    setOutput("crawled", written > 0 ? "true" : "false");
     return;
   }
   console.log(`Crawling for slots: ${dueSlots.map((slot) => slot.slotKey).join(", ")}`);
@@ -91,6 +119,8 @@ async function main() {
     newsSummary: buildMonitorNewsDigest(candidates, foundCount),
     sources,
   });
+
+  if (aiEnabled()) await writeAiReports();
 
   if (successfulSources > 0) {
     for (const slot of dueSlots.filter((candidate) => candidate.slotKey.endsWith("-1700"))) {

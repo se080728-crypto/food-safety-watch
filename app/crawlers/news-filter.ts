@@ -63,6 +63,9 @@ export function offTopicReason(title: string, summary = "", sourceType?: NewsIte
   const headline = title.replace(/\s+/g, " ").trim();
   const context = `${headline} ${summary.slice(0, 160)}`;
   if (recyclingContext.test(headline) && /回收|丟/.test(headline)) return "資源回收";
+  if (/毒駕|吸毒|毒品|販毒|車禍|撞死/.test(headline)) return "非食品事件";
+  if (/[\u3040-\u30ff]{2,}/.test(headline)) return "非中文內容";
+  if (/(?<!動物)用藥|(?<!動物用)藥品|(?<!動物用)藥物(?!殘留)|藥廠|(?:血壓|心衰竭|糖尿病|感冒|化療)藥|眼藥水|萬錠|\d+錠/.test(headline) && !/食品|食物|飲料|零食/.test(headline)) return "非食品產品";
   const titleWithoutAgency = headline.replace(/食藥署|食品藥物管理署|食安處|食安中心/g, "");
   if (nonFoodProduct.test(context) && !foodWordInTitle.test(titleWithoutAgency) && !domesticFoodAnchor.test(titleWithoutAgency.replace(/店|攤|菌|中毒/g, ""))) return "非食品產品";
   if (politicalRebuttal.test(headline)) return "政治攻防";

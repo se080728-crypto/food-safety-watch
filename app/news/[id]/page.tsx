@@ -14,7 +14,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
   const item = listEvents(ARCHIVE_DAYS).find((event) => event.id === id);
-  return item ? { title: `${item.title}｜食安哨站`, description: item.summary } : {};
+  return item ? { title: `${item.title}｜食先知`, description: item.summary } : {};
 }
 
 function splitParagraphs(text: string) {
@@ -41,16 +41,15 @@ export default async function NewsDetail({ params }: { params: Promise<{ id: str
     ["批號", facts?.batchNumbers.join("、")],
     ["有效日期", facts?.expiryDates.join("、")],
     ["檢驗結果", facts?.testResults.map((result) => `${result.analyte} ${result.value} ${result.unit}`).join("、")],
-    ["地區", item.region],
+    ["地區", facts?.locations.length ? facts.locations.join("、") : item.region],
   ].filter((row): row is [string, string] => Boolean(row[1]));
   const sources = item.relatedSources ?? [{ source: item.source, sourceUrl: item.sourceUrl, publishedAt: item.publishedAt, sourceType: item.sourceType }];
-  const factors = breakdown ? [
-    ["員工餐飲相關", breakdown.employeeDining],
-    ["危害嚴重度", breakdown.severity],
-    ["影響範圍", breakdown.scope],
-    ["證據具體度", breakdown.evidenceSpecificity],
-    ["來源可信度", breakdown.sourceCredibility],
-    ["資料缺漏", breakdown.missingDataPenalty],
+  const ai = item.ai;
+  const ratingRows = breakdown?.severity ? [
+    ["危害嚴重度", `S${breakdown.severity.level}・${breakdown.severity.label}`, breakdown.severity.reason],
+    ["供應鏈關聯", `E${breakdown.exposure.level}・${breakdown.exposure.label}`, breakdown.exposure.reason],
+    ["事件狀態", breakdown.status.label, breakdown.adjustments.join("；")],
+    ["可比對資訊", breakdown.actionable.length ? breakdown.actionable.join("、") : "尚無", breakdown.actionable.length ? "可直接與庫存、進貨單比對" : "需等待品牌、批號或流向公布"],
   ] as const : [];
 
   return (
@@ -70,7 +69,17 @@ export default async function NewsDetail({ params }: { params: Promise<{ id: str
         </header>
 
         <div className="article-body">
-          {details && (
+          {ai ? (
+            <section className="report">
+              <p className="report-note">本報告由 AI 依 {ai.sourceUrls.length} 篇原始報導重新撰寫，未轉載原文；數字與處置請以文末原始來源為準。</p>
+              {ai.sections.map((section) => (
+                <div key={section.heading}>
+                  <h2>{section.heading}</h2>
+                  {splitParagraphs(section.body).map((paragraph, index) => <p key={`${index}-${paragraph.slice(0, 12)}`}>{paragraph}</p>)}
+                </div>
+              ))}
+            </section>
+          ) : details && (
             <section>
               <h2>事件內容</h2>
               {splitParagraphs(details).map((paragraph, index) => <p key={`${index}-${paragraph.slice(0, 12)}`}>{paragraph}</p>)}
@@ -87,20 +96,22 @@ export default async function NewsDetail({ params }: { params: Promise<{ id: str
           )}
 
           <section>
-            <h2>與員工餐飲的關係</h2>
-            <p>{item.whyItMatters}</p>
+            <h2>為什麼是「{riskMeta[item.risk].label}」</h2>
+            <p>{riskMeta[item.risk].description}</p>
             <div className="score tile">
               <div className="score-head">
-                <span>綜合風險分數</span>
+                <span className={`level level-${item.risk}`}>{riskMeta[item.risk].label}</span>
                 <strong>{item.riskScore}<small> / 100</small></strong>
               </div>
               <div className={`meter risk-${item.risk}`}><i style={{ width: `${item.riskScore}%` }} /></div>
-              {factors.length > 0 && (
-                <ul className="factors">
-                  {factors.map(([label, value]) => <li key={label}><span>{label}</span><b>{value > 0 ? `+${value}` : value}</b></li>)}
-                </ul>
+              {ratingRows.length > 0 && (
+                <dl className="rating">
+                  {ratingRows.map(([label, value, reason]) => (
+                    <div key={label}><dt>{label}</dt><dd><strong>{value}</strong>{reason ? <span>{reason}</span> : null}</dd></div>
+                  ))}
+                </dl>
               )}
-              <p className="fine">{riskMeta[item.risk].label}：{riskMeta[item.risk].description}{breakdown?.notes?.length ? `（${breakdown.notes.join("；")}）` : ""}</p>
+              <p className="fine">處置等級由「危害嚴重度 × 供應鏈關聯」決定，再依事件狀態調整；分數用於同等級內排序。{breakdown?.notes?.length ? `${breakdown.notes.join("；")}。` : ""}</p>
             </div>
           </section>
 

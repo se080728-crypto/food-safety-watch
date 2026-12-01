@@ -17,7 +17,8 @@ import {
   type ParsedEntry,
 } from "./feed-parsers";
 import { isCommentaryOnlyNews, isFoodRegulationUpdate, isPublishableFoodSafetyNews } from "./news-filter";
-import { assessRisk, deriveEventKey, extractStructuredFacts } from "./event-intelligence";
+import { deriveEventKey, extractStructuredFacts } from "./event-intelligence";
+import { assessRisk } from "./risk-model";
 
 type FeedConfig = {
   key: string;
@@ -401,7 +402,7 @@ export async function crawlStructuredFeed(config: FeedConfig): Promise<NewsItem[
   return enriched.map(({ entry, sourceUrl, description }, index) => {
       const text = `${entry.title} ${description}`;
       const category = config.kind === "regulation" ? "法規更新" : categoryFor(text);
-      const { relevance, riskScore, risk, breakdown: riskBreakdown } = assessRisk({ text, sourceType: config.sourceType });
+      const { relevance, riskScore, risk, breakdown: riskBreakdown } = assessRisk({ title: entry.title, text, sourceType: config.sourceType, category });
       const [image, imageAlt] = chooseNewsImage(category, sourceUrl);
       const [whyItMatters, suggestedAction] = guidanceFor(category);
       const localizedTitle = config.language === "en"

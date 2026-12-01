@@ -1,4 +1,4 @@
-# 食安哨站（Food Safety Watch Taiwan）
+# 食先知（Food Safety Watch Taiwan）
 
 網站：<https://se080728-crypto.github.io/food-safety-watch/>
 
@@ -21,6 +21,29 @@ GitHub Pages（免費網頁空間）
 - 排程與發布都寫在 `.github/workflows/crawl-and-deploy.yml`。
 - 把程式推上 `main` 會自動重新建置並發布網站，但不會抓新聞。
 - 想立刻抓一輪：到 GitHub 專案的 **Actions → Crawl and deploy → Run workflow**，勾選「不管排程，立刻抓一輪新聞」。
+
+## 處置等級（gatekeeper-v3）
+
+站在公司（員工餐廳、團膳、採購）把關食安的角度，每起事件判斷兩件事，再用矩陣決定處置等級（`app/crawlers/risk-model.ts`）：
+
+- **危害嚴重度 S0–S4**：致命或重症 → 急性健康危害 → 化學或長期風險 → 品質標示衛生 → 無具體危害。
+- **供應鏈關聯 E0–E3**：可能已在供應鏈（常用原料且廣泛流通） → 國內同類品項 → 間接關聯 → 未進入國內。
+- 司法後續與尚未證實的爆料降一級；例行抽驗合格、政策評論與法規更新列為資訊參考。
+- 處置等級：立即處置、今日查核、持續追蹤、資訊參考。分數只用於同等級內排序。
+
+有 AI 報告時，S、E 與事件狀態改由 AI 判讀，但等級仍由同一個矩陣計算。
+
+## AI 事件報告（選用）
+
+設定 Anthropic API 金鑰後，每輪監測會請 Claude 讀同一事件的各篇原文，用自己的話寫成完整的事件報告（事件經過、涉及產品與範圍、檢驗結果與官方處置、健康風險、對企業供餐的影響），並判讀處置等級與具體行動（`lib/ai-editor.ts`）。原文只在執行當下讀取、不存檔。
+
+設定方式（GitHub 專案的 Settings → Secrets and variables → Actions）：
+
+| 名稱 | 類型 | 說明 |
+| --- | --- | --- |
+| `ANTHROPIC_API_KEY` | Secret | 必填，沒有就不產生 AI 報告 |
+| `ANTHROPIC_MODEL` | Variable | 選填，預設 `claude-opus-5-5`；可改 `claude-sonnet-5-5` 或 `claude-haiku-5-5` 降低費用 |
+| `AI_MAX_EVENTS_PER_RUN` | Variable | 選填，每輪最多寫幾篇，預設 25；沒有新事件的整點補跑會用來補寫舊事件 |
 
 ## 資料夾
 
