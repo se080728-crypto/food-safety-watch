@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { isPublishableFoodSafetyNews, offTopicReason } from "../app/crawlers/news-filter.ts";
+import { isFoodRegulationUpdate, isPublishableFoodSafetyNews, offTopicReason } from "../app/crawlers/news-filter.ts";
 import { clusterEventKeys } from "../app/crawlers/event-clustering.ts";
 import { extractStructuredFacts } from "../app/crawlers/event-intelligence.ts";
 import { ensureTraditionalChineseTitle, isConsentBoilerplate, localizeTitle } from "../app/crawlers/content-utils.ts";
@@ -124,4 +124,36 @@ test("keeps the company name when an English recall headline cannot be translate
     fallback: false,
   });
   assert.equal(localizeTitle("Rice balls recalled due to undeclared milk").fallback, true);
+});
+
+test("removes award, certification and event promotion stories", () => {
+  const excluded = [
+    "從在地採購到透明溯源 飛天豬三款火鍋肉片揭露碳足跡 大安區農會獲2026淨零永續農業獎特優",
+    "南投衛生局「關鍵食安管理計畫」榮獲智慧城市大調查「安心城市」食安專案獎",
+    "認明「國產蜂蜜雙標章」 送出最在地的甜蜜祝福",
+    "暑假最夯體驗！「小小營養師探索營」開放報名 世代共融玩出健康力",
+  ];
+  for (const title of excluded) assert.equal(offTopicReason(title, "", media), "得獎宣傳", title);
+  // A hazard in the headline means it is still an event, even at an award-winning shop.
+  assert.equal(offTopicReason("必比登名店麵線驗出大腸桿菌超標 衛生局限期改善", "", media), null);
+});
+
+test("keeps food regulation updates and drops drug and device notices", () => {
+  const food = [
+    "農藥殘留容許量標準",
+    "以果糖基轉移酶製得之食品原料菊糖之使用限制及標示規定",
+    "修正「食品中動物用藥殘留量檢驗方法－Avermectin類抗生素之檢驗」，並自中華民國一百十六年七月一日生效。",
+    "修正「食品添加物規格檢驗方法－鹿角菜膠」，並自即日生效。",
+  ];
+  const other = [
+    "公告修正「西藥查驗登記審查費收費標準」",
+    "預告修正「藥品查驗登記審查準則」部分條文草案",
+    "公告修訂「醫療器材臨床試驗計畫案申請須知」， 並自115年10月5日生效。",
+    "116年度「強化藥品韌性之學名藥療效分析暨普及化」公開徵求說明書",
+  ];
+  for (const title of food) {
+    assert.equal(isFoodRegulationUpdate(title), true, title);
+    assert.equal(isPublishableFoodSafetyNews(title, "", "國內政府"), true, title);
+  }
+  for (const title of other) assert.equal(isFoodRegulationUpdate(title), false, title);
 });

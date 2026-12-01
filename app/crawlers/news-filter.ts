@@ -49,6 +49,9 @@ const officialFinding = /自主通報|超標|不合格|退運|銷毀|檢出|驗�
 // 社論、評論、懶人包式回顧、業配。
 const opinionFraming = /^(?:新聞眼|社論|觀點|評論|專欄|名家)[／/｜|]|重磅頭條|形同虛設|真正漏洞|終結食安悲歌|食安(?:受害者|治理)/;
 const criticQuote = /[\u3400-\u9fff]{2,4}(?:批|轟|嗆|痛批|質疑)[：:].*/;
+// 得獎、認證、品牌與活動宣傳：不是食安事件，即使出現食品字詞。
+const awardOrPromotion = /獲(?:獎|頒|選)|得獎|榮獲|特優|優等|金獎|銀獎|殊榮|評鑑.*(?:星|獎)|碳足跡|淨零|永續.*獎|認明.*標章|標章.*(?:推廣|認同|上市)|新品上市|開幕|開放報名|嘉年華|市集|美食節|水果祭|探索營|體驗營|品牌.*(?:推出|升級)|線上線下齊拓/;
+const hazardInTitle = /超標|不合格|中毒|檢出|驗出|違規|違法|召回|下架|退運|銷毀|污染|汙染|過期|異物/;
 const promotionalFraming = /責任險|這樣保|買氣|逆勢成長|評鑑星級|採購該看什麼|親把關|營養滿點|樂無限/;
 const pressReleaseWire = /^[（(]中央社(?:財經)?訊息服務/;
 const weeklyColumn = /^週日版[：:]/;
@@ -64,6 +67,7 @@ export function offTopicReason(title: string, summary = "", sourceType?: NewsIte
   if (nonFoodProduct.test(context) && !foodWordInTitle.test(titleWithoutAgency) && !domesticFoodAnchor.test(titleWithoutAgency.replace(/店|攤|菌|中毒/g, ""))) return "非食品產品";
   if (politicalRebuttal.test(headline)) return "政治攻防";
   if (weeklyColumn.test(headline)) return "專欄";
+  if (awardOrPromotion.test(headline) && !hazardInTitle.test(headline)) return "得獎宣傳";
   if (pressReleaseWire.test(summary.trim()) && !officialFinding.test(headline)) return "付費新聞稿";
   const hasFoodSafetyTitle = generalFoodSafetyTitle.test(headline) || domesticFoodAnchor.test(titleWithoutAgency) || officialFinding.test(headline);
   if (sourceType !== "國內媒體") return hasFoodSafetyTitle ? null : "標題無食安內容";
@@ -202,4 +206,15 @@ export function isPublishableFoodSafetyNews(title: string, summary = "", sourceT
   return !isCommentaryOnlyNews(title, summary, sourceType)
     && !isLowRelevanceFoodNews(title, summary, sourceType)
     && !isOffTopicNews(title, summary, sourceType);
+}
+
+// 食品相關法規：食品、添加物、農藥與動物用藥殘留、標示、容器包裝、輸入查驗等。
+const regulationFoodContext = /食品|食安|餐飲|營養|添加物|農藥|動物用藥|殘留|容許量|標示|容器|包裝|飲用水|嬰兒|配方|保健|膠囊|錠狀|輸入.*(?:農產|水產|肉)|衛生標準|污染物|毒素|微生物|基因改造/;
+const regulationAction = /公告|預告|修正|訂定|增訂|廢止|草案|標準|規定|準則|辦法|規範|須知|指引|限制|生效|施行/;
+const nonFoodRegulation = /藥品|藥事|西藥|中藥|醫療器材|醫材|化粧品|化妝品|管制藥品|GCP|藥品優良|徵才|研討會|說明會|徵求|計畫書|收費標準/;
+
+/** Regulation feeds mix food rules with drug, device and administrative notices. */
+export function isFoodRegulationUpdate(title: string) {
+  return regulationFoodContext.test(title) && regulationAction.test(title)
+    && (!nonFoodRegulation.test(title) || /食品/.test(title));
 }

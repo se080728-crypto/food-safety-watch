@@ -74,9 +74,10 @@ function articleParagraphs(html: string) {
   return paragraphs.slice(0, 4).join(" ");
 }
 
-const consentBoilerplate = /Your privacy is important to us|customi[sz]e your choices|We use cookies|管理您的隱私權設定/i;
+// Cookie-consent and maintenance pages that some sites return instead of the article.
+const consentBoilerplate = /Your privacy is important to us|customi[sz]e your choices|We use cookies|管理您的隱私權設定|【暫停服務公告】|系統維護公告/i;
 
-/** True when a fetched "article" is actually a cookie or privacy consent page. */
+/** True when a fetched "article" is actually a cookie-consent or maintenance page. */
 export function isConsentBoilerplate(text: string) {
   return consentBoilerplate.test(text.slice(0, 400));
 }

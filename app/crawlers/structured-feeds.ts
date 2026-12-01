@@ -16,7 +16,7 @@ import {
   plainText,
   type ParsedEntry,
 } from "./feed-parsers";
-import { isCommentaryOnlyNews, isPublishableFoodSafetyNews } from "./news-filter";
+import { isCommentaryOnlyNews, isFoodRegulationUpdate, isPublishableFoodSafetyNews } from "./news-filter";
 import { assessRisk, deriveEventKey, extractStructuredFacts } from "./event-intelligence";
 
 type FeedConfig = {
@@ -29,11 +29,37 @@ type FeedConfig = {
   region: string;
   language: "zh" | "en";
   allItemsRelevant?: boolean;
+  /** "regulation" feeds publish rule changes; they are kept when food-related and filed under 法規更新. */
+  kind?: "news" | "regulation";
+  /** How far back to accept items (default 30 days). Regulation feeds update rarely, so they look further back. */
+  maxAgeDays?: number;
 };
 
 const FEED_REQUEST_TIMEOUT_MS = 7_000;
 
 export const structuredFeedConfigs: FeedConfig[] = [
+  {
+    key: "tfda-food-law",
+    name: "衛生福利部食品藥物管理署（食品法規）",
+    url: "https://www.fda.gov.tw/TC/rssLawFood.ashx",
+    format: "rss",
+    sourceType: "國內政府",
+    region: "台灣",
+    language: "zh",
+    kind: "regulation",
+    maxAgeDays: 365,
+  },
+  {
+    key: "tfda-announcements",
+    name: "衛生福利部食品藥物管理署（公告）",
+    url: "https://www.fda.gov.tw/TC/rssAnnouncement.ashx",
+    format: "rss",
+    sourceType: "國內政府",
+    region: "台灣",
+    language: "zh",
+    kind: "regulation",
+    maxAgeDays: 90,
+  },
   {
     key: "taipei-health-food-safety",
     name: "臺北市政府衛生局",
@@ -246,6 +272,7 @@ const enHazard = /unsafe|recall|outbreak|contamin|allergen|illness|death|listeri
 
 function relevant(entry: ParsedEntry, config: FeedConfig) {
   const text = `${entry.title} ${entry.description}`;
+  if (config.kind === "regulation") return isFoodRegulationUpdate(entry.title);
   if (/dog food|cat food|pet food|animal feed|canine|feline|milk replacer/i.test(text)) return false;
   if (!isPublishableFoodSafetyNews(entry.title, entry.description, config.sourceType)) return false;
   if (config.allItemsRelevant) return true;
@@ -278,7 +305,21 @@ function categoryFor(text: string) {
   return "食品安全資訊";
 }
 
+/** Drops the repeated title and document metadata that TFDA notices start with. */
+function cleanRegulationText(text: string, title: string) {
+  return text
+    .replace(title, "")
+    .replace(/https?:\/\/\S+/g, "")
+    .replace(/發文日期：[^。]*。?|發文字號：[^。]*。?|附件：[^。]*。?/g, "")
+    .replace(/^[\s。：:]+/, "")
+    .trim();
+}
+
 function guidanceFor(category: string) {
+  if (category === "法規更新") return [
+    "法規修正可能改變原料規格、標示、檢驗或衛生管理要求，影響供應商資格與驗收標準。",
+    "確認新規定的生效日期，請供應商提供符合新規定的文件，並更新採購規格與驗收檢核表。",
+  ] as const;
   if (category.includes("中毒")) return [
     "病原菌、群聚或餐飲場所事件與大量供餐流程高度相關，需留意相同原料與製程風險。",
     "複核供餐留樣、溫度紀錄與共同飲食名冊；若出現群聚症狀，立即啟動通報與就醫流程。",
@@ -329,7 +370,7 @@ export async function crawlStructuredFeed(config: FeedConfig): Promise<NewsItem[
     if (config.format === "yahoo-archive") return parseYahooArchive(document);
     return parseMsnJson(document);
   }).map((entry) => [entry.link, entry])).values()];
-  const cutoff = Date.now() - 30 * 86_400_000;
+  const cutoff = Date.now() - (config.maxAgeDays ?? 30) * 86_400_000;
 
   const matchedEntries = entries
     .filter((entry) => entry.title && entry.link && entry.publishedAt)
@@ -359,7 +400,7 @@ export async function crawlStructuredFeed(config: FeedConfig): Promise<NewsItem[
 
   return enriched.map(({ entry, sourceUrl, description }, index) => {
       const text = `${entry.title} ${description}`;
-      const category = categoryFor(text);
+      const category = config.kind === "regulation" ? "法規更新" : categoryFor(text);
       const { relevance, riskScore, risk, breakdown: riskBreakdown } = assessRisk({ text, sourceType: config.sourceType });
       const [image, imageAlt] = chooseNewsImage(category, sourceUrl);
       const [whyItMatters, suggestedAction] = guidanceFor(category);
@@ -368,8 +409,13 @@ export async function crawlStructuredFeed(config: FeedConfig): Promise<NewsItem[
         : { title: localized[index]?.title || entry.title, fallback: false };
       const title = localizedTitle.title;
       const summarySource = localized[index]?.summary || description;
-      const summary = summarizeNewsText(summarySource, title);
-      const details = buildArticleDetails(summarySource, title, summary);
+      const summary = config.kind === "regulation" && cleanRegulationText(summarySource, title).length < 35
+        ? `食藥署發布食品法規更新：${/「/.test(title) ? title.replace(/[。.]$/, "") : `「${title}」`}。條文內容、適用對象與生效日期請以原始公告為準。`
+        : summarizeNewsText(config.kind === "regulation" ? cleanRegulationText(summarySource, title) : summarySource, title);
+      const regulationText = config.kind === "regulation" ? cleanRegulationText(summarySource, title) : "";
+      const details = config.kind === "regulation" && regulationText.length < 100
+        ? summary
+        : buildArticleDetails(config.kind === "regulation" ? regulationText : summarySource, title, summary);
       const facts = extractStructuredFacts(`${title} ${summary} ${details}`);
       const eventKey = deriveEventKey({ title, summary, details, region: config.region, category }, facts);
       return {
