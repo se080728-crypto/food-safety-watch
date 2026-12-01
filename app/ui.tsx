@@ -1,0 +1,71 @@
+import Link from "next/link";
+import { riskMeta, type MonitoringHealth, type RiskLevel } from "./data";
+
+const healthLabel: Record<MonitoringHealth["status"], string> = {
+  healthy: "監測正常",
+  running: "監測執行中",
+  pending: "等待本輪結果",
+  overdue: "排程延遲",
+};
+
+export function SiteNav({ health, current }: { health?: MonitoringHealth; current?: "home" | "archive" }) {
+  const status = health?.status ?? "pending";
+  return (
+    <header className="nav">
+      <div className="nav-inner">
+        <Link href="/" className="nav-brand" aria-label="食安哨站首頁">
+          <span className="nav-mark" aria-hidden="true" />
+          食安哨站
+        </Link>
+        <nav className="nav-links" aria-label="主要導覽">
+          <Link href="/#news" className={current === "home" ? "is-current" : undefined}>快訊</Link>
+          <Link href="/#brief">每日總覽</Link>
+          <Link href="/#regulations">法規更新</Link>
+          <Link href="/archive" className={current === "archive" ? "is-current" : undefined}>事件庫</Link>
+          <Link href="/#method">分級方式</Link>
+        </nav>
+        <span className={`nav-status is-${status}`} title={health ? `最近排程 ${health.latestSlotLabel}` : undefined}>
+          <i aria-hidden="true" />{healthLabel[status]}
+        </span>
+      </div>
+    </header>
+  );
+}
+
+export function SiteFooter({ note }: { note?: string }) {
+  return (
+    <footer className="footer">
+      <div className="footer-inner">
+        <div className="footer-grid">
+          <div>
+            <strong>食安哨站</strong>
+            <p>彙整國內外政府機關與媒體的食品安全事件，依員工餐飲相關度分級，協助採購、餐飲與職安團隊更早採取行動。</p>
+          </div>
+          <div>
+            <strong>瀏覽</strong>
+            <Link href="/#news">近 30 天快訊</Link>
+            <Link href="/#brief">每日總覽</Link>
+            <Link href="/#regulations">法規更新</Link>
+            <Link href="/archive">5 年事件庫</Link>
+          </div>
+          <div>
+            <strong>關於資料</strong>
+            <Link href="/#method">風險分級方式</Link>
+            <Link href="/#sources">監測來源與排程</Link>
+          </div>
+        </div>
+        <p className="footer-note">
+          {note ?? "內容由規則自動彙整，非人工審稿；品牌、批號、檢驗數值與最新處置請以原始來源為準。"}
+        </p>
+      </div>
+    </footer>
+  );
+}
+
+export function RiskBadge({ risk, score }: { risk: RiskLevel; score?: number }) {
+  return (
+    <span className={`badge risk-${risk}`}>
+      <i aria-hidden="true" />{riskMeta[risk].label}{score !== undefined ? <b>{score}</b> : null}
+    </span>
+  );
+}

@@ -2,13 +2,14 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
-import { formatDateTime, riskMeta, RiskLevel } from "../data";
+import { MonitoringHealth, RiskLevel } from "../data";
+import { RiskBadge, SiteFooter, SiteNav } from "../ui";
 import { assetPath } from "../site-config";
 import type { ArchiveEntry } from "./archive-entry";
 
 const PAGE_SIZE = 50;
 
-export default function ArchiveClient({ initialEntries }: { initialEntries: ArchiveEntry[] }) {
+export default function ArchiveClient({ initialEntries, health }: { initialEntries: ArchiveEntry[]; health?: MonitoringHealth }) {
   const [entries, setEntries] = useState(initialEntries);
   const [loading, setLoading] = useState(true);
   const [loadFailed, setLoadFailed] = useState(false);
@@ -51,29 +52,54 @@ export default function ArchiveClient({ initialEntries }: { initialEntries: Arch
   const resetPaging = () => setVisibleCount(PAGE_SIZE);
 
   return (
-    <main className="archive-page">
-      <header className="site-header"><div className="nav-shell"><Link href="/" className="brand" aria-label="食安哨站首頁"><span className="brand-mark" aria-hidden="true"><span /></span><span><strong>食安哨站</strong><small>FOOD SAFETY WATCH</small></span></Link><Link href="/" className="back-link">← 返回近 30 天快訊</Link><span className="live-status"><i />監測運作中</span></div></header>
+    <>
+      <SiteNav current="archive" health={health} />
+      <main>
+        <section className="hero hero-compact">
+          <p className="eyebrow">5 年事件庫</p>
+          <h1>回看每一起事件。</h1>
+          <p className="hero-sub">依期間、風險與來源篩選去重後的食安事件，找出供應商與季節性的脈絡。</p>
+        </section>
 
-      <section className="archive-hero"><div className="reveal"><span className="kicker">5-YEAR TRACE</span><h1>食安事件庫</h1><p>回看去重後的風險事件，依期間、風險與來源快速找到供應商與季節性脈絡。</p></div><div className="archive-hero-stat reveal"><span>可搜尋保存</span><strong>5<small> YEARS</small></strong><p>結構化事件資料</p></div></section>
+        <section className="section section-tight">
+          <div className="toolbar toolbar-archive">
+            <label className="select-pill"><span className="sr-only">期間</span><select value={days} onChange={(event) => { setDays(event.target.value); resetPaging(); }}><option value="30">近 30 天</option><option value="90">近 90 天</option><option value="365">近 1 年</option><option value="1825">近 5 年</option></select></label>
+            <label className="select-pill"><span className="sr-only">風險等級</span><select value={risk} onChange={(event) => { setRisk(event.target.value as RiskLevel | "all"); resetPaging(); }}><option value="all">全部風險</option><option value="critical">重大風險</option><option value="high">高風險</option><option value="medium">中風險</option><option value="low">一般關注</option></select></label>
+            <label className="select-pill"><span className="sr-only">來源類型</span><select value={source} onChange={(event) => { setSource(event.target.value); resetPaging(); }}><option value="all">全部來源</option><option value="國內政府">國內政府</option><option value="國際機構">國際機構</option><option value="國內媒體">國內媒體</option><option value="國際媒體">國際媒體</option></select></label>
+            <label className="search"><span className="sr-only">關鍵字</span><input value={query} onChange={(event) => { setQuery(event.target.value); resetPaging(); }} placeholder="搜尋事件、品牌、地區或來源" /></label>
+          </div>
 
-      <section className="archive-shell">
-        <div className="archive-filters reveal">
-          <label><span>期間</span><select value={days} onChange={(event) => { setDays(event.target.value); resetPaging(); }}><option value="30">近 30 天</option><option value="90">近 90 天</option><option value="365">近 1 年</option><option value="1825">近 5 年</option></select></label>
-          <label><span>風險等級</span><select value={risk} onChange={(event) => { setRisk(event.target.value as RiskLevel | "all"); resetPaging(); }}><option value="all">全部風險</option><option value="critical">重大風險</option><option value="high">高風險</option><option value="medium">中風險</option><option value="low">一般關注</option></select></label>
-          <label><span>來源類型</span><select value={source} onChange={(event) => { setSource(event.target.value); resetPaging(); }}><option value="all">全部來源</option><option value="國內政府">國內政府</option><option value="國際機構">國際機構</option><option value="國內媒體">國內媒體</option><option value="國際媒體">國際媒體</option></select></label>
-          <label className="archive-search"><span>關鍵字</span><input value={query} onChange={(event) => { setQuery(event.target.value); resetPaging(); }} placeholder="事件、地區或來源" /></label>
-        </div>
+          <div className="stat-row stat-row-wide">
+            <div><strong>{filtered.length}</strong><span>個事件</span></div>
+            <div><strong>{filtered.filter((item) => item.risk === "critical" || item.risk === "high").length}</strong><span>高風險以上</span></div>
+            <div><strong>{new Set(filtered.flatMap((item) => item.sources.length ? item.sources : [item.source])).size}</strong><span>個發布來源</span></div>
+            <p className="fine">{loading ? "正在載入完整事件庫…" : loadFailed ? "完整事件庫載入失敗，目前只顯示近 30 天的事件。" : "事件已合併多家媒體的重複報導。"}</p>
+          </div>
 
-        <div className="archive-summary reveal"><div><strong>{filtered.length}</strong><span>去重後事件</span></div><div><strong>{filtered.filter((item) => item.risk === "critical" || item.risk === "high").length}</strong><span>高風險以上</span></div><div><strong>{new Set(filtered.flatMap((item) => item.sources.length ? item.sources : [item.source])).size}</strong><span>發布來源</span></div><p>{loading ? "正在載入完整事件庫…" : loadFailed ? "完整事件庫載入失敗，目前只顯示近 30 天事件" : "結構化資料保存 5 年；原文依授權僅保存必要摘要與連結"}</p></div>
-
-        <div className="archive-timeline">
-          {Object.entries(grouped).map(([date, items]) => <section className="archive-day" key={date}><div className="archive-date"><i /><strong>{date}</strong><span>{items.length} 個事件</span></div><div className="archive-events">{items.map((item) => <Link href={`/news/${item.id}`} className="archive-event archive-event-no-image reveal" key={item.id}><div className="archive-event-copy"><div><span className={`risk-pill risk-${item.risk}`}><i />{riskMeta[item.risk].label}</span><time>{formatDateTime(item.publishedAt)}</time></div><h2>{item.title}</h2><p>{item.reportCount ?? 1} 則報導<span>·</span>{item.eventSourceCount ?? 1} 個來源<span>·</span>{item.region}<span>·</span>{item.category}</p></div><span className="archive-arrow">→</span></Link>)}</div></section>)}
-        </div>
-        {filtered.length === 0 && !loading && <div className="empty-state"><strong>這個期間沒有符合的事件</strong><span>請放寬期間或調整篩選條件。</span></div>}
-        {filtered.length > visibleCount && <div className="load-more-wrap"><button className="secondary-button" type="button" onClick={() => setVisibleCount((count) => count + PAGE_SIZE)}>載入更多歷史事件</button></div>}
-      </section>
-
-      <footer className="site-footer"><div className="footer-inner"><p>正式事件資料 · 去重後可搜尋保存 5 年 · 原始內容依來源授權分層保存。</p><Link href="/">返回近 30 天快訊 →</Link></div></footer>
-    </main>
+          <div className="timeline">
+            {Object.entries(grouped).map(([date, items]) => (
+              <section className="timeline-day" key={date}>
+                <h2>{date}<span>{items.length} 個事件</span></h2>
+                <div className="tile list-tile">
+                  {items.map((item) => (
+                    <Link href={`/news/${item.id}`} className="list-row list-row-event" key={item.id}>
+                      <RiskBadge risk={item.risk} />
+                      <span className="list-row-main">
+                        <strong>{item.title}</strong>
+                        <small>{item.category}・{item.region}・{(item.eventSourceCount ?? 1) > 1 ? `${item.eventSourceCount} 個來源` : item.source}</small>
+                      </span>
+                      <i aria-hidden="true">›</i>
+                    </Link>
+                  ))}
+                </div>
+              </section>
+            ))}
+          </div>
+          {filtered.length === 0 && !loading && <p className="empty">這個期間沒有符合的事件，請放寬期間或調整篩選條件。</p>}
+          {filtered.length > visibleCount && <div className="list-foot"><span>顯示 {visibleCount} / {filtered.length} 個事件</span><button className="button button-secondary" type="button" onClick={() => setVisibleCount((count) => count + PAGE_SIZE)}>顯示更多</button></div>}
+        </section>
+      </main>
+      <SiteFooter />
+    </>
   );
 }

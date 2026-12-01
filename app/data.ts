@@ -549,9 +549,9 @@ export const newsItems: NewsItem[] = [
 ];
 
 export const sourceGroups = [
-  { label: "國內政府", sources: ["食藥署", "新北衛生局", "臺北衛生局", "桃園衛生局", "臺中衛生局", "新竹縣衛生局", "新竹市衛生局", "高雄衛生局", "農糧署", "動植物防疫檢疫署"] },
-  { label: "國際機構", sources: ["EU", "U.S. FDA", "WHO", "香港食物安全中心"] },
-  { label: "國內媒體", sources: ["三立", "東森", "TVBS", "中天", "MSN 新聞", "聯合新聞網", "Yahoo 奇摩新聞"] },
+  { label: "國內政府", sources: ["食藥署（新聞、食品法規、公告）", "臺北市衛生局", "臺中市衛生局", "新竹市衛生局", "農業部農糧署", "農業部動植物防疫檢疫署"] },
+  { label: "國際機構", sources: ["美國 FDA（回收、疫情）", "WHO", "歐盟執委會", "香港食物安全中心"] },
+  { label: "國內媒體", sources: ["三立", "東森", "中天", "TVBS", "聯合新聞網", "Yahoo 奇摩新聞", "MSN 新聞"] },
   { label: "國際媒體", sources: ["Food Safety News"] },
 ];
 
