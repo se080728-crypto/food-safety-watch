@@ -1,0 +1,139 @@
+[
+ {
+  "id": "2026-12-01-1300-2026-12-01T08:32:30.320Z",
+  "slotKeys": [
+   "2026-12-01-1300"
+  ],
+  "scheduledAt": "2026-12-01T05:00:00.000Z",
+  "startedAt": "2026-12-01T08:32:30.320Z",
+  "finishedAt": "2026-12-01T08:32:39.490Z",
+  "recovered": true,
+  "trigger": "manual",
+  "sourceCount": 19,
+  "successfulSources": 17,
+  "failedSources": 2,
+  "foundCount": 64,
+  "savedCount": 62,
+  "status": "partial",
+  "summary": "本輪完成 19 個監測管道，成功 17 個、2 個監測管道需複查；取得 64 則候選報導，完成 62 則資料比對與更新。",
+  "newsSummary": "本輪統計到 59 個事件、64 則來源報導，高風險以上 3 則，主題集中在 食品中毒／微生物、農藥殘留，主要涉及 台灣、美國。代表事件包括 「臺北市政府衛生局公布115年9月生鮮蔬果抽驗結果」、「臺北市政府衛生局公布 115年度熱炒店食品抽驗結果」、「臺北市政府衛生局公布115年8月生鮮蔬果抽驗結果」。",
+  "sources": [
+   {
+    "source": "tfda-news-rss",
+    "ok": true,
+    "foundCount": 1,
+    "savedCount": 0
+   },
+   {
+    "source": "taipei-health-food-safety",
+    "ok": true,
+    "foundCount": 6,
+    "savedCount": 5
+   },
+   {
+    "source": "taichung-health-news",
+    "ok": false,
+    "foundCount": 0,
+    "savedCount": 0,
+    "message": "taichung-health-news could not retrieve any feed"
+   },
+   {
+    "source": "hsinchu-city-health-news",
+    "ok": true,
+    "foundCount": 1,
+    "savedCount": 1
+   },
+   {
+    "source": "afa-agriculture-news",
+    "ok": true,
+    "foundCount": 0,
+    "savedCount": 0
+   },
+   {
+    "source": "aphia-news",
+    "ok": true,
+    "foundCount": 0,
+    "savedCount": 0
+   },
+   {
+    "source": "hong-kong-cfs-food-alerts",
+    "ok": true,
+    "foundCount": 3,
+    "savedCount": 3
+   },
+   {
+    "source": "us-fda-food-recalls",
+    "ok": true,
+    "foundCount": 14,
+    "savedCount": 14
+   },
+   {
+    "source": "us-fda-food-outbreaks",
+    "ok": true,
+    "foundCount": 0,
+    "savedCount": 0
+   },
+   {
+    "source": "who-news",
+    "ok": true,
+    "foundCount": 0,
+    "savedCount": 0
+   },
+   {
+    "source": "eu-food-safety-news",
+    "ok": true,
+    "foundCount": 0,
+    "savedCount": 0
+   },
+   {
+    "source": "food-safety-news",
+    "ok": true,
+    "foundCount": 5,
+    "savedCount": 5
+   },
+   {
+    "source": "setn-news",
+    "ok": true,
+    "foundCount": 0,
+    "savedCount": 0
+   },
+   {
+    "source": "ebc-news",
+    "ok": true,
+    "foundCount": 0,
+    "savedCount": 0
+   },
+   {
+    "source": "cti-news",
+    "ok": true,
+    "foundCount": 1,
+    "savedCount": 1
+   },
+   {
+    "source": "tvbs-news",
+    "ok": false,
+    "foundCount": 0,
+    "savedCount": 0,
+    "message": "tvbs-news could not retrieve any feed"
+   },
+   {
+    "source": "msn-taiwan-news",
+    "ok": true,
+    "foundCount": 6,
+    "savedCount": 6
+   },
+   {
+    "source": "udn-news",
+    "ok": true,
+    "foundCount": 0,
+    "savedCount": 0
+   },
+   {
+    "source": "yahoo-taiwan-news",
+    "ok": true,
+    "foundCount": 27,
+    "savedCount": 27
+   }
+  ]
+ }
+]
