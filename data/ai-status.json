@@ -1,0 +1,42 @@
+{
+ "runAt": "2026-12-01T09:51:32.403Z",
+ "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+ "pendingBefore": 1168,
+ "pendingAfter": 1166,
+ "written": 2,
+ "failed": 1,
+ "minutes": 8.2,
+ "averageSeconds": 159,
+ "items": [
+  {
+   "id": "import-yqap2",
+   "seconds": 201,
+   "ok": true,
+   "title": "中聯油脂大豆沙拉油苯駢芘超標 台中170家餐飲受波及",
+   "promptTokens": 1366,
+   "outputTokens": 935,
+   "promptPerSecond": 24,
+   "outputPerSecond": 6.5
+  },
+  {
+   "id": "yahoo-taiwan-news-fg77xe",
+   "seconds": 174,
+   "ok": false,
+   "error": "answer did not pass checks: actions.0.title Too big: expected string to have <=40 characters",
+   "promptTokens": 1023,
+   "outputTokens": 872,
+   "promptPerSecond": 23,
+   "outputPerSecond": 6.8
+  },
+  {
+   "id": "yahoo-taiwan-news-j9o4mx",
+   "seconds": 116,
+   "ok": true,
+   "title": "福壽實業大豆油預防性下架油品恢復上架台中",
+   "promptTokens": 346,
+   "outputTokens": 769,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.6
+  }
+ ]
+}
