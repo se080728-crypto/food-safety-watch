@@ -36,7 +36,7 @@ async function writeAiReports(): Promise<number> {
       const group = queue.shift()!;
       try {
         const ai = await writeIncidentReport(group);
-        if (ai) { saveAiReport(ai); written += 1; }
+        if (ai) { saveAiReport(ai, group[0].id); written += 1; }
       } catch (error) {
         console.warn(`  AI failed for ${group[0].id}: ${error instanceof Error ? error.message : error}`);
       }

@@ -33,17 +33,18 @@ GitHub Pages（免費網頁空間）
 
 有 AI 報告時，S、E 與事件狀態改由 AI 判讀，但等級仍由同一個矩陣計算。
 
-## AI 事件報告（選用）
+## AI 事件報告（免費）
 
-設定 Anthropic API 金鑰後，每輪監測會請 Claude 讀同一事件的各篇原文，用自己的話寫成完整的事件報告（事件經過、涉及產品與範圍、檢驗結果與官方處置、健康風險、對企業供餐的影響），並判讀處置等級與具體行動（`lib/ai-editor.ts`）。原文只在執行當下讀取、不存檔。
+`.github/workflows/ai-reports.yml` 每 2 小時在 GitHub 的免費機器（4 核心、16 GB）上，用 llama.cpp 執行開源模型 Qwen3-4B-Instruct-2507（Apache 2.0），為還沒有報告的事件撰寫完整的事件報告（事件經過、涉及產品與範圍、檢驗結果與官方處置、對企業供餐的影響）與具體行動，存進 `data/ai/`，再重新發布網站。
 
-設定方式（GitHub 專案的 Settings → Secrets and variables → Actions）：
+- 不需要帳號、金鑰或付費；llama.cpp 與模型檔第一次下載後會快取，並以 SHA-256 驗證來源。
+- 原文只在撰寫當下讀取、不存檔；報告由模型重新撰寫，並附原始來源連結。
+- 模型列出的品項、品牌、批號若不在原文中，會自動刪除，避免捏造。
+- 處置等級仍由規則判斷（小模型的風險判讀不夠穩定），但會使用模型寫出的標題與摘要。
+- 新事件優先，其次依處置等級；每次最多執行 45 分鐘，舊事件會在之後幾天陸續補齊。
+- 要換模型或 llama.cpp 版本，修改 workflow 開頭的 `env`（檔名、下載來源與 SHA-256）。
 
-| 名稱 | 類型 | 說明 |
-| --- | --- | --- |
-| `ANTHROPIC_API_KEY` | Secret | 必填，沒有就不產生 AI 報告 |
-| `ANTHROPIC_MODEL` | Variable | 選填，預設 `claude-opus-5-5`；可改 `claude-sonnet-5-5` 或 `claude-haiku-5-5` 降低費用 |
-| `AI_MAX_EVENTS_PER_RUN` | Variable | 選填，每輪最多寫幾篇，預設 25；沒有新事件的整點補跑會用來補寫舊事件 |
+想要更好的文筆與 AI 風險判讀，可改用付費的 Claude（`lib/ai-editor.ts`）：在 GitHub 專案的 Settings → Secrets and variables → Actions 設定 `ANTHROPIC_API_KEY`（Secret），選填 `ANTHROPIC_MODEL`、`AI_MAX_EVENTS_PER_RUN`（Variables）。設定後每輪監測會改由 Claude 撰寫。
 
 ## 資料夾
 
@@ -56,6 +57,7 @@ GitHub Pages（免費網頁空間）
 | `data/reports/YYYY-MM.json` | 每則來源報導一筆，以原文網址為唯一鍵 |
 | `data/daily-summaries.json` | 每日總覽 |
 | `data/monitor-runs.json` | 最近約兩週的每輪監測紀錄 |
+| `data/ai/*.json` | AI 事件報告，一個事件一個檔案 |
 | `tests/` | 自動測試與誤判回歸案例 |
 | `eval/` | 內容品質評分基準（見 `eval/README.md`） |
 | `handover-data/` | 舊網站（OpenAI Sites）2026-12-01 的資料快照，`scripts/import-handover.ts` 用它建立了最初的 `data/` |
@@ -68,6 +70,7 @@ GitHub Pages（免費網頁空間）
 npm ci               # 安裝套件
 npm run dev          # 本機預覽 http://localhost:3000
 npm run crawl        # 抓新聞（只在有到期時段時執行；加 -- --force 強制執行）
+npm run ai -- --check # 待寫 AI 報告的事件數（實際撰寫需先啟動 llama-server）
 npm test             # 自動測試
 npm run eval         # 內容品質評分
 npm run check        # lint + 測試 + 建置，修改後必跑

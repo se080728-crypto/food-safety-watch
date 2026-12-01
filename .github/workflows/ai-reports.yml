@@ -1,0 +1,129 @@
+# 免費版 AI 事件報告：在 GitHub 的免費機器上執行開源模型（llama.cpp + Qwen3-4B），
+# 為還沒有報告的事件撰寫完整報告，存進 data/ai/，再重新發布網站。
+# 公開專案使用 GitHub Actions 免費，不需要任何帳號、金鑰或付費。
+name: AI reports
+
+on:
+  schedule:
+    # 每 2 小時一次；沒有待寫事件時約 1 分鐘就結束。
+    - cron: "20 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      max:
+        description: "最多寫幾篇（留空＝在 45 分鐘內盡量多寫）"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: ai-reports
+  cancel-in-progress: false
+
+env:
+  LLAMA_TAG: b12893
+  LLAMA_SHA256: ec55865f74568770797eee6cf421b3856895f97a9a75b8c6b89ce78569155f76
+  MODEL_REPO: unsloth/Qwen3-4B-Instruct-2507-GGUF
+  MODEL_FILE: Qwen3-4B-Instruct-2507-Q4_K_M.gguf
+  MODEL_SHA256: 3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597
+
+jobs:
+  write:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    outputs:
+      built: ${{ steps.build.outcome == 'success' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - name: Count events waiting for a report
+        id: queue
+        run: npm run ai -- --check
+
+      - name: Restore model from cache
+        if: steps.queue.outputs.pending != '0'
+        uses: actions/cache@v4
+        with:
+          path: ~/llm
+          key: llm-${{ env.LLAMA_TAG }}-${{ env.MODEL_SHA256 }}
+
+      - name: Download llama.cpp and the model (first run only)
+        if: steps.queue.outputs.pending != '0'
+        run: |
+          mkdir -p ~/llm && cd ~/llm
+          if [ ! -d llama ]; then
+            curl -fsSL -o llama.tar.gz "https://github.com/ggml-org/llama.cpp/releases/download/${LLAMA_TAG}/llama-${LLAMA_TAG}-bin-ubuntu-x64.tar.gz"
+            echo "${LLAMA_SHA256}  llama.tar.gz" | sha256sum -c -
+            mkdir llama && tar -xzf llama.tar.gz -C llama && rm llama.tar.gz
+          fi
+          if [ ! -f model.gguf ]; then
+            curl -fsSL -o model.gguf "https://huggingface.co/${MODEL_REPO}/resolve/main/${MODEL_FILE}"
+            echo "${MODEL_SHA256}  model.gguf" | sha256sum -c -
+          fi
+
+      - name: Start the model server
+        if: steps.queue.outputs.pending != '0'
+        run: |
+          SERVER=$(find ~/llm/llama -type f -name llama-server | head -n 1)
+          LD_LIBRARY_PATH="$(dirname "$SERVER")" nohup "$SERVER" -m ~/llm/model.gguf -c 8192 -np 1 -t 4 --port 8080 > ~/llm/server.log 2>&1 &
+          for i in $(seq 1 90); do
+            curl -sf http://127.0.0.1:8080/health > /dev/null && exit 0
+            sleep 2
+          done
+          tail -n 50 ~/llm/server.log
+          exit 1
+
+      - name: Write reports
+        id: ai
+        if: steps.queue.outputs.pending != '0'
+        env:
+          LOCAL_LLM_MODEL: ${{ env.MODEL_FILE }}
+        run: npm run ai -- --minutes 45 ${{ inputs.max && format('--max {0}', inputs.max) || '' }}
+
+      - name: Save reports
+        if: steps.ai.outputs.written != '' && steps.ai.outputs.written != '0'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ai
+          git commit -m "data: AI 事件報告 ${{ steps.ai.outputs.written }} 篇"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 10
+          done
+          exit 1
+
+      - name: Build site
+        id: build
+        if: steps.ai.outputs.written != '' && steps.ai.outputs.written != '0'
+        env:
+          NEXT_PUBLIC_BASE_PATH: /${{ github.event.repository.name }}
+          NEXT_PUBLIC_SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+          NEXT_TELEMETRY_DISABLED: 1
+        run: npm run build
+
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.build.outcome == 'success'
+        with:
+          path: out
+
+  deploy:
+    needs: write
+    if: needs.write.outputs.built == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

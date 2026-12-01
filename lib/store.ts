@@ -4,6 +4,7 @@
  * - data/reports/YYYY-MM.json：每則來源報導一筆，以 sourceUrl 為唯一鍵（原 articles 表）。
  * - data/daily-summaries.json：每日總覽（原 daily_summaries 表）。
  * - data/monitor-runs.json：每輪監測紀錄（原 crawl_runs 與 crawl_round_locks）。
+ * - data/ai/<事件代表報導 id>.json：AI 事件報告（與爬蟲分開存放，兩者同時執行也不會衝突）。
  *
  * 爬蟲（scripts/crawl.ts）寫入這些檔案，網站建置時（next build）讀取它們產生靜態網頁。
  */
@@ -115,7 +116,6 @@ export function saveNewsItems(items: NewsItem[], now = new Date()): number {
       eventKey: item.eventKey ?? deriveEventKey(item),
       facts: item.facts ?? extractStructuredFacts(`${item.title} ${item.summary} ${item.details ?? ""}`),
       riskBreakdown: item.riskBreakdown ?? assessRisk({ title: item.title, text: `${item.title} ${item.summary} ${item.details ?? ""}`, sourceType: item.sourceType, category: item.category }).breakdown,
-      ai: previous?.ai,
       fetchedAt,
     });
   }
@@ -133,16 +133,8 @@ function normalizeReport(report: StoredReport): NewsItem {
   const details = consentPage || isConsentBoilerplate(report.details ?? "") ? summary : report.details ?? "";
   const text = `${title} ${summary} ${details}`;
   // Re-extract and re-rate on every build so rule improvements also apply to older reports.
-  const facts = report.ai?.facts ?? extractStructuredFacts(text);
-  const rated = report.ai
-    ? rateRisk({
-      severity: report.ai.severity,
-      severityReason: report.ai.severityReason,
-      exposure: report.ai.exposure,
-      exposureReason: report.ai.exposureReason,
-      status: report.ai.status,
-    }, facts, "ai")
-    : assessRisk({ title, text, sourceType: report.sourceType, category: report.category, facts });
+  const facts = extractStructuredFacts(text);
+  const rated = assessRisk({ title, text, sourceType: report.sourceType, category: report.category, facts });
   const item: NewsItem = {
     ...report,
     title,
@@ -171,24 +163,29 @@ export function visibleNews(items: NewsItem[]) {
 
 let visibleCache: NewsItem[] | null = null;
 
-/** Gives a report the event's AI report: its title, summary, facts and AI-based rating. */
+/** Gives a report the event's AI report: its title, summary, facts and rating. */
 function withAi(item: NewsItem, ai: AiReport): NewsItem {
-  const rated = rateRisk({
-    severity: ai.severity,
-    severityReason: ai.severityReason,
-    exposure: ai.exposure,
-    exposureReason: ai.exposureReason,
-    status: ai.status,
-  }, ai.facts, "ai");
+  const judged = ai.severity !== undefined && ai.exposure !== undefined && ai.status !== undefined;
+  const rated = judged
+    ? rateRisk({
+      severity: ai.severity!,
+      severityReason: ai.severityReason ?? "",
+      exposure: ai.exposure!,
+      exposureReason: ai.exposureReason ?? "",
+      status: ai.status!,
+    }, ai.facts, "ai")
+    // The local model only writes; rate with the rules, reading its clearer title and summary.
+    : assessRisk({ title: ai.title, text: `${ai.title} ${ai.summary} ${item.summary}`, sourceType: item.sourceType, category: item.category, facts: { ...ai.facts, testResults: item.facts?.testResults ?? [] } });
   return {
     ...item,
     ai,
     title: ai.title || item.title,
     summary: ai.summary || item.summary,
-    facts: ai.facts,
+    // The local model does not extract lab values; keep the rule-extracted ones.
+    facts: { ...ai.facts, testResults: ai.facts.testResults.length ? ai.facts.testResults : item.facts?.testResults ?? [] },
     risk: rated.risk,
     riskScore: rated.riskScore,
-    relevance: Math.round((ai.exposure / 3) * 100),
+    relevance: Math.round((rated.breakdown.exposure.level / 3) * 100),
     riskBreakdown: rated.breakdown,
   };
 }
@@ -216,7 +213,9 @@ export function listReports(days = ARCHIVE_DAYS, now = new Date()): NewsItem[] {
     const recent = readReports()
       .filter((report) => Date.parse(report.publishedAt) >= cutoff)
       .map(normalizeReport);
-    visibleCache = applyAiReports(visibleNews(recent)).sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+    const aiByUrl = readAiReports();
+    const withReports = recent.map((item) => (aiByUrl.has(item.sourceUrl) ? { ...item, ai: aiByUrl.get(item.sourceUrl) } : item));
+    visibleCache = applyAiReports(visibleNews(withReports)).sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
   }
   const cutoff = now.getTime() - days * DAY_MS;
   return visibleCache.filter((item) => Date.parse(item.publishedAt) >= cutoff);
@@ -308,11 +307,35 @@ export function eventsNeedingAi(now = new Date()): NewsItem[][] {
   });
 }
 
-/** Stores an AI report on every report it was written from. */
-export function saveAiReport(ai: AiReport) {
-  const urls = new Set(ai.sourceUrls);
-  const reports = readReports().map((report) => (urls.has(report.sourceUrl) ? { ...report, ai } : report));
-  writeReports(reports);
+function aiDir() {
+  return join(dataDir(), "ai");
+}
+
+let aiCache: Map<string, AiReport> | null = null;
+
+/** AI reports by the source URL of every report they were written from. */
+export function readAiReports(): Map<string, AiReport> {
+  if (aiCache) return aiCache;
+  aiCache = new Map();
+  let files: string[] = [];
+  try { files = readdirSync(aiDir()).filter((file) => file.endsWith(".json")).sort(); } catch { files = []; }
+  for (const file of files) {
+    const ai = readJson<AiReport | null>(join(aiDir(), file), null);
+    if (!ai) continue;
+    for (const url of ai.sourceUrls) {
+      const current = aiCache.get(url);
+      if (!current || ai.generatedAt > current.generatedAt) aiCache.set(url, ai);
+    }
+  }
+  return aiCache;
+}
+
+/** Saves an AI report as data/ai/<representative report id>.json. */
+export function saveAiReport(ai: AiReport, representativeId: string) {
+  mkdirSync(aiDir(), { recursive: true });
+  writeJson(join(aiDir(), `${representativeId.replace(/[^\w.-]/g, "_")}.json`), ai);
+  aiCache = null;
+  visibleCache = null;
 }
 
 // ---------- 每日總覽 ----------

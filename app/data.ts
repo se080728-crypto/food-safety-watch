@@ -21,20 +21,24 @@ export type RiskBreakdown = {
   notes: string[];
 };
 
-/** An incident report written by AI from the source articles, plus its risk judgement. */
+/**
+ * An incident report written by AI from the source articles. Risk fields are
+ * present when the model judged them (Claude); the free local model leaves them
+ * out and the site rates the event with the rules, using the AI's title and summary.
+ */
 export type AiReport = {
   model: string;
   generatedAt: string;
   sourceUrls: string[];
-  isFoodSafetyEvent: boolean;
+  isFoodSafetyEvent?: boolean;
   title: string;
   summary: string;
   sections: Array<{ heading: string; body: string }>;
-  severity: 0 | 1 | 2 | 3 | 4;
-  severityReason: string;
-  exposure: 0 | 1 | 2 | 3;
-  exposureReason: string;
-  status: "official_confirmed" | "official_investigating" | "media_report" | "follow_up" | "routine_pass" | "regulation" | "commentary";
+  severity?: 0 | 1 | 2 | 3 | 4;
+  severityReason?: string;
+  exposure?: 0 | 1 | 2 | 3;
+  exposureReason?: string;
+  status?: "official_confirmed" | "official_investigating" | "media_report" | "follow_up" | "routine_pass" | "regulation" | "commentary";
   facts: StructuredFacts;
   actions: Array<{ audience: string; title: string; detail: string }>;
 };
