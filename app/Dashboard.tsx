@@ -180,14 +180,27 @@ export default function Dashboard({
     <>
       <SiteNav health={monitoringHealth} current="home" />
       <main>
-        <section className="hero signal-hero">
-          <div className={`signal signal-${heroLevel}`} aria-hidden="true">
-            <i /><i /><i />
-            <strong>{actionNeeded.length}</strong>
+        <section className={`stage stage-${heroLevel}`}>
+          <div className="stage-inner">
+            <div className="stage-copy">
+              <p className="stage-eyebrow">食先知・近 7 天</p>
+              <h1>{heroHeadline}</h1>
+              <p className="stage-sub">{heroSub}</p>
+              <div className="hero-links">
+                <a href="#news" className="button">查看近 30 天快訊</a>
+                <a href="#method" className="text-link">處置等級怎麼判斷</a>
+              </div>
+              <p className="stage-meta">
+                {dashboardStats?.lastUpdatedAt ? `資料更新於 ${formatDateTime(dashboardStats.lastUpdatedAt)}` : "等待第一輪資料"}
+                {nextScan && <><span>·</span>下次更新 {nextScan}</>}
+              </p>
+            </div>
+            <div className={`signal signal-${heroLevel}`} aria-hidden="true">
+              <i /><i /><i />
+              <strong>{actionNeeded.length}</strong>
+              <small>{urgentCount > 0 ? "件需處置" : actionNeeded.length > 0 ? "件需查核" : "件待處理"}</small>
+            </div>
           </div>
-          <p className="eyebrow">食先知・近 7 天</p>
-          <h1>{heroHeadline}</h1>
-          <p className="hero-sub">{heroSub}</p>
           {actionNeeded.length > 0 && (
             <div className="action-strip">
               {actionNeeded.slice(0, 3).map((item) => (
@@ -199,14 +212,6 @@ export default function Dashboard({
               ))}
             </div>
           )}
-          <div className="hero-links">
-            <a href="#news" className="button">查看近 30 天快訊</a>
-            <a href="#method" className="text-link">處置等級怎麼判斷</a>
-          </div>
-          <p className="hero-meta">
-            {dashboardStats?.lastUpdatedAt ? `資料更新於 ${formatDateTime(dashboardStats.lastUpdatedAt)}` : "等待第一輪資料"}
-            {nextScan && <><span>·</span>下次更新 {nextScan}</>}
-          </p>
         </section>
 
         <section className="section section-tight" aria-label="近 30 天風險概覽">
