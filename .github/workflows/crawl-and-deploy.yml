@@ -1,3 +1,4 @@
+# 排程（schedule）只在預設分支 main 上生效；時間為 UTC。
 # 食安哨站的自動化：定時抓新聞 → 存入 data/ → 建置靜態網站 → 發布到 GitHub Pages。
 name: Crawl and deploy
 
