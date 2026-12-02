@@ -1,0 +1,55 @@
+{
+ "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+ "generatedAt": "2026-12-02T22:28:41.733Z",
+ "sourceUrls": [
+  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/family-farmstead-dairy-announces-recall-raw-mild-cheddar-cheese-due-potential-e-coli-o157h7",
+  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/family-farmstead-dairy-announces-recall-raw-mild-cheddar-cheese-due-potential-e-coli-o26h11-and",
+  "https://www.foodsafetynews.com/2026/11/fda-reports-one-outbreak-has-ended-investigations-into-others-continue/",
+  "https://www.foodsafetynews.com/2026/10/raw-milk-cheese-recalled-after-testing-finds-e-coli/",
+  "https://www.foodsafetynews.com/2026/09/new-e-coli-outbreak-linked-to-raw-milk-cheese/"
+ ],
+ "title": "美國Family Farmstead乳酪因大腸桿菌污染召回",
+ "summary": "美國Family Farmstead Dairy召回特定批次切達奶酪，疑含E. coli O26:H11與O45:H2，可能引發血便及腎臟損傷，尤其影響幼童與長者。",
+ "sections": [
+  {
+   "heading": "事件經過",
+   "body": "美國威斯特摩爾的Family Farmstead Dairy公司宣布召回特定批次的切達奶酪，因可能受到大腸桿菌O26:H11與O45:H2污染。這種菌株可導致血便與腸道症狀，嚴重時可能引發稱為溶血性尿毒症綜合症（HUS）的腎臟衰竭，尤其對幼童與長者風險較高。公司於2026年10月15日發布召回公告，並更新了污染菌型與分銷範圍資訊。"
+  },
+  {
+   "heading": "產品範圍與官方處置",
+   "body": "召回產品為特定批次的切達奶酪，分銷至紐約、賓州、新澤西、康涅狄格、馬里蘭、維吉尼亞及馬薩諸塞等州的零售商。雖未明確列出批次或有效日期，但FDA指出產品可能透過下游分銷商擴散至其他州。另據報導，另一品牌Sierra Nevada Graziers的生乳切達奶酪亦曾因相同菌株引發疫情，經檢測確認為污染源，相關產品已從市場撤下，但此資訊與Family Farmstead產品無直接關聯。"
+  },
+  {
+   "heading": "對企業供餐的影響",
+   "body": "此事件提醒企業供餐單位需嚴謹審核供應商產品資訊，特別是乳製品的來源與檢測紀錄。若公司員工餐廳使用來自美國的切達奶酪，應立即核查是否涉及召回批次，並暫停使用相關品項。職安與採購部門應同步建立風險應變機制，加強對外來食品的污染風險評估，並與供應商確認產品批次與檢驗報告。"
+  }
+ ],
+ "facts": {
+  "products": [],
+  "brands": [
+   "Family Farmstead Dairy",
+   "Sierra Nevada Graziers"
+  ],
+  "batchNumbers": [],
+  "expiryDates": [],
+  "testResults": [],
+  "locations": []
+ },
+ "actions": [
+  {
+   "audience": "採購",
+   "title": "比對供應商提供的切達奶酪批次資訊",
+   "detail": "請比對所有來自美國的切達奶酪品項，確認是否為Family Farmstead Dairy生產，並詢問批次與檢驗報告內容"
+  },
+  {
+   "audience": "職安／員工",
+   "title": "確認供餐中乳酪品項的來源與檢驗紀錄",
+   "detail": "請核實員工餐廳所使用的乳酪是否為召回範圍內，並要求供應商提供最近一次的微生物檢測報告"
+  },
+  {
+   "audience": "餐廳／團膳",
+   "title": "暫停使用未明確標示批次的乳酪品項",
+   "detail": "若品項未提供批次或檢驗資料，應暫停使用，並改用其他安全替代品以降低風險"
+  }
+ ]
+}
