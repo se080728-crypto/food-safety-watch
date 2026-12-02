@@ -7,20 +7,6 @@ export const COUNTIES = [
 
 export type County = (typeof COUNTIES)[number];
 
-/** Tile position (column, row) of each county in the map, roughly following geography. */
-export const COUNTY_TILES: Record<County, [number, number]> = {
-  連江縣: [0, 0], 基隆市: [4, 0],
-  桃園市: [2, 1], 臺北市: [3, 1], 新北市: [4, 1],
-  新竹市: [1, 2], 新竹縣: [2, 2], 宜蘭縣: [4, 2],
-  苗栗縣: [2, 3],
-  金門縣: [0, 4], 臺中市: [2, 4], 南投縣: [3, 4], 花蓮縣: [4, 4],
-  彰化縣: [1, 5],
-  澎湖縣: [0, 6], 雲林縣: [1, 6],
-  嘉義市: [1, 7], 嘉義縣: [2, 7], 臺東縣: [4, 7],
-  臺南市: [1, 8], 高雄市: [2, 8],
-  屏東縣: [2, 9],
-};
-
 // Short names used in headlines, e.g. 「北市抽驗」「中市食安處」「竹縣」. Longer names are checked first.
 const aliases: Array<[RegExp, County]> = [
   [/新北/, "新北市"],

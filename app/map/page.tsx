@@ -34,14 +34,14 @@ export default function MapPage() {
         <section className="hero hero-compact">
           <p className="eyebrow">縣市地圖</p>
           <h1>哪裡的食安，需要多留意？</h1>
-          <p className="hero-sub">依新聞標題與發布單位對應到縣市，顏色越深代表事件越多，外框顏色代表該縣市最高的處置等級。點選縣市查看事件。</p>
+          <p className="hero-sub">依新聞標題與發布單位對應到縣市，顏色越深代表事件越多；數字標籤是紅色或橘色，代表該縣市有需要立即處置或今日查核的事件。點選縣市查看事件。</p>
         </section>
         <section className="section section-tight">
           <MapClient periods={[
             { days: 30, label: "近 30 天", stats: countyStats(listEvents(30)) },
             { days: 90, label: "近 90 天", stats: countyStats(listEvents(90)) },
           ]} />
-          <p className="fine map-note">國外事件與未提及縣市的全國性事件不列入地圖；同一事件提到多個縣市時，會分別計入。</p>
+          <p className="fine map-note">國外事件與未提及縣市的全國性事件不列入地圖；同一事件提到多個縣市時，會分別計入。地圖輪廓依內政部國土測繪中心開放資料（經 taiwan-atlas 轉檔）簡化繪製，僅供示意。</p>
         </section>
       </main>
       <SiteFooter />
