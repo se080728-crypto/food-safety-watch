@@ -1,5 +1,164 @@
 [
  {
+  "id": "2026-12-02-0800-2026-12-02T00:15:34.949Z",
+  "slotKeys": [
+   "2026-11-29-1100",
+   "2026-11-29-1300",
+   "2026-11-29-1700",
+   "2026-11-30-0800",
+   "2026-11-30-1100",
+   "2026-11-30-1300",
+   "2026-11-30-1700",
+   "2026-12-01-0800",
+   "2026-12-01-1100",
+   "2026-12-01-1700",
+   "2026-12-02-0800"
+  ],
+  "scheduledAt": "2026-12-02T00:00:00.000Z",
+  "startedAt": "2026-12-02T00:15:34.949Z",
+  "finishedAt": "2026-12-02T00:15:44.336Z",
+  "recovered": true,
+  "trigger": "manual",
+  "sourceCount": 21,
+  "successfulSources": 19,
+  "failedSources": 2,
+  "foundCount": 73,
+  "savedCount": 71,
+  "status": "partial",
+  "summary": "本輪完成 21 個監測管道，成功 19 個、2 個監測管道需複查；取得 73 則候選報導，完成 71 則資料比對與更新。",
+  "newsSummary": "本輪統計到 69 個事件、73 則來源報導，高風險以上 2 則，主題集中在 食品中毒／微生物、法規更新，主要涉及 台灣、美國。代表事件包括 「快訊／高雄18名長輩食物中毒！初步調查出爐…元兇疑是它」、「「五星級山屋」天池山莊爆疑似食物中毒 12山友早餐後狂拉肚子」、「寶林中毒6死 負責人判1年10月」。",
+  "sources": [
+   {
+    "source": "tfda-news-rss",
+    "ok": true,
+    "foundCount": 1,
+    "savedCount": 0
+   },
+   {
+    "source": "tfda-food-law",
+    "ok": true,
+    "foundCount": 9,
+    "savedCount": 9
+   },
+   {
+    "source": "tfda-announcements",
+    "ok": true,
+    "foundCount": 4,
+    "savedCount": 4
+   },
+   {
+    "source": "taipei-health-food-safety",
+    "ok": true,
+    "foundCount": 6,
+    "savedCount": 5
+   },
+   {
+    "source": "taichung-health-news",
+    "ok": false,
+    "foundCount": 0,
+    "savedCount": 0,
+    "message": "taichung-health-news could not retrieve any feed"
+   },
+   {
+    "source": "hsinchu-city-health-news",
+    "ok": true,
+    "foundCount": 1,
+    "savedCount": 1
+   },
+   {
+    "source": "afa-agriculture-news",
+    "ok": true,
+    "foundCount": 0,
+    "savedCount": 0
+   },
+   {
+    "source": "aphia-news",
+    "ok": true,
+    "foundCount": 1,
+    "savedCount": 1
+   },
+   {
+    "source": "hong-kong-cfs-food-alerts",
+    "ok": true,
+    "foundCount": 3,
+    "savedCount": 3
+   },
+   {
+    "source": "us-fda-food-recalls",
+    "ok": true,
+    "foundCount": 14,
+    "savedCount": 14
+   },
+   {
+    "source": "us-fda-food-outbreaks",
+    "ok": true,
+    "foundCount": 0,
+    "savedCount": 0
+   },
+   {
+    "source": "who-news",
+    "ok": true,
+    "foundCount": 0,
+    "savedCount": 0
+   },
+   {
+    "source": "eu-food-safety-news",
+    "ok": true,
+    "foundCount": 0,
+    "savedCount": 0
+   },
+   {
+    "source": "food-safety-news",
+    "ok": true,
+    "foundCount": 5,
+    "savedCount": 5
+   },
+   {
+    "source": "setn-news",
+    "ok": true,
+    "foundCount": 0,
+    "savedCount": 0
+   },
+   {
+    "source": "ebc-news",
+    "ok": true,
+    "foundCount": 0,
+    "savedCount": 0
+   },
+   {
+    "source": "cti-news",
+    "ok": true,
+    "foundCount": 1,
+    "savedCount": 1
+   },
+   {
+    "source": "tvbs-news",
+    "ok": false,
+    "foundCount": 0,
+    "savedCount": 0,
+    "message": "tvbs-news could not retrieve any feed"
+   },
+   {
+    "source": "msn-taiwan-news",
+    "ok": true,
+    "foundCount": 4,
+    "savedCount": 4
+   },
+   {
+    "source": "udn-news",
+    "ok": true,
+    "foundCount": 0,
+    "savedCount": 0
+   },
+   {
+    "source": "yahoo-taiwan-news",
+    "ok": true,
+    "foundCount": 24,
+    "savedCount": 24
+   }
+  ]
+ },
+ {
   "id": "2026-12-01-1300-2026-12-01T08:32:30.320Z",
   "slotKeys": [
    "2026-12-01-1300"

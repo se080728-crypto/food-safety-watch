@@ -1,14 +1,71 @@
 [
  {
+  "id": "aphia-news-4ewozl",
+  "title": "臺中龍井業者違規搬運廚餘入豬舍 依法裁罰50萬元",
+  "source": "農業部動植物防疫檢疫署",
+  "sourceUrl": "https://www.aphia.gov.tw/theme_data.php?theme=NewInfoListWS&id=21595",
+  "sourceType": "國內政府",
+  "publishedAt": "2026-11-30T16:00:00.000Z",
+  "risk": "medium",
+  "riskScore": 49,
+  "relevance": 67,
+  "category": "稽查／抽驗",
+  "region": "台灣",
+  "summary": "非洲豬瘟中央災害應變中心（下稱應變中心）表示，臺中市龍井區一名業者違規將廚餘搬入豬舍，臺中市政府於115年11月26日就違規搬運行為裁罰該業者新臺幣50萬元罰鍰。應變中心提醒，兼養雞、鴨的豬舍仍屬豬隻飼養場所，未經核可，不得將廚餘搬入。",
+  "details": "應變中心提醒，兼養雞、鴨的豬舍仍屬豬隻飼養場所，未經核可，不得將廚餘搬入。應變中心說明，臺中市政府於10月2日接獲通報，指龍井區一處豬舍內疑有廚餘。市府農業局當日會同市環境保護局、動物保護防疫處及龍井區公所到場會勘，在豬舍內供雞、鴨使用的飼料盆中查獲米飯、火腿及大骨等廚餘。市府依現場查核結果及10月6日業者談話紀錄，確認上述廚餘由該業者搬入豬舍。應變中心提醒，違規搬運廚餘至豬隻飼養場所及違規使用廚餘餵豬，分別依《動物傳染病防治條例》及《飼料管理法》裁處。農業部於115年10月22日修正兩項裁罰基準，將首次違規罰鍰由各20萬元提高至各50萬元；依修正後基準，業者如同時違規搬運廚餘並用以餵豬，兩項行為均為首次違規者，合計裁罰100萬元。",
+  "titleIsFallback": false,
+  "eventKey": "event-13305fy",
+  "facts": {
+   "products": [],
+   "brands": [],
+   "batchNumbers": [],
+   "expiryDates": [],
+   "testResults": [],
+   "locations": [
+    "臺中市"
+   ]
+  },
+  "riskBreakdown": {
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 1,
+    "label": "品質、標示或衛生",
+    "reason": "提及「違規」"
+   },
+   "exposure": {
+    "level": 2,
+    "label": "國內同類品項",
+    "reason": "國內常用餐飲品項，流通範圍有限或未明"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 49,
+   "notes": [
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
+   ]
+  },
+  "whyItMatters": "事件涉及食品原料、產品管理或衛生規範，可能影響企業餐飲的採購、驗收與供餐控制。",
+  "suggestedAction": "確認公司採購與供餐品項是否涉及事件內容，保存比對結果並持續追蹤原始來源。",
+  "tags": [],
+  "image": "/news/vending-machine-inspection.jpg",
+  "imageAlt": "食品保存溫度與衛生稽查的生成示意圖",
+  "fetchedAt": "2026-12-02T00:15:44.154Z"
+ },
+ {
   "id": "us-fda-food-recalls-68wwge",
   "title": "KIND 自願召回一種可能含有未申報花生過敏原的格蘭諾拉麥片",
   "source": "U.S. Food & Drug Administration",
   "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
   "sourceType": "國際機構",
   "publishedAt": "2026-11-30T12:20:00.000Z",
-  "risk": "medium",
-  "riskScore": 46,
-  "relevance": 40,
+  "risk": "low",
+  "riskScore": 18,
+  "relevance": 0,
   "category": "過敏原／標示",
   "region": "美國",
   "summary": "KIND 自願召回一種可能含有未申報花生過敏原的格蘭諾拉麥片。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
@@ -26,18 +83,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 16,
-   "scope": 13,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 15,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 46,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 3,
+    "label": "急性健康危害",
+    "reason": "提及「Undeclared」"
+   },
+   "exposure": {
+    "level": 0,
+    "label": "未進入國內市場",
+    "reason": "國外事件，未見國內流通資訊"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 18,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "未揭露過敏原可能直接影響特殊飲食員工，需確認進口品與供應商規格。",
@@ -48,7 +114,7 @@
   ],
   "image": "/news/yam-allergen-recall.jpg",
   "imageAlt": "食品過敏原檢測的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.278Z"
+  "fetchedAt": "2026-12-02T00:15:44.205Z"
  },
  {
   "id": "yahoo-taiwan-news-1szrax1",
@@ -57,9 +123,9 @@
   "sourceUrl": "https://tw.news.yahoo.com/%E5%A5%BD%E5%B8%82%E5%A4%9A%E9%A3%9F%E5%AE%89%E9%81%95%E8%A6%8F-%E9%81%AD%E7%BD%B03%E8%90%AC%E5%85%83-%E9%81%95%E8%A6%8F%E5%8E%9F%E5%9B%A0%E6%9B%9D-073800558.html",
   "sourceType": "國內媒體",
   "publishedAt": "2026-11-30T07:38:00.000Z",
-  "risk": "low",
-  "riskScore": 39,
-  "relevance": 40,
+  "risk": "medium",
+  "riskScore": 51,
+  "relevance": 100,
   "category": "稽查／抽驗",
   "region": "台灣",
   "summary": "將 Yahoo 設為首選來源，在 Google 上查看更多我們的精彩報導 食藥署今(30日)公布今年度連鎖通路及量販業稽查專案的成果，其中「好市多（汐止店）」未依規定完成「克寧銀養高鈣全效呵護奶粉（批號224757）」食品追溯追蹤電子申。",
@@ -81,18 +147,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 7,
-   "scope": 5,
-   "evidenceSpecificity": 5,
-   "sourceCredibility": 10,
-   "missingDataPenalty": 0,
-   "manualAdjustment": 0,
-   "total": 39,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 1,
+    "label": "品質、標示或衛生",
+    "reason": "提及「違規」"
+   },
+   "exposure": {
+    "level": 3,
+    "label": "可能已在供應鏈",
+    "reason": "常用餐飲原料，且「好市多」"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 51,
    "notes": [
-    "包含可比對批號",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "事件涉及食品原料、產品管理或衛生規範，可能影響企業餐飲的採購、驗收與供餐控制。",
@@ -100,7 +175,7 @@
   "tags": [],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.461Z"
+  "fetchedAt": "2026-12-02T00:15:44.306Z"
  },
  {
   "id": "msn-taiwan-news-egkccs",
@@ -109,9 +184,9 @@
   "sourceUrl": "https://www.msn.com/zh-tw/%E9%A3%9F%E7%89%A9%E8%88%87%E9%A3%B2%E6%96%99-/%E4%B8%80%E8%88%AC/%E5%A5%BD%E5%B8%82%E5%A4%9A%E9%A3%9F%E5%AE%89%E9%81%95%E8%A6%8F-%E9%81%AD%E7%BD%B03%E8%90%AC%E5%85%83-%E9%81%95%E8%A6%8F%E5%8E%9F%E5%9B%A0%E6%9B%9D/ar-AA2iwsr1",
   "sourceType": "國內媒體",
   "publishedAt": "2026-11-30T07:33:00.000Z",
-  "risk": "low",
-  "riskScore": 32,
-  "relevance": 40,
+  "risk": "medium",
+  "riskScore": 51,
+  "relevance": 100,
   "category": "稽查／抽驗",
   "region": "台灣",
   "summary": "食藥署公布最新連鎖通路及量販業稽查成果，全台共稽查163家業者、抽驗210件產品。其中，好市多汐止店因未依規定完成「克寧銀養高鈣全效呵護奶粉」食品追溯追蹤電子申報，複查仍不合格，遭高雄市衛生局依違反食安法裁處3萬元罰鍰。",
@@ -130,18 +205,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 7,
-   "scope": 13,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 10,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 32,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 1,
+    "label": "品質、標示或衛生",
+    "reason": "提及「違規」"
+   },
+   "exposure": {
+    "level": 3,
+    "label": "可能已在供應鏈",
+    "reason": "常用餐飲原料，且「好市多」"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 51,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "事件涉及食品原料、產品管理或衛生規範，可能影響企業餐飲的採購、驗收與供餐控制。",
@@ -149,7 +233,7 @@
   "tags": [],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.430Z"
+  "fetchedAt": "2026-12-02T00:15:44.279Z"
  },
  {
   "id": "setn-news-ifszxl",
@@ -309,8 +393,8 @@
   "sourceType": "國際媒體",
   "publishedAt": "2026-11-30T05:03:00.000Z",
   "risk": "low",
-  "riskScore": 24,
-  "relevance": 40,
+  "riskScore": 5,
+  "relevance": 0,
   "category": "食品安全資訊",
   "region": "國際",
   "summary": "FDA 點名 10 家食品進口商未能核實外國供應商。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
@@ -328,18 +412,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 7,
-   "scope": 5,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 10,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 24,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 0,
+    "label": "無具體危害",
+    "reason": "未提及具體危害"
+   },
+   "exposure": {
+    "level": 0,
+    "label": "未進入國內市場",
+    "reason": "國外事件，未見國內流通資訊"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 5,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "事件涉及食品原料、產品管理或衛生規範，可能影響企業餐飲的採購、驗收與供餐控制。",
@@ -347,7 +440,7 @@
   "tags": [],
   "image": "/news/cold-chain-meal-inspection.jpg",
   "imageAlt": "食品供應鏈品質查核的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.320Z"
+  "fetchedAt": "2026-12-02T00:15:44.233Z"
  },
  {
   "id": "import-uionq4",
@@ -458,9 +551,9 @@
   "sourceUrl": "https://tw.news.yahoo.com/%E5%8C%97%E5%B8%82%E5%BC%B7%E5%8C%96%E6%A0%A1%E5%9C%92%E5%8D%88%E9%A4%90%E9%A3%9F%E5%AE%89%E9%98%B2%E8%AD%B7-%E8%90%BD%E5%AF%A6%E7%95%99%E6%A8%A3%E8%88%87%E9%80%9A%E5%A0%B1%E6%A9%9F%E5%88%B6-032944249.html",
   "sourceType": "國內媒體",
   "publishedAt": "2026-11-30T03:29:44.000Z",
-  "risk": "medium",
-  "riskScore": 62,
-  "relevance": 87,
+  "risk": "low",
+  "riskScore": 26,
+  "relevance": 67,
   "category": "食品中毒／微生物",
   "region": "台灣",
   "summary": "將 Yahoo 設為首選來源，在 Google 上查看更多我們的精彩報導 對校園營養午餐品質，臺北市教育局已建立全面強化食安防護網與疑似食品中毒緊急應變機制，嚴格落實餐食「留樣」制度，與即時通報標準作業流程。",
@@ -478,18 +571,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 26,
-   "severity": 23,
-   "scope": 13,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 10,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 62,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 3,
+    "label": "急性健康危害",
+    "reason": "提及「食品中毒」"
+   },
+   "exposure": {
+    "level": 2,
+    "label": "國內同類品項",
+    "reason": "與公司相同的大量供餐型態"
+   },
+   "status": {
+    "key": "commentary",
+    "label": "政策、評論或產業動態"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 26,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "病原菌、群聚或餐飲場所事件與大量供餐流程高度相關，需留意相同原料與製程風險。",
@@ -500,7 +602,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.461Z"
+  "fetchedAt": "2026-12-02T00:15:44.306Z"
  },
  {
   "id": "yahoo-taiwan-news-10u7v6r",
@@ -509,9 +611,9 @@
   "sourceUrl": "https://tw.news.yahoo.com/%E5%8F%B0%E5%8C%97%E6%95%99%E8%82%B2%E5%B1%803%E5%A4%A7%E6%8E%AA%E6%96%BD-%E5%BC%B7%E5%8C%96%E7%87%9F%E9%A4%8A%E5%8D%88%E9%A4%90%E7%95%99%E6%A8%A3%E6%9F%A5%E6%A0%B8-%E9%A3%9F%E5%AE%89%E9%80%9A%E5%A0%B1%E9%9B%B6%E6%99%82%E5%B7%AE-023916932.html",
   "sourceType": "國內媒體",
   "publishedAt": "2026-11-30T02:39:16.000Z",
-  "risk": "medium",
-  "riskScore": 62,
-  "relevance": 87,
+  "risk": "low",
+  "riskScore": 26,
+  "relevance": 67,
   "category": "食品中毒／微生物",
   "region": "台灣",
   "summary": "將 Yahoo 設為首選來源，在 Google 上查看更多我們的精彩報導 先前多起校園營養午餐因學生食用後，造成身體不舒服，台北市政府教育局今（30）日指出，針對校園營養午餐，已建立食安防護網及疑似食品中毒緊急應變機制。",
@@ -529,18 +631,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 26,
-   "severity": 23,
-   "scope": 13,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 10,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 62,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 3,
+    "label": "急性健康危害",
+    "reason": "提及「食品中毒」"
+   },
+   "exposure": {
+    "level": 2,
+    "label": "國內同類品項",
+    "reason": "與公司相同的大量供餐型態"
+   },
+   "status": {
+    "key": "commentary",
+    "label": "政策、評論或產業動態"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 26,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "病原菌、群聚或餐飲場所事件與大量供餐流程高度相關，需留意相同原料與製程風險。",
@@ -551,7 +662,7 @@
   ],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.461Z"
+  "fetchedAt": "2026-12-02T00:15:44.306Z"
  },
  {
   "id": "ebc-news-1tm73xk",
@@ -749,9 +860,9 @@
   "sourceUrl": "https://tw.stock.yahoo.com/news/%E8%80%81%E7%89%8C%E6%B2%B9%E8%84%82%E5%BB%A0%E5%8D%8A%E5%B9%B4%E5%A4%A7%E8%99%A7%E8%BF%911%E8%82%A1%E6%9C%AC-%E9%A3%9F%E5%AE%89%E9%A2%A8%E6%9A%B4%E5%81%9C%E5%B7%A5%E8%87%B3%E4%BB%8A-%E8%91%A3%E4%BA%8B%E6%9C%83%E6%B1%BA%E8%AD%B0%E5%81%9C%E6%AD%A2%E8%82%A1%E7%A5%A8%E5%85%AC%E9%96%8B%E7%99%BC%E8%A1%8C-044600018.html",
   "sourceType": "國內媒體",
   "publishedAt": "2026-11-29T04:46:00.000Z",
-  "risk": "medium",
-  "riskScore": 47,
-  "relevance": 40,
+  "risk": "low",
+  "riskScore": 21,
+  "relevance": 67,
   "category": "食用油／污染物",
   "region": "台灣",
   "summary": "將 Yahoo 設為首選來源，在 Google 上查看更多我們的精彩報導 由福懋油（1225）、福壽（1219）及泰山（1218）3大品牌油脂廠共同轉投資的中聯油脂，今年7月因生產的沙拉油含致癌物苯駢芘（BaP）超標違反《食安法》。",
@@ -771,17 +882,27 @@
    "locations": []
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 16,
-   "scope": 5,
-   "evidenceSpecificity": 4,
-   "sourceCredibility": 10,
-   "missingDataPenalty": 0,
-   "manualAdjustment": 0,
-   "total": 47,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 2,
+    "label": "化學或長期風險",
+    "reason": "提及「致癌」"
+   },
+   "exposure": {
+    "level": 2,
+    "label": "國內同類品項",
+    "reason": "國內常用餐飲品項，流通範圍有限或未明"
+   },
+   "status": {
+    "key": "commentary",
+    "label": "政策、評論或產業動態"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 21,
    "notes": [
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "事件涉及食品原料、產品管理或衛生規範，可能影響企業餐飲的採購、驗收與供餐控制。",
@@ -791,7 +912,7 @@
   ],
   "image": "/news/cooking-oil-sampling.jpg",
   "imageAlt": "食用油採樣檢測的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.461Z"
+  "fetchedAt": "2026-12-02T00:15:44.306Z"
  },
  {
   "id": "msn-taiwan-news-ygxsp4",
@@ -841,20 +962,20 @@
  },
  {
   "id": "import-6fsc7b",
-  "title": "出版商平台：給傑克古澤維奇的筆尖：國家食品安全委員會的案例以及我要添加的內容",
+  "title": "食源性疾病群聚感染事件持續調查",
   "source": "Food Safety News",
   "sourceUrl": "https://www.foodsafetynews.com/2026/11/publishers-platform-a-tip-of-the-pen-to-jack-guzewich-the-case-for-a-national-food-safety-board-and-what-i-would-add-to-it/",
   "sourceType": "國際媒體",
   "publishedAt": "2026-11-28T16:02:44.000Z",
   "risk": "low",
-  "riskScore": 40,
-  "relevance": 40,
+  "riskScore": 18,
+  "relevance": 0,
   "category": "食品中毒／微生物",
   "region": "國際",
-  "summary": "出版商平台：給傑克古澤維奇的筆尖：國家食品安全委員會的案例以及我要添加的內容。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
-  "details": "出版商平台：給傑克古澤維奇的筆尖：國家食品安全委員會的案例以及我要添加的內容。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
+  "summary": "食源性疾病群聚感染事件持續調查。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
+  "details": "食源性疾病群聚感染事件持續調查。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。 目前可確認的事件分類為「食源性疾病群聚感染事件持續調查」所述食品安全議題；涉及品牌、批號、流向、檢驗數值與後續處置時，仍應以原始文章持續更新的內容為準。",
   "titleIsFallback": false,
-  "eventKey": "event-19y3b1f",
+  "eventKey": "event-s7ii6i",
   "facts": {
    "products": [],
    "brands": [],
@@ -866,18 +987,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 23,
-   "scope": 5,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 10,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 40,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 3,
+    "label": "急性健康危害",
+    "reason": "提及「outbreak」"
+   },
+   "exposure": {
+    "level": 0,
+    "label": "未進入國內市場",
+    "reason": "國外事件，未見國內流通資訊"
+   },
+   "status": {
+    "key": "media_report",
+    "label": "媒體或網路爆料，尚未證實"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 18,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "病原菌、群聚或餐飲場所事件與大量供餐流程高度相關，需留意相同原料與製程風險。",
@@ -887,7 +1017,7 @@
   ],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.320Z"
+  "fetchedAt": "2026-12-02T00:15:44.233Z"
  },
  {
   "id": "cti-news-blihah",
@@ -1038,24 +1168,22 @@
  },
  {
   "id": "import-if1wml",
-  "title": "Abdallah Candies 相關食品產品因未標示過敏原宣布回收",
+  "title": "由於未申報過敏原，Abdallah Candies 自願召回純巧克力軟糖",
   "source": "U.S. Food & Drug Administration",
   "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abdallah-candies-issues-voluntary-recall-plain-chocolate-fudge-due-undeclared-allergen",
   "sourceType": "國際機構",
   "publishedAt": "2026-11-27T18:45:00.000Z",
-  "risk": "medium",
-  "riskScore": 46,
-  "relevance": 40,
+  "risk": "low",
+  "riskScore": 18,
+  "relevance": 0,
   "category": "過敏原／標示",
   "region": "美國",
-  "summary": "Abdallah Candies 相關食品產品因未標示過敏原宣布回收。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
-  "details": "Abdallah Candies 相關食品產品因未標示過敏原宣布回收。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
+  "summary": "由於未申報過敏原，Abdallah Candies 自願召回純巧克力軟糖。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
+  "details": "由於未申報過敏原，Abdallah Candies 自願召回純巧克力軟糖。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
   "titleIsFallback": false,
-  "eventKey": "event-1n06may",
+  "eventKey": "event-j4zx8v",
   "facts": {
-   "products": [
-    "食品產品"
-   ],
+   "products": [],
    "brands": [],
    "batchNumbers": [],
    "expiryDates": [],
@@ -1065,18 +1193,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 16,
-   "scope": 13,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 15,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 46,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 3,
+    "label": "急性健康危害",
+    "reason": "提及「undeclared」"
+   },
+   "exposure": {
+    "level": 0,
+    "label": "未進入國內市場",
+    "reason": "國外事件，未見國內流通資訊"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 18,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "未揭露過敏原可能直接影響特殊飲食員工，需確認進口品與供應商規格。",
@@ -1087,7 +1224,7 @@
   ],
   "image": "/news/allergen-label-review.jpg",
   "imageAlt": "食品成分與過敏原標示查核的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.278Z"
+  "fetchedAt": "2026-12-02T00:15:44.205Z"
  },
  {
   "id": "yahoo-taiwan-news-nwm6sf",
@@ -1481,9 +1618,9 @@
   "sourceUrl": "https://www.foodsafetynews.com/2026/11/fda-withholds-key-information-in-outbreak-investigation-reports/",
   "sourceType": "國際媒體",
   "publishedAt": "2026-11-26T05:06:00.000Z",
-  "risk": "medium",
-  "riskScore": 54,
-  "relevance": 87,
+  "risk": "low",
+  "riskScore": 18,
+  "relevance": 0,
   "category": "食品中毒／微生物",
   "region": "國際",
   "summary": "FDA 隱瞞疫情調查報告中的關鍵訊息。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
@@ -1501,18 +1638,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 26,
-   "severity": 23,
-   "scope": 5,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 10,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 54,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 3,
+    "label": "急性健康危害",
+    "reason": "提及「outbreak」"
+   },
+   "exposure": {
+    "level": 0,
+    "label": "未進入國內市場",
+    "reason": "國外事件，未見國內流通資訊"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 18,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "病原菌、群聚或餐飲場所事件與大量供餐流程高度相關，需留意相同原料與製程風險。",
@@ -1523,7 +1669,7 @@
   ],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.320Z"
+  "fetchedAt": "2026-12-02T00:15:44.233Z"
  },
  {
   "id": "import-1xn1ape",
@@ -1976,9 +2122,9 @@
   "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/advanced-nutritional-supplements-llc-issues-nationwide-recall-pre-formance-black-due-undeclared-dmaa",
   "sourceType": "國際機構",
   "publishedAt": "2026-11-25T05:00:00.000Z",
-  "risk": "medium",
-  "riskScore": 46,
-  "relevance": 40,
+  "risk": "low",
+  "riskScore": 18,
+  "relevance": 0,
   "category": "產品下架／回收",
   "region": "美國",
   "summary": "相關食品產品因未標示過敏原宣布回收。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
@@ -1998,18 +2144,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 16,
-   "scope": 13,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 15,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 46,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 3,
+    "label": "急性健康危害",
+    "reason": "提及「Undeclared」"
+   },
+   "exposure": {
+    "level": 0,
+    "label": "未進入國內市場",
+    "reason": "國外事件，未見國內流通資訊"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 18,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "產品回收可能涉及跨區域供應鏈，企業餐飲應確認是否使用相同品牌、批號或進口商。",
@@ -2019,7 +2174,7 @@
   ],
   "image": "/news/cold-chain-meal-inspection.jpg",
   "imageAlt": "冷鏈餐食批號與品質稽查的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.278Z"
+  "fetchedAt": "2026-12-02T00:15:44.205Z"
  },
  {
   "id": "setn-news-1420hzr",
@@ -2074,8 +2229,8 @@
   "sourceType": "國內媒體",
   "publishedAt": "2026-11-24T08:20:38.000Z",
   "risk": "medium",
-  "riskScore": 54,
-  "relevance": 40,
+  "riskScore": 52,
+  "relevance": 33,
   "category": "食品中毒／微生物",
   "region": "台灣",
   "summary": "將 Yahoo 設為首選來源，在 Google 上查看更多我們的精彩報導 社群媒體反映於前鎮區某飯店用餐後，多人出現腸胃不適，疑似食品中毒案件，高雄市衛生局截至今（24）日並未接獲醫療院所通報該飯店近期有食品中毒案件，亦未接獲民眾陳情。",
@@ -2095,17 +2250,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 23,
-   "scope": 5,
-   "evidenceSpecificity": 4,
-   "sourceCredibility": 10,
-   "missingDataPenalty": 0,
-   "manualAdjustment": 0,
-   "total": 54,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 3,
+    "label": "急性健康危害",
+    "reason": "提及「食品中毒」"
+   },
+   "exposure": {
+    "level": 1,
+    "label": "間接關聯",
+    "reason": "單一店家或餐飲業者，與公司供應鏈關聯有限"
+   },
+   "status": {
+    "key": "official_investigating",
+    "label": "官方調查中"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 52,
    "notes": [
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "病原菌、群聚或餐飲場所事件與大量供餐流程高度相關，需留意相同原料與製程風險。",
@@ -2115,7 +2280,7 @@
   ],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.461Z"
+  "fetchedAt": "2026-12-02T00:15:44.306Z"
  },
  {
   "id": "ebc-news-1nuvo3w",
@@ -2195,8 +2360,8 @@
   "sourceType": "國內媒體",
   "publishedAt": "2026-11-24T06:09:52.000Z",
   "risk": "low",
-  "riskScore": 32,
-  "relevance": 40,
+  "riskScore": 9,
+  "relevance": 33,
   "category": "稽查／抽驗",
   "region": "台灣",
   "summary": "將 Yahoo 設為首選來源，在 Google 上查看更多我們的精彩報導 台灣食安事件頻傳，雲林縣衛生局10多年前決定建立平時輔導機制，鼓勵業者自動自發提出申請，由專家與教授團隊進行外部品質查核，通過者發給優良安心標章。",
@@ -2214,18 +2379,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 7,
-   "scope": 13,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 10,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 32,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 0,
+    "label": "無具體危害",
+    "reason": "未提及具體危害"
+   },
+   "exposure": {
+    "level": 1,
+    "label": "間接關聯",
+    "reason": "國內事件，與公司常用品項關聯有限"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 9,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "事件涉及食品原料、產品管理或衛生規範，可能影響企業餐飲的採購、驗收與供餐控制。",
@@ -2233,7 +2407,7 @@
   "tags": [],
   "image": "/news/cold-chain-meal-inspection.jpg",
   "imageAlt": "冷鏈即食餐點稽查的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.461Z"
+  "fetchedAt": "2026-12-02T00:15:44.306Z"
  },
  {
   "id": "import-1vrmlji",
@@ -2243,8 +2417,8 @@
   "sourceType": "國內媒體",
   "publishedAt": "2026-11-24T06:04:52.000Z",
   "risk": "low",
-  "riskScore": 24,
-  "relevance": 40,
+  "riskScore": 9,
+  "relevance": 33,
   "category": "食品安全資訊",
   "region": "台灣",
   "summary": "台灣食安事件頻傳，雲林縣衛生局10多年前決定建立平時輔導機制，鼓勵業者自動自發提出申請，由專家與教授團隊進行外部品質查核，通過者發給優良安心標章，每2年重新申請一次。",
@@ -2260,18 +2434,27 @@
    "locations": []
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 7,
-   "scope": 5,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 10,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 24,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 0,
+    "label": "無具體危害",
+    "reason": "未提及具體危害"
+   },
+   "exposure": {
+    "level": 1,
+    "label": "間接關聯",
+    "reason": "國內事件，與公司常用品項關聯有限"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 9,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "事件涉及食品原料、產品管理或衛生規範，可能影響企業餐飲的採購、驗收與供餐控制。",
@@ -2279,7 +2462,7 @@
   "tags": [],
   "image": "/news/global-food-safety.jpg",
   "imageAlt": "國際食品安全監測的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.430Z"
+  "fetchedAt": "2026-12-02T00:15:44.279Z"
  },
  {
   "id": "food-safety-news-1kcasct",
@@ -2754,9 +2937,9 @@
   "sourceUrl": "https://health.gov.taipei/News_Content.aspx?n=8D1F85E4BEFB0396&s=8CB8F38D252009DA",
   "sourceType": "國內政府",
   "publishedAt": "2026-11-24T02:00:00.000Z",
-  "risk": "high",
-  "riskScore": 74,
-  "relevance": 87,
+  "risk": "medium",
+  "riskScore": 49,
+  "relevance": 33,
   "category": "農藥殘留",
   "region": "臺北市",
   "summary": "為維護民眾食用生鮮蔬果之安全，臺北市政府衛生局定期至本市市場、蔬果零售業者、超市、賣場、餐飲店等處抽驗生鮮蔬果檢驗殘留農藥，115年9月共計抽驗51件蔬果產品，檢驗結果12件產品不符規定（詳如附件抽驗名冊）。",
@@ -2778,17 +2961,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 26,
-   "severity": 16,
-   "scope": 13,
-   "evidenceSpecificity": 4,
-   "sourceCredibility": 15,
-   "missingDataPenalty": 0,
-   "manualAdjustment": 0,
-   "total": 74,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 2,
+    "label": "化學或長期風險",
+    "reason": "提及「殘留」"
+   },
+   "exposure": {
+    "level": 1,
+    "label": "間接關聯",
+    "reason": "例行抽驗或稽查結果，涉及特定業者"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 49,
    "notes": [
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "事件涉及食品原料、產品管理或衛生規範，可能影響企業餐飲的採購、驗收與供餐控制。",
@@ -2800,7 +2993,7 @@
   ],
   "image": "/news/produce-residue-testing.jpg",
   "imageAlt": "生鮮蔬菜農藥殘留採樣的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.052Z"
+  "fetchedAt": "2026-12-02T00:15:44.100Z"
  },
  {
   "id": "import-jomlin",
@@ -2809,9 +3002,9 @@
   "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/prime-food-processing-llc-issues-safety-warning-regarding-uneviscerated-dried-herring-fish-0",
   "sourceType": "國際機構",
   "publishedAt": "2026-11-23T23:57:00.000Z",
-  "risk": "medium",
-  "riskScore": 45,
-  "relevance": 40,
+  "risk": "low",
+  "riskScore": 5,
+  "relevance": 0,
   "category": "食品中毒／微生物",
   "region": "美國",
   "summary": "水產品因食品安全風險宣布回收。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
@@ -2831,18 +3024,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 23,
-   "scope": 5,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 15,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 45,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 0,
+    "label": "無具體危害",
+    "reason": "未提及具體危害"
+   },
+   "exposure": {
+    "level": 0,
+    "label": "未進入國內市場",
+    "reason": "國外事件，未見國內流通資訊"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 5,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "病原菌、群聚或餐飲場所事件與大量供餐流程高度相關，需留意相同原料與製程風險。",
@@ -2853,7 +3055,7 @@
   ],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.278Z"
+  "fetchedAt": "2026-12-02T00:15:44.205Z"
  },
  {
   "id": "msn-taiwan-news-1yfea0x",
@@ -2863,8 +3065,8 @@
   "sourceType": "國內媒體",
   "publishedAt": "2026-11-23T09:14:27.000Z",
   "risk": "low",
-  "riskScore": 24,
-  "relevance": 40,
+  "riskScore": 9,
+  "relevance": 33,
   "category": "稽查／抽驗",
   "region": "台灣",
   "summary": "南韓物價飛漲，標榜高CP值並深受小資族喜愛的1000韓元（約新台幣24元）麵包在南韓多個地鐵站與賣場崛起。然而，韓媒《中央日報》實際走訪現場發現，這些從中國進口的麵包，保存期限竟長達「6個月」，成分表更含有多達47種原料與添加物。",
@@ -2882,18 +3084,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 7,
-   "scope": 5,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 10,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 24,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 0,
+    "label": "無具體危害",
+    "reason": "未提及具體危害"
+   },
+   "exposure": {
+    "level": 1,
+    "label": "間接關聯",
+    "reason": "國外事件，國內可能有相同品項"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 9,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "事件涉及食品原料、產品管理或衛生規範，可能影響企業餐飲的採購、驗收與供餐控制。",
@@ -2901,7 +3112,7 @@
   "tags": [],
   "image": "/news/vending-machine-inspection.jpg",
   "imageAlt": "食品保存溫度與衛生稽查的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.430Z"
+  "fetchedAt": "2026-12-02T00:15:44.279Z"
  },
  {
   "id": "cti-news-3v1to3",
@@ -3386,8 +3597,8 @@
   "sourceType": "國內媒體",
   "publishedAt": "2026-11-23T04:30:00.000Z",
   "risk": "medium",
-  "riskScore": 47,
-  "relevance": 87,
+  "riskScore": 49,
+  "relevance": 33,
   "category": "農藥殘留",
   "region": "台灣",
   "summary": "Newtalk新聞 熱炒店食材爆出農藥及防腐劑超標！台北市衛生局今(23)日公布最新抽驗結果，針對轄內熱炒店抽驗55件食材，其中5件不合格，不合格率達9%。違規品項包括白蘿蔔、青蔥農藥超標，以及豆干、板豆腐檢出防腐劑苯甲酸超標。",
@@ -3408,18 +3619,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 26,
-   "severity": 16,
-   "scope": 5,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 10,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 47,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 2,
+    "label": "化學或長期風險",
+    "reason": "提及「農藥」"
+   },
+   "exposure": {
+    "level": 1,
+    "label": "間接關聯",
+    "reason": "單一店家或餐飲業者，與公司供應鏈關聯有限"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 49,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "事件涉及食品原料、產品管理或衛生規範，可能影響企業餐飲的採購、驗收與供餐控制。",
@@ -3431,7 +3651,7 @@
   ],
   "image": "/news/global-food-safety.jpg",
   "imageAlt": "蔬果食品安全實驗室檢測的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.430Z"
+  "fetchedAt": "2026-12-02T00:15:44.279Z"
  },
  {
   "id": "cti-news-14jhw4v",
@@ -3514,9 +3734,9 @@
   "sourceUrl": "https://health.gov.taipei/News_Content.aspx?n=8D1F85E4BEFB0396&s=E8E817B840950B34",
   "sourceType": "國內政府",
   "publishedAt": "2026-11-23T01:30:00.000Z",
-  "risk": "medium",
-  "riskScore": 65,
-  "relevance": 87,
+  "risk": "low",
+  "riskScore": 9,
+  "relevance": 33,
   "category": "稽查／抽驗",
   "region": "臺北市",
   "summary": "臺北市政府衛生局於 115 年下半年進行學校自設廚房及外訂餐盒、食材（半成品）抽驗，共計抽驗 78 件產品，包含 72 件餐食、 6 件半成品，檢驗結果均符合規定（詳如抽驗名冊）。",
@@ -3538,17 +3758,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 26,
-   "severity": 7,
-   "scope": 13,
-   "evidenceSpecificity": 4,
-   "sourceCredibility": 15,
-   "missingDataPenalty": 0,
-   "manualAdjustment": 0,
-   "total": 65,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 0,
+    "label": "無具體危害",
+    "reason": "抽驗結果全數合格"
+   },
+   "exposure": {
+    "level": 1,
+    "label": "間接關聯",
+    "reason": "例行抽驗或稽查結果，涉及特定業者"
+   },
+   "status": {
+    "key": "routine_pass",
+    "label": "例行抽驗合格"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 9,
    "notes": [
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "事件涉及食品原料、產品管理或衛生規範，可能影響企業餐飲的採購、驗收與供餐控制。",
@@ -3556,7 +3786,7 @@
   "tags": [],
   "image": "/news/cold-chain-meal-inspection.jpg",
   "imageAlt": "冷鏈即食餐點稽查的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.052Z"
+  "fetchedAt": "2026-12-02T00:15:44.100Z"
  },
  {
   "id": "taipei-health-food-safety-wuvqa4",
@@ -3565,9 +3795,9 @@
   "sourceUrl": "https://health.gov.taipei/News_Content.aspx?n=8D1F85E4BEFB0396&s=FD4E1BA164145329",
   "sourceType": "國內政府",
   "publishedAt": "2026-11-23T01:30:00.000Z",
-  "risk": "high",
-  "riskScore": 74,
-  "relevance": 87,
+  "risk": "medium",
+  "riskScore": 49,
+  "relevance": 33,
   "category": "農藥殘留",
   "region": "臺北市",
   "summary": "現代人飲食多樣化，可選擇的種類繁多，加上外食人口增加以及隨著氣候轉涼，現點現做的熱食也獲得消費者的青睞，為維護食品安全，臺北市政府衛生局於今（115）年9月份執行北市現點現炒之餐飲店食材抽驗專案，共計抽驗55件食材，結果5件不符合規定。",
@@ -3590,17 +3820,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 26,
-   "severity": 16,
-   "scope": 13,
-   "evidenceSpecificity": 4,
-   "sourceCredibility": 15,
-   "missingDataPenalty": 0,
-   "manualAdjustment": 0,
-   "total": 74,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 2,
+    "label": "化學或長期風險",
+    "reason": "提及「防腐劑」"
+   },
+   "exposure": {
+    "level": 1,
+    "label": "間接關聯",
+    "reason": "例行抽驗或稽查結果，涉及特定業者"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 49,
    "notes": [
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "事件涉及食品原料、產品管理或衛生規範，可能影響企業餐飲的採購、驗收與供餐控制。",
@@ -3613,7 +3853,7 @@
   ],
   "image": "/news/global-food-safety.jpg",
   "imageAlt": "蔬果食品安全實驗室檢測的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.052Z"
+  "fetchedAt": "2026-12-02T00:15:44.100Z"
  },
  {
   "id": "afa-agriculture-news-u2djvb",
@@ -3871,9 +4111,9 @@
   "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/shanghai-san-niu-food-co-ltd-recalling-sanniu-evergeen-biscuits-due-undeclared-milk-and-sanniu-salt",
   "sourceType": "國際機構",
   "publishedAt": "2026-11-20T17:58:00.000Z",
-  "risk": "medium",
-  "riskScore": 46,
-  "relevance": 40,
+  "risk": "low",
+  "riskScore": 18,
+  "relevance": 0,
   "category": "過敏原／標示",
   "region": "美國",
   "summary": "上海三牛食品有限公司因未申報牛奶而召回三牛長青餅乾和因未申報牛奶和蝦而召回三牛椒鹽蘇打餅乾。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
@@ -3893,18 +4133,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 16,
-   "scope": 13,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 15,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 46,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 3,
+    "label": "急性健康危害",
+    "reason": "提及「Undeclared」"
+   },
+   "exposure": {
+    "level": 0,
+    "label": "未進入國內市場",
+    "reason": "國外事件，未見國內流通資訊"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 18,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "未揭露過敏原可能直接影響特殊飲食員工，需確認進口品與供應商規格。",
@@ -3914,7 +4163,7 @@
   ],
   "image": "/news/allergen-label-review.jpg",
   "imageAlt": "食品成分與過敏原標示查核的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.278Z"
+  "fetchedAt": "2026-12-02T00:15:44.205Z"
  },
  {
   "id": "yahoo-taiwan-news-ty4fb9",
@@ -3924,8 +4173,8 @@
   "sourceType": "國內媒體",
   "publishedAt": "2026-11-20T11:33:41.000Z",
   "risk": "low",
-  "riskScore": 33,
-  "relevance": 40,
+  "riskScore": 5,
+  "relevance": 0,
   "category": "產品下架／回收",
   "region": "台灣",
   "summary": "將 Yahoo 設為首選來源，在 Google 上查看更多我們的精彩報導 傾倒廢油造成海洋汙染，巴西街頭小吃的攤販，現在有了更環保的新選擇。",
@@ -3941,18 +4190,27 @@
    "locations": []
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 16,
-   "scope": 5,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 10,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 33,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 0,
+    "label": "無具體危害",
+    "reason": "未提及具體危害"
+   },
+   "exposure": {
+    "level": 0,
+    "label": "未進入國內市場",
+    "reason": "國外事件，未見國內流通資訊"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 5,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "產品回收可能涉及跨區域供應鏈，企業餐飲應確認是否使用相同品牌、批號或進口商。",
@@ -3962,7 +4220,7 @@
   ],
   "image": "/news/frozen-blueberries-recall.jpg",
   "imageAlt": "食品回收與採樣檢測的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.461Z"
+  "fetchedAt": "2026-12-02T00:15:44.306Z"
  },
  {
   "id": "import-1otiih9",
@@ -3972,8 +4230,8 @@
   "sourceType": "國內媒體",
   "publishedAt": "2026-11-20T11:33:41.000Z",
   "risk": "low",
-  "riskScore": 33,
-  "relevance": 40,
+  "riskScore": 5,
+  "relevance": 0,
   "category": "產品下架／回收",
   "region": "台灣",
   "summary": "將 Yahoo 設為首選來源，在 Google 上查看更多我們的精彩報導 傾倒廢油造成海洋汙染，巴西街頭小吃的攤販，現在有了更環保的新選擇。",
@@ -3989,18 +4247,27 @@
    "locations": []
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 16,
-   "scope": 5,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 10,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 33,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 0,
+    "label": "無具體危害",
+    "reason": "未提及具體危害"
+   },
+   "exposure": {
+    "level": 0,
+    "label": "未進入國內市場",
+    "reason": "國外事件，未見國內流通資訊"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 5,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "產品回收可能涉及跨區域供應鏈，企業餐飲應確認是否使用相同品牌、批號或進口商。",
@@ -4010,7 +4277,7 @@
   ],
   "image": "/news/frozen-blueberries-recall.jpg",
   "imageAlt": "食品回收與採樣檢測的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.461Z"
+  "fetchedAt": "2026-12-02T00:15:44.306Z"
  },
  {
   "id": "setn-news-1n6ptc5",
@@ -4371,8 +4638,8 @@
   "sourceType": "國內媒體",
   "publishedAt": "2026-11-19T09:16:28.000Z",
   "risk": "medium",
-  "riskScore": 61,
-  "relevance": 87,
+  "riskScore": 49,
+  "relevance": 33,
   "category": "農藥殘留",
   "region": "台灣",
   "summary": "將 Yahoo 設為首選來源，在 Google 上查看更多我們的精彩報導 台中市食品藥物安全處執行一一五年度「水產加工食品製造業稽查專案」，辦理市售水產品及加工食品抽驗。",
@@ -4394,17 +4661,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 26,
-   "severity": 16,
-   "scope": 5,
-   "evidenceSpecificity": 4,
-   "sourceCredibility": 10,
-   "missingDataPenalty": 0,
-   "manualAdjustment": 0,
-   "total": 61,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 2,
+    "label": "化學或長期風險",
+    "reason": "提及「磷酸鹽」"
+   },
+   "exposure": {
+    "level": 1,
+    "label": "間接關聯",
+    "reason": "例行抽驗或稽查結果，涉及特定業者"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 49,
    "notes": [
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "事件涉及食品原料、產品管理或衛生規範，可能影響企業餐飲的採購、驗收與供餐控制。",
@@ -4415,7 +4692,7 @@
   ],
   "image": "/news/global-food-safety.jpg",
   "imageAlt": "蔬果食品安全實驗室檢測的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.461Z"
+  "fetchedAt": "2026-12-02T00:15:44.306Z"
  },
  {
   "id": "ebc-news-1atcwfi",
@@ -4674,8 +4951,8 @@
   "sourceType": "國內媒體",
   "publishedAt": "2026-11-19T06:09:03.000Z",
   "risk": "medium",
-  "riskScore": 66,
-  "relevance": 87,
+  "riskScore": 49,
+  "relevance": 33,
   "category": "農藥殘留",
   "region": "台灣",
   "summary": "將 Yahoo 設為首選來源，在 Google 上查看更多我們的精彩報導 台中市食品藥物安全處執行115年度「水產加工食品製造業稽查專案」，並持續辦理市售水產品及加工食品抽驗，查獲3件水產品及加工食品不合格。",
@@ -4708,18 +4985,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 26,
-   "severity": 16,
-   "scope": 5,
-   "evidenceSpecificity": 9,
-   "sourceCredibility": 10,
-   "missingDataPenalty": 0,
-   "manualAdjustment": 0,
-   "total": 66,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 2,
+    "label": "化學或長期風險",
+    "reason": "提及「磷酸鹽」"
+   },
+   "exposure": {
+    "level": 1,
+    "label": "間接關聯",
+    "reason": "例行抽驗或稽查結果，涉及特定業者"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 49,
    "notes": [
-    "包含具體檢驗結果",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "事件涉及食品原料、產品管理或衛生規範，可能影響企業餐飲的採購、驗收與供餐控制。",
@@ -4730,7 +5016,7 @@
   ],
   "image": "/news/produce-residue-testing.jpg",
   "imageAlt": "生鮮蔬菜農藥殘留採樣的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.461Z"
+  "fetchedAt": "2026-12-02T00:15:44.306Z"
  },
  {
   "id": "yahoo-taiwan-news-11axlid",
@@ -5197,8 +5483,8 @@
   "sourceType": "國際機構",
   "publishedAt": "2026-11-19T05:00:00.000Z",
   "risk": "medium",
-  "riskScore": 46,
-  "relevance": 40,
+  "riskScore": 52,
+  "relevance": 0,
   "category": "食品中毒／微生物",
   "region": "美國",
   "summary": "Grand Strand Sandwich Company 回收受李斯特菌污染的午餐盒培根雞蛋和起司餅乾、午餐盒 Jumbo 香腸餅乾、午餐盒香腸雞蛋和起司餅乾、午餐盒雞肉香腸餅乾。",
@@ -5220,18 +5506,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 16,
-   "scope": 13,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 15,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 46,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 4,
+    "label": "致命或重症",
+    "reason": "提及「Listeria」"
+   },
+   "exposure": {
+    "level": 0,
+    "label": "未進入國內市場",
+    "reason": "國外事件，未見國內流通資訊"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 52,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "病原菌、群聚或餐飲場所事件與大量供餐流程高度相關，需留意相同原料與製程風險。",
@@ -5242,7 +5537,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.278Z"
+  "fetchedAt": "2026-12-02T00:15:44.205Z"
  },
  {
   "id": "udn-news-trcphq",
@@ -5690,9 +5985,9 @@
   "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/larbi-inc-recalls-yellow-dock-root-because-possible-health-risk",
   "sourceType": "國際機構",
   "publishedAt": "2026-11-17T23:30:00.000Z",
-  "risk": "medium",
-  "riskScore": 46,
-  "relevance": 40,
+  "risk": "low",
+  "riskScore": 5,
+  "relevance": 0,
   "category": "食品中毒／微生物",
   "region": "美國",
   "summary": "Larbi Inc. 回收可能有健康風險的黃塢根產品。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
@@ -5710,18 +6005,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 16,
-   "scope": 13,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 15,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 46,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 0,
+    "label": "無具體危害",
+    "reason": "未提及具體危害"
+   },
+   "exposure": {
+    "level": 0,
+    "label": "未進入國內市場",
+    "reason": "國外事件，未見國內流通資訊"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 5,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "病原菌、群聚或餐飲場所事件與大量供餐流程高度相關，需留意相同原料與製程風險。",
@@ -5732,7 +6036,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.278Z"
+  "fetchedAt": "2026-12-02T00:15:44.205Z"
  },
  {
   "id": "import-gzlyly",
@@ -5742,8 +6046,8 @@
   "sourceType": "國際機構",
   "publishedAt": "2026-11-17T16:18:00.000Z",
   "risk": "low",
-  "riskScore": 38,
-  "relevance": 40,
+  "riskScore": 5,
+  "relevance": 0,
   "category": "食品中毒／微生物",
   "region": "美國",
   "summary": "由於可能存在健康風險，Fresh & Ready Foods LLC 擴大召回範圍，包括 Fresh to You 品牌香腸、雞蛋和起司餅乾三明治以及幾分鐘製作的餐食品牌餅乾和香腸肉汁。",
@@ -5767,18 +6071,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 16,
-   "scope": 5,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 15,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 38,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 0,
+    "label": "無具體危害",
+    "reason": "未提及具體危害"
+   },
+   "exposure": {
+    "level": 0,
+    "label": "未進入國內市場",
+    "reason": "國外事件，未見國內流通資訊"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 5,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "病原菌、群聚或餐飲場所事件與大量供餐流程高度相關，需留意相同原料與製程風險。",
@@ -5789,7 +6102,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.278Z"
+  "fetchedAt": "2026-12-02T00:15:44.205Z"
  },
  {
   "id": "taipei-health-food-safety-1pjogib",
@@ -5798,9 +6111,9 @@
   "sourceUrl": "https://health.gov.taipei/News_Content.aspx?n=8D1F85E4BEFB0396&s=A4C714D6492F5BA8",
   "sourceType": "國內政府",
   "publishedAt": "2026-11-17T06:00:00.000Z",
-  "risk": "medium",
-  "riskScore": 59,
-  "relevance": 87,
+  "risk": "low",
+  "riskScore": 9,
+  "relevance": 33,
   "category": "食品中毒／微生物",
   "region": "臺北市",
   "summary": "為維護民眾食用水產品及其製品之安全，臺北市政府衛生局於115年9月執行水產品及其製品品質監測抽驗計畫，前往超市、賣場、餐廳及水產品零售業等販售場所，共計抽驗30件，檢驗結果均符合規定(詳如抽驗名冊)。",
@@ -5820,18 +6133,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 26,
-   "severity": 23,
-   "scope": 5,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 15,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 59,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 0,
+    "label": "無具體危害",
+    "reason": "抽驗結果全數合格"
+   },
+   "exposure": {
+    "level": 1,
+    "label": "間接關聯",
+    "reason": "例行抽驗或稽查結果，涉及特定業者"
+   },
+   "status": {
+    "key": "routine_pass",
+    "label": "例行抽驗合格"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 9,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "病原菌、群聚或餐飲場所事件與大量供餐流程高度相關，需留意相同原料與製程風險。",
@@ -5839,7 +6161,7 @@
   "tags": [],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.052Z"
+  "fetchedAt": "2026-12-02T00:15:44.100Z"
  },
  {
   "id": "food-safety-news-1gboq1n",
@@ -6428,15 +6750,125 @@
   "fetchedAt": "2026-12-01T07:10:32.802Z"
  },
  {
+  "id": "tfda-announcements-vpbmhx",
+  "title": "修正「食品中動物用藥殘留量檢驗方法－Avermectin類抗生素之檢驗」，並自中華民國一百十六年七月一日生效。",
+  "source": "衛生福利部食品藥物管理署（公告）",
+  "sourceUrl": "https://www.fda.gov.tw/tc/newsContent.aspx?cid=3&id=31794&utm_source=rss&utm_medium=feed&utm_campaign=rss_subscription",
+  "sourceType": "國內政府",
+  "publishedAt": "2026-11-17T00:00:00.000Z",
+  "risk": "low",
+  "riskScore": 13,
+  "relevance": 67,
+  "category": "法規更新",
+  "region": "台灣",
+  "summary": "食藥署發布食品法規更新：修正「食品中動物用藥殘留量檢驗方法－Avermectin類抗生素之檢驗」，並自中華民國一百十六年七月一日生效。條文內容、適用對象與生效日期請以原始公告為準。",
+  "details": "食藥署發布食品法規更新：修正「食品中動物用藥殘留量檢驗方法－Avermectin類抗生素之檢驗」，並自中華民國一百十六年七月一日生效。條文內容、適用對象與生效日期請以原始公告為準。",
+  "titleIsFallback": false,
+  "eventKey": "event-nzoncv",
+  "facts": {
+   "products": [],
+   "brands": [],
+   "batchNumbers": [],
+   "expiryDates": [],
+   "testResults": [],
+   "locations": []
+  },
+  "riskBreakdown": {
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 0,
+    "label": "無具體危害",
+    "reason": "法規修正，非食安事件"
+   },
+   "exposure": {
+    "level": 2,
+    "label": "國內同類品項",
+    "reason": "適用國內食品業者"
+   },
+   "status": {
+    "key": "regulation",
+    "label": "法規更新"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 13,
+   "notes": [
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
+   ]
+  },
+  "whyItMatters": "法規修正可能改變原料規格、標示、檢驗或衛生管理要求，影響供應商資格與驗收標準。",
+  "suggestedAction": "確認新規定的生效日期，請供應商提供符合新規定的文件，並更新採購規格與驗收檢核表。",
+  "tags": [],
+  "image": "/news/cold-chain-meal-inspection.jpg",
+  "imageAlt": "食品供應鏈品質查核的生成示意圖",
+  "fetchedAt": "2026-12-02T00:15:44.073Z"
+ },
+ {
+  "id": "tfda-announcements-1bc1kwg",
+  "title": "廢止「食品中動物用藥殘留量檢驗方法－Benzimidazole類多重殘留分析」及「食品中動物用藥殘留量檢驗方法－Triclabendazole及其代謝物之檢驗」，並自即日生效。",
+  "source": "衛生福利部食品藥物管理署（公告）",
+  "sourceUrl": "https://www.fda.gov.tw/tc/newsContent.aspx?cid=3&id=31795&utm_source=rss&utm_medium=feed&utm_campaign=rss_subscription",
+  "sourceType": "國內政府",
+  "publishedAt": "2026-11-17T00:00:00.000Z",
+  "risk": "low",
+  "riskScore": 13,
+  "relevance": 67,
+  "category": "法規更新",
+  "region": "台灣",
+  "summary": "食藥署發布食品法規更新：廢止「食品中動物用藥殘留量檢驗方法－Benzimidazole類多重殘留分析」及「食品中動物用藥殘留量檢驗方法－Triclabendazole及其代謝物之檢驗」，並自即日生效。條文內容、適用對象與生效日期請以原始公告為準。",
+  "details": "食藥署發布食品法規更新：廢止「食品中動物用藥殘留量檢驗方法－Benzimidazole類多重殘留分析」及「食品中動物用藥殘留量檢驗方法－Triclabendazole及其代謝物之檢驗」，並自即日生效。條文內容、適用對象與生效日期請以原始公告為準。",
+  "titleIsFallback": false,
+  "eventKey": "event-19sb0wt",
+  "facts": {
+   "products": [],
+   "brands": [],
+   "batchNumbers": [],
+   "expiryDates": [],
+   "testResults": [],
+   "locations": []
+  },
+  "riskBreakdown": {
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 0,
+    "label": "無具體危害",
+    "reason": "法規修正，非食安事件"
+   },
+   "exposure": {
+    "level": 2,
+    "label": "國內同類品項",
+    "reason": "適用國內食品業者"
+   },
+   "status": {
+    "key": "regulation",
+    "label": "法規更新"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 13,
+   "notes": [
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
+   ]
+  },
+  "whyItMatters": "法規修正可能改變原料規格、標示、檢驗或衛生管理要求，影響供應商資格與驗收標準。",
+  "suggestedAction": "確認新規定的生效日期，請供應商提供符合新規定的文件，並更新採購規格與驗收檢核表。",
+  "tags": [],
+  "image": "/news/meal-microbiology-test.jpg",
+  "imageAlt": "食品實驗室檢測的生成示意圖",
+  "fetchedAt": "2026-12-02T00:15:44.073Z"
+ },
+ {
   "id": "us-fda-food-recalls-trid62",
   "title": "ALDI 乳酪產品因食品安全風險宣布回收",
   "source": "U.S. Food & Drug Administration",
   "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/aldi-recalls-priano-protein-carbonara-tortelloni-and-priano-protein-herb-cheese-tortelloni-because",
   "sourceType": "國際機構",
   "publishedAt": "2026-11-16T16:20:00.000Z",
-  "risk": "medium",
-  "riskScore": 53,
-  "relevance": 40,
+  "risk": "low",
+  "riskScore": 5,
+  "relevance": 0,
   "category": "產品下架／回收",
   "region": "美國",
   "summary": "ALDI 乳酪產品因食品安全風險宣布回收。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
@@ -6456,18 +6888,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 23,
-   "scope": 13,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 15,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 53,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 0,
+    "label": "無具體危害",
+    "reason": "未提及具體危害"
+   },
+   "exposure": {
+    "level": 0,
+    "label": "未進入國內市場",
+    "reason": "國外事件，未見國內流通資訊"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 5,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "產品回收可能涉及跨區域供應鏈，企業餐飲應確認是否使用相同品牌、批號或進口商。",
@@ -6477,7 +6918,7 @@
   ],
   "image": "/news/allergen-label-review.jpg",
   "imageAlt": "包裝食品標示與回收查核的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.278Z"
+  "fetchedAt": "2026-12-02T00:15:44.205Z"
  },
  {
   "id": "hong-kong-cfs-food-alerts-1nwp72x",
@@ -6536,8 +6977,8 @@
   "sourceType": "國際機構",
   "publishedAt": "2026-11-16T16:00:00.000Z",
   "risk": "low",
-  "riskScore": 43,
-  "relevance": 40,
+  "riskScore": 14,
+  "relevance": 0,
   "category": "食品安全資訊",
   "region": "香港",
   "summary": "產品名稱：100% PURE NZ APPLE JUICE。品牌：Homegrown。進口商：The Homegrown Juice Company Limited。此日期前最佳：二○二七年二月十一日 中心透過恆常食物監測計劃。",
@@ -6556,17 +6997,27 @@
    "locations": []
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 7,
-   "scope": 5,
-   "evidenceSpecificity": 4,
-   "sourceCredibility": 15,
-   "missingDataPenalty": 0,
-   "manualAdjustment": 0,
-   "total": 43,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 2,
+    "label": "化學或長期風險",
+    "reason": "提及「棒曲」"
+   },
+   "exposure": {
+    "level": 0,
+    "label": "未進入國內市場",
+    "reason": "國外事件，未見國內流通資訊"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 14,
    "notes": [
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "事件涉及食品原料、產品管理或衛生規範，可能影響企業餐飲的採購、驗收與供餐控制。",
@@ -6574,7 +7025,7 @@
   "tags": [],
   "image": "/news/global-food-safety.jpg",
   "imageAlt": "國際食品安全監測的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.241Z"
+  "fetchedAt": "2026-12-02T00:15:44.179Z"
  },
  {
   "id": "import-vnske2",
@@ -6633,8 +7084,8 @@
   "sourceType": "國際機構",
   "publishedAt": "2026-11-16T14:18:00.000Z",
   "risk": "low",
-  "riskScore": 38,
-  "relevance": 40,
+  "riskScore": 18,
+  "relevance": 0,
   "category": "過敏原／標示",
   "region": "美國",
   "summary": "Naia, Inc. 回收巧克力香蕉棒冰沙，原因是未標示含有牛奶、雞蛋和堅果。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
@@ -6655,18 +7106,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 16,
-   "scope": 5,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 15,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 38,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 3,
+    "label": "急性健康危害",
+    "reason": "提及「Undeclared」"
+   },
+   "exposure": {
+    "level": 0,
+    "label": "未進入國內市場",
+    "reason": "國外事件，未見國內流通資訊"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 18,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "未揭露過敏原可能直接影響特殊飲食員工，需確認進口品與供應商規格。",
@@ -6677,7 +7137,7 @@
   ],
   "image": "/news/yam-allergen-recall.jpg",
   "imageAlt": "食品過敏原檢測的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.278Z"
+  "fetchedAt": "2026-12-02T00:15:44.205Z"
  },
  {
   "id": "ebc-news-1orqknj",
@@ -7282,9 +7742,9 @@
   "sourceUrl": "https://www1.hccg.gov.tw/hcchb/ch/home.jsp?id=24&parentpath=0,23&mcustomize=municipalnews_view.jsp&t=MunicipalNews&dataserno=bfd0d3b7-bf3c-4fc1-8841-66ea8d7c970a&mserno=201601300128&toolsflag=Y",
   "sourceType": "國內政府",
   "publishedAt": "2026-11-14T14:55:00.000Z",
-  "risk": "medium",
-  "riskScore": 45,
-  "relevance": 40,
+  "risk": "low",
+  "riskScore": 13,
+  "relevance": 67,
   "category": "食品安全資訊",
   "region": "新竹市",
   "summary": "新竹市政府為響應11月14日世界糖尿病日，並呼應今(115)年主題「及早採取行動應對糖尿病」，呼籲市民朋友正視糖尿病無聲的健康威脅。市長高虹安表示，糖尿病早期通常沒有明顯症狀，許多民眾在確診前已處於高風險期而不自知。",
@@ -7302,18 +7762,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 23,
-   "scope": 5,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 15,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 45,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 0,
+    "label": "無具體危害",
+    "reason": "未提及具體危害"
+   },
+   "exposure": {
+    "level": 2,
+    "label": "國內同類品項",
+    "reason": "國內常用餐飲品項，流通範圍有限或未明"
+   },
+   "status": {
+    "key": "commentary",
+    "label": "政策、評論或產業動態"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 13,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "事件涉及食品原料、產品管理或衛生規範，可能影響企業餐飲的採購、驗收與供餐控制。",
@@ -7321,7 +7790,7 @@
   "tags": [],
   "image": "/news/cold-chain-meal-inspection.jpg",
   "imageAlt": "食品供應鏈品質查核的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.201Z"
+  "fetchedAt": "2026-12-02T00:15:44.130Z"
  },
  {
   "id": "setn-news-m3zah1",
@@ -8196,9 +8665,9 @@
   "sourceUrl": "https://tw.news.yahoo.com/%E5%AF%B6%E6%9E%97%E4%B8%AD%E6%AF%926%E6%AD%BB-%E8%B2%A0%E8%B2%AC%E4%BA%BA%E5%88%A41%E5%B9%B410%E6%9C%88-130345712.html",
   "sourceType": "國內媒體",
   "publishedAt": "2026-11-12T13:03:45.000Z",
-  "risk": "low",
-  "riskScore": 40,
-  "relevance": 40,
+  "risk": "medium",
+  "riskScore": 58,
+  "relevance": 67,
   "category": "食品中毒／微生物",
   "region": "台灣",
   "summary": "將 Yahoo 設為首選來源，在 Google 上查看更多我們的精彩報導 寶林茶室食物中毒案造成六死二十七傷，台北地院審理近二年，一審十二日宣判，依過失致死罪判處寶林實際負責人黎仿軒有期徒刑一年十月、代班廚師胡清富八月。",
@@ -8214,18 +8683,29 @@
    "locations": []
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 23,
-   "scope": 5,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 10,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 40,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 4,
+    "label": "致命或重症",
+    "reason": "提及「致死」"
+   },
+   "exposure": {
+    "level": 2,
+    "label": "國內同類品項",
+    "reason": "國內常用餐飲品項，流通範圍有限或未明"
+   },
+   "status": {
+    "key": "follow_up",
+    "label": "司法或後續報導"
+   },
+   "actionable": [],
+   "adjustments": [
+    "司法或後續報導，降一級"
+   ],
+   "total": 58,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "病原菌、群聚或餐飲場所事件與大量供餐流程高度相關，需留意相同原料與製程風險。",
@@ -8233,7 +8713,7 @@
   "tags": [],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.461Z"
+  "fetchedAt": "2026-12-02T00:15:44.306Z"
  },
  {
   "id": "ebc-news-1d7bzk8",
@@ -8922,8 +9402,8 @@
   "sourceType": "國內媒體",
   "publishedAt": "2026-11-12T02:34:00.000Z",
   "risk": "low",
-  "riskScore": 40,
-  "relevance": 40,
+  "riskScore": 26,
+  "relevance": 33,
   "category": "食品中毒／微生物",
   "region": "台灣",
   "summary": "將 Yahoo 設為首選來源，在 Google 上查看更多我們的精彩報導 【緯來新聞網】台北市2024年3下旬發生「寶林茶室」食物中毒案，造成6人死亡的悲劇。",
@@ -8941,18 +9421,29 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 23,
-   "scope": 5,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 10,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 40,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 4,
+    "label": "致命或重症",
+    "reason": "提及「死亡」"
+   },
+   "exposure": {
+    "level": 1,
+    "label": "間接關聯",
+    "reason": "國內事件，與公司常用品項關聯有限"
+   },
+   "status": {
+    "key": "follow_up",
+    "label": "司法或後續報導"
+   },
+   "actionable": [],
+   "adjustments": [
+    "司法或後續報導，降一級"
+   ],
+   "total": 26,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "病原菌、群聚或餐飲場所事件與大量供餐流程高度相關，需留意相同原料與製程風險。",
@@ -8960,7 +9451,7 @@
   "tags": [],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.461Z"
+  "fetchedAt": "2026-12-02T00:15:44.306Z"
  },
  {
   "id": "food-safety-news-vi7421",
@@ -9725,9 +10216,9 @@
   "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/prime-food-processing-llc-issues-safety-warning-regarding-two-uneviscerated-dried-fish-products",
   "sourceType": "國際機構",
   "publishedAt": "2026-11-11T00:11:00.000Z",
-  "risk": "medium",
-  "riskScore": 53,
-  "relevance": 40,
+  "risk": "low",
+  "riskScore": 5,
+  "relevance": 0,
   "category": "食品中毒／微生物",
   "region": "美國",
   "summary": "水產品因食品安全風險宣布回收。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
@@ -9747,18 +10238,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 23,
-   "scope": 13,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 15,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 53,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 0,
+    "label": "無具體危害",
+    "reason": "未提及具體危害"
+   },
+   "exposure": {
+    "level": 0,
+    "label": "未進入國內市場",
+    "reason": "國外事件，未見國內流通資訊"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 5,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "病原菌、群聚或餐飲場所事件與大量供餐流程高度相關，需留意相同原料與製程風險。",
@@ -9769,7 +10269,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.278Z"
+  "fetchedAt": "2026-12-02T00:15:44.205Z"
  },
  {
   "id": "yahoo-taiwan-news-1ln0sl5",
@@ -10023,8 +10523,8 @@
   "sourceType": "國際機構",
   "publishedAt": "2026-11-10T05:00:00.000Z",
   "risk": "low",
-  "riskScore": 38,
-  "relevance": 40,
+  "riskScore": 5,
+  "relevance": 0,
   "category": "食品中毒／微生物",
   "region": "美國",
   "summary": "由於可能存在健康風險，Family Farmstead Dairy 宣布召回所有切達乾酪產品。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
@@ -10042,18 +10542,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 16,
-   "scope": 5,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 15,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 38,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 0,
+    "label": "無具體危害",
+    "reason": "未提及具體危害"
+   },
+   "exposure": {
+    "level": 0,
+    "label": "未進入國內市場",
+    "reason": "國外事件，未見國內流通資訊"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 5,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "病原菌、群聚或餐飲場所事件與大量供餐流程高度相關，需留意相同原料與製程風險。",
@@ -10065,7 +10574,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.278Z"
+  "fetchedAt": "2026-12-02T00:15:44.205Z"
  },
  {
   "id": "import-dzdh69",
@@ -10281,8 +10790,8 @@
   "sourceType": "國內媒體",
   "publishedAt": "2026-11-09T07:41:33.000Z",
   "risk": "medium",
-  "riskScore": 48,
-  "relevance": 40,
+  "riskScore": 52,
+  "relevance": 33,
   "category": "食品中毒／微生物",
   "region": "台灣",
   "summary": "將 Yahoo 設為首選來源，在 Google 上查看更多我們的精彩報導 彰化知名婚宴餐廳爆發疑似食物中毒事件！據悉，1場婚宴於11月1日舉行，沒想到賓客用餐後陸續出現腹瀉、發燒、全身無力等症狀，甚至有人嚴重到住院。",
@@ -10300,18 +10809,27 @@
    "locations": []
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 23,
-   "scope": 13,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 10,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 48,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 3,
+    "label": "急性健康危害",
+    "reason": "提及「食物中毒」"
+   },
+   "exposure": {
+    "level": 1,
+    "label": "間接關聯",
+    "reason": "單一店家或餐飲業者，與公司供應鏈關聯有限"
+   },
+   "status": {
+    "key": "official_investigating",
+    "label": "官方調查中"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 52,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "病原菌、群聚或餐飲場所事件與大量供餐流程高度相關，需留意相同原料與製程風險。",
@@ -10322,7 +10840,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.461Z"
+  "fetchedAt": "2026-12-02T00:15:44.306Z"
  },
  {
   "id": "cti-news-1vz681",
@@ -10381,8 +10899,8 @@
   "sourceType": "國內媒體",
   "publishedAt": "2026-11-09T06:41:01.000Z",
   "risk": "medium",
-  "riskScore": 48,
-  "relevance": 40,
+  "riskScore": 52,
+  "relevance": 33,
   "category": "食品中毒／微生物",
   "region": "台灣",
   "summary": "將 Yahoo 設為首選來源，在 Google 上查看更多我們的精彩報導 彰化縣一間知名婚宴餐廳爆發食物中毒事件，超過30名賓客在用餐後陸續出現腹瀉、發燒及全身無力等症狀，部分患者甚至因此住院就醫。",
@@ -10400,18 +10918,27 @@
    "locations": []
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 23,
-   "scope": 13,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 10,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 48,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 3,
+    "label": "急性健康危害",
+    "reason": "提及「食物中毒」"
+   },
+   "exposure": {
+    "level": 1,
+    "label": "間接關聯",
+    "reason": "單一店家或餐飲業者，與公司供應鏈關聯有限"
+   },
+   "status": {
+    "key": "official_investigating",
+    "label": "官方調查中"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 52,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "病原菌、群聚或餐飲場所事件與大量供餐流程高度相關，需留意相同原料與製程風險。",
@@ -10421,7 +10948,7 @@
   ],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.461Z"
+  "fetchedAt": "2026-12-02T00:15:44.306Z"
  },
  {
   "id": "setn-news-1sacxcs",
@@ -10875,9 +11402,9 @@
   "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/fresh-ready-foods-llc-recalls-fresh-you-brand-sausage-egg-cheese-biscuit-sandwich-due-possible",
   "sourceType": "國際機構",
   "publishedAt": "2026-11-08T05:00:00.000Z",
-  "risk": "medium",
-  "riskScore": 46,
-  "relevance": 40,
+  "risk": "low",
+  "riskScore": 5,
+  "relevance": 0,
   "category": "食品中毒／微生物",
   "region": "美國",
   "summary": "Fresh & Ready Foods LLC 回收可能有健康風險的 Fresh To You 品牌香腸、雞蛋和起司餅乾三明治。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
@@ -10899,18 +11426,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 16,
-   "scope": 13,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 15,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 46,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 0,
+    "label": "無具體危害",
+    "reason": "未提及具體危害"
+   },
+   "exposure": {
+    "level": 0,
+    "label": "未進入國內市場",
+    "reason": "國外事件，未見國內流通資訊"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 5,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "病原菌、群聚或餐飲場所事件與大量供餐流程高度相關，需留意相同原料與製程風險。",
@@ -10921,7 +11457,7 @@
   ],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.278Z"
+  "fetchedAt": "2026-12-02T00:15:44.205Z"
  },
  {
   "id": "import-utm3yt",
@@ -11127,9 +11663,9 @@
   "sourceUrl": "https://tw.news.yahoo.com/%E5%BD%B0%E5%8C%96%E5%A9%9A%E5%AE%B4%E5%90%83%E5%AE%8C%E7%88%86%E9%A3%9F%E7%89%A9%E4%B8%AD%E6%AF%92-35%E8%B3%93%E5%AE%A2%E4%B8%8A%E5%90%90%E4%B8%8B%E7%80%89-3%E4%BA%BA%E4%BD%8F%E9%99%A2-%E6%9C%83%E9%A4%A8%E9%81%AD%E5%8B%92%E4%BB%A4%E5%81%9C%E6%A5%AD-052000560.html",
   "sourceType": "國內媒體",
   "publishedAt": "2026-11-07T05:20:00.000Z",
-  "risk": "low",
-  "riskScore": 40,
-  "relevance": 40,
+  "risk": "medium",
+  "riskScore": 52,
+  "relevance": 33,
   "category": "食品中毒／微生物",
   "region": "台灣",
   "summary": "將 Yahoo 設為首選來源，在 Google 上查看更多我們的精彩報導 彰化縣員林市一間婚宴會館傳出疑似集體食物中毒事件！一場喜宴結束後，多名賓客陸續出現腹瀉、嘔吐及發燒等不適症狀，截至目前已有35人身體不適，其中3人仍住院治療。",
@@ -11147,18 +11683,27 @@
    "locations": []
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 23,
-   "scope": 5,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 10,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 40,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 3,
+    "label": "急性健康危害",
+    "reason": "提及「食物中毒」"
+   },
+   "exposure": {
+    "level": 1,
+    "label": "間接關聯",
+    "reason": "單一店家或餐飲業者，與公司供應鏈關聯有限"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 52,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "病原菌、群聚或餐飲場所事件與大量供餐流程高度相關，需留意相同原料與製程風險。",
@@ -11169,7 +11714,7 @@
   ],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.461Z"
+  "fetchedAt": "2026-12-02T00:15:44.306Z"
  },
  {
   "id": "ebc-news-n8zv0z",
@@ -12007,8 +12552,8 @@
   "sourceType": "國際機構",
   "publishedAt": "2026-11-05T16:00:00.000Z",
   "risk": "low",
-  "riskScore": 38,
-  "relevance": 40,
+  "riskScore": 9,
+  "relevance": 0,
   "category": "產品下架／回收",
   "region": "香港",
   "summary": "中心透過恆常食物監測計劃，從進口層面檢取上述冷藏雞腿樣本作檢測。結果顯示，該樣本每公斤含十億分之一百八十的強力霉素，超過法例上限每公斤含十億分之一百。",
@@ -12024,18 +12569,27 @@
    "locations": []
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 16,
-   "scope": 5,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 15,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 38,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 1,
+    "label": "品質、標示或衛生",
+    "reason": "提及「違規」"
+   },
+   "exposure": {
+    "level": 0,
+    "label": "未進入國內市場",
+    "reason": "國外事件，未見國內流通資訊"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 9,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "產品回收可能涉及跨區域供應鏈，企業餐飲應確認是否使用相同品牌、批號或進口商。",
@@ -12045,7 +12599,7 @@
   ],
   "image": "/news/allergen-label-review.jpg",
   "imageAlt": "包裝食品標示與回收查核的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.241Z"
+  "fetchedAt": "2026-12-02T00:15:44.179Z"
  },
  {
   "id": "setn-news-1z0zy0x",
@@ -13029,9 +13583,9 @@
   "sourceUrl": "https://tw.news.yahoo.com/%E9%AB%98%E9%9B%84%E5%85%A7%E9%96%80%E9%9B%86%E9%AB%94%E9%A3%9F%E7%89%A9%E4%B8%AD%E6%AF%92-%E5%92%96%E5%93%A9%E9%A3%AF%E5%8A%A0%E8%87%AA%E6%8E%A1-%E5%A4%A7%E8%8B%A6%E8%96%AF-%E7%96%91%E6%88%90%E6%AF%92%E6%BA%90-043358941.html",
   "sourceType": "國內媒體",
   "publishedAt": "2026-11-04T04:33:58.000Z",
-  "risk": "low",
-  "riskScore": 40,
-  "relevance": 40,
+  "risk": "medium",
+  "riskScore": 55,
+  "relevance": 33,
   "category": "食品中毒／微生物",
   "region": "台灣",
   "summary": "將 Yahoo 設為首選來源，在 Google 上查看更多我們的精彩報導 高雄內門金竹社區發展協會驚傳集體食物中毒，疑似因咖哩飯中加入自採的野生「大苦薯」釀禍。當天約有24人共餐，沒想到用餐後，長輩陸續出現嘔吐、腹瀉等症狀。",
@@ -13047,18 +13601,27 @@
    "locations": []
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 23,
-   "scope": 5,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 10,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 40,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 4,
+    "label": "致命或重症",
+    "reason": "提及「大苦薯」"
+   },
+   "exposure": {
+    "level": 1,
+    "label": "間接關聯",
+    "reason": "非市售來源（自行採摘或自備食材）"
+   },
+   "status": {
+    "key": "official_investigating",
+    "label": "官方調查中"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 55,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "病原菌、群聚或餐飲場所事件與大量供餐流程高度相關，需留意相同原料與製程風險。",
@@ -13066,7 +13629,7 @@
   "tags": [],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.461Z"
+  "fetchedAt": "2026-12-02T00:15:44.306Z"
  },
  {
   "id": "yahoo-taiwan-news-1fzl91g",
@@ -13075,9 +13638,9 @@
   "sourceUrl": "https://tw.news.yahoo.com/%E8%87%AA%E5%B7%B1%E5%8A%A0%E8%8F%9C%E7%AB%9F%E9%87%80%E9%A3%9F%E5%AE%89%E6%84%8F%E5%A4%96-%E9%AB%98%E9%9B%8418%E5%90%8D%E9%95%B7%E8%BC%A9%E5%90%83%E5%92%96%E5%93%A9%E9%A3%AF%E4%B8%AD%E6%AF%92-%E7%96%91%E8%AA%A4%E9%A3%9F-%E5%A4%A7%E8%8B%A6%E8%96%AF-034400491.html",
   "sourceType": "國內媒體",
   "publishedAt": "2026-11-04T03:44:00.000Z",
-  "risk": "low",
-  "riskScore": 40,
-  "relevance": 40,
+  "risk": "medium",
+  "riskScore": 55,
+  "relevance": 33,
   "category": "食品中毒／微生物",
   "region": "台灣",
   "summary": "將 Yahoo 設為首選來源，在 Google 上查看更多我們的精彩報導 高雄市內門區金竹里社區據點昨（3）日中午發生集體食物中毒事件，當地長輩共餐時，疑似有人將親友從山區採摘的「大苦薯」加入咖哩飯。",
@@ -13095,18 +13658,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 23,
-   "scope": 5,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 10,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 40,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 4,
+    "label": "致命或重症",
+    "reason": "提及「大苦薯」"
+   },
+   "exposure": {
+    "level": 1,
+    "label": "間接關聯",
+    "reason": "非市售來源（自行採摘或自備食材）"
+   },
+   "status": {
+    "key": "official_investigating",
+    "label": "官方調查中"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 55,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "病原菌、群聚或餐飲場所事件與大量供餐流程高度相關，需留意相同原料與製程風險。",
@@ -13116,7 +13688,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.461Z"
+  "fetchedAt": "2026-12-02T00:15:44.306Z"
  },
  {
   "id": "import-1puqm3o",
@@ -13268,8 +13840,8 @@
   "sourceType": "國內媒體",
   "publishedAt": "2026-11-04T02:03:47.000Z",
   "risk": "medium",
-  "riskScore": 48,
-  "relevance": 40,
+  "riskScore": 55,
+  "relevance": 33,
   "category": "食品中毒／微生物",
   "region": "台灣",
   "summary": "將 Yahoo 設為首選來源，在 Google 上查看更多我們的精彩報導 高雄市內門區金竹里社區據點昨日爆疑似食物中毒，24人共餐後，19人食用疑添加「大苦薯」的咖哩飯，其中18人出現頭暈、噁心、嘔吐等症狀送醫。",
@@ -13287,18 +13859,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 23,
-   "scope": 13,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 10,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 48,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 4,
+    "label": "致命或重症",
+    "reason": "提及「大苦薯」"
+   },
+   "exposure": {
+    "level": 1,
+    "label": "間接關聯",
+    "reason": "非市售來源（自行採摘或自備食材）"
+   },
+   "status": {
+    "key": "official_investigating",
+    "label": "官方調查中"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 55,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "病原菌、群聚或餐飲場所事件與大量供餐流程高度相關，需留意相同原料與製程風險。",
@@ -13308,7 +13889,7 @@
   ],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.461Z"
+  "fetchedAt": "2026-12-02T00:15:44.306Z"
  },
  {
   "id": "food-safety-news-1qirgnu",
@@ -13366,9 +13947,9 @@
   "sourceUrl": "https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E9%AB%98%E9%9B%8418%E5%90%8D%E9%95%B7%E8%BC%A9%E9%A3%9F%E7%89%A9%E4%B8%AD%E6%AF%92-%E5%88%9D%E6%AD%A5%E8%AA%BF%E6%9F%A5%E5%87%BA%E7%88%90-%E5%85%83%E5%85%87%E7%96%91%E6%98%AF%E5%AE%83-014800672.html",
   "sourceType": "國內媒體",
   "publishedAt": "2026-11-04T01:48:00.000Z",
-  "risk": "low",
-  "riskScore": 40,
-  "relevance": 40,
+  "risk": "high",
+  "riskScore": 79,
+  "relevance": 67,
   "category": "食品中毒／微生物",
   "region": "台灣",
   "summary": "將 Yahoo 設為首選來源，在 Google 上查看更多我們的精彩報導 自己加菜差點鬧出人命！高雄內門區金竹里社區據點昨（3）日中午共餐後驚傳大規模食物中毒案，經疫調發現，19名長輩疑似吃了添加「大苦薯」的咖喱飯。",
@@ -13384,18 +13965,27 @@
    "locations": []
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 23,
-   "scope": 5,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 10,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 40,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 4,
+    "label": "致命或重症",
+    "reason": "提及「大苦薯」"
+   },
+   "exposure": {
+    "level": 2,
+    "label": "國內同類品項",
+    "reason": "國內常用餐飲品項，流通範圍有限或未明"
+   },
+   "status": {
+    "key": "official_investigating",
+    "label": "官方調查中"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 79,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "病原菌、群聚或餐飲場所事件與大量供餐流程高度相關，需留意相同原料與製程風險。",
@@ -13405,7 +13995,7 @@
   ],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.461Z"
+  "fetchedAt": "2026-12-02T00:15:44.306Z"
  },
  {
   "id": "import-6rtpwt",
@@ -13555,9 +14145,9 @@
   "sourceUrl": "https://tw.news.yahoo.com/%E9%AB%98%E9%9B%84%E9%87%91%E7%AB%B9%E7%A4%BE%E5%8D%80%E5%85%B1%E9%A4%90%E7%96%91%E9%9B%86%E9%AB%94%E9%A3%9F%E7%89%A9%E4%B8%AD%E6%AF%92-9%E9%95%B7%E8%80%85%E9%80%81%E9%86%AB-092246732.html",
   "sourceType": "國內媒體",
   "publishedAt": "2026-11-03T14:02:49.000Z",
-  "risk": "low",
-  "riskScore": 40,
-  "relevance": 40,
+  "risk": "medium",
+  "riskScore": 55,
+  "relevance": 33,
   "category": "食品中毒／微生物",
   "region": "台灣",
   "summary": "將 Yahoo 設為首選來源，在 Google 上查看更多我們的精彩報導 高雄內門金竹社區發展協會今（3）天發生長輩集體疑似食物中毒事件，下午消防局陸續接獲報案，指出長輩在社區共餐後出現噁心、腸胃不適等症狀，18人就醫。",
@@ -13573,18 +14163,27 @@
    "locations": []
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 23,
-   "scope": 5,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 10,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 40,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 4,
+    "label": "致命或重症",
+    "reason": "提及「大苦薯」"
+   },
+   "exposure": {
+    "level": 1,
+    "label": "間接關聯",
+    "reason": "非市售來源（自行採摘或自備食材）"
+   },
+   "status": {
+    "key": "official_investigating",
+    "label": "官方調查中"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 55,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "病原菌、群聚或餐飲場所事件與大量供餐流程高度相關，需留意相同原料與製程風險。",
@@ -13592,7 +14191,7 @@
   "tags": [],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.461Z"
+  "fetchedAt": "2026-12-02T00:15:44.306Z"
  },
  {
   "id": "ebc-news-4vqdwm",
@@ -14033,9 +14632,9 @@
   "sourceUrl": "https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E9%AB%98%E9%9B%84%E9%A9%9A%E5%82%B3%E9%9B%86%E9%AB%94%E4%B8%AD%E6%AF%92-%E5%85%B1%E9%A4%90%E9%95%B7%E8%BC%A9%E4%B8%8A%E5%90%90%E4%B8%8B%E7%80%89-8%E4%BA%BA%E6%80%A5%E9%80%81%E9%86%AB-%E8%A1%9B%E7%94%9F%E5%B1%80%E5%BE%B9%E6%9F%A5%E4%B8%AD-090500709.html",
   "sourceType": "國內媒體",
   "publishedAt": "2026-11-03T09:05:00.000Z",
-  "risk": "low",
-  "riskScore": 40,
-  "relevance": 40,
+  "risk": "medium",
+  "riskScore": 52,
+  "relevance": 33,
   "category": "食品中毒／微生物",
   "region": "台灣",
   "summary": "將 Yahoo 設為首選來源，在 Google 上查看更多我們的精彩報導 高雄市內門區金竹社區發展協會3日下午發生集體食物中毒！據悉多名長輩在參加社區中午共餐後，下午2點30分起陸續出現嚴重噁心、上吐下瀉及腸胃劇痛等症狀。",
@@ -14053,18 +14652,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 23,
-   "scope": 5,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 10,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 40,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 3,
+    "label": "急性健康危害",
+    "reason": "提及「中毒」"
+   },
+   "exposure": {
+    "level": 1,
+    "label": "間接關聯",
+    "reason": "單一店家或餐飲業者，與公司供應鏈關聯有限"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 52,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "病原菌、群聚或餐飲場所事件與大量供餐流程高度相關，需留意相同原料與製程風險。",
@@ -14074,7 +14682,7 @@
   ],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.461Z"
+  "fetchedAt": "2026-12-02T00:15:44.306Z"
  },
  {
   "id": "import-eie7wy",
@@ -14418,8 +15026,8 @@
   "sourceType": "國內媒體",
   "publishedAt": "2026-11-03T06:46:47.000Z",
   "risk": "low",
-  "riskScore": 41,
-  "relevance": 40,
+  "riskScore": 13,
+  "relevance": 67,
   "category": "食品中毒／微生物",
   "region": "台灣",
   "summary": "將 Yahoo 設為首選來源，在 Google 上查看更多我們的精彩報導 乾燥可抑制微生物生長，卻未必消滅病原菌，原料用途與後續是否經過殺菌，是風險判斷關鍵。",
@@ -14440,18 +15048,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 16,
-   "scope": 13,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 10,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 41,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 0,
+    "label": "無具體危害",
+    "reason": "未提及具體危害"
+   },
+   "exposure": {
+    "level": 2,
+    "label": "國內同類品項",
+    "reason": "國內常用餐飲品項，流通範圍有限或未明"
+   },
+   "status": {
+    "key": "commentary",
+    "label": "政策、評論或產業動態"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 13,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "病原菌、群聚或餐飲場所事件與大量供餐流程高度相關，需留意相同原料與製程風險。",
@@ -14461,7 +15078,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.461Z"
+  "fetchedAt": "2026-12-02T00:15:44.306Z"
  },
  {
   "id": "msn-taiwan-news-dkqasi",
@@ -15150,9 +15767,9 @@
   "sourceUrl": "https://health.gov.taipei/News_Content.aspx?n=8D1F85E4BEFB0396&s=D5EE8E216C300D50",
   "sourceType": "國內政府",
   "publishedAt": "2026-11-03T02:00:00.000Z",
-  "risk": "high",
-  "riskScore": 74,
-  "relevance": 87,
+  "risk": "medium",
+  "riskScore": 49,
+  "relevance": 33,
   "category": "農藥殘留",
   "region": "臺北市",
   "summary": "為維護民眾食用生鮮蔬果之安全，臺北市政府衛生局定期至本市市場、蔬果零售業者、超市、賣場、餐飲店等處抽驗生鮮蔬果檢驗殘留農藥，115年8月共計抽驗50件蔬果產品，檢驗結果18件產品不符規定（詳如附件抽驗名冊）。",
@@ -15177,17 +15794,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 26,
-   "severity": 16,
-   "scope": 13,
-   "evidenceSpecificity": 4,
-   "sourceCredibility": 15,
-   "missingDataPenalty": 0,
-   "manualAdjustment": 0,
-   "total": 74,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 2,
+    "label": "化學或長期風險",
+    "reason": "提及「殘留」"
+   },
+   "exposure": {
+    "level": 1,
+    "label": "間接關聯",
+    "reason": "例行抽驗或稽查結果，涉及特定業者"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 49,
    "notes": [
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "事件涉及食品原料、產品管理或衛生規範，可能影響企業餐飲的採購、驗收與供餐控制。",
@@ -15199,7 +15826,7 @@
   ],
   "image": "/news/global-food-safety.jpg",
   "imageAlt": "蔬果食品安全實驗室檢測的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.052Z"
+  "fetchedAt": "2026-12-02T00:15:44.100Z"
  },
  {
   "id": "setn-news-wgf6d1",
@@ -15303,8 +15930,8 @@
   "sourceType": "國內媒體",
   "publishedAt": "2026-11-02T22:00:38.000Z",
   "risk": "medium",
-  "riskScore": 68,
-  "relevance": 87,
+  "riskScore": 52,
+  "relevance": 33,
   "category": "食品中毒／微生物",
   "region": "台灣",
   "summary": "將 Yahoo 設為首選來源，在 Google 上查看更多我們的精彩報導 時序進入深秋，正值民眾秋冬進補、大啖火鍋與美食的季節。花蓮縣衛生局提醒，秋冬時期不僅是諾羅病毒等病毒性腸胃炎好發期，若餐飲業者未做好衛生管理。",
@@ -15322,17 +15949,27 @@
    "locations": []
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 26,
-   "severity": 23,
-   "scope": 5,
-   "evidenceSpecificity": 4,
-   "sourceCredibility": 10,
-   "missingDataPenalty": 0,
-   "manualAdjustment": 0,
-   "total": 68,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 3,
+    "label": "急性健康危害",
+    "reason": "提及「食物中毒」"
+   },
+   "exposure": {
+    "level": 1,
+    "label": "間接關聯",
+    "reason": "國內事件，與公司常用品項關聯有限"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 52,
    "notes": [
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "病原菌、群聚或餐飲場所事件與大量供餐流程高度相關，需留意相同原料與製程風險。",
@@ -15343,7 +15980,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.461Z"
+  "fetchedAt": "2026-12-02T00:15:44.306Z"
  },
  {
   "id": "us-fda-food-recalls-1rlp0e",
@@ -15353,8 +15990,8 @@
   "sourceType": "國際機構",
   "publishedAt": "2026-11-02T17:19:00.000Z",
   "risk": "low",
-  "riskScore": 38,
-  "relevance": 40,
+  "riskScore": 5,
+  "relevance": 0,
   "category": "產品下架／回收",
   "region": "美國",
   "summary": "蛋類產品因可能受到污染宣布回收。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
@@ -15372,18 +16009,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 16,
-   "scope": 5,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 15,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 38,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 0,
+    "label": "無具體危害",
+    "reason": "未提及具體危害"
+   },
+   "exposure": {
+    "level": 0,
+    "label": "未進入國內市場",
+    "reason": "國外事件，未見國內流通資訊"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 5,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "產品回收可能涉及跨區域供應鏈，企業餐飲應確認是否使用相同品牌、批號或進口商。",
@@ -15393,7 +16039,7 @@
   ],
   "image": "/news/allergen-label-review.jpg",
   "imageAlt": "包裝食品標示與回收查核的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.278Z"
+  "fetchedAt": "2026-12-02T00:15:44.205Z"
  },
  {
   "id": "hong-kong-cfs-food-alerts-1dcppdg",
@@ -15450,8 +16096,8 @@
   "sourceType": "國際機構",
   "publishedAt": "2026-11-02T16:00:00.000Z",
   "risk": "low",
-  "riskScore": 38,
-  "relevance": 40,
+  "riskScore": 14,
+  "relevance": 0,
   "category": "產品下架／回收",
   "region": "香港",
   "summary": "- 中心從上述總經銷商檢取該預先包裝竹筍樣本作檢測，結果顯示樣本含二氧化硫，雖然含量符合法例要求，但樣本的食物標籤並未有標明有關添加劑的作用類別及名稱。",
@@ -15467,18 +16113,27 @@
    "locations": []
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 16,
-   "scope": 5,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 15,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 38,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 2,
+    "label": "化學或長期風險",
+    "reason": "提及「二氧化硫」"
+   },
+   "exposure": {
+    "level": 0,
+    "label": "未進入國內市場",
+    "reason": "國外事件，未見國內流通資訊"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 14,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "產品回收可能涉及跨區域供應鏈，企業餐飲應確認是否使用相同品牌、批號或進口商。",
@@ -15489,7 +16144,7 @@
   ],
   "image": "/news/frozen-blueberries-recall.jpg",
   "imageAlt": "食品回收與採樣檢測的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.241Z"
+  "fetchedAt": "2026-12-02T00:15:44.179Z"
  },
  {
   "id": "setn-news-14xd5n7",

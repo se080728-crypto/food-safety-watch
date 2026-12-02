@@ -1,5 +1,60 @@
 [
  {
+  "id": "yahoo-taiwan-news-jaoc70",
+  "title": "「五星級山屋」天池山莊爆疑似食物中毒 12山友早餐後狂拉肚子",
+  "source": "Yahoo 奇摩新聞",
+  "sourceUrl": "https://tw.news.yahoo.com/%E4%BA%94%E6%98%9F%E7%B4%9A%E5%B1%B1%E5%B1%8B-%E5%A4%A9%E6%B1%A0%E5%B1%B1%E8%8E%8A%E7%88%86%E7%96%91%E4%BC%BC%E9%A3%9F%E7%89%A9%E4%B8%AD%E6%AF%92-12%E5%B1%B1%E5%8F%8B%E6%97%A9%E9%A4%90%E5%BE%8C%E7%8B%82%E6%8B%89%E8%82%9A%E5%AD%90-124500348.html",
+  "sourceType": "國內媒體",
+  "publishedAt": "2026-12-01T12:45:00.000Z",
+  "risk": "high",
+  "riskScore": 77,
+  "relevance": 67,
+  "category": "食品中毒／微生物",
+  "region": "台灣",
+  "summary": "將 Yahoo 設為首選來源，在 Google 上查看更多我們的精彩報導 素有「五星級山屋」美譽的天池山莊，近日發生多名登山客集體腸胃不適事件。不同登山隊伍的山友在11月28日享用山莊早餐後，陸續出現腹瀉症狀，目前已知至少12人受到影響。",
+  "details": "不同登山隊伍的山友在11月28日享用山莊早餐後，陸續出現腹瀉症狀，目前已知至少12人受到影響。林業及自然保育署南投分署表示，經業者初步檢視供餐內容，懷疑問題可能出在當天的肉排，但實際原因仍須等待檢驗結果確認。若查明涉及食品衛生違規，將依法追究業者責任。一名自稱當事人的登山客在臉書社團「登山借問站」分享，當天與隊友在天池山莊用完早餐後，6名團員就有4人接連拉肚子。由於當日安排攀登奇萊南華，從南華山折返時，她的腸胃狀況已相當不舒服，甚至在距離山莊約500公尺處，只能加快腳步衝去廁所。她透露，當時已是當天第二次腹瀉，後續仍持續發作，同行者更有人一共跑了4次廁所。",
+  "titleIsFallback": false,
+  "eventKey": "event-1y03iza",
+  "facts": {
+   "products": [],
+   "brands": [],
+   "batchNumbers": [],
+   "expiryDates": [],
+   "testResults": [],
+   "locations": []
+  },
+  "riskBreakdown": {
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 3,
+    "label": "急性健康危害",
+    "reason": "提及「食物中毒」"
+   },
+   "exposure": {
+    "level": 2,
+    "label": "國內同類品項",
+    "reason": "國內常用餐飲品項，流通範圍有限或未明"
+   },
+   "status": {
+    "key": "official_investigating",
+    "label": "官方調查中"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 77,
+   "notes": [
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
+   ]
+  },
+  "whyItMatters": "病原菌、群聚或餐飲場所事件與大量供餐流程高度相關，需留意相同原料與製程風險。",
+  "suggestedAction": "複核供餐留樣、溫度紀錄與共同飲食名冊；若出現群聚症狀，立即啟動通報與就醫流程。",
+  "tags": [],
+  "image": "/news/restaurant-investigation.jpg",
+  "imageAlt": "餐飲場所食品採樣的生成示意圖",
+  "fetchedAt": "2026-12-02T00:15:44.306Z"
+ },
+ {
   "id": "yahoo-taiwan-news-14t01c1",
   "title": "從在地採購到透明溯源 飛天豬三款火鍋肉片揭露碳足跡 大安區農會獲2026淨零永續農業獎特優",
   "source": "Yahoo 奇摩新聞",
@@ -56,8 +111,8 @@
   "sourceType": "國際媒體",
   "publishedAt": "2026-12-01T05:06:00.000Z",
   "risk": "low",
-  "riskScore": 40,
-  "relevance": 40,
+  "riskScore": 5,
+  "relevance": 0,
   "category": "食品中毒／微生物",
   "region": "國際",
   "summary": "對比爾馬勒 (Bill Marler) 2027 年計畫的回應：FDA 無法檢視全球食品安全供應的方式。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
@@ -75,18 +130,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 23,
-   "scope": 5,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 10,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 40,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 0,
+    "label": "無具體危害",
+    "reason": "未提及具體危害"
+   },
+   "exposure": {
+    "level": 0,
+    "label": "未進入國內市場",
+    "reason": "國外事件，未見國內流通資訊"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 5,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "病原菌、群聚或餐飲場所事件與大量供餐流程高度相關，需留意相同原料與製程風險。",
@@ -96,7 +160,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.320Z"
+  "fetchedAt": "2026-12-02T00:15:44.233Z"
  },
  {
   "id": "food-safety-news-1dtuafm",
@@ -105,9 +169,9 @@
   "sourceUrl": "https://www.foodsafetynews.com/2026/12/irish-authorities-report-e-coli-outbreak-at-nursery-school/",
   "sourceType": "國際媒體",
   "publishedAt": "2026-12-01T05:05:00.000Z",
-  "risk": "low",
-  "riskScore": 40,
-  "relevance": 40,
+  "risk": "medium",
+  "riskScore": 52,
+  "relevance": 0,
   "category": "食品中毒／微生物",
   "region": "國際",
   "summary": "愛爾蘭當局報告幼兒園爆發大腸桿菌疫情。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
@@ -125,18 +189,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 23,
-   "scope": 5,
-   "evidenceSpecificity": 0,
-   "sourceCredibility": 10,
-   "missingDataPenalty": -10,
-   "manualAdjustment": 0,
-   "total": 40,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 4,
+    "label": "致命或重症",
+    "reason": "提及「STEC」"
+   },
+   "exposure": {
+    "level": 0,
+    "label": "未進入國內市場",
+    "reason": "國外事件，未見國內流通資訊"
+   },
+   "status": {
+    "key": "media_report",
+    "label": "媒體或網路爆料，尚未證實"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 52,
    "notes": [
-    "缺少可核對的品牌、批號或檢驗值",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "病原菌、群聚或餐飲場所事件與大量供餐流程高度相關，需留意相同原料與製程風險。",
@@ -147,7 +220,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.320Z"
+  "fetchedAt": "2026-12-02T00:15:44.233Z"
  },
  {
   "id": "cti-news-1ryoqoq",
@@ -157,8 +230,8 @@
   "sourceType": "國內媒體",
   "publishedAt": "2026-12-01T03:50:47.000Z",
   "risk": "medium",
-  "riskScore": 48,
-  "relevance": 40,
+  "riskScore": 49,
+  "relevance": 33,
   "category": "農藥殘留",
   "region": "台灣",
   "summary": "食藥署今（1）日公布最新邊境檢驗不合格食品，共有8批產品因農藥殘留、防腐劑、甜味劑及重金屬含量不符規定，必須退運或銷毀，其中紐西蘭鮮草莓檢出農藥超標，食藥署也將加強抽驗。",
@@ -203,18 +276,27 @@
    ]
   },
   "riskBreakdown": {
-   "modelVersion": "rules-v2.0",
-   "employeeDining": 12,
-   "severity": 16,
-   "scope": 5,
-   "evidenceSpecificity": 5,
-   "sourceCredibility": 10,
-   "missingDataPenalty": 0,
-   "manualAdjustment": 0,
-   "total": 48,
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 2,
+    "label": "化學或長期風險",
+    "reason": "提及「農藥」"
+   },
+   "exposure": {
+    "level": 1,
+    "label": "間接關聯",
+    "reason": "邊境攔截，問題批次未進入市面，同一進口商其他批次需留意"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 49,
    "notes": [
-    "包含具體檢驗結果",
-    "目前無人工調整"
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
    ]
   },
   "whyItMatters": "事件涉及食品原料、產品管理或衛生規範，可能影響企業餐飲的採購、驗收與供餐控制。",
@@ -224,7 +306,7 @@
   ],
   "image": "/news/global-food-safety.jpg",
   "imageAlt": "蔬果食品安全實驗室檢測的生成示意圖",
-  "fetchedAt": "2026-12-01T08:32:39.350Z"
+  "fetchedAt": "2026-12-02T00:15:44.256Z"
  },
  {
   "id": "udn-news-6rqhe8",
