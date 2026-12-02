@@ -77,8 +77,8 @@ const reportSchema = z.object({
   }),
   actions: z.array(z.object({
     audience: z.enum(["採購", "餐廳／團膳", "職安／員工"]),
-    title: z.string().trim().min(2).max(40),
-    detail: z.string().trim().min(6).max(300),
+    title: z.string().trim().min(2),
+    detail: z.string().trim().min(2),
   })).min(1).max(5),
 });
 
@@ -185,6 +185,12 @@ export async function writeLocalIncidentReport(reports: NewsItem[], stats: Gener
       testResults: [],
       locations: grounded(report.facts.locations),
     },
-    actions: report.actions,
+    // The model sometimes writes a whole sentence as the action title: keep its first clause as the title.
+    actions: report.actions.map((action) => {
+      if (action.title.length <= 24) return action;
+      const [head, ...rest] = action.title.split(/[，。；]/);
+      const title = head.length <= 24 ? head : `${head.slice(0, 22)}…`;
+      return { ...action, title, detail: [rest.join("，"), action.detail].filter(Boolean).join(" ").replace(/^[，。\s]+/, "") || action.title };
+    }),
   };
 }
