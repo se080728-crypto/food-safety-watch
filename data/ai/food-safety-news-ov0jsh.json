@@ -1,0 +1,61 @@
+{
+ "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+ "generatedAt": "2026-12-02T20:55:05.628Z",
+ "sourceUrls": [
+  "https://www.foodsafetynews.com/2026/10/more-than-1-5-million-pounds-of-hot-dogs-bacon-sausage-turkey-breasts-and-more-meat-products-of-various-brands-recalled/",
+  "https://www.foodsafetynews.com/2026/09/chicken-stew-from-korea-recalled-because-of-inspection-problem/",
+  "https://www.foodsafetynews.com/2026/08/boston-company-recalls-more-than-12-tons-of-buffalo-chicken-products-because-of-lack-of-inspection/"
+ ],
+ "title": "美國召回多款即食雞肉產品因儲存溫度問題",
+ "summary": "美國農業部宣布召回多批即食雞肉產品，疑因儲存溫度不當導致食品安全風險，產品分佈於全美及香港。部分產品未經合規檢驗，存在偽造檢驗標記問題。",
+ "sections": [
+  {
+   "heading": "事件經過",
+   "body": "美國農業部食品安全部門宣布，Kayem Foods Inc. 因部分即食肉製品在儲存期間可能遭遇溫度失控，宣布召回逾150萬磅產品。涉事產品包括香腸、火腿、雞胸肉等，生產時間從2026年3月31日至10月7日，部分產品保質期長，可能已流入消費者冷凍庫或冰箱。此問題是在例行監督檢查中發現，相關產品標示有USDA檢驗廠號EST. M/P 7839、EST. P 20935A及EST. M 9520。另兩起事件分別涉及從韓國進口的即食雞肉湯產品，以及未經檢驗的冷冻牛油果雞產品，皆因生產過程缺乏合規檢驗或未經重新檢驗而被召回。"
+  },
+  {
+   "heading": "產品範圍與官方處置",
+   "body": "Kayem Foods Inc. 所召回的即食肉品，涵蓋火腿、香腸、雞胸肉等，生產日期為2026年3月31日至10月7日，標示廠號為EST. M/P 7839、EST. P 20935A及EST. M 9520，產品分送至美國境內零售與餐飲業，並出口至香港。Sempio Food Services Inc. 回收4,596磅來自韓國的即食雞肉湯，生產日期為2026年3月30日，最佳食用日期為2027年9月29日，標示韓國廠號GIA15001與運輸碼MK-2026-0422-01，分銷至美國多個州。Shanghai Ravioli Corporation 亦召回24,900磅未經檢驗的冷冻牛油果雞產品，生產期間為2025年7月8日至2026年6月29日，標示偽造廠號EST. 18004，分送至新英格蘭五州的餐飲業。"
+  },
+  {
+   "heading": "對企業供餐的影響",
+   "body": "上述事件顯示，即食肉品若未符合溫度控制或檢驗規範，可能對供餐安全造成重大風險，尤其涉及跨境進口產品時，更需嚴格驗證供應鏈與檢驗紀錄。企業在採購時應審查產品標示、檢驗廠號與生產日期，避免使用未經美國農業部認可的廠號或無有效檢驗標記的產品。此外，員工餐廳與職安單位應加強對供餐食材的來源追蹤，並建立定期稽核機制，以降低食品安全事件發生機率。"
+  }
+ ],
+ "facts": {
+  "products": [],
+  "brands": [
+   "Kayem Foods Inc.",
+   "Sempio Food Services Inc.",
+   "Shanghai Ravioli Corporation"
+  ],
+  "batchNumbers": [
+   "EST. M/P 7839",
+   "EST. P 20935A",
+   "EST. M 9520",
+   "GIA15001",
+   "MK-2026-0422-01",
+   "EST. 18004"
+  ],
+  "expiryDates": [],
+  "testResults": [],
+  "locations": []
+ },
+ "actions": [
+  {
+   "audience": "採購",
+   "title": "比對供應商產品標示",
+   "detail": "請比對所有即食肉品的廠號是否為USDA認可的廠號（如EST. M/P 7839、EST. P 20935A等），並確認無偽造或未經檢驗的廠號（如EST. 18004）"
+  },
+  {
+   "audience": "餐廳／團膳",
+   "title": "確認產品生產日期與檢驗標記",
+   "detail": "在收到食材時，請核對生產日期與標示的檢驗廠號，確保產品未在溫度失控期間儲存，且符合FSIS公告的召回範圍"
+  },
+  {
+   "audience": "職安／員工",
+   "title": "建立供應鏈追蹤清單",
+   "detail": "請與供應商確認所有即食肉品的來源、生產批次與檢驗紀錄，並建立可追溯的供應鏈清單，以應對未來可能的召回事件"
+  }
+ ]
+}
