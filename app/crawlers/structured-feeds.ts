@@ -8,7 +8,10 @@ import {
   translateEnglishEntries,
 } from "./content-utils";
 import {
+  countyFromPublisher,
   decodeEntities,
+  fetchText,
+  parseTfdaCountyNews,
   parseMsnJson,
   parseNewsSitemap,
   parseRss,
@@ -25,7 +28,7 @@ type FeedConfig = {
   name: string;
   url: string;
   additionalUrls?: string[];
-  format: "rss" | "news-sitemap" | "eu-news-page" | "yahoo-archive" | "msn-json";
+  format: "rss" | "news-sitemap" | "eu-news-page" | "yahoo-archive" | "msn-json" | "tfda-county-news";
   sourceType: NewsItem["sourceType"];
   region: string;
   language: "zh" | "en";
@@ -34,11 +37,24 @@ type FeedConfig = {
   kind?: "news" | "regulation";
   /** How far back to accept items (default 30 days). Regulation feeds update rarely, so they look further back. */
   maxAgeDays?: number;
+  /** Request timeout; government sites can be slow from GitHub's overseas machines. */
+  timeoutMs?: number;
 };
 
 const FEED_REQUEST_TIMEOUT_MS = 7_000;
 
 export const structuredFeedConfigs: FeedConfig[] = [
+  {
+    key: "tfda-county-health-news",
+    name: "縣市衛生局（食藥署彙整）",
+    url: "https://www.fda.gov.tw/TC/csmnews.aspx",
+    additionalUrls: ["https://www.fda.gov.tw/TC/csmnews.aspx?pn=2", "https://www.fda.gov.tw/TC/csmnews.aspx?pn=3"],
+    format: "tfda-county-news",
+    sourceType: "國內政府",
+    region: "台灣",
+    language: "zh",
+    timeoutMs: 20_000,
+  },
   {
     key: "tfda-food-law",
     name: "衛生福利部食品藥物管理署（食品法規）",
@@ -196,7 +212,7 @@ export const structuredFeedConfigs: FeedConfig[] = [
   {
     key: "tvbs-news",
     name: "TVBS 新聞網",
-    url: "https://news.tvbs.com.tw/crontab/sitemap/google",
+    url: "https://news.tvbs.com.tw/sitemap/news-sitemap",
     format: "news-sitemap",
     sourceType: "國內媒體",
     region: "台灣",
@@ -345,23 +361,9 @@ function tagsFor(text: string) {
 }
 
 export async function crawlStructuredFeed(config: FeedConfig): Promise<NewsItem[]> {
-  const responses = await Promise.allSettled([config.url, ...(config.additionalUrls ?? [])].map(async (url) => {
-    const controller = new AbortController();
-    const timeout = setTimeout(() => controller.abort(), FEED_REQUEST_TIMEOUT_MS);
-    try {
-      const response = await fetch(url, {
-        headers: {
-          Accept: "application/json, application/rss+xml, application/xml, text/html;q=0.9, */*;q=0.8",
-          "User-Agent": "FoodSafetyWatch/1.0 (+https://food-safety-watch-tw.se080728.chatgpt.site)",
-        },
-        signal: controller.signal,
-      });
-      if (!response.ok) throw new Error(`${config.key} returned ${response.status}`);
-      return response.text();
-    } finally {
-      clearTimeout(timeout);
-    }
-    }));
+  const government = config.sourceType === "國內政府";
+  const responses = await Promise.allSettled([config.url, ...(config.additionalUrls ?? [])].map((url) =>
+    fetchText(url, { timeoutMs: config.timeoutMs ?? (government ? 15_000 : FEED_REQUEST_TIMEOUT_MS), retries: 1 })));
   const documents = responses.flatMap((result) => result.status === "fulfilled" ? [result.value] : []);
   if (documents.length === 0) throw new Error(`${config.key} could not retrieve any feed`);
   const entries = [...new Map(documents.flatMap((document) => {
@@ -369,6 +371,7 @@ export async function crawlStructuredFeed(config: FeedConfig): Promise<NewsItem[
     if (config.format === "news-sitemap") return parseNewsSitemap(document);
     if (config.format === "eu-news-page") return parseEuNewsPage(document);
     if (config.format === "yahoo-archive") return parseYahooArchive(document);
+    if (config.format === "tfda-county-news") return parseTfdaCountyNews(document);
     return parseMsnJson(document);
   }).map((entry) => [entry.link, entry])).values()];
   const cutoff = Date.now() - (config.maxAgeDays ?? 30) * 86_400_000;
@@ -422,7 +425,7 @@ export async function crawlStructuredFeed(config: FeedConfig): Promise<NewsItem[
       return {
         id: stableId(config.key, sourceUrl),
         title,
-        source: config.name,
+        source: entry.publisher || config.name,
         sourceUrl,
         sourceType: config.sourceType,
         publishedAt: new Date(entry.publishedAt).toISOString(),
@@ -430,7 +433,7 @@ export async function crawlStructuredFeed(config: FeedConfig): Promise<NewsItem[
         riskScore,
         relevance,
         category,
-        region: config.region,
+        region: (entry.publisher && countyFromPublisher(entry.publisher)) || config.region,
         summary,
         details,
         titleIsFallback: localizedTitle.fallback,

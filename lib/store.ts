@@ -21,11 +21,12 @@ import {
   type NewsItem,
 } from "../app/data";
 import { ensureTraditionalChineseTitle, isConsentBoilerplate, summarizeNewsText } from "../app/crawlers/content-utils";
-import { clusterEventKeys } from "../app/crawlers/event-clustering";
+import { clusterEventKeys, sharedDistinctiveBigrams, titleBigrams, titleSimilarity } from "../app/crawlers/event-clustering";
 import { deriveEventKey, extractStructuredFacts } from "../app/crawlers/event-intelligence";
 import { assessRisk, rateRisk } from "../app/crawlers/risk-model";
 import { getLatestMonitoringSlot, MONITORING_GRACE_MS } from "../app/crawlers/monitoring-schedule";
 import { isPublishableFoodSafetyNews } from "../app/crawlers/news-filter";
+import { parseEffectiveDate } from "../app/crawlers/regulation-dates";
 import { monitoredChannelCount } from "../app/crawlers/structured-feeds";
 
 export type StoredReport = Omit<NewsItem, "relatedSources" | "eventSourceCount" | "reportCount"> & {
@@ -120,6 +121,7 @@ export function saveNewsItems(items: NewsItem[], now = new Date()): number {
     });
   }
   writeReports([...reports.values()]);
+  storylineCache = null;
   return accepted.length;
 }
 
@@ -147,6 +149,7 @@ function normalizeReport(report: StoredReport): NewsItem {
     riskBreakdown: rated.breakdown,
   };
   item.eventKey = report.eventKey || deriveEventKey(item, facts);
+  if (report.category === "法規更新") item.effectiveDate = parseEffectiveDate(`${title} ${summary} ${details}`, report.publishedAt);
   return item;
 }
 
@@ -225,6 +228,50 @@ export function listEvents(days = 30, now = new Date()): NewsItem[] {
   return groupNewsEvents(listReports(days, now));
 }
 
+let storylineCache: Map<string, NewsItem[]> | null = null;
+
+/**
+ * Other events about the same incident within 90 days (e.g. the weeks-long 中聯 oil case):
+ * similar headlines, or the same named brand. Oldest first, including the event itself.
+ */
+export function storylineFor(eventId: string, now = new Date()): NewsItem[] {
+  if (!storylineCache) {
+    storylineCache = new Map();
+    const events = listEvents(ARCHIVE_DAYS, now);
+    const prepared = events.map((event) => ({
+      event,
+      time: Date.parse(event.publishedAt),
+      bigrams: titleBigrams(event.title),
+      brands: new Set((event.facts?.brands ?? []).filter((brand) => brand.length >= 2)),
+    })).sort((a, b) => a.time - b.time);
+    const windowMs = 90 * DAY_MS;
+    for (let index = 0; index < prepared.length; index += 1) {
+      const current = prepared[index];
+      const related: typeof prepared = [];
+      for (let other = 0; other < prepared.length; other += 1) {
+        if (other === index) continue;
+        const candidate = prepared[other];
+        if (Math.abs(candidate.time - current.time) > windowMs) continue;
+        const sharedBrand = [...candidate.brands].some((brand) => current.brands.has(brand));
+        const similar = titleSimilarity(current.bigrams, candidate.bigrams, 10) >= 0.22
+          && sharedDistinctiveBigrams(current.bigrams, candidate.bigrams) >= 2;
+        if (sharedBrand || similar) related.push(candidate);
+      }
+      if (related.length === 0) continue;
+      const timeline = [...related, current].sort((a, b) => a.time - b.time);
+      // Keep the twelve closest in time so long sagas stay readable.
+      const nearest = timeline
+        .map((entry) => ({ entry, distance: Math.abs(entry.time - current.time) }))
+        .sort((a, b) => a.distance - b.distance)
+        .slice(0, 12)
+        .map(({ entry }) => entry)
+        .sort((a, b) => a.time - b.time);
+      storylineCache.set(current.event.id, nearest.map((entry) => entry.event));
+    }
+  }
+  return storylineCache.get(eventId) ?? [];
+}
+
 /** Maps any report id to the id of the event page that shows it. */
 export function eventIdByReportId(now = new Date()): Map<string, string> {
   const reports = listReports(ARCHIVE_DAYS, now);
@@ -270,6 +317,17 @@ export function getDashboardStats(days = 30, now = new Date()): DashboardStats {
     lastUpdatedAt: latestFetch,
     trend: [...dayMap.entries()].sort(([a], [b]) => a.localeCompare(b)).map(([dateKey, value]) => ({ dateKey, ...value })),
   };
+}
+
+/** Food regulation updates of the last year, by effective date (upcoming first, then most recent). */
+export function listRegulations(now = new Date()) {
+  const today = taipeiDateKey(now.toISOString());
+  const items = listEvents(365, now).filter((event) => event.category === "法規更新" && event.effectiveDate);
+  const upcoming = items.filter((item) => item.effectiveDate!.date > today)
+    .sort((a, b) => a.effectiveDate!.date.localeCompare(b.effectiveDate!.date));
+  const past = items.filter((item) => item.effectiveDate!.date <= today)
+    .sort((a, b) => b.effectiveDate!.date.localeCompare(a.effectiveDate!.date));
+  return { today, upcoming, past };
 }
 
 export function taipeiDateKey(iso: string) {

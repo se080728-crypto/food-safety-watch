@@ -39,7 +39,19 @@ export function titleSimilarity(a: Set<string>, b: Set<string>, minSharedWeight 
   return smaller > 0 && shared >= minSharedWeight ? shared / smaller : 0;
 }
 
-type ClusterInput = { title: string; publishedAt: string; eventKey?: string; sourceUrl: string; id: string };
+/** Number of shared bigrams that are rare in headlines (names, places, products): the signal that two stories are about the same thing. */
+// Common news wording that says nothing about which incident a story is about.
+const genericNewsBigrams = new Set(["進度", "更新", "事件", "毒事", "調查", "最新", "結果", "公布", "出爐", "持續", "說明", "回應", "業者", "民眾"]);
+
+export function sharedDistinctiveBigrams(a: Set<string>, b: Set<string>, maxFrequency = 40) {
+  let count = 0;
+  for (const bigram of a) {
+    if (b.has(bigram) && !genericNewsBigrams.has(bigram) && (commonTitleBigrams[bigram] ?? 0) <= maxFrequency) count += 1;
+  }
+  return count;
+}
+
+type ClusterInput = { title: string; publishedAt: string; eventKey?: string; sourceUrl: string; id: string; category?: string };
 
 /**
  * Assigns each report an event key. Reports already sharing an event key stay
@@ -50,7 +62,8 @@ export function clusterEventKeys(items: ClusterInput[]): string[] {
   const order = items.map((item, index) => ({
     index,
     time: new Date(item.publishedAt).getTime() || 0,
-    bigrams: titleBigrams(item.title),
+    // Regulations with similar names (e.g. several GHP rules) are different rules: never merge them by title.
+    bigrams: item.category === "法規更新" ? new Set<string>() : titleBigrams(item.title),
     key: item.eventKey || item.sourceUrl || item.id,
   })).sort((a, b) => a.time - b.time);
 

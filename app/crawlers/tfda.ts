@@ -1,10 +1,11 @@
 import type { NewsItem } from "../data";
 import { buildArticleDetails, chooseNewsImage, fetchArticleExcerpt, summarizeNewsText } from "./content-utils";
 import { deriveEventKey, extractStructuredFacts } from "./event-intelligence";
+import { fetchText } from "./feed-parsers";
 import { assessRisk } from "./risk-model";
 
 const RSS_URL = "https://www.fda.gov.tw/Tc/rssNews.ashx";
-const RSS_REQUEST_TIMEOUT_MS = 7_000;
+const RSS_REQUEST_TIMEOUT_MS = 15_000;
 const foodKeywords = [
   "食品", "食安", "餐飲", "食用", "油脂", "食用油", "沙拉油", "調合油",
   "農藥", "殘留", "蔬果", "肉品", "蛋品", "乳品", "水產", "過敏原",
@@ -92,19 +93,7 @@ function guidanceFor(category: string) {
 }
 
 export async function crawlTfda(): Promise<NewsItem[]> {
-  const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), RSS_REQUEST_TIMEOUT_MS);
-  let xml: string;
-  try {
-    const response = await fetch(RSS_URL, {
-      headers: { "User-Agent": "FoodSafetyWatch/1.0 (+https://food-safety-watch-tw.se080728.chatgpt.site)" },
-      signal: controller.signal,
-    });
-    if (!response.ok) throw new Error(`TFDA RSS returned ${response.status}`);
-    xml = await response.text();
-  } finally {
-    clearTimeout(timeout);
-  }
+  const xml = await fetchText(RSS_URL, { timeoutMs: RSS_REQUEST_TIMEOUT_MS, retries: 1 });
   const cutoff = Date.now() - 30 * 86_400_000;
 
   const matchedItems = parseRss(xml)

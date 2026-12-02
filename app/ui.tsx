@@ -8,7 +8,7 @@ const healthLabel: Record<MonitoringHealth["status"], string> = {
   overdue: "排程延遲",
 };
 
-export function SiteNav({ health, current }: { health?: MonitoringHealth; current?: "home" | "archive" }) {
+export function SiteNav({ health, current }: { health?: MonitoringHealth; current?: "home" | "archive" | "regulations" | "map" }) {
   const status = health?.status ?? "pending";
   return (
     <header className="nav">
@@ -20,8 +20,9 @@ export function SiteNav({ health, current }: { health?: MonitoringHealth; curren
         <nav className="nav-links" aria-label="主要導覽">
           <Link href="/#news" className={current === "home" ? "is-current" : undefined}>快訊</Link>
           <Link href="/#brief">每日總覽</Link>
-          <Link href="/#regulations">法規更新</Link>
+          <Link href="/regulations" className={current === "regulations" ? "is-current" : undefined}>法規日曆</Link>
           <Link href="/archive" className={current === "archive" ? "is-current" : undefined}>事件庫</Link>
+          <Link href="/map" className={current === "map" ? "is-current" : undefined}>地圖</Link>
           <Link href="/#method">處置等級</Link>
         </nav>
         <span className={`nav-status is-${status}`} title={health ? `最近排程 ${health.latestSlotLabel}` : undefined}>
@@ -45,8 +46,9 @@ export function SiteFooter({ note }: { note?: string }) {
             <strong>瀏覽</strong>
             <Link href="/#news">近 30 天快訊</Link>
             <Link href="/#brief">每日總覽</Link>
-            <Link href="/#regulations">法規更新</Link>
+            <Link href="/regulations">法規生效日曆</Link>
             <Link href="/archive">5 年事件庫</Link>
+            <Link href="/map">縣市地圖</Link>
           </div>
           <div>
             <strong>關於資料</strong>

@@ -1,5 +1,5 @@
 import Dashboard from "./Dashboard";
-import { eventIdByReportId, getDashboardStats, getMonitoringHealth, listDailySummaries, listEvents, listMonitorSummaries } from "../lib/store";
+import { eventIdByReportId, getDashboardStats, getMonitoringHealth, listDailySummaries, listEvents, listMonitorSummaries, listRegulations } from "../lib/store";
 
 export const dynamic = "force-static";
 
@@ -11,7 +11,8 @@ export default function Home() {
     .filter((event) => event.risk === "critical" || event.risk === "high")
     .sort((a, b) => rank[b.risk] - rank[a.risk] || b.riskScore - a.riskScore || b.publishedAt.localeCompare(a.publishedAt));
   // Regulation feeds update rarely, so look back a year for the latest food rule changes.
-  const regulations = listEvents(365).filter((event) => event.category === "法規更新").slice(0, 8);
+  const { upcoming, past } = listRegulations();
+  const regulations = [...upcoming, ...past].slice(0, 6);
   const eventIds = eventIdByReportId();
   // Daily highlights were grouped per day; link each one to the page of the event it belongs to.
   const dailySummaries = listDailySummaries(10).map((summary) => ({

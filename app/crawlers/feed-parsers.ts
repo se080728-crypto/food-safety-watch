@@ -1,4 +1,57 @@
-export type ParsedEntry = { title: string; link: string; description: string; publishedAt: string };
+export type ParsedEntry = { title: string; link: string; description: string; publishedAt: string; publisher?: string };
+
+export const USER_AGENT = "FoodSafetyWatch/1.0 (+https://se080728-crypto.github.io/food-safety-watch/)";
+
+/**
+ * Fetches a page as text, retrying once. Some government sites answer slowly
+ * from GitHub's overseas machines, so callers can allow a longer timeout.
+ */
+export async function fetchText(url: string, options: { timeoutMs?: number; retries?: number; accept?: string } = {}) {
+  const { timeoutMs = 7_000, retries = 1, accept = "application/json, application/rss+xml, application/xml, text/html;q=0.9, */*;q=0.8" } = options;
+  let lastError: unknown;
+  for (let attempt = 0; attempt <= retries; attempt += 1) {
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), timeoutMs);
+    try {
+      const response = await fetch(url, { headers: { Accept: accept, "User-Agent": USER_AGENT }, signal: controller.signal });
+      if (!response.ok) throw new Error(`${url} returned ${response.status}`);
+      return await response.text();
+    } catch (error) {
+      lastError = error;
+    } finally {
+      clearTimeout(timeout);
+    }
+  }
+  throw lastError instanceof Error ? lastError : new Error(`Could not fetch ${url}`);
+}
+
+/**
+ * TFDA republishes every county health bureau's food-safety press releases at
+ * https://www.fda.gov.tw/TC/csmnews.aspx as an HTML table (title, bureau, date).
+ */
+export function parseTfdaCountyNews(html: string): ParsedEntry[] {
+  const body = html.split(/<tbody>/i)[1]?.split(/<\/tbody>/i)[0] ?? "";
+  return body.split(/<tr>/i).slice(1).flatMap((row) => {
+    const link = row.match(/<a\b[^>]*href="([^"]*csmnewsContent\.aspx[^"]*)"[^>]*>([\s\S]*?)<\/a>/i);
+    const cells = [...row.matchAll(/<td\b[^>]*>([\s\S]*?)<\/td>/gi)].map((match) => plainText(match[1]));
+    const date = cells.find((cell) => /^\d{4}\/\d{2}\/\d{2}$/.test(cell));
+    if (!link || !date) return [];
+    const publisher = cells[cells.length - 2] ?? "";
+    return [{
+      title: plainText(link[2]),
+      link: new URL(decodeEntities(link[1]), "https://www.fda.gov.tw/TC/").toString(),
+      description: "",
+      publishedAt: `${date.replace(/\//g, "-")}T12:00:00+08:00`,
+      publisher,
+    }];
+  });
+}
+
+/** "臺北市政府衛生局" / "台中市衛生局" → "臺北市" / "臺中市". */
+export function countyFromPublisher(publisher: string) {
+  const match = publisher.replace(/台/g, "臺").match(/^(.{2}[縣市])/);
+  return match?.[1] ?? "";
+}
 
 export function decodeEntities(value: string) {
   const entities: Record<string, string> = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " " };

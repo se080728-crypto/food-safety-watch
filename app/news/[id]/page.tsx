@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { buildActionItems, formatDateTime, riskMeta } from "../../data";
 import { RiskBadge, SiteFooter, SiteNav } from "../../ui";
-import { ARCHIVE_DAYS, getMonitoringHealth, listEvents } from "../../../lib/store";
+import { ARCHIVE_DAYS, getMonitoringHealth, listEvents, storylineFor } from "../../../lib/store";
 
 export const dynamic = "force-static";
 export const dynamicParams = false;
@@ -45,6 +45,7 @@ export default async function NewsDetail({ params }: { params: Promise<{ id: str
   ].filter((row): row is [string, string] => Boolean(row[1]));
   const sources = item.relatedSources ?? [{ source: item.source, sourceUrl: item.sourceUrl, publishedAt: item.publishedAt, sourceType: item.sourceType }];
   const ai = item.ai;
+  const storyline = storylineFor(item.id);
   const ratingRows = breakdown?.severity ? [
     ["危害嚴重度", `S${breakdown.severity.level}・${breakdown.severity.label}`, breakdown.severity.reason],
     ["供應鏈關聯", `E${breakdown.exposure.level}・${breakdown.exposure.label}`, breakdown.exposure.reason],
@@ -83,6 +84,23 @@ export default async function NewsDetail({ params }: { params: Promise<{ id: str
             <section>
               <h2>事件內容</h2>
               {splitParagraphs(details).map((paragraph, index) => <p key={`${index}-${paragraph.slice(0, 12)}`}>{paragraph}</p>)}
+            </section>
+          )}
+
+          {storyline.length > 1 && (
+            <section>
+              <h2>事件進展</h2>
+              <p>這起事件前後共有 {storyline.length} 則相關報導，依時間排列：</p>
+              <ol className="storyline">
+                {storyline.map((step) => (
+                  <li key={step.id} className={step.id === item.id ? "is-current" : undefined}>
+                    <time dateTime={step.publishedAt}>{formatDateTime(step.publishedAt).slice(0, 10)}</time>
+                    {step.id === item.id
+                      ? <strong>{step.title}<em>本則</em></strong>
+                      : <Link href={`/news/${step.id}`}>{step.title}</Link>}
+                  </li>
+                ))}
+              </ol>
             </section>
           )}
 

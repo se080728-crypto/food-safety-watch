@@ -75,6 +75,14 @@ function articleParagraphs(html: string) {
 }
 
 // Cookie-consent and maintenance pages that some sites return instead of the article.
+/** TFDA and many government sites put the article in <div class="edit ..."> with <br> line breaks. */
+export function governmentEditorBody(html: string) {
+  const match = html.match(/<div\b[^>]*class="edit(?:\s[^"]*)?"[^>]*>([\s\S]*?)<\/div>/i);
+  if (!match) return "";
+  const text = cleanText(match[1].replace(/<br\s*\/?>/gi, "\n").replace(/<[^>]+>/g, " "));
+  return text.length >= 60 ? text : "";
+}
+
 const consentBoilerplate = /Your privacy is important to us|customi[sz]e your choices|We use cookies|管理您的隱私權設定|【暫停服務公告】|系統維護公告/i;
 
 /** True when a fetched "article" is actually a cookie-consent or maintenance page. */
@@ -96,7 +104,8 @@ export async function fetchArticleExcerpt(sourceUrl: string, fallback = "") {
     const articleBody = jsonLdArticleBody(html);
     const paragraphs = articleParagraphs(html);
     const meta = metaDescription(html);
-    const excerpt = articleBody || (paragraphs.length >= 120 ? paragraphs : meta || paragraphs);
+    const editorBody = governmentEditorBody(html);
+    const excerpt = articleBody || editorBody || (paragraphs.length >= 120 ? paragraphs : meta || paragraphs);
     return excerpt && !isConsentBoilerplate(excerpt) ? excerpt : cleanText(fallback);
   } catch {
     return cleanText(fallback);

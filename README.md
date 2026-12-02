@@ -46,6 +46,20 @@ GitHub Pages（免費網頁空間）
 
 想要更好的文筆與 AI 風險判讀，可改用付費的 Claude（`lib/ai-editor.ts`）：在 GitHub 專案的 Settings → Secrets and variables → Actions 設定 `ANTHROPIC_API_KEY`（Secret），選填 `ANTHROPIC_MODEL`、`AI_MAX_EVENTS_PER_RUN`（Variables）。設定後每輪監測會改由 Claude 撰寫。
 
+## 其他功能
+
+| 功能 | 位置 | 說明 |
+| --- | --- | --- |
+| 法規生效日曆 | `/regulations`、`app/crawlers/regulation-dates.ts` | 從公告文字找出生效日期（含民國年與中文數字），即將生效的排在前面 |
+| 事件進展時間軸 | 事件詳情頁、`storylineFor()` in `lib/store.ts` | 90 天內標題相近（至少 2 個少見字詞相同）或同品牌的事件串成時間軸 |
+| 縣市地圖 | `/map`、`app/crawlers/counties.ts` | 依標題與發布單位對應 22 縣市（含「北市」「中市」等簡稱） |
+| Excel／CSV 匯出 | 事件庫頁 | 下載目前篩選結果，含 UTF-8 BOM 讓 Excel 正確顯示中文 |
+| Email 通知 | `scripts/notify.ts` | 新的「立即處置」「今日查核」事件即時寄出；每週一寄上週摘要 |
+
+Email 通知需要在 GitHub 專案的 Settings → Secrets and variables → Actions 設定三個 Secret：`GMAIL_USER`（寄件 Gmail）、`GMAIL_APP_PASSWORD`（Gmail 應用程式密碼）、`NOTIFY_TO`（收件人，逗號分隔）。沒設定時自動略過。可用 `npm run notify -- --dry-run --weekly` 預覽信件內容。
+
+縣市衛生局新聞來自食藥署的「縣市衛生局新聞」彙整頁（`https://www.fda.gov.tw/TC/csmnews.aspx`），一個來源涵蓋全國 22 縣市。
+
 ## 資料夾
 
 | 位置 | 內容 |

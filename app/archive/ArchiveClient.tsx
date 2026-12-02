@@ -5,7 +5,7 @@ import { useEffect, useMemo, useState } from "react";
 import { MonitoringHealth, RiskLevel } from "../data";
 import { RiskBadge, SiteFooter, SiteNav } from "../ui";
 import { assetPath } from "../site-config";
-import type { ArchiveEntry } from "./archive-entry";
+import { toCsv, type ArchiveEntry } from "./archive-entry";
 
 const PAGE_SIZE = 50;
 
@@ -51,6 +51,18 @@ export default function ArchiveClient({ initialEntries, health }: { initialEntri
 
   const resetPaging = () => setVisibleCount(PAGE_SIZE);
 
+  // Downloads exactly what the filters show, for internal reports and audit records.
+  const downloadCsv = () => {
+    const pageUrl = (id: string) => `${window.location.origin}${assetPath(`/news/${id}/`)}`;
+    const blob = new Blob([toCsv(filtered, pageUrl)], { type: "text/csv;charset=utf-8" });
+    const link = document.createElement("a");
+    const today = new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Taipei" }).format(new Date());
+    link.href = URL.createObjectURL(blob);
+    link.download = `食先知事件庫-${today}.csv`;
+    link.click();
+    URL.revokeObjectURL(link.href);
+  };
+
   return (
     <>
       <SiteNav current="archive" health={health} />
@@ -74,6 +86,7 @@ export default function ArchiveClient({ initialEntries, health }: { initialEntri
             <div><strong>{filtered.filter((item) => item.risk === "critical" || item.risk === "high").length}</strong><span>高風險以上</span></div>
             <div><strong>{new Set(filtered.flatMap((item) => item.sources.length ? item.sources : [item.source])).size}</strong><span>個發布來源</span></div>
             <p className="fine">{loading ? "正在載入完整事件庫…" : loadFailed ? "完整事件庫載入失敗，目前只顯示近 30 天的事件。" : "事件已合併多家媒體的重複報導。"}</p>
+            <button type="button" className="button button-secondary export-button" onClick={downloadCsv} disabled={loading || filtered.length === 0}>下載 Excel（CSV）</button>
           </div>
 
           <div className="timeline">

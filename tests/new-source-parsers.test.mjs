@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
+import { countyFromPublisher, parseTfdaCountyNews } from "../app/crawlers/feed-parsers.ts";
 import { parseMsnJson, parseNewsSitemap, parseRss, parseYahooArchive } from "../app/crawlers/feed-parsers.ts";
 
 test("parses UDN RSS articles with exact source links", () => {
@@ -70,4 +71,16 @@ test("parses MSN article cards and removes tracking parameters", () => {
     description: "相關批次已通知通路停止販售。",
     publishedAt: "2026-07-17T03:20:00Z",
   }]);
+});
+
+test("parses the TFDA list of county health bureau press releases", () => {
+  const html = "<table><tbody>\n<tr><td class=&#39;alignCenter&#39; >1</td><td width=58%  ><img src=\"images/icon/new.gif\" width=\"22\" height=\"9\" alt=\"new\"> <a href=\"csmnewsContent.aspx?mid=267&id=t634797\" title=\"&#22025;&#32681;&#24066;&#25919;&#24220;&#34907;&#29983;&#23616;&#20844;&#24067;&#12300;115&#24180;&#24230;&#31859;&#40629;&#28629;&#35069;&#21697;&#35069;&#36896;&#26989;&#31293;&#26597;&#23560;&#26696;&#12301;&#22519;&#34892;&#32080;&#26524;\">&#22025;&#32681;&#24066;&#25919;&#24220;&#34907;&#29983;&#23616;&#20844;&#24067;&#12300;115&#24180;&#24230;&#31859;&#40629;&#28629;&#35069;&#21697;&#35069;&#36896;&#26989;&#31293;&#26597;&#23560;&#26696;&#12301;&#22519;&#34892;&#32080;&#26524;</a></td><td  >&#22025;&#32681;&#24066;&#34907;&#29983;&#23616;</td><td class=&#39;alignCenter&#39; >2026/11/30</td><tr><td class=&#39;alignCenter&#39; >2</td><td width=58%  ><img src=\"images/icon/new.gif\" width=\"22\" height=\"9\" alt=\"new\"> <a href=\"csmnewsContent.aspx?mid=267&id=t634788\" title=\"&#20013;&#24066;&#25277;&#39511;23&#20214;&#39135;&#21697;&#23481;&#22120;&#20855;&#20840;&#25976;&#21512;&#26684;&#32;&#25552;&#37266;&#27665;&#30526;&#20381;&#27161;&#31034;&#36984;&#29992;&#21450;&#20351;&#29992;\">&#20013;&#24066;&#25277;&#39511;23&#20214;&#39135;&#21697;&#23481;&#22120;&#20855;&#20840;&#25976;&#21512;&#26684; &#25552;&#37266;&#27665;&#30526;&#20381;&#27161;&#31034;&#36984;&#29992;&#21450;&#20351;&#29992;</a></td><td  >&#21488;&#20013;&#24066;&#25919;&#24220;&#34907;&#29983;&#23616;</td><td class=&#39;alignCenter&#39; >2026/11/30</td></tbody></table>";
+  const entries = parseTfdaCountyNews(html);
+  assert.equal(entries.length, 2);
+  assert.equal(entries[0].title, "嘉義市政府衛生局公布「115年度米麵濕製品製造業稽查專案」執行結果");
+  assert.equal(entries[0].publisher, "嘉義市衛生局");
+  assert.equal(entries[0].link, "https://www.fda.gov.tw/TC/csmnewsContent.aspx?mid=267&id=t634797");
+  assert.equal(entries[0].publishedAt, "2026-11-30T12:00:00+08:00");
+  assert.equal(countyFromPublisher("台中市政府衛生局"), "臺中市");
+  assert.equal(countyFromPublisher("澎湖縣衛生局"), "澎湖縣");
 });

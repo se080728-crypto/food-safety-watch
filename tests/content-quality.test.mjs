@@ -157,3 +157,23 @@ test("keeps food regulation updates and drops drug and device notices", () => {
   }
   for (const title of other) assert.equal(isFoodRegulationUpdate(title), false, title);
 });
+
+test("exports archive entries as CSV that Excel opens correctly", async () => {
+  const { toCsv } = await import("../app/archive/archive-entry.ts");
+  const csv = toCsv([{
+    id: "a1", title: "標題，含逗號與\"引號\"", risk: "high", riskScore: 70, publishedAt: "2026-12-01T03:00:00Z",
+    source: "中天新聞網", sourceUrl: "https://example.test/a", sourceType: "國內媒體", region: "台灣", category: "農藥殘留",
+    tags: [], reportCount: 2, eventSourceCount: 2, sources: ["中天新聞網", "聯合新聞網"],
+  }], (id) => `https://site.test/news/${id}/`);
+  assert.ok(csv.startsWith("﻿發布時間,處置等級"));
+  assert.match(csv, /今日查核,70,"標題，含逗號與""引號""",農藥殘留/);
+  assert.match(csv, /中天新聞網、聯合新聞網,https:\/\/example\.test\/a,https:\/\/site\.test\/news\/a1\//);
+});
+
+test("never merges different regulations that have similar names", () => {
+  const keys = clusterEventKeys([
+    { id: "a", title: "水產加工食品業應符合食品安全管制系統準則之規定", publishedAt: "2026-03-17T00:00:00Z", sourceUrl: "https://example.test/a", eventKey: "event-a", category: "法規更新" },
+    { id: "b", title: "肉類加工食品業應符合食品安全管制系統準則之規定", publishedAt: "2026-03-17T00:00:00Z", sourceUrl: "https://example.test/b", eventKey: "event-b", category: "法規更新" },
+  ]);
+  assert.notEqual(keys[0], keys[1]);
+});

@@ -289,17 +289,20 @@ export default function Dashboard({
             <div className="section-head">
               <p className="eyebrow">法規更新</p>
               <h2>新規定，提早準備。</h2>
-              <p className="section-sub">食藥署公告的食品、添加物、殘留標準與標示規定修正。採購規格與驗收檢核表請對照生效日期更新。</p>
+              <p className="section-sub">食藥署公告的食品、添加物、殘留標準與標示規定修正，即將生效的排在最前面。採購規格與驗收檢核表請對照生效日期更新。</p>
             </div>
             <div className="tile list-tile">
               {regulations.map((item) => (
                 <Link href={`/news/${item.id}`} className="list-row" key={item.id}>
-                  <time dateTime={item.publishedAt}>{shortDate(item.publishedAt)}</time>
+                  <time dateTime={item.effectiveDate?.date ?? item.publishedAt}>
+                    {item.effectiveDate ? `${shortDate(`${item.effectiveDate.date}T12:00:00+08:00`)} ${item.effectiveDate.kind === "effective" ? "生效" : "公告"}` : shortDate(item.publishedAt)}
+                  </time>
                   <span>{item.title}</span>
                   <i aria-hidden="true">›</i>
                 </Link>
               ))}
             </div>
+            <p className="list-more"><Link href="/regulations" className="text-link">查看完整法規生效日曆</Link></p>
           </section>
         )}
 

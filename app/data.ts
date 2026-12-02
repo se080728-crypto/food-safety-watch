@@ -64,6 +64,8 @@ export type NewsItem = {
   eventKey?: string;
   facts?: StructuredFacts;
   riskBreakdown?: RiskBreakdown;
+  /** For 法規更新: when the rule takes effect (or when it was announced). */
+  effectiveDate?: { date: string; kind: "effective" | "announced" };
   ai?: AiReport;
   relatedSources?: RelatedSource[];
   eventSourceCount?: number;
