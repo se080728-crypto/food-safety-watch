@@ -1,5 +1,60 @@
 [
  {
+  "id": "tvbs-news-1ed89uq",
+  "title": "影音／宗教學校傳虐待！學生控遭「灌顏料掐脖」還被迫吃發霉饅頭",
+  "source": "TVBS 新聞網",
+  "sourceUrl": "https://news.tvbs.com.tw/local/4059818",
+  "sourceType": "國內媒體",
+  "publishedAt": "2026-12-02T16:00:09.000Z",
+  "risk": "low",
+  "riskScore": 13,
+  "relevance": 33,
+  "category": "食品安全資訊",
+  "region": "台灣",
+  "summary": "雲林縣一間知名宗教寄宿學校近日遭多名畢業校友出面指控，過去在校期間不僅遭老師嚴重體罰，甚至被灌顏料、掐脖子，還被迫食用疑似變質的食物，讓校園生活宛如監獄。雲林縣府教育處副處長林慧蓉表示，將進一步釐清相關情況。",
+  "details": "雲林縣府教育處副處長林慧蓉表示，將進一步釐清相關情況，並請學校依照校園霸凌防制準則進行處理。這間位於雲林古坑的全寄宿宗教學校，近期在網路上被多位畢業數年的學生匿名指控，老師會因為情緒問題，將繪畫顏料灌進學生嘴裡，甚至掐學生脖子、進行嚴重體罰。曾就讀該校的林同學表示，學生會被打到瘀青或紅腫。另一名曾就讀的學生也指出，曾目睹老師很用力拉扯同學的手，把整個人從走廊的一邊拉到走廊另一邊。除了體罰之外，校友們還指控學校會對當時才國小、國中的學生進行人格羞辱。曾就讀該校的小于表示，學生被要求拿抹布跪在廁所擦地板，但廁所的磁磚很小塊，膝蓋很容易破皮。小于回憶，當時老師把他拎起來，指責他不認真擦地板，直接推到男廁裡面，還要求徒手刷馬桶。",
+  "titleIsFallback": false,
+  "eventKey": "event-2sfth6",
+  "facts": {
+   "products": [],
+   "brands": [],
+   "batchNumbers": [],
+   "expiryDates": [],
+   "testResults": [],
+   "locations": []
+  },
+  "riskBreakdown": {
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 1,
+    "label": "品質、標示或衛生",
+    "reason": "提及「發霉」"
+   },
+   "exposure": {
+    "level": 1,
+    "label": "間接關聯",
+    "reason": "國內事件，與公司常用品項關聯有限"
+   },
+   "status": {
+    "key": "media_report",
+    "label": "媒體或網路爆料，尚未證實"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 13,
+   "notes": [
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
+   ]
+  },
+  "whyItMatters": "事件涉及食品原料、產品管理或衛生規範，可能影響企業餐飲的採購、驗收與供餐控制。",
+  "suggestedAction": "確認公司採購與供餐品項是否涉及事件內容，保存比對結果並持續追蹤原始來源。",
+  "tags": [],
+  "image": "/news/global-food-safety.jpg",
+  "imageAlt": "國際食品安全監測的生成示意圖",
+  "fetchedAt": "2026-12-03T00:05:58.932Z"
+ },
+ {
   "id": "yahoo-taiwan-news-enfcyz",
   "title": "南投天池山莊遭控食安問題 山友12人集體腹瀉",
   "source": "Yahoo 奇摩新聞",
@@ -111,7 +166,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-02T09:06:09.545Z"
+  "fetchedAt": "2026-12-03T00:05:58.819Z"
  },
  {
   "id": "food-safety-news-17g7jll",
@@ -170,7 +225,7 @@
   ],
   "image": "/news/frozen-blueberries-recall.jpg",
   "imageAlt": "食品回收與採樣檢測的生成示意圖",
-  "fetchedAt": "2026-12-02T09:06:09.545Z"
+  "fetchedAt": "2026-12-03T00:05:58.819Z"
  },
  {
   "id": "yahoo-taiwan-news-1mwav9y",
@@ -280,7 +335,7 @@
   "tags": [],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-02T05:31:42.196Z"
+  "fetchedAt": "2026-12-03T00:05:58.966Z"
  },
  {
   "id": "setn-news-1qsdwt9",
@@ -335,7 +390,7 @@
   "tags": [],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-02T09:06:09.588Z"
+  "fetchedAt": "2026-12-03T00:05:58.863Z"
  },
  {
   "id": "msn-taiwan-news-tvvnbg",
@@ -392,7 +447,7 @@
   ],
   "image": "/news/cold-chain-meal-inspection.jpg",
   "imageAlt": "冷鏈餐食批號與品質稽查的生成示意圖",
-  "fetchedAt": "2026-12-02T05:31:42.196Z"
+  "fetchedAt": "2026-12-03T00:05:58.966Z"
  },
  {
   "id": "setn-news-qfe7g1",
@@ -451,7 +506,7 @@
   "tags": [],
   "image": "/news/cold-chain-meal-inspection.jpg",
   "imageAlt": "食品供應鏈品質查核的生成示意圖",
-  "fetchedAt": "2026-12-02T09:06:09.588Z"
+  "fetchedAt": "2026-12-03T00:05:58.863Z"
  },
  {
   "id": "tvbs-news-zkvsjs",
@@ -508,7 +563,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-02T09:06:09.668Z"
+  "fetchedAt": "2026-12-03T00:05:58.932Z"
  },
  {
   "id": "yahoo-taiwan-news-jaoc70",
@@ -563,7 +618,7 @@
   "tags": [],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-02T09:06:09.746Z"
+  "fetchedAt": "2026-12-03T00:05:59.007Z"
  },
  {
   "id": "yahoo-taiwan-news-14t01c1",
@@ -671,7 +726,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-02T09:06:09.545Z"
+  "fetchedAt": "2026-12-03T00:05:58.819Z"
  },
  {
   "id": "food-safety-news-1dtuafm",
@@ -731,7 +786,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-02T09:06:09.545Z"
+  "fetchedAt": "2026-12-03T00:05:58.819Z"
  },
  {
   "id": "cti-news-1ryoqoq",
@@ -817,7 +872,7 @@
   ],
   "image": "/news/global-food-safety.jpg",
   "imageAlt": "蔬果食品安全實驗室檢測的生成示意圖",
-  "fetchedAt": "2026-12-02T09:06:09.627Z"
+  "fetchedAt": "2026-12-03T00:05:58.897Z"
  },
  {
   "id": "udn-news-6rqhe8",
