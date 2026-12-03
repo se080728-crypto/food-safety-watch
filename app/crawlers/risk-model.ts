@@ -4,7 +4,8 @@
  * 站在公司（員工餐廳、團膳、採購）的角度回答兩個問題，再用矩陣決定處置等級：
  *   1. 危害嚴重度 S0–S4：吃下去會有多嚴重？
  *   2. 供應鏈關聯 E0–E3：這批東西有多大機會已經在我們的供應鏈裡？
- * 最後依事件狀態調整：司法或後續報導、尚未證實的網路爆料降一級。
+ * 最後依事件狀態調整：司法或後續報導最多列為持續追蹤；尚未證實的網路爆料最多列為今日查核。
+ * 危害以標題為準；保健食品、嬰幼兒奶粉、寵物食品等非餐飲品項，供應鏈關聯最多算「間接」。
  *
  * 規則版從新聞文字判斷 S、E 與狀態；有 AI 判讀時改用 AI 給的 S、E 與狀態，
  * 但等級一律由同一個矩陣計算，確保結果可以解釋、可以重現。
@@ -60,12 +61,12 @@ const scoreBands = [
 // ---------- 規則判斷 ----------
 
 const severe = /肉毒|李斯特|O157|出血性大腸|STEC|溶血性尿毒|死亡|身亡|致死|死者|病危|加護病房|甲醇|河豚|毒菇|有毒(?:菇|植物|野菜)|米酵菌酸|椰毒|氰化|大苦薯|油桐|botulism|listeria|death|died|fatal|hemolytic/i;
-const acute = /食物中毒|食品中毒|中毒|集體(?:腹瀉|不適)|上吐下瀉|腹瀉|嘔吐|送醫|住院|就醫|沙門|諾羅|金黃色葡萄球菌|仙人掌桿菌|腸炎弧菌|曲狀桿菌|組織胺|A型肝炎|甲型肝炎|環孢子蟲|過敏原|過敏警報|未(?:標示|申報).{0,8}(?:花生|牛奶|乳|蛋|麩質|小麥|堅果|大豆|甲殼|芝麻)|玻璃|金屬(?:片|異物|碎)|outbreak|salmonella|norovirus|allergen|undeclared|hepatitis|cyclospora|glass|metal fragment/i;
+const acute = /食物中毒|食品中毒|中毒|(?:腸胃|身體|多人|集體)?不適|吊點滴|集體(?:腹瀉|不適)|上吐下瀉|腹瀉|嘔吐|送醫|住院|就醫|沙門|諾羅|金黃色葡萄球菌|仙人掌桿菌|腸炎弧菌|曲狀桿菌|組織胺|A型肝炎|甲型肝炎|環孢子蟲|過敏原|過敏警報|未(?:標示|申報).{0,8}(?:花生|牛奶|乳|蛋|麩質|小麥|堅果|大豆|甲殼|芝麻)|玻璃|金屬(?:片|異物|碎)|outbreak|salmonella|norovirus|allergen|undeclared|hepatitis|cyclospora|glass|metal fragment/i;
 const chemical = /苯駢芘|苯\s*[(（]a[)）]\s*駢芘|戴奧辛|重金屬|鎘|鉛|汞|無機砷|黃麴毒素|棒曲|赭麴|農藥|殘留|動物用藥|抗生素|禁藥|硝基呋喃|孔雀綠|甲醛|蘇丹|工業用|非法添加|違法添加|塑化劑|三聚氰胺|致癌|二氧化硫|漂白劑|過氧化氫|雙氧水|防腐劑|苯甲酸|己二烯酸|甜味劑|色素|溶出|蒸發殘渣|龍葵鹼|環氧乙烷|磷酸鹽|aflatoxin|dioxin|cadmium|pesticide|carcinogen/i;
-const quality = /過期|逾期|標示|蟑螂|老鼠|鼠|發霉|長霉|異物|菜瓜布|頭髮|蟲|大腸桿菌群|生菌數|腸桿菌科|衛生(?:缺失|不佳|堪憂)|缺失|不合格|不符(?:規定)?|違規|開罰|勒令|停業|稽查/;
-const routinePass = /(?:全數|均|皆|全部)(?:合格|符合規定|未檢出)|100\s*[％%]\s*合格/;
+const quality = /臭酸|酸敗|腐敗|變質|過期|逾期|標示|蟑螂|老鼠|鼠|發霉|長霉|異物|菜瓜布|頭髮|蟲|大腸桿菌群|生菌數|腸桿菌科|衛生(?:缺失|不佳|堪憂)|缺失|不合格|不符(?:規定)?|違規|開罰|勒令|停業|稽查/;
+const routinePass = /(?:全數|均|皆|全部|全)(?:合格|符合規定|未檢出)|100\s*[％%]\s*合格|無.{0,12}(?:超標|不合格)(?:事件|情形)?(?:$|[，,、\s])/;
 // 政策、評論、產業與宣導：標題沒有具體不合格或危害時，不需要公司採取行動。
-const commentary = /[一二三四五六七八九十\d]要[一二三四五六七八九十\d]不|防範|預防|防食物中毒|\d+大措施|措施|零時差|新制|漏洞|[？?]\s*$|民調|朝野|修法|法案|立委|議員|市長|股票|股本|營收|虧損|減碳|SAF|會議|記者會|說明會|研討會|宣導|呼籲|強化.{0,6}(?:防護|機制|措施|防線)|實驗室|輔導|爭取|專訪|周報|週報|懶人包|一次看|時間軸|示警|提醒|教戰|怎麼|如何/;
+const commentary = /[一二三四五六七八九十\d]要[一二三四五六七八九十\d]不|防範|預防|防食物中毒|\d+大措施|措施|零時差|新制|漏洞|[？?]\s*$|民調|朝野|修法|法案|立委|議員|市長|股票|股本|營收|虧損|減碳|SAF|會議|記者會|說明會|研討會|宣導|呼籲|強化.{0,6}(?:防護|機制|措施|防線)|實驗室|輔導|爭取|專訪|周報|週報|懶人包|一次看|時間軸|示警|提醒|教戰|怎麼|如何|制度|防.{0,4}風險|風險警示|警示|研究|專家|醫師|教授|營養師|誤傳|謠言|闢謠|假訊息|不實|籲|罰鍰|修正案|修法|訴訟|協商|道歉|義務|生質柴油|查水表|銷毀|損失|股東|偵結|調整配方/;
 const failure = /不合格|不符|超標|檢出|驗出|違規/;
 
 // 動物疫病不是人吃的食安危害；自己採摘或非市售來源與公司供應鏈無關。
@@ -78,10 +79,17 @@ const taiwanLink = /台灣|臺灣|國內|食藥署|衛生局|食安處|農業部
 const cateringCategory = /食用油|沙拉油|大豆油|調和油|苦茶油|麻油|胡麻油|豬油|油品|肉|雞|豬|牛|羊|鴨|蛋|蔬|菜|果|米|麵|粉|豆|醬|調味|鹽|糖|水產|海鮮|魚|蝦|蟹|貝|乳|奶|便當|餐盒|團膳|午餐|熱食部|員工餐廳|自助餐|麵包|吐司|飲用水|冰塊/;
 // 產品已在國內流通：回收、下架、流向、通路等。
 const distribution = /流向|下游|回收|召回|下架|全台|全國|多縣市|跨縣市|通路|批發|上游|原料(?:供應|來源)|供應(?:商|給|鏈)|量販|好市多|全聯|家樂福|超市|超商|團膳業者|餐盒(?:工廠|業者)|nationwide|distributed/;
+// 標題寫出「已經流到市面」才算可能在公司供應鏈：只寫團膳業者、供應商出事，屬於同業或間接關聯。
+const distributionInTitle = /流向|下游|回收|召回|下架|全台|全國|多縣市|跨縣市|通路|批發|量販|好市多|全聯|家樂福|超市|超商|nationwide|distributed/i;
 // 單一店家或攤商：與公司供應鏈只有間接關聯。
-const singleVendor = /夜市|攤商|攤販|小吃|名店|老店|餐廳|飯店|婚宴|會館|火鍋|熱炒|燒肉|飲料店|手搖|麵店|早餐店|食堂|共餐|據點|門市|分店|麥當勞|肯德基|SUBWAY|星巴克|壽司郎/;
+const singleVendor = /便當(?!工廠)|店|辦桌|外燴|山莊|民宿|旅館|茶室|羊肉爐|餐館|夜市|攤商|攤販|小吃|名店|老店|餐廳|飯店|婚宴|會館|火鍋|熱炒|燒肉|飲料店|手搖|麵店|早餐店|食堂|共餐|據點|門市|分店|麥當勞|肯德基|SUBWAY|星巴克|壽司郎/;
 // 例行抽驗、稽查結果清單。
 const inspectionList = /抽驗結果|稽查結果|(?:抽驗|抽檢|抽查|稽查|驗).{0,3}[\d一二三四五六七八九十百]+\s*(?:件|項|批)|名單|專案抽驗|專案稽查/;
+// 不是公司餐飲會採購或供應的產品：保健食品、嬰幼兒或特殊營養品、寵物食品等。
+const nonCateringProduct = /益生菌|保健(?:食品|品)|膠囊|錠劑|孕哺|嬰兒|嬰幼兒|配方(?:奶|食品)|寵物|飼料|減肥|瘦身|酵素|營養補充|膳食補充|健康食品|代餐|電子菸|中藥|藥膳包|香氛|口罩|爽身粉|化妝品|牙膏/;
+const notFoodAtAll = /電子菸|香氛|口罩|爽身粉|化妝品|牙膏|寵物|飼料/;
+// 標題中的具體事件訊號：有這些，才可以參考內文提到的危害。
+const incidentInTitle = /不合格|不符|超標|檢出|驗出|中毒|腹瀉|送醫|下架|回收|召回|[污汙]染|添加|殘留|過期|流向|退換貨|追查|問題油|毒油|致癌油/;
 const institutional = /團膳|學校午餐|營養午餐|熱食部|員工餐廳|餐盒|便當工廠|中央廚房/;
 const followUp = /恢復|重新上架|准.{0,8}上架|解除|判\s*\d|判.{0,3}(?:年|月)|理賠|墊付|起訴|判決|判處|宣判|求刑|判刑|定讞|求償|賠償|交保|偵結|上訴|一審|二審|三審|地檢|審判|國賠|聲請|訴願/;
 const investigating = /疑似|疑|調查中|待驗|送驗|釐清|追查|研判/;
@@ -111,14 +119,26 @@ export function inferRiskSignals(input: { title: string; text: string; sourceTyp
     return { severity: 0, severityReason: "法規修正，非食安事件", exposure: 2, exposureReason: "適用國內食品業者", status: "regulation" };
   }
 
+  // 危害以標題為準：內文常順帶提到其他危害（例如標示違規的新聞順便解釋過敏原）。
+  // 標題沒有寫出明確危害、但有具體的不合格或下架訊號時，才參考內文，且最多算「化學或長期風險」。
+  const severityOf = (value: string): [SeverityLevel, string] => {
+    for (const [level, pattern] of [[4, severe], [3, acute], [2, chemical], [1, quality]] as const) {
+      const hit = firstMatch(pattern, value);
+      if (hit) return [level, hit];
+    }
+    return [0, ""];
+  };
+  const [titleLevel, titleHit] = severityOf(title);
+  const [bodyLevel, bodyHit] = severityOf(body.slice(0, 200));
   let severity: SeverityLevel = 0;
   let severityReason = "未提及具體危害";
-  for (const [level, pattern] of [[4, severe], [3, acute], [2, chemical], [1, quality]] as const) {
-    const hit = firstMatch(pattern, text);
-    if (hit) { severity = level; severityReason = `提及「${hit}」`; break; }
-  }
+  if (titleLevel > 0) { severity = titleLevel; severityReason = `標題提及「${titleHit}」`; }
+  // 標題只寫「稽查」「違規」或沒寫危害，但有下架、流向等具體訊號時，參考內文。
+  if (titleLevel < 2 && bodyLevel > titleLevel && incidentInTitle.test(title)) { severity = Math.min(bodyLevel, 2) as SeverityLevel; severityReason = `內文提及「${bodyHit}」`; }
   if (animalDisease.test(title) && !/中毒|食物/.test(title)) { severity = 0; severityReason = "動物疫病，非人類食安危害"; }
-  const passOnly = routinePass.test(text) && !failure.test(title);
+  // 「無組織胺超標」「未檢出」是合格的寫法，不算不合格。
+  const titleFailure = failure.test(title.replace(/(?:無|未|沒有).{0,12}(?:超標|不合格|檢出|驗出)/g, ""));
+  const passOnly = routinePass.test(text) && !titleFailure;
   if (passOnly) { severity = 0; severityReason = "抽驗結果全數合格"; }
 
   const international = sourceType === "國際機構" || sourceType === "國際媒體";
@@ -138,29 +158,35 @@ export function inferRiskSignals(input: { title: string; text: string; sourceTyp
   } else {
     const catering = cateringCategory.test(text);
     const distributed = distribution.test(text);
-    const vendor = singleVendor.test(title) && !/原料|供應商|上游|批發/.test(title);
+    const vendor = singleVendor.test(title) && !/原料|供應商|上游|批發/.test(title) && !institutional.test(title);
     const spreadInTitle = /流向|下游|召回|回收|波及|(?:下架|銷毀).{0,12}(?:公斤|kg|噸|萬瓶|批)|(?:公斤|kg|噸).{0,6}(?:下架|回收)/i.test(title);
     if (inspectionList.test(title) && !spreadInTitle) {
       exposure = 1; exposureReason = "例行抽驗或稽查結果，涉及特定業者";
     } else if (vendor) {
       exposure = 1; exposureReason = "單一店家或餐飲業者，與公司供應鏈關聯有限";
-    } else if (catering && distributed) {
-      exposure = 3; exposureReason = `常用餐飲原料，且「${firstMatch(distribution, text)}」`;
+    } else if (catering && distributionInTitle.test(title)) {
+      exposure = 3; exposureReason = `常用餐飲原料，且「${firstMatch(distributionInTitle, title)}」`;
     } else if (institutional.test(text)) {
       exposure = 2; exposureReason = "與公司相同的大量供餐型態";
     } else if (catering || distributed) {
-      exposure = 2; exposureReason = catering ? "國內常用餐飲品項，流通範圍有限或未明" : "國內多通路流通的產品";
+      exposure = 2; exposureReason = catering ? (distributed ? `常用餐飲原料，內文提及「${firstMatch(distribution, text)}」，需確認是否在公司供應鏈` : "國內常用餐飲品項，流通範圍有限或未明") : "國內多通路流通的產品";
     } else {
       exposure = 1; exposureReason = "國內事件，與公司常用品項關聯有限";
     }
   }
 
+  if (exposure > 1 && nonCateringProduct.test(title) && !/團膳|午餐|便當|餐盒|員工餐廳/.test(title)) {
+    const product = firstMatch(nonCateringProduct, title);
+    exposure = notFoodAtAll.test(product) ? 0 : 1;
+    exposureReason = `「${product}」不是公司餐飲會採購的品項`;
+  }
+
   let status: EventStatus;
   if (passOnly) status = "routine_pass";
-  else if (commentary.test(title) && !failure.test(title) && !/中毒|回收|召回|下架|送醫/.test(title)) status = "commentary";
+  else if (commentary.test(title) && !titleFailure && !/中毒|回收|召回|下架|送醫/.test(title)) status = "commentary";
   else if (followUp.test(title)) status = "follow_up";
   else if (sourceType === "國內政府" || sourceType === "國際機構" || officialActor.test(text)) {
-    status = investigating.test(title) && !failure.test(title) ? "official_investigating" : "official_confirmed";
+    status = investigating.test(title) && !titleFailure ? "official_investigating" : "official_confirmed";
   } else if (allegation.test(text)) status = "media_report";
   else status = investigating.test(title) ? "official_investigating" : "media_report";
 
@@ -173,7 +199,7 @@ export function inferRiskSignals(input: { title: string; text: string; sourceTyp
 export function rateRisk(signals: RiskSignals, facts?: StructuredFacts, source: "rules" | "ai" = "rules"): { risk: RiskLevel; riskScore: number; breakdown: RiskBreakdown } {
   let level = actionMatrix[signals.severity][signals.exposure];
   const adjustments: string[] = [];
-  if (signals.status === "follow_up" && level > 0) { level -= 1; adjustments.push("司法或後續報導，降一級"); }
+  if (signals.status === "follow_up" && level > 0) { level = Math.min(level - 1, 1); adjustments.push("司法或後續報導，降級且最多列為持續追蹤"); }
   if (signals.status === "media_report" && level === 3) { level = 2; adjustments.push("尚未經官方證實，暫列今日查核"); }
   if (signals.status === "regulation" || signals.status === "routine_pass" || signals.status === "commentary") level = 0;
 

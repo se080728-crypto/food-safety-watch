@@ -64,3 +64,31 @@ test("scores stay inside each level's band and rise with severity", () => {
   const signals = inferRiskSignals({ title: "海漂豬檢出非洲豬瘟", text: "海漂豬檢出非洲豬瘟", sourceType: "國內政府" });
   assert.equal(signals.severity, 0);
 });
+
+test("products a company kitchen does not buy never trigger action", () => {
+  const probiotic = rate("益生菌產品標示違規事件：小松孕哺兒與潭酵天地遭罰", "產品標示不實，另提醒消費者注意過敏原與塑化劑。", "國內媒體");
+  assert.equal(probiotic.risk, "low");
+  assert.equal(probiotic.breakdown.exposure.level, 1);
+  const powder = rate("嬌生砸1778億天價和解！爽身粉致癌爭議有望落幕");
+  assert.equal(powder.breakdown.exposure.level, 0);
+});
+
+test("hazards mentioned only in the article body do not inflate a labelling case", () => {
+  const sauce = rate("牛頭牌沙茶醬、三媽豆瓣醬標示違規 台南、彰化遭罰", "衛生局說明甜味劑、防腐劑應依規定標示。");
+  assert.equal(sauce.breakdown.severity.level, 1);
+  assert.notEqual(sauce.risk, "high");
+});
+
+test("passing inspections, rumours and verdicts are not alerts", () => {
+  assert.equal(rate("台東校園午餐抽驗全合格，無細菌或防腐劑超標").risk, "low");
+  assert.equal(rate("台北市水產品抽驗全數合格，無組織胺超標事件", "", "國內政府").risk, "low");
+  assert.equal(rate("宜蘭羊肉爐業者疑似掛羊頭賣狗肉 網絡流傳頭顱訊息經查屬誤傳").risk, "low");
+  assert.equal(rate("寶林茶室粿條污染致6死27傷 負責人判1年10月").risk === "high", false);
+});
+
+test("a body hazard counts when the headline reports a recall or distribution list", () => {
+  const flow = rate("食藥署公布問題大豆沙拉油流向 竹市跨局處擴大稽查 全面停用、下架問題品項", "中聯油脂大豆沙拉油檢出苯駢芘超標。", "國內政府");
+  assert.equal(flow.risk, "critical");
+  const caterer = rate("天母國中學生午餐不適 該校團膳業者愛欣食品遭稽查");
+  assert.equal(caterer.risk, "high");
+});

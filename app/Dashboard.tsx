@@ -335,7 +335,7 @@ export default function Dashboard({
           <div className="section-head">
             <p className="eyebrow">處置等級</p>
             <h2>兩個問題，決定要不要動。</h2>
-            <p className="section-sub">站在公司把關食安的角度，每起事件先判斷「吃到會有多嚴重」與「這批東西有多大機會已在我們的供應鏈」，再對照下表決定處置等級。司法後續與尚未證實的爆料會降一級。</p>
+            <p className="section-sub">站在公司把關食安的角度，每起事件先判斷「吃到會有多嚴重」與「這批東西有多大機會已在我們的供應鏈」，再對照下表決定處置等級。危害以標題寫出的為準；保健食品、嬰幼兒奶粉、寵物食品等公司不會採購的品項，以及單一店家的事件，關聯只算間接。抽驗全數合格、闢謠、評論與司法後續不列為需要處置。</p>
           </div>
           <div className="tile matrix-tile">
             <table className="matrix">
