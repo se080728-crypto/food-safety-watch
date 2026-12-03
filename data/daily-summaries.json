@@ -1,7 +1,51 @@
 [
  {
+  "dateKey": "2026-12-03",
+  "generatedAt": "2026-12-03T09:05:52.793Z",
+  "articleCount": 13,
+  "reportCount": 19,
+  "highRiskCount": 3,
+  "sourceCount": 9,
+  "headline": "今日 3 個高風險以上事件需優先處理",
+  "overview": "今日共整理 13 個食安事件、19 則來源報導，來自 9 個發布來源，其中高風險以上 3 個。主要議題為產品下架／回收、稽查／抽驗、食品中毒／微生物；影響區域以台灣、國際、臺南市為主。 優先關注「台東校園午餐抽驗全合格，無細菌或防腐劑超標」。",
+  "categorySummary": "主要議題為產品下架／回收、稽查／抽驗、食品中毒／微生物；影響區域以台灣、國際、臺南市為主。",
+  "highlights": [
+   {
+    "id": "yahoo-taiwan-news-1h1g4kh",
+    "title": "台東校園午餐抽驗全合格，無細菌或防腐劑超標",
+    "risk": "critical"
+   },
+   {
+    "id": "cti-news-1r4wgze",
+    "title": "超商即食雞胸肉暗藏肉毒桿菌風險",
+    "risk": "high"
+   },
+   {
+    "id": "tfda-county-health-news-1ci51va",
+    "title": "台南市益生菌與發酵產品標示違規被罰",
+    "risk": "high"
+   },
+   {
+    "id": "food-safety-news-172uafy",
+    "title": "美國發現大腸桿菌O145:H28新疫情，源頭未明",
+    "risk": "medium"
+   },
+   {
+    "id": "setn-news-1pu51zz",
+    "title": "雲林斗六豆漿店奶茶出現壁虎疑雲，衛生局將稽查",
+    "risk": "medium"
+   }
+  ],
+  "actions": [
+   "同步修正菜單與現場標示：核對外包餐點、半成品與調味料的過敏原聲明，更新菜單、餐牌及點餐系統，並通知第一線供餐人員。",
+   "避免交叉接觸：疑似品項停用後，同步清潔接觸器具與工作區，確認替代食材沒有共線生產或相同過敏原風險。",
+   "完成品項比對並留下紀錄：以「稽查揪11件益生菌標示不合格 知名品牌3產品違規遭罰9萬元」中的品牌、批號、產地、供應商與有效日期逐項比對採購及庫存；即使未命中，也保存查核日期與結果。",
+   "追到供應批次與產地：以進貨單確認品名、產地、供應日期與供應商；命中公告品項時先停用，並向供應商確認退貨與替代批次。"
+  ]
+ },
+ {
   "dateKey": "2026-12-02",
-  "generatedAt": "2026-12-03T08:05:59.105Z",
+  "generatedAt": "2026-12-03T09:05:52.793Z",
   "articleCount": 6,
   "reportCount": 9,
   "highRiskCount": 2,
@@ -43,7 +87,7 @@
  },
  {
   "dateKey": "2026-12-01",
-  "generatedAt": "2026-12-03T08:05:59.105Z",
+  "generatedAt": "2026-12-03T09:05:52.793Z",
   "articleCount": 7,
   "reportCount": 7,
   "highRiskCount": 1,
@@ -85,7 +129,7 @@
  },
  {
   "dateKey": "2026-11-30",
-  "generatedAt": "2026-12-03T08:05:59.105Z",
+  "generatedAt": "2026-12-03T09:05:52.793Z",
   "articleCount": 11,
   "reportCount": 14,
   "highRiskCount": 1,
@@ -128,7 +172,7 @@
  },
  {
   "dateKey": "2026-11-29",
-  "generatedAt": "2026-12-03T08:05:59.105Z",
+  "generatedAt": "2026-12-03T09:05:52.793Z",
   "articleCount": 3,
   "reportCount": 3,
   "highRiskCount": 1,
@@ -160,7 +204,7 @@
  },
  {
   "dateKey": "2026-11-28",
-  "generatedAt": "2026-12-03T08:05:59.105Z",
+  "generatedAt": "2026-12-03T09:05:52.793Z",
   "articleCount": 2,
   "reportCount": 2,
   "highRiskCount": 0,
@@ -188,7 +232,7 @@
  },
  {
   "dateKey": "2026-11-27",
-  "generatedAt": "2026-12-03T08:05:59.105Z",
+  "generatedAt": "2026-12-03T09:05:52.793Z",
   "articleCount": 4,
   "reportCount": 5,
   "highRiskCount": 1,
@@ -225,7 +269,7 @@
  },
  {
   "dateKey": "2026-11-26",
-  "generatedAt": "2026-12-03T08:05:59.105Z",
+  "generatedAt": "2026-12-03T09:05:52.793Z",
   "articleCount": 7,
   "reportCount": 7,
   "highRiskCount": 0,
@@ -267,18 +311,18 @@
  },
  {
   "dateKey": "2026-11-25",
-  "generatedAt": "2026-12-03T08:05:59.105Z",
+  "generatedAt": "2026-12-03T09:05:52.793Z",
   "articleCount": 4,
   "reportCount": 4,
   "highRiskCount": 0,
   "sourceCount": 2,
   "headline": "今日共掌握 4 個食安事件，未見高風險事件",
-  "overview": "今日共整理 4 個食安事件、4 則來源報導，來自 2 個發布來源，其中高風險以上 0 個。主要議題為食品安全資訊、產品下架／回收；影響區域以國際、美國為主。 優先關注「Abdallah Candies 巧克力堅果棒未申報核桃，美國多地召回」。",
+  "overview": "今日共整理 4 個食安事件、4 則來源報導，來自 2 個發布來源，其中高風險以上 0 個。主要議題為食品安全資訊、產品下架／回收；影響區域以國際、美國為主。 優先關注「美國召回含未標示過敏原的預製補充品與調味醬料」。",
   "categorySummary": "主要議題為食品安全資訊、產品下架／回收；影響區域以國際、美國為主。",
   "highlights": [
    {
     "id": "import-p2jsug",
-    "title": "Abdallah Candies 巧克力堅果棒未申報核桃，美國多地召回",
+    "title": "美國召回含未標示過敏原的預製補充品與調味醬料",
     "risk": "low"
    },
    {
@@ -304,7 +348,7 @@
  },
  {
   "dateKey": "2026-11-24",
-  "generatedAt": "2026-12-03T08:05:59.105Z",
+  "generatedAt": "2026-12-03T09:05:52.793Z",
   "articleCount": 13,
   "reportCount": 16,
   "highRiskCount": 1,
@@ -319,13 +363,13 @@
     "risk": "critical"
    },
    {
-    "id": "yahoo-taiwan-news-v0r4k9",
-    "title": "高雄前鎮飯店疑似食品中毒 被查驗食材與環境",
+    "id": "import-jomlin",
+    "title": "美國Prime Food Processing召回未徹底去內臟的乾製鯨魚與鰕虎魚",
     "risk": "medium"
    },
    {
-    "id": "import-jomlin",
-    "title": "超商即食雞胸肉暗藏肉毒桿菌風險",
+    "id": "yahoo-taiwan-news-v0r4k9",
+    "title": "高雄前鎮飯店疑似食品中毒 被查驗食材與環境",
     "risk": "medium"
    },
    {
@@ -347,7 +391,7 @@
  },
  {
   "dateKey": "2026-11-23",
-  "generatedAt": "2026-12-03T08:05:59.105Z",
+  "generatedAt": "2026-12-03T09:05:52.793Z",
   "articleCount": 14,
   "reportCount": 17,
   "highRiskCount": 1,
