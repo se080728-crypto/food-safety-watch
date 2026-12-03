@@ -1,372 +1,232 @@
 {
- "runAt": "2026-12-03T01:06:36.292Z",
+ "runAt": "2026-12-03T03:07:07.015Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 906,
- "pendingAfter": 870,
- "written": 36,
+ "pendingBefore": 871,
+ "pendingAfter": 849,
+ "written": 22,
  "failed": 0,
- "minutes": 45.3,
- "averageSeconds": 76,
+ "minutes": 45.7,
+ "averageSeconds": 125,
  "items": [
   {
-   "id": "tvbs-news-1ed89uq",
-   "seconds": 67,
+   "id": "yahoo-taiwan-news-1lrzn5h",
+   "seconds": 101,
    "ok": true,
-   "title": "雲林宗教學校畢業生指控體罰與食用發霉饅頭",
-   "promptTokens": 711,
-   "outputTokens": 682,
-   "promptPerSecond": 75,
-   "outputPerSecond": 12.1
+   "title": "麗富康回收保健食品空瓶推動永續行動",
+   "promptTokens": 554,
+   "outputTokens": 623,
+   "promptPerSecond": 76,
+   "outputPerSecond": 6.7
   },
   {
    "id": "us-fda-food-recalls-68wwge",
-   "seconds": 88,
-   "ok": true,
-   "title": "美國召回含未標示過敏原的穀物鬆餅、巧克力布丁與預製補充品",
-   "promptTokens": 659,
-   "outputTokens": 876,
-   "promptPerSecond": 67,
-   "outputPerSecond": 11.3
-  },
-  {
-   "id": "cti-news-ha5lc3",
-   "seconds": 45,
-   "ok": true,
-   "title": "台中警追捕失聯移工 未提及食品安全問題",
-   "promptTokens": 246,
-   "outputTokens": 503,
-   "promptPerSecond": 69,
-   "outputPerSecond": 12.7
-  },
-  {
-   "id": "yahoo-taiwan-news-1361o9k",
-   "seconds": 63,
-   "ok": true,
-   "title": "台中臭臭鍋外帶鴨血豆腐鍋撈出塑膠勾",
-   "promptTokens": 319,
-   "outputTokens": 686,
-   "promptPerSecond": 69,
-   "outputPerSecond": 12
-  },
-  {
-   "id": "yahoo-taiwan-news-cs5yyl",
-   "seconds": 59,
-   "ok": true,
-   "title": "台中連鎖小火鍋外帶撈出白色掛勾",
-   "promptTokens": 248,
-   "outputTokens": 639,
-   "promptPerSecond": 68,
-   "outputPerSecond": 11.6
-  },
-  {
-   "id": "food-safety-news-12glh5f",
-   "seconds": 68,
-   "ok": true,
-   "title": "英國Pop Inn Café奶昔含微量樹仁引過敏死亡事件",
-   "promptTokens": 357,
-   "outputTokens": 697,
-   "promptPerSecond": 68,
-   "outputPerSecond": 11.1
-  },
-  {
-   "id": "food-safety-news-14lv371",
-   "seconds": 53,
-   "ok": true,
-   "title": "沃尔玛美國田納西配送中心30人報稱食源性疾病",
-   "promptTokens": 157,
-   "outputTokens": 598,
-   "promptPerSecond": 66,
-   "outputPerSecond": 12
-  },
-  {
-   "id": "ebc-news-8c5i6d",
-   "seconds": 97,
-   "ok": true,
-   "title": "室內隱形過敏原警示：塵蟎、黴菌、蟑螂與甲醛問題",
-   "promptTokens": 1062,
-   "outputTokens": 823,
-   "promptPerSecond": 64,
-   "outputPerSecond": 10.2
-  },
-  {
-   "id": "hong-kong-cfs-food-alerts-1v4m6o8",
-   "seconds": 80,
-   "ok": true,
-   "title": "香港檢出公和荳品廠玫瑰腐乳過量蠟樣芽孢桿菌",
-   "promptTokens": 583,
-   "outputTokens": 778,
-   "promptPerSecond": 66,
-   "outputPerSecond": 11.4
-  },
-  {
-   "id": "yahoo-taiwan-news-1vt1nxw",
-   "seconds": 75,
-   "ok": true,
-   "title": "日本樂天Coolish冰淇淋發現血液異物，業者稱無回收計畫",
-   "promptTokens": 510,
-   "outputTokens": 749,
-   "promptPerSecond": 68,
-   "outputPerSecond": 11.2
-  },
-  {
-   "id": "who-news-dz5wmg",
-   "seconds": 59,
-   "ok": true,
-   "title": "WHO 推出健康數據技術包強化全球防疫數據管理",
-   "promptTokens": 269,
-   "outputTokens": 646,
-   "promptPerSecond": 67,
-   "outputPerSecond": 11.8
-  },
-  {
-   "id": "yahoo-taiwan-news-bsux3q",
-   "seconds": 71,
-   "ok": true,
-   "title": "日本樂天Coolish香草冰品檢出血液，暫不回收",
-   "promptTokens": 709,
-   "outputTokens": 666,
-   "promptPerSecond": 66,
-   "outputPerSecond": 11.4
-  },
-  {
-   "id": "yahoo-taiwan-news-jngutv",
-   "seconds": 65,
-   "ok": true,
-   "title": "網購劣質餐具與保養品含重金屬及塑化劑風險",
-   "promptTokens": 295,
-   "outputTokens": 710,
-   "promptPerSecond": 67,
-   "outputPerSecond": 11.9
-  },
-  {
-   "id": "food-safety-news-n64e91",
-   "seconds": 73,
-   "ok": true,
-   "title": "美國Walker’s南瓜汁因疑似肉毒桿菌污染宣布回收",
-   "promptTokens": 181,
-   "outputTokens": 815,
-   "promptPerSecond": 70,
-   "outputPerSecond": 11.7
-  },
-  {
-   "id": "import-i45euk",
-   "seconds": 84,
-   "ok": true,
-   "title": "美國Krasnyi Oktyabr回收兩款冷煙水產品因李斯特菌污染風險",
-   "promptTokens": 658,
-   "outputTokens": 753,
-   "promptPerSecond": 65,
-   "outputPerSecond": 10.2
-  },
-  {
-   "id": "setn-news-ytubi",
-   "seconds": 87,
-   "ok": true,
-   "title": "出國伴手禮須謹慎！肉製品與植物類食品違規帶入境風險高",
-   "promptTokens": 440,
-   "outputTokens": 819,
-   "promptPerSecond": 67,
-   "outputPerSecond": 10.2
-  },
-  {
-   "id": "import-1xfc0h2",
-   "seconds": 52,
-   "ok": true,
-   "title": "美國發布水產品食品安全警示",
-   "promptTokens": 268,
-   "outputTokens": 538,
-   "promptPerSecond": 65,
-   "outputPerSecond": 11.4
-  },
-  {
-   "id": "setn-news-1qv9vzc",
-   "seconds": 57,
-   "ok": true,
-   "title": "澳洲男子用餐時因女友過度親吻中風死亡",
-   "promptTokens": 399,
-   "outputTokens": 593,
-   "promptPerSecond": 66,
-   "outputPerSecond": 11.9
-  },
-  {
-   "id": "import-tgeadh",
-   "seconds": 105,
-   "ok": true,
-   "title": "美國召回兩款萵苣種子因沙門氏菌污染風險",
-   "promptTokens": 864,
-   "outputTokens": 934,
-   "promptPerSecond": 65,
-   "outputPerSecond": 10.2
-  },
-  {
-   "id": "hong-kong-cfs-food-alerts-qeq4b3",
-   "seconds": 110,
-   "ok": true,
-   "title": "英國進口Marks & Spencer沙律及青醬疑受沙門氏菌污染",
-   "promptTokens": 1057,
-   "outputTokens": 879,
-   "promptPerSecond": 62,
-   "outputPerSecond": 9.9
-  },
-  {
-   "id": "yahoo-taiwan-news-19p804w",
-   "seconds": 74,
-   "ok": true,
-   "title": "嘉義光華阿宏火雞肉飯因食安疑慮更名並加強留樣",
-   "promptTokens": 318,
-   "outputTokens": 774,
-   "promptPerSecond": 67,
-   "outputPerSecond": 11.3
-  },
-  {
-   "id": "yahoo-taiwan-news-1r40lxv",
-   "seconds": 73,
-   "ok": true,
-   "title": "新北市提醒諾羅病毒高風險期注意食品保存與衛生",
-   "promptTokens": 408,
-   "outputTokens": 759,
-   "promptPerSecond": 67,
-   "outputPerSecond": 11.4
-  },
-  {
-   "id": "msn-taiwan-news-16ksx82",
-   "seconds": 60,
-   "ok": true,
-   "title": "北市大附小學生吃午餐後腹瀉 教育局介入調查",
-   "promptTokens": 202,
-   "outputTokens": 681,
-   "promptPerSecond": 66,
-   "outputPerSecond": 12.1
-  },
-  {
-   "id": "food-safety-news-1qw196l",
-   "seconds": 53,
-   "ok": true,
-   "title": "美國呼籲禁售生乳產品因污染風險",
-   "promptTokens": 144,
-   "outputTokens": 610,
-   "promptPerSecond": 68,
-   "outputPerSecond": 12.1
-  },
-  {
-   "id": "food-safety-news-17jtjhl",
-   "seconds": 69,
-   "ok": true,
-   "title": "美國李斯特菌群聚感染事件調查，涉及未明確來源食品",
-   "promptTokens": 531,
-   "outputTokens": 677,
-   "promptPerSecond": 67,
-   "outputPerSecond": 11.1
-  },
-  {
-   "id": "food-safety-news-1cp7i5x",
-   "seconds": 75,
-   "ok": true,
-   "title": "瑞士豬腳肉醬疑引肉毒桿菌中毒 2人住院",
-   "promptTokens": 370,
-   "outputTokens": 798,
-   "promptPerSecond": 68,
-   "outputPerSecond": 11.5
-  },
-  {
-   "id": "food-safety-news-4sifvu",
-   "seconds": 55,
-   "ok": true,
-   "title": "丹麥與奧地利協助調查波蘭肉品引發沙門氏菌疫情",
-   "promptTokens": 105,
-   "outputTokens": 650,
-   "promptPerSecond": 66,
-   "outputPerSecond": 12.2
-  },
-  {
-   "id": "us-fda-food-recalls-1eshs6q",
-   "seconds": 68,
-   "ok": true,
-   "title": "美國Eden Brothers召回可能含沙門氏菌的卡拉布雷斯西蘭花種子",
-   "promptTokens": 259,
-   "outputTokens": 747,
-   "promptPerSecond": 66,
-   "outputPerSecond": 11.7
-  },
-  {
-   "id": "aphia-news-xttq0m",
-   "seconds": 94,
-   "ok": true,
-   "title": "中秋節後台中查獲違規使用廚餘豬場，發現米飯火腿等混雜食料",
-   "promptTokens": 645,
-   "outputTokens": 862,
-   "promptPerSecond": 66,
-   "outputPerSecond": 10.6
-  },
-  {
-   "id": "import-12cn4g7",
-   "seconds": 96,
-   "ok": true,
-   "title": "台北6校營養午餐抽驗合格 卫生局強調雙軌把關",
-   "promptTokens": 904,
-   "outputTokens": 828,
-   "promptPerSecond": 66,
-   "outputPerSecond": 10.1
-  },
-  {
-   "id": "setn-news-1xdwsfg",
-   "seconds": 71,
-   "ok": true,
-   "title": "台北延平中學午餐疑似食物中毒 11人發燒",
-   "promptTokens": 353,
-   "outputTokens": 715,
-   "promptPerSecond": 67,
-   "outputPerSecond": 11
-  },
-  {
-   "id": "ebc-news-7v84pt",
-   "seconds": 108,
-   "ok": true,
-   "title": "佛光山南屏滴水坊與卡尼斯蔬食素食魚露及調味醬過期被罰",
-   "promptTokens": 696,
-   "outputTokens": 986,
-   "promptPerSecond": 65,
-   "outputPerSecond": 10.2
-  },
-  {
-   "id": "taipei-health-food-safety-1lpdoes",
-   "seconds": 83,
-   "ok": true,
-   "title": "台北市抽驗日本及非日本進口食品輻射殘留均符合標準",
-   "promptTokens": 471,
-   "outputTokens": 820,
-   "promptPerSecond": 68,
-   "outputPerSecond": 11
-  },
-  {
-   "id": "ebc-news-evabsi",
-   "seconds": 80,
-   "ok": true,
-   "title": "北市明星私校國中部學生吃桶餐後21人中毒送醫",
-   "promptTokens": 387,
-   "outputTokens": 783,
-   "promptPerSecond": 65,
-   "outputPerSecond": 10.7
-  },
-  {
-   "id": "taipei-health-food-safety-1la4uan",
    "seconds": 117,
    "ok": true,
-   "title": "北市校園餐點抽驗合格 6校午餐留樣檢驗皆符合規定",
-   "promptTokens": 1221,
-   "outputTokens": 841,
-   "promptPerSecond": 61,
-   "outputPerSecond": 8.9
+   "title": "美國召回含未標示花生的KIND穀物鬆餅",
+   "promptTokens": 435,
+   "outputTokens": 706,
+   "promptPerSecond": 75,
+   "outputPerSecond": 6.3
   },
   {
-   "id": "yahoo-taiwan-news-18k1w1r",
-   "seconds": 88,
+   "id": "food-safety-news-263gpm",
+   "seconds": 90,
    "ok": true,
-   "title": "中聯油苯駢笓超標案台中開庭 被告全數否認故意犯罪",
-   "promptTokens": 445,
-   "outputTokens": 818,
-   "promptPerSecond": 66,
-   "outputPerSecond": 10.1
+   "title": "歐盟食品監測數據整合進新資料庫",
+   "promptTokens": 87,
+   "outputTokens": 627,
+   "promptPerSecond": 68,
+   "outputPerSecond": 7.1
+  },
+  {
+   "id": "yahoo-taiwan-news-jk07vn",
+   "seconds": 116,
+   "ok": true,
+   "title": "INPARADISE饗饗微風信義店餐食疑引諾羅病毒感染",
+   "promptTokens": 374,
+   "outputTokens": 709,
+   "promptPerSecond": 73,
+   "outputPerSecond": 6.4
+  },
+  {
+   "id": "setn-news-111bb7j",
+   "seconds": 118,
+   "ok": true,
+   "title": "台北延平中學營養午餐疑引食物中毒21學生吐瀉",
+   "promptTokens": 377,
+   "outputTokens": 715,
+   "promptPerSecond": 73,
+   "outputPerSecond": 6.4
+  },
+  {
+   "id": "cti-news-be619e",
+   "seconds": 119,
+   "ok": true,
+   "title": "台北延平中學21名學生疑似食物中毒，懷疑午餐供應問題",
+   "promptTokens": 370,
+   "outputTokens": 723,
+   "promptPerSecond": 72,
+   "outputPerSecond": 6.4
+  },
+  {
+   "id": "msn-taiwan-news-6c1omw",
+   "seconds": 115,
+   "ok": true,
+   "title": "饗饗微風信義店去年疑似食安事件終獲不起訴",
+   "promptTokens": 327,
+   "outputTokens": 713,
+   "promptPerSecond": 71,
+   "outputPerSecond": 6.5
+  },
+  {
+   "id": "food-safety-news-vg0xyd",
+   "seconds": 105,
+   "ok": true,
+   "title": "美國發佈雞肉香腸安全警示，涉非法自牙買加進口",
+   "promptTokens": 142,
+   "outputTokens": 700,
+   "promptPerSecond": 68,
+   "outputPerSecond": 6.8
+  },
+  {
+   "id": "us-fda-food-outbreaks-qlcm4s",
+   "seconds": 98,
+   "ok": true,
+   "title": "美國確認多種進口食品與食源性疾病群聚有關",
+   "promptTokens": 233,
+   "outputTokens": 634,
+   "promptPerSecond": 70,
+   "outputPerSecond": 6.7
+  },
+  {
+   "id": "ebc-news-ayoghc",
+   "seconds": 143,
+   "ok": true,
+   "title": "美國進口馬鈴薯龍葵鹼超標退運 未流入市場",
+   "promptTokens": 593,
+   "outputTokens": 782,
+   "promptPerSecond": 67,
+   "outputPerSecond": 5.8
+  },
+  {
+   "id": "yahoo-taiwan-news-13ohdnv",
+   "seconds": 204,
+   "ok": true,
+   "title": "美國召回大腸桿菌污染莓果 台灣未輸入",
+   "promptTokens": 1172,
+   "outputTokens": 930,
+   "promptPerSecond": 65,
+   "outputPerSecond": 5
+  },
+  {
+   "id": "yahoo-taiwan-news-dmuwzp",
+   "seconds": 218,
+   "ok": true,
+   "title": "華元食品進口馬鈴薯龍葵鹼超標339公噸遭退運",
+   "promptTokens": 1303,
+   "outputTokens": 956,
+   "promptPerSecond": 65,
+   "outputPerSecond": 4.8
+  },
+  {
+   "id": "yahoo-taiwan-news-jyc9sz",
+   "seconds": 113,
+   "ok": true,
+   "title": "美國Great Value與Trader Joe's冷凍莓果因大腸桿菌污染遭召回 台灣無輸入紀錄",
+   "promptTokens": 320,
+   "outputTokens": 698,
+   "promptPerSecond": 78,
+   "outputPerSecond": 6.4
+  },
+  {
+   "id": "import-1rjowk8",
+   "seconds": 140,
+   "ok": true,
+   "title": "美國Trader Joe's與Great Value冷凍莓果遭召回 台灣無輸入",
+   "promptTokens": 716,
+   "outputTokens": 740,
+   "promptPerSecond": 71,
+   "outputPerSecond": 5.8
+  },
+  {
+   "id": "setn-news-1np50ru",
+   "seconds": 176,
+   "ok": true,
+   "title": "中國白蘿蔔、越南大白菜農藥超標遭銷毀，台灣食藥署公告",
+   "promptTokens": 546,
+   "outputTokens": 978,
+   "promptPerSecond": 70,
+   "outputPerSecond": 5.8
+  },
+  {
+   "id": "food-safety-news-1gqjrtx",
+   "seconds": 111,
+   "ok": true,
+   "title": "莎莎醬托盤因含蟲害風險被召回，美國WinCo Foods發佈",
+   "promptTokens": 194,
+   "outputTokens": 726,
+   "promptPerSecond": 67,
+   "outputPerSecond": 6.7
+  },
+  {
+   "id": "food-safety-news-1kvbwhh",
+   "seconds": 116,
+   "ok": true,
+   "title": "美國召回沙門氏菌風險發芽菜種，產地懷俄明州",
+   "promptTokens": 164,
+   "outputTokens": 762,
+   "promptPerSecond": 67,
+   "outputPerSecond": 6.7
+  },
+  {
+   "id": "food-safety-news-1ekd9rk",
+   "seconds": 96,
+   "ok": true,
+   "title": "美國聖方濟披薩冷凍披薩未標示大豆致召回",
+   "promptTokens": 106,
+   "outputTokens": 658,
+   "promptPerSecond": 67,
+   "outputPerSecond": 7
+  },
+  {
+   "id": "afa-agriculture-news-t8eex",
+   "seconds": 108,
+   "ok": true,
+   "title": "國產稻米四道防線確保農藥殘留安全",
+   "promptTokens": 426,
+   "outputTokens": 641,
+   "promptPerSecond": 76,
+   "outputPerSecond": 6.4
+  },
+  {
+   "id": "tfda-announcements-jxogu3",
+   "seconds": 89,
+   "ok": true,
+   "title": "修正L-麩酸鈉檢驗方法，適用於台灣食品",
+   "promptTokens": 191,
+   "outputTokens": 581,
+   "promptPerSecond": 73,
+   "outputPerSecond": 6.9
+  },
+  {
+   "id": "tfda-announcements-1dtfmx8",
+   "seconds": 104,
+   "ok": true,
+   "title": "修正鹿角菜膠檢驗方法，適用於台灣食品業",
+   "promptTokens": 134,
+   "outputTokens": 654,
+   "promptPerSecond": 65,
+   "outputPerSecond": 6.8
+  },
+  {
+   "id": "tfda-31743",
+   "seconds": 147,
+   "ok": true,
+   "title": "輸入馬鈴薯總配醣生物鹼超标被邊境攔截，台灣嚴控進口安全",
+   "promptTokens": 500,
+   "outputTokens": 826,
+   "promptPerSecond": 72,
+   "outputPerSecond": 6
   }
  ]
 }
