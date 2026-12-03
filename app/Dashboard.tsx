@@ -17,7 +17,6 @@ import { RiskBadge, SiteFooter, SiteNav } from "./ui";
 import { actionMatrix, exposureLabels, levelToRisk, severityLabels } from "./crawlers/risk-model";
 
 const riskOrder: RiskLevel[] = ["critical", "high", "medium", "low"];
-const scanTimes = ["08:00", "11:00", "13:00", "17:00"];
 const PAGE_SIZE = 12;
 
 const matrixExposure = ([0, 1, 2, 3] as const).map((level) => `E${level} ${exposureLabels[level]}`);
@@ -31,9 +30,12 @@ function subscribeToNothing() {
 }
 
 function nextScanLabel() {
-  const now = new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Taipei", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).format(new Date());
-  const next = scanTimes.find((time) => time > now);
-  return next ? `今天 ${next}` : `明天 ${scanTimes[0]}`;
+  // 每小時第 5 分鐘由 cron-job.org 觸發，約 3 分鐘後網站更新。
+  const parts = new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Taipei", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(new Date());
+  const hour = Number(parts.find((part) => part.type === "hour")!.value);
+  const minute = Number(parts.find((part) => part.type === "minute")!.value);
+  const nextHour = (minute < 5 ? hour : hour + 1) % 24;
+  return `${String(nextHour).padStart(2, "0")}:05`;
 }
 
 function shortDate(value: string) {
@@ -173,7 +175,7 @@ export default function Dashboard({
       : "近 7 天，沒有需要處置的事件。";
   const heroSub = actionNeeded.length > 0
     ? `近 7 天有 ${urgentCount} 件「立即處置」、${actionNeeded.length - urgentCount} 件「今日查核」，可能涉及公司的供應鏈或相同的供餐型態。`
-    : "近 7 天的事件都與公司供應鏈關聯有限。食先知會在每天 08:00、11:00、13:00、17:00 持續監測。";
+    : "近 7 天的事件都與公司供應鏈關聯有限。食先知每小時持續監測。";
   const setFilterRisk = (level: RiskLevel | "all") => { setRisk(level); setVisibleCount(PAGE_SIZE); };
 
   return (
@@ -364,12 +366,12 @@ export default function Dashboard({
         <section className="section" id="sources">
           <div className="section-head">
             <p className="eyebrow">監測來源與排程</p>
-            <h2>{dashboardStats?.monitoredChannelCount ?? 21} 個管道，每天 4 次。</h2>
+            <h2>{dashboardStats?.monitoredChannelCount ?? 21} 個管道，每小時一次。</h2>
           </div>
           <div className="split">
             <div className="tile">
               <div className="schedule">
-                {scanTimes.map((time) => <span key={time}>{time}</span>)}
+                <span>每小時 :05 抓取</span><span>約 3 分鐘後更新網站</span><span>17:00 產生每日總覽</span>
               </div>
               {latestRun ? (
                 <>

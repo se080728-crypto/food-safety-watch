@@ -21,17 +21,21 @@ test("maps UTC time to the expected Taipei monitoring slot", () => {
     getLatestMonitoringSlot(new Date("2026-07-17T09:01:00.000Z")).label,
     "2026/07/17 17:00",
   );
+  assert.equal(
+    getLatestMonitoringSlot(new Date("2026-07-16T16:30:00.000Z")).label,
+    "2026/07/17 00:00",
+  );
 });
 
 test("lists every due slot in the recovery window so earlier gaps can be filled", () => {
   const slots = getDueMonitoringSlots(
     new Date("2026-07-17T05:01:00.000Z"),
-    24 * 60 * 60 * 1000,
+    4 * 60 * 60 * 1000,
   );
   assert.deepEqual(slots.map((slot) => slot.slotKey), [
-    "2026-07-16-1700",
-    "2026-07-17-0800",
+    "2026-07-17-1000",
     "2026-07-17-1100",
+    "2026-07-17-1200",
     "2026-07-17-1300",
   ]);
   assert.equal(
@@ -40,9 +44,8 @@ test("lists every due slot in the recovery window so earlier gaps can be filled"
   );
 });
 
-test("GitHub Actions runs every monitoring slot plus an hourly catch-up, one run at a time", async () => {
+test("GitHub Actions has an hourly backup schedule and runs one round at a time", async () => {
   const workflow = await readFile(new URL("../.github/workflows/crawl-and-deploy.yml", import.meta.url), "utf8");
-  assert.match(workflow, /2 0,3,5,9 \* \* \*/);
   assert.match(workflow, /37 \* \* \* \*/);
   assert.match(workflow, /cancel-in-progress: false/);
   assert.match(workflow, /npm run crawl/);

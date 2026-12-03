@@ -1,6 +1,7 @@
 const TAIPEI_OFFSET_MS = 8 * 60 * 60 * 1000;
 
-export const MONITORING_HOURS = [8, 11, 13, 17] as const;
+/** 每小時監測一次（台北時間 00:00–23:00）。每日總覽在 17:00 那一輪產生。 */
+export const MONITORING_HOURS: readonly number[] = Array.from({ length: 24 }, (_, hour) => hour);
 export const MONITORING_GRACE_MS = 20 * 60 * 1000;
 // A normal round finishes in under a minute. If a worker is terminated before
 // cleanup, the +5 minute retry may reclaim the abandoned lock.
