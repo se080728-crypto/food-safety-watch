@@ -177,3 +177,10 @@ test("never merges different regulations that have similar names", () => {
   ]);
   assert.notEqual(keys[0], keys[1]);
 });
+
+test("drops abuse and crime stories that only mention food, keeps whistleblower contamination reports", () => {
+  assert.equal(offTopicReason("影音／宗教學校傳虐待！學生控遭「灌顏料掐脖」還被迫吃發霉饅頭", "", "國內媒體"), "非食品事件");
+  assert.equal(offTopicReason("沒見過生父！寄養家庭「關狗籠虐待」 混血女星曾靠過期食物維生", "", "國內媒體"), "非食品事件");
+  assert.equal(offTopicReason("養樂多中壢工廠爆職場霸凌 日籍吹哨者揭「蟑螂汙染產品」慘離職", "", "國內媒體"), null);
+  assert.equal(offTopicReason("幼兒園疑食物中毒 家長控園方虐待隱匿", "", "國內媒體"), null);
+});
