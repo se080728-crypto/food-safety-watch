@@ -1,0 +1,56 @@
+{
+ "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+ "generatedAt": "2026-12-03T10:43:25.014Z",
+ "sourceUrls": [
+  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/sierra-nevada-cheese-company-recalls-graziers-raw-milk-cheese-because-possible-health-risk",
+  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/made-fresh-salads-inc-recalls-ready-eat-deli-style-salads-and-cream-cheese-because-possible-health",
+  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/aldi-recalls-priano-protein-carbonara-tortelloni-and-priano-protein-herb-cheese-tortelloni-because"
+ ],
+ "title": "美國Sierra Nevada乳酪因大腸桿菌O26:H11污染宣布回收",
+ "summary": "美國Sierra Nevada乳酪公司因產品可能含有致病性大腸桿菌O26:H11，宣布回收所有Graziers Raw Milk Cheese產品。該菌株可能引發嚴重腸道感染，尤其對幼童、長者及免疫低下者有高風險。",
+ "sections": [
+  {
+   "heading": "事件經過",
+   "body": "美國Sierra Nevada乳酪公司位於加州威洛斯，主動宣布回收所有Graziers Raw Milk Cheese產品，原因是產品可能受到Escherichia coli O26:H11（大腸桿菌O26:H11）污染。這種細菌屬於產生志賀毒素的大腸桿菌，可導致急性腹瀉，常伴有血便，部分感染者特別是年幼兒童、長者或免疫功能較弱者，可能進而發展為嚴重的溶血性尿毒症綜合症（HUS），表現為紅血球破壞、血小板減少及腎臟衰竭，極端情況下可能致死。"
+  },
+  {
+   "heading": "產品範圍與官方處置",
+   "body": "召回範圍為所有Graziers Raw Milk Cheese產品，由Sierra Nevada Cheese Company生產，未提及具體批次或有效日期。美國食藥監署（FDA）已公告此事件，並提醒消費者避免食用，尤其針對高風險族群。該公司為自主行動，未見政府強制介入或檢測結果。目前未提供進一步的消費者補償或替代方案資訊。"
+  },
+  {
+   "heading": "對企業供餐的影響",
+   "body": "此事件對企業採購與員工餐廳構成重大風險，尤其若供應鏈中使用該乳酪產品，可能觸發食品安全事故。職安單位需立即審查供應商清單，並評估相關產品是否涉及此類風險。若公司員工中包含幼童、長者或免疫系統較弱者，則需加強風險評估與替代品規劃，避免因供應品問題引發職場健康危機。"
+  }
+ ],
+ "facts": {
+  "products": [
+   "Graziers Raw Milk Cheese"
+  ],
+  "brands": [
+   "Sierra Nevada Cheese Company"
+  ],
+  "batchNumbers": [],
+  "expiryDates": [],
+  "testResults": [],
+  "locations": [
+   "California"
+  ]
+ },
+ "actions": [
+  {
+   "audience": "採購",
+   "title": "比對供應商產品清單",
+   "detail": "請立即比對所有乳酪供應商產品名稱，確認是否有Graziers Raw Milk Cheese或類似品項，並確認是否為Sierra Nevada Cheese Company生產。"
+  },
+  {
+   "audience": "職安／員工",
+   "title": "評估高風險族群",
+   "detail": "請檢視公司員工中是否有幼童、長者或免疫系統較弱者，並評估相關供餐是否可能涉及受召回產品。"
+  },
+  {
+   "audience": "餐廳／團膳",
+   "title": "確認供餐單內容",
+   "detail": "請核對當前員工餐廳供餐單，確認是否包含該乳酪產品，並立即改用安全替代品，避免風險擴大。"
+  }
+ ]
+}
