@@ -30,7 +30,7 @@
    "severity": {
     "level": 1,
     "label": "品質、標示或衛生",
-    "reason": "提及「違規」"
+    "reason": "標題提及「違規」"
    },
    "exposure": {
     "level": 2,
@@ -54,7 +54,7 @@
   "tags": [],
   "image": "/news/vending-machine-inspection.jpg",
   "imageAlt": "食品保存溫度與衛生稽查的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.533Z"
+  "fetchedAt": "2026-12-03T10:05:59.094Z"
  },
  {
   "id": "us-fda-food-recalls-68wwge",
@@ -87,7 +87,7 @@
    "severity": {
     "level": 3,
     "label": "急性健康危害",
-    "reason": "提及「Undeclared」"
+    "reason": "標題提及「Undeclared」"
    },
    "exposure": {
     "level": 0,
@@ -114,7 +114,7 @@
   ],
   "image": "/news/yam-allergen-recall.jpg",
   "imageAlt": "食品過敏原檢測的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.586Z"
+  "fetchedAt": "2026-12-03T10:05:59.173Z"
  },
  {
   "id": "tvbs-news-lbugq9",
@@ -209,7 +209,7 @@
    "severity": {
     "level": 1,
     "label": "品質、標示或衛生",
-    "reason": "提及「違規」"
+    "reason": "標題提及「違規」"
    },
    "exposure": {
     "level": 3,
@@ -233,7 +233,7 @@
   "tags": [],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.766Z"
+  "fetchedAt": "2026-12-03T10:05:59.470Z"
  },
  {
   "id": "msn-taiwan-news-egkccs",
@@ -267,7 +267,7 @@
    "severity": {
     "level": 1,
     "label": "品質、標示或衛生",
-    "reason": "提及「違規」"
+    "reason": "標題提及「違規」"
    },
    "exposure": {
     "level": 3,
@@ -291,7 +291,7 @@
   "tags": [],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.745Z"
+  "fetchedAt": "2026-12-03T10:05:59.397Z"
  },
  {
   "id": "setn-news-ifszxl",
@@ -686,7 +686,7 @@
    "severity": {
     "level": 1,
     "label": "品質、標示或衛生",
-    "reason": "提及「稽查」"
+    "reason": "標題提及「稽查」"
    },
    "exposure": {
     "level": 2,
@@ -710,7 +710,7 @@
   "tags": [],
   "image": "/news/vending-machine-inspection.jpg",
   "imageAlt": "食品保存溫度與衛生稽查的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.389Z"
+  "fetchedAt": "2026-12-03T10:05:58.871Z"
  },
  {
   "id": "yahoo-taiwan-news-jxk4i1",
@@ -720,7 +720,7 @@
   "sourceType": "國內媒體",
   "publishedAt": "2026-11-30T03:29:44.000Z",
   "risk": "low",
-  "riskScore": 26,
+  "riskScore": 13,
   "relevance": 67,
   "category": "食品中毒／微生物",
   "region": "台灣",
@@ -741,9 +741,9 @@
   "riskBreakdown": {
    "modelVersion": "gatekeeper-v3",
    "severity": {
-    "level": 3,
-    "label": "急性健康危害",
-    "reason": "提及「食品中毒」"
+    "level": 0,
+    "label": "無具體危害",
+    "reason": "未提及具體危害"
    },
    "exposure": {
     "level": 2,
@@ -756,7 +756,7 @@
    },
    "actionable": [],
    "adjustments": [],
-   "total": 26,
+   "total": 13,
    "notes": [
     "缺少品牌、批號等可比對資訊",
     "嚴重度與供應鏈關聯由規則判讀"
@@ -770,7 +770,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.766Z"
+  "fetchedAt": "2026-12-03T10:05:59.470Z"
  },
  {
   "id": "yahoo-taiwan-news-10u7v6r",
@@ -780,7 +780,7 @@
   "sourceType": "國內媒體",
   "publishedAt": "2026-11-30T02:39:16.000Z",
   "risk": "low",
-  "riskScore": 26,
+  "riskScore": 13,
   "relevance": 67,
   "category": "食品中毒／微生物",
   "region": "台灣",
@@ -801,9 +801,9 @@
   "riskBreakdown": {
    "modelVersion": "gatekeeper-v3",
    "severity": {
-    "level": 3,
-    "label": "急性健康危害",
-    "reason": "提及「食品中毒」"
+    "level": 0,
+    "label": "無具體危害",
+    "reason": "未提及具體危害"
    },
    "exposure": {
     "level": 2,
@@ -816,7 +816,7 @@
    },
    "actionable": [],
    "adjustments": [],
-   "total": 26,
+   "total": 13,
    "notes": [
     "缺少品牌、批號等可比對資訊",
     "嚴重度與供應鏈關聯由規則判讀"
@@ -830,7 +830,7 @@
   ],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.766Z"
+  "fetchedAt": "2026-12-03T10:05:59.470Z"
  },
  {
   "id": "ebc-news-1tm73xk",
@@ -1029,7 +1029,7 @@
   "sourceType": "國內媒體",
   "publishedAt": "2026-11-29T04:46:00.000Z",
   "risk": "low",
-  "riskScore": 21,
+  "riskScore": 13,
   "relevance": 67,
   "category": "食用油／污染物",
   "region": "台灣",
@@ -1052,9 +1052,9 @@
   "riskBreakdown": {
    "modelVersion": "gatekeeper-v3",
    "severity": {
-    "level": 2,
-    "label": "化學或長期風險",
-    "reason": "提及「致癌」"
+    "level": 0,
+    "label": "無具體危害",
+    "reason": "未提及具體危害"
    },
    "exposure": {
     "level": 2,
@@ -1067,7 +1067,7 @@
    },
    "actionable": [],
    "adjustments": [],
-   "total": 21,
+   "total": 13,
    "notes": [
     "缺少品牌、批號等可比對資訊",
     "嚴重度與供應鏈關聯由規則判讀"
@@ -1080,7 +1080,7 @@
   ],
   "image": "/news/cooking-oil-sampling.jpg",
   "imageAlt": "食用油採樣檢測的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.766Z"
+  "fetchedAt": "2026-12-03T10:05:59.470Z"
  },
  {
   "id": "msn-taiwan-news-ygxsp4",
@@ -1365,7 +1365,7 @@
    "severity": {
     "level": 3,
     "label": "急性健康危害",
-    "reason": "提及「undeclared」"
+    "reason": "標題提及「undeclared」"
    },
    "exposure": {
     "level": 0,
@@ -1392,7 +1392,7 @@
   ],
   "image": "/news/allergen-label-review.jpg",
   "imageAlt": "食品成分與過敏原標示查核的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.586Z"
+  "fetchedAt": "2026-12-03T10:05:59.173Z"
  },
  {
   "id": "yahoo-taiwan-news-nwm6sf",
@@ -1592,8 +1592,8 @@
   "sourceType": "國內政府",
   "publishedAt": "2026-11-27T04:00:00.000Z",
   "risk": "low",
-  "riskScore": 17,
-  "relevance": 100,
+  "riskScore": 13,
+  "relevance": 67,
   "category": "農藥殘留",
   "region": "澎湖縣",
   "summary": "生鮮蔬果為每日所需營養素的重要來源，為維護民眾食用生鮮蔬果之安全，衛生局定期至傳統市場、蔬果零售業者及超市等處稽查抽驗，11月抽驗紅蘿蔔、清江菜、珍珠芭樂、澳洲砂糖橘、嚴選紅肉地瓜等，共計抽驗13件蔬果檢驗殘留農藥含量。",
@@ -1618,9 +1618,9 @@
     "reason": "抽驗結果全數合格"
    },
    "exposure": {
-    "level": 3,
-    "label": "可能已在供應鏈",
-    "reason": "常用餐飲原料，且「超市」"
+    "level": 2,
+    "label": "國內同類品項",
+    "reason": "常用餐飲原料，內文提及「超市」，需確認是否在公司供應鏈"
    },
    "status": {
     "key": "routine_pass",
@@ -1628,7 +1628,7 @@
    },
    "actionable": [],
    "adjustments": [],
-   "total": 17,
+   "total": 13,
    "notes": [
     "缺少品牌、批號等可比對資訊",
     "嚴重度與供應鏈關聯由規則判讀"
@@ -1641,7 +1641,7 @@
   ],
   "image": "/news/produce-residue-testing.jpg",
   "imageAlt": "生鮮蔬菜農藥殘留採樣的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.389Z"
+  "fetchedAt": "2026-12-03T10:05:58.871Z"
  },
  {
   "id": "cti-news-4gwaah",
@@ -2108,8 +2108,8 @@
   "sourceType": "國內政府",
   "publishedAt": "2026-11-26T04:00:00.000Z",
   "risk": "low",
-  "riskScore": 17,
-  "relevance": 100,
+  "riskScore": 13,
+  "relevance": 67,
   "category": "產品下架／回收",
   "region": "花蓮縣",
   "summary": "為維護學童飲食安全與健康，花蓮縣衛生局持續加強校園午餐衛生管理，辦理115年度上學期校園自設廚房及團膳業者食品良好衛生規範（GHP）準則查核及午餐抽驗作業。本次共抽驗22件桶餐，檢驗項目為食品中微生物，檢驗結果全數符合規定。",
@@ -2132,9 +2132,9 @@
     "reason": "抽驗結果全數合格"
    },
    "exposure": {
-    "level": 3,
-    "label": "可能已在供應鏈",
-    "reason": "常用餐飲原料，且「團膳業者」"
+    "level": 2,
+    "label": "國內同類品項",
+    "reason": "與公司相同的大量供餐型態"
    },
    "status": {
     "key": "routine_pass",
@@ -2142,7 +2142,7 @@
    },
    "actionable": [],
    "adjustments": [],
-   "total": 17,
+   "total": 13,
    "notes": [
     "缺少品牌、批號等可比對資訊",
     "嚴重度與供應鏈關聯由規則判讀"
@@ -2156,7 +2156,7 @@
   ],
   "image": "/news/frozen-blueberries-recall.jpg",
   "imageAlt": "食品回收與採樣檢測的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.389Z"
+  "fetchedAt": "2026-12-03T10:05:58.871Z"
  },
  {
   "id": "cti-news-1b0560x",
@@ -2433,7 +2433,7 @@
    "severity": {
     "level": 3,
     "label": "急性健康危害",
-    "reason": "提及「Undeclared」"
+    "reason": "標題提及「Undeclared」"
    },
    "exposure": {
     "level": 0,
@@ -2459,7 +2459,7 @@
   ],
   "image": "/news/cold-chain-meal-inspection.jpg",
   "imageAlt": "冷鏈餐食批號與品質稽查的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.586Z"
+  "fetchedAt": "2026-12-03T10:05:59.173Z"
  },
  {
   "id": "setn-news-1420hzr",
@@ -2539,7 +2539,7 @@
    "severity": {
     "level": 3,
     "label": "急性健康危害",
-    "reason": "提及「食品中毒」"
+    "reason": "標題提及「食品中毒」"
    },
    "exposure": {
     "level": 1,
@@ -2565,7 +2565,7 @@
   ],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.766Z"
+  "fetchedAt": "2026-12-03T10:05:59.470Z"
  },
  {
   "id": "ebc-news-1nuvo3w",
@@ -2692,7 +2692,7 @@
   "tags": [],
   "image": "/news/cold-chain-meal-inspection.jpg",
   "imageAlt": "冷鏈即食餐點稽查的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.766Z"
+  "fetchedAt": "2026-12-03T10:05:59.470Z"
  },
  {
   "id": "import-1vrmlji",
@@ -2747,7 +2747,7 @@
   "tags": [],
   "image": "/news/global-food-safety.jpg",
   "imageAlt": "國際食品安全監測的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.745Z"
+  "fetchedAt": "2026-12-03T10:05:59.397Z"
  },
  {
   "id": "food-safety-news-1kcasct",
@@ -3150,8 +3150,8 @@
   "sourceUrl": "https://www.fda.gov.tw/TC/csmnewsContent.aspx?mid=267&id=t634790",
   "sourceType": "國內政府",
   "publishedAt": "2026-11-24T04:00:00.000Z",
-  "risk": "medium",
-  "riskScore": 49,
+  "risk": "low",
+  "riskScore": 9,
   "relevance": 33,
   "category": "農藥殘留",
   "region": "臺北市",
@@ -3176,9 +3176,9 @@
   "riskBreakdown": {
    "modelVersion": "gatekeeper-v3",
    "severity": {
-    "level": 2,
-    "label": "化學或長期風險",
-    "reason": "提及「殘留」"
+    "level": 0,
+    "label": "無具體危害",
+    "reason": "未提及具體危害"
    },
    "exposure": {
     "level": 1,
@@ -3191,7 +3191,7 @@
    },
    "actionable": [],
    "adjustments": [],
-   "total": 49,
+   "total": 9,
    "notes": [
     "缺少品牌、批號等可比對資訊",
     "嚴重度與供應鏈關聯由規則判讀"
@@ -3206,7 +3206,7 @@
   ],
   "image": "/news/produce-residue-testing.jpg",
   "imageAlt": "生鮮蔬菜農藥殘留採樣的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.389Z"
+  "fetchedAt": "2026-12-03T10:05:58.871Z"
  },
  {
   "id": "udn-news-1l9ewod",
@@ -3287,8 +3287,8 @@
   "sourceUrl": "https://health.gov.taipei/News_Content.aspx?n=8D1F85E4BEFB0396&s=8CB8F38D252009DA",
   "sourceType": "國內政府",
   "publishedAt": "2026-11-24T02:00:00.000Z",
-  "risk": "medium",
-  "riskScore": 49,
+  "risk": "low",
+  "riskScore": 9,
   "relevance": 33,
   "category": "農藥殘留",
   "region": "臺北市",
@@ -3313,9 +3313,9 @@
   "riskBreakdown": {
    "modelVersion": "gatekeeper-v3",
    "severity": {
-    "level": 2,
-    "label": "化學或長期風險",
-    "reason": "提及「殘留」"
+    "level": 0,
+    "label": "無具體危害",
+    "reason": "未提及具體危害"
    },
    "exposure": {
     "level": 1,
@@ -3328,7 +3328,7 @@
    },
    "actionable": [],
    "adjustments": [],
-   "total": 49,
+   "total": 9,
    "notes": [
     "缺少品牌、批號等可比對資訊",
     "嚴重度與供應鏈關聯由規則判讀"
@@ -3343,7 +3343,7 @@
   ],
   "image": "/news/produce-residue-testing.jpg",
   "imageAlt": "生鮮蔬菜農藥殘留採樣的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.478Z"
+  "fetchedAt": "2026-12-03T10:05:59.014Z"
  },
  {
   "id": "import-jomlin",
@@ -3405,7 +3405,7 @@
   ],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.586Z"
+  "fetchedAt": "2026-12-03T10:05:59.173Z"
  },
  {
   "id": "msn-taiwan-news-1yfea0x",
@@ -3462,7 +3462,7 @@
   "tags": [],
   "image": "/news/vending-machine-inspection.jpg",
   "imageAlt": "食品保存溫度與衛生稽查的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.745Z"
+  "fetchedAt": "2026-12-03T10:05:59.397Z"
  },
  {
   "id": "cti-news-3v1to3",
@@ -3973,7 +3973,7 @@
    "severity": {
     "level": 2,
     "label": "化學或長期風險",
-    "reason": "提及「農藥」"
+    "reason": "標題提及「農藥」"
    },
    "exposure": {
     "level": 1,
@@ -4001,7 +4001,7 @@
   ],
   "image": "/news/global-food-safety.jpg",
   "imageAlt": "蔬果食品安全實驗室檢測的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.745Z"
+  "fetchedAt": "2026-12-03T10:05:59.397Z"
  },
  {
   "id": "tfda-county-health-news-fhd6tm",
@@ -4062,7 +4062,7 @@
   "tags": [],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.389Z"
+  "fetchedAt": "2026-12-03T10:05:58.871Z"
  },
  {
   "id": "tfda-county-health-news-frcsil",
@@ -4071,8 +4071,8 @@
   "sourceUrl": "https://www.fda.gov.tw/TC/csmnewsContent.aspx?mid=267&id=t634787",
   "sourceType": "國內政府",
   "publishedAt": "2026-11-23T04:00:00.000Z",
-  "risk": "medium",
-  "riskScore": 49,
+  "risk": "low",
+  "riskScore": 9,
   "relevance": 33,
   "category": "農藥殘留",
   "region": "臺北市",
@@ -4098,9 +4098,9 @@
   "riskBreakdown": {
    "modelVersion": "gatekeeper-v3",
    "severity": {
-    "level": 2,
-    "label": "化學或長期風險",
-    "reason": "提及「防腐劑」"
+    "level": 0,
+    "label": "無具體危害",
+    "reason": "未提及具體危害"
    },
    "exposure": {
     "level": 1,
@@ -4113,7 +4113,7 @@
    },
    "actionable": [],
    "adjustments": [],
-   "total": 49,
+   "total": 9,
    "notes": [
     "缺少品牌、批號等可比對資訊",
     "嚴重度與供應鏈關聯由規則判讀"
@@ -4129,7 +4129,7 @@
   ],
   "image": "/news/produce-residue-testing.jpg",
   "imageAlt": "生鮮蔬菜農藥殘留採樣的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.389Z"
+  "fetchedAt": "2026-12-03T10:05:58.871Z"
  },
  {
   "id": "tfda-county-health-news-bvicsz",
@@ -4139,8 +4139,8 @@
   "sourceType": "國內政府",
   "publishedAt": "2026-11-23T04:00:00.000Z",
   "risk": "medium",
-  "riskScore": 51,
-  "relevance": 100,
+  "riskScore": 49,
+  "relevance": 67,
   "category": "稽查／抽驗",
   "region": "臺南市",
   "summary": "調味醬是民眾日常烹調及飲食中常見的食品，從醬油、沙茶醬、豆瓣醬到番茄醬等，廣泛應用於各式料理。為強化食品製造源頭管理，臺南市政府衛生局配合衛生福利部食品藥物管理署執行「115年調味醬製造業稽查專案」。",
@@ -4162,12 +4162,12 @@
    "severity": {
     "level": 1,
     "label": "品質、標示或衛生",
-    "reason": "提及「稽查」"
+    "reason": "標題提及「稽查」"
    },
    "exposure": {
-    "level": 3,
-    "label": "可能已在供應鏈",
-    "reason": "常用餐飲原料，且「原料來源」"
+    "level": 2,
+    "label": "國內同類品項",
+    "reason": "常用餐飲原料，內文提及「原料來源」，需確認是否在公司供應鏈"
    },
    "status": {
     "key": "official_confirmed",
@@ -4175,7 +4175,7 @@
    },
    "actionable": [],
    "adjustments": [],
-   "total": 51,
+   "total": 49,
    "notes": [
     "缺少品牌、批號等可比對資訊",
     "嚴重度與供應鏈關聯由規則判讀"
@@ -4188,7 +4188,7 @@
   ],
   "image": "/news/cold-chain-meal-inspection.jpg",
   "imageAlt": "冷鏈即食餐點稽查的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.389Z"
+  "fetchedAt": "2026-12-03T10:05:58.871Z"
  },
  {
   "id": "cti-news-14jhw4v",
@@ -4323,7 +4323,7 @@
   "tags": [],
   "image": "/news/cold-chain-meal-inspection.jpg",
   "imageAlt": "冷鏈即食餐點稽查的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.478Z"
+  "fetchedAt": "2026-12-03T10:05:59.014Z"
  },
  {
   "id": "taipei-health-food-safety-wuvqa4",
@@ -4332,8 +4332,8 @@
   "sourceUrl": "https://health.gov.taipei/News_Content.aspx?n=8D1F85E4BEFB0396&s=FD4E1BA164145329",
   "sourceType": "國內政府",
   "publishedAt": "2026-11-23T01:30:00.000Z",
-  "risk": "medium",
-  "riskScore": 49,
+  "risk": "low",
+  "riskScore": 9,
   "relevance": 33,
   "category": "農藥殘留",
   "region": "臺北市",
@@ -4359,9 +4359,9 @@
   "riskBreakdown": {
    "modelVersion": "gatekeeper-v3",
    "severity": {
-    "level": 2,
-    "label": "化學或長期風險",
-    "reason": "提及「防腐劑」"
+    "level": 0,
+    "label": "無具體危害",
+    "reason": "未提及具體危害"
    },
    "exposure": {
     "level": 1,
@@ -4374,7 +4374,7 @@
    },
    "actionable": [],
    "adjustments": [],
-   "total": 49,
+   "total": 9,
    "notes": [
     "缺少品牌、批號等可比對資訊",
     "嚴重度與供應鏈關聯由規則判讀"
@@ -4390,7 +4390,7 @@
   ],
   "image": "/news/global-food-safety.jpg",
   "imageAlt": "蔬果食品安全實驗室檢測的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.478Z"
+  "fetchedAt": "2026-12-03T10:05:59.014Z"
  },
  {
   "id": "afa-agriculture-news-u2djvb",
@@ -4674,7 +4674,7 @@
    "severity": {
     "level": 3,
     "label": "急性健康危害",
-    "reason": "提及「Undeclared」"
+    "reason": "標題提及「Undeclared」"
    },
    "exposure": {
     "level": 0,
@@ -4700,7 +4700,7 @@
   ],
   "image": "/news/allergen-label-review.jpg",
   "imageAlt": "食品成分與過敏原標示查核的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.586Z"
+  "fetchedAt": "2026-12-03T10:05:59.173Z"
  },
  {
   "id": "yahoo-taiwan-news-ty4fb9",
@@ -4757,7 +4757,7 @@
   ],
   "image": "/news/frozen-blueberries-recall.jpg",
   "imageAlt": "食品回收與採樣檢測的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.766Z"
+  "fetchedAt": "2026-12-03T10:05:59.470Z"
  },
  {
   "id": "import-1otiih9",
@@ -4814,7 +4814,7 @@
   ],
   "image": "/news/frozen-blueberries-recall.jpg",
   "imageAlt": "食品回收與採樣檢測的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.766Z"
+  "fetchedAt": "2026-12-03T10:05:59.470Z"
  },
  {
   "id": "setn-news-1n6ptc5",
@@ -5202,7 +5202,7 @@
    "severity": {
     "level": 2,
     "label": "化學或長期風險",
-    "reason": "提及「磷酸鹽」"
+    "reason": "標題提及「磷酸鹽」"
    },
    "exposure": {
     "level": 1,
@@ -5229,7 +5229,7 @@
   ],
   "image": "/news/global-food-safety.jpg",
   "imageAlt": "蔬果食品安全實驗室檢測的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.766Z"
+  "fetchedAt": "2026-12-03T10:05:59.470Z"
  },
  {
   "id": "ebc-news-1atcwfi",
@@ -5526,7 +5526,7 @@
    "severity": {
     "level": 2,
     "label": "化學或長期風險",
-    "reason": "提及「磷酸鹽」"
+    "reason": "標題提及「磷酸鹽」"
    },
    "exposure": {
     "level": 1,
@@ -5553,7 +5553,7 @@
   ],
   "image": "/news/produce-residue-testing.jpg",
   "imageAlt": "生鮮蔬菜農藥殘留採樣的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.766Z"
+  "fetchedAt": "2026-12-03T10:05:59.470Z"
  },
  {
   "id": "yahoo-taiwan-news-11axlid",
@@ -6047,7 +6047,7 @@
    "severity": {
     "level": 4,
     "label": "致命或重症",
-    "reason": "提及「Listeria」"
+    "reason": "標題提及「Listeria」"
    },
    "exposure": {
     "level": 0,
@@ -6074,7 +6074,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.586Z"
+  "fetchedAt": "2026-12-03T10:05:59.173Z"
  },
  {
   "id": "udn-news-trcphq",
@@ -6132,9 +6132,9 @@
   "sourceUrl": "https://www.fda.gov.tw/TC/csmnewsContent.aspx?mid=267&id=t634773",
   "sourceType": "國內政府",
   "publishedAt": "2026-11-19T04:00:00.000Z",
-  "risk": "critical",
-  "riskScore": 94,
-  "relevance": 100,
+  "risk": "medium",
+  "riskScore": 49,
+  "relevance": 67,
   "category": "農藥殘留",
   "region": "臺中市",
   "summary": "臺中市食品藥物安全處執行115年度「水產加工食品製造業稽查專案」，並持續辦理市售水產品及加工食品抽驗，保障市民食品安全。查獲3件水產品及加工食品不合格，包括「生鮮冷凍白蝦仁」1件違法使用磷酸鹽添加物、「凍三去黃花魚」檢出動物用藥及「東港。",
@@ -6158,14 +6158,14 @@
   "riskBreakdown": {
    "modelVersion": "gatekeeper-v3",
    "severity": {
-    "level": 2,
-    "label": "化學或長期風險",
-    "reason": "提及「磷酸鹽」"
+    "level": 1,
+    "label": "品質、標示或衛生",
+    "reason": "標題提及「違規」"
    },
    "exposure": {
-    "level": 3,
-    "label": "可能已在供應鏈",
-    "reason": "常用餐飲原料，且「下架」"
+    "level": 2,
+    "label": "國內同類品項",
+    "reason": "常用餐飲原料，內文提及「下架」，需確認是否在公司供應鏈"
    },
    "status": {
     "key": "official_confirmed",
@@ -6173,7 +6173,7 @@
    },
    "actionable": [],
    "adjustments": [],
-   "total": 94,
+   "total": 49,
    "notes": [
     "缺少品牌、批號等可比對資訊",
     "嚴重度與供應鏈關聯由規則判讀"
@@ -6187,7 +6187,7 @@
   ],
   "image": "/news/global-food-safety.jpg",
   "imageAlt": "蔬果食品安全實驗室檢測的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.389Z"
+  "fetchedAt": "2026-12-03T10:05:58.871Z"
  },
  {
   "id": "food-safety-news-lg0ik4",
@@ -6637,7 +6637,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.586Z"
+  "fetchedAt": "2026-12-03T10:05:59.173Z"
  },
  {
   "id": "import-gzlyly",
@@ -6703,7 +6703,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.586Z"
+  "fetchedAt": "2026-12-03T10:05:59.173Z"
  },
  {
   "id": "taipei-health-food-safety-1pjogib",
@@ -6762,7 +6762,7 @@
   "tags": [],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.478Z"
+  "fetchedAt": "2026-12-03T10:05:59.014Z"
  },
  {
   "id": "food-safety-news-1gboq1n",
@@ -7072,7 +7072,7 @@
   "tags": [],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.389Z"
+  "fetchedAt": "2026-12-03T10:05:58.871Z"
  },
  {
   "id": "setn-news-l54n08",
@@ -7462,7 +7462,7 @@
   "tags": [],
   "image": "/news/cold-chain-meal-inspection.jpg",
   "imageAlt": "食品供應鏈品質查核的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.457Z"
+  "fetchedAt": "2026-12-03T10:05:58.980Z"
  },
  {
   "id": "tfda-announcements-1bc1kwg",
@@ -7517,7 +7517,7 @@
   "tags": [],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "食品實驗室檢測的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.457Z"
+  "fetchedAt": "2026-12-03T10:05:58.980Z"
  },
  {
   "id": "us-fda-food-recalls-trid62",
@@ -7578,7 +7578,7 @@
   ],
   "image": "/news/allergen-label-review.jpg",
   "imageAlt": "包裝食品標示與回收查核的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.586Z"
+  "fetchedAt": "2026-12-03T10:05:59.173Z"
  },
  {
   "id": "hong-kong-cfs-food-alerts-1nwp72x",
@@ -7661,7 +7661,7 @@
    "severity": {
     "level": 2,
     "label": "化學或長期風險",
-    "reason": "提及「棒曲」"
+    "reason": "標題提及「棒曲」"
    },
    "exposure": {
     "level": 0,
@@ -7685,7 +7685,7 @@
   "tags": [],
   "image": "/news/global-food-safety.jpg",
   "imageAlt": "國際食品安全監測的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.563Z"
+  "fetchedAt": "2026-12-03T10:05:59.139Z"
  },
  {
   "id": "import-vnske2",
@@ -7770,7 +7770,7 @@
    "severity": {
     "level": 3,
     "label": "急性健康危害",
-    "reason": "提及「Undeclared」"
+    "reason": "標題提及「Undeclared」"
    },
    "exposure": {
     "level": 0,
@@ -7797,7 +7797,7 @@
   ],
   "image": "/news/yam-allergen-recall.jpg",
   "imageAlt": "食品過敏原檢測的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.586Z"
+  "fetchedAt": "2026-12-03T10:05:59.173Z"
  },
  {
   "id": "ebc-news-1orqknj",
@@ -8053,8 +8053,8 @@
   "sourceUrl": "https://www.fda.gov.tw/TC/csmnewsContent.aspx?mid=267&id=t634774",
   "sourceType": "國內政府",
   "publishedAt": "2026-11-16T04:00:00.000Z",
-  "risk": "medium",
-  "riskScore": 49,
+  "risk": "low",
+  "riskScore": 13,
   "relevance": 33,
   "category": "農藥殘留",
   "region": "連江縣",
@@ -8079,9 +8079,9 @@
   "riskBreakdown": {
    "modelVersion": "gatekeeper-v3",
    "severity": {
-    "level": 2,
-    "label": "化學或長期風險",
-    "reason": "提及「農藥」"
+    "level": 1,
+    "label": "品質、標示或衛生",
+    "reason": "標題提及「稽查」"
    },
    "exposure": {
     "level": 1,
@@ -8094,7 +8094,7 @@
    },
    "actionable": [],
    "adjustments": [],
-   "total": 49,
+   "total": 13,
    "notes": [
     "缺少品牌、批號等可比對資訊",
     "嚴重度與供應鏈關聯由規則判讀"
@@ -8108,7 +8108,7 @@
   ],
   "image": "/news/produce-residue-testing.jpg",
   "imageAlt": "生鮮蔬菜農藥殘留採樣的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.389Z"
+  "fetchedAt": "2026-12-03T10:05:58.871Z"
  },
  {
   "id": "tfda-county-health-news-bbfzx2",
@@ -8117,9 +8117,9 @@
   "sourceUrl": "https://www.fda.gov.tw/TC/csmnewsContent.aspx?mid=267&id=t634777",
   "sourceType": "國內政府",
   "publishedAt": "2026-11-16T04:00:00.000Z",
-  "risk": "medium",
-  "riskScore": 49,
-  "relevance": 67,
+  "risk": "low",
+  "riskScore": 9,
+  "relevance": 33,
   "category": "食品中毒／微生物",
   "region": "宜蘭縣",
   "summary": "針對網傳民眾於宜蘭購買羊肉爐，疑似於食材中發現不明動物頭顱一事，宜蘭縣政府衛生局高度重視，已立即針對網路流傳相關訊息及照片進行查證，經查相關發文者表示，該不明動物頭顱係私下向友人取得，並非購買羊肉爐時由店家提供，與原網路流傳內容有所出入。",
@@ -8137,14 +8137,14 @@
   "riskBreakdown": {
    "modelVersion": "gatekeeper-v3",
    "severity": {
-    "level": 1,
-    "label": "品質、標示或衛生",
-    "reason": "提及「稽查」"
+    "level": 0,
+    "label": "無具體危害",
+    "reason": "未提及具體危害"
    },
    "exposure": {
-    "level": 2,
-    "label": "國內同類品項",
-    "reason": "國內常用餐飲品項，流通範圍有限或未明"
+    "level": 1,
+    "label": "間接關聯",
+    "reason": "單一店家或餐飲業者，與公司供應鏈關聯有限"
    },
    "status": {
     "key": "official_investigating",
@@ -8152,7 +8152,7 @@
    },
    "actionable": [],
    "adjustments": [],
-   "total": 49,
+   "total": 9,
    "notes": [
     "缺少品牌、批號等可比對資訊",
     "嚴重度與供應鏈關聯由規則判讀"
@@ -8165,7 +8165,7 @@
   ],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.389Z"
+  "fetchedAt": "2026-12-03T10:05:58.871Z"
  },
  {
   "id": "ebc-news-11b5v4s",
@@ -8571,7 +8571,7 @@
   "tags": [],
   "image": "/news/cold-chain-meal-inspection.jpg",
   "imageAlt": "食品供應鏈品質查核的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.510Z"
+  "fetchedAt": "2026-12-03T10:05:59.052Z"
  },
  {
   "id": "setn-news-m3zah1",
@@ -9352,8 +9352,8 @@
   "sourceUrl": "https://www.fda.gov.tw/TC/csmnewsContent.aspx?mid=267&id=t634770",
   "sourceType": "國內政府",
   "publishedAt": "2026-11-13T04:00:00.000Z",
-  "risk": "medium",
-  "riskScore": 52,
+  "risk": "low",
+  "riskScore": 13,
   "relevance": 33,
   "category": "食品中毒／微生物",
   "region": "臺南市",
@@ -9374,9 +9374,9 @@
   "riskBreakdown": {
    "modelVersion": "gatekeeper-v3",
    "severity": {
-    "level": 3,
-    "label": "急性健康危害",
-    "reason": "提及「金黃色葡萄球菌」"
+    "level": 1,
+    "label": "品質、標示或衛生",
+    "reason": "標題提及「稽查」"
    },
    "exposure": {
     "level": 1,
@@ -9389,7 +9389,7 @@
    },
    "actionable": [],
    "adjustments": [],
-   "total": 52,
+   "total": 13,
    "notes": [
     "缺少品牌、批號等可比對資訊",
     "嚴重度與供應鏈關聯由規則判讀"
@@ -9403,7 +9403,7 @@
   ],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.389Z"
+  "fetchedAt": "2026-12-03T10:05:58.871Z"
  },
  {
   "id": "yahoo-taiwan-news-1yzn1e2",
@@ -9507,7 +9507,7 @@
   "sourceType": "國內媒體",
   "publishedAt": "2026-11-12T13:03:45.000Z",
   "risk": "medium",
-  "riskScore": 58,
+  "riskScore": 55,
   "relevance": 67,
   "category": "食品中毒／微生物",
   "region": "台灣",
@@ -9526,9 +9526,9 @@
   "riskBreakdown": {
    "modelVersion": "gatekeeper-v3",
    "severity": {
-    "level": 4,
-    "label": "致命或重症",
-    "reason": "提及「致死」"
+    "level": 3,
+    "label": "急性健康危害",
+    "reason": "標題提及「中毒」"
    },
    "exposure": {
     "level": 2,
@@ -9541,9 +9541,9 @@
    },
    "actionable": [],
    "adjustments": [
-    "司法或後續報導，降一級"
+    "司法或後續報導，降級且最多列為持續追蹤"
    ],
-   "total": 58,
+   "total": 55,
    "notes": [
     "缺少品牌、批號等可比對資訊",
     "嚴重度與供應鏈關聯由規則判讀"
@@ -9554,7 +9554,7 @@
   "tags": [],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.766Z"
+  "fetchedAt": "2026-12-03T10:05:59.470Z"
  },
  {
   "id": "ebc-news-1d7bzk8",
@@ -10243,7 +10243,7 @@
   "sourceType": "國內媒體",
   "publishedAt": "2026-11-12T02:34:00.000Z",
   "risk": "low",
-  "riskScore": 26,
+  "riskScore": 22,
   "relevance": 33,
   "category": "食品中毒／微生物",
   "region": "台灣",
@@ -10264,14 +10264,14 @@
   "riskBreakdown": {
    "modelVersion": "gatekeeper-v3",
    "severity": {
-    "level": 4,
-    "label": "致命或重症",
-    "reason": "提及「死亡」"
+    "level": 3,
+    "label": "急性健康危害",
+    "reason": "標題提及「食物中毒」"
    },
    "exposure": {
     "level": 1,
     "label": "間接關聯",
-    "reason": "國內事件，與公司常用品項關聯有限"
+    "reason": "單一店家或餐飲業者，與公司供應鏈關聯有限"
    },
    "status": {
     "key": "follow_up",
@@ -10279,9 +10279,9 @@
    },
    "actionable": [],
    "adjustments": [
-    "司法或後續報導，降一級"
+    "司法或後續報導，降級且最多列為持續追蹤"
    ],
-   "total": 26,
+   "total": 22,
    "notes": [
     "缺少品牌、批號等可比對資訊",
     "嚴重度與供應鏈關聯由規則判讀"
@@ -10292,7 +10292,7 @@
   "tags": [],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.766Z"
+  "fetchedAt": "2026-12-03T10:05:59.470Z"
  },
  {
   "id": "food-safety-news-vi7421",
@@ -11081,7 +11081,7 @@
    "severity": {
     "level": 1,
     "label": "品質、標示或衛生",
-    "reason": "提及「稽查」"
+    "reason": "標題提及「稽查」"
    },
    "exposure": {
     "level": 2,
@@ -11108,7 +11108,7 @@
   ],
   "image": "/news/vending-machine-inspection.jpg",
   "imageAlt": "食品保存溫度與衛生稽查的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.389Z"
+  "fetchedAt": "2026-12-03T10:05:58.871Z"
  },
  {
   "id": "tfda-county-health-news-cpauvy",
@@ -11143,7 +11143,7 @@
    "severity": {
     "level": 1,
     "label": "品質、標示或衛生",
-    "reason": "提及「稽查」"
+    "reason": "標題提及「稽查」"
    },
    "exposure": {
     "level": 2,
@@ -11167,7 +11167,7 @@
   "tags": [],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.389Z"
+  "fetchedAt": "2026-12-03T10:05:58.871Z"
  },
  {
   "id": "us-fda-food-recalls-hbwrza",
@@ -11229,7 +11229,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.586Z"
+  "fetchedAt": "2026-12-03T10:05:59.173Z"
  },
  {
   "id": "yahoo-taiwan-news-1ln0sl5",
@@ -11534,7 +11534,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.586Z"
+  "fetchedAt": "2026-12-03T10:05:59.173Z"
  },
  {
   "id": "import-dzdh69",
@@ -11773,7 +11773,7 @@
    "severity": {
     "level": 3,
     "label": "急性健康危害",
-    "reason": "提及「食物中毒」"
+    "reason": "標題提及「食物中毒」"
    },
    "exposure": {
     "level": 1,
@@ -11800,7 +11800,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.766Z"
+  "fetchedAt": "2026-12-03T10:05:59.470Z"
  },
  {
   "id": "cti-news-1vz681",
@@ -11882,7 +11882,7 @@
    "severity": {
     "level": 3,
     "label": "急性健康危害",
-    "reason": "提及「食物中毒」"
+    "reason": "標題提及「食物中毒」"
    },
    "exposure": {
     "level": 1,
@@ -11908,7 +11908,7 @@
   ],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.766Z"
+  "fetchedAt": "2026-12-03T10:05:59.470Z"
  },
  {
   "id": "setn-news-1sacxcs",
@@ -12417,7 +12417,7 @@
   ],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.586Z"
+  "fetchedAt": "2026-12-03T10:05:59.173Z"
  },
  {
   "id": "import-utm3yt",
@@ -12647,7 +12647,7 @@
    "severity": {
     "level": 3,
     "label": "急性健康危害",
-    "reason": "提及「食物中毒」"
+    "reason": "標題提及「食物中毒」"
    },
    "exposure": {
     "level": 1,
@@ -12674,7 +12674,7 @@
   ],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.766Z"
+  "fetchedAt": "2026-12-03T10:05:59.470Z"
  },
  {
   "id": "ebc-news-n8zv0z",
@@ -13533,7 +13533,7 @@
    "severity": {
     "level": 1,
     "label": "品質、標示或衛生",
-    "reason": "提及「違規」"
+    "reason": "內文提及「違規」"
    },
    "exposure": {
     "level": 0,
@@ -13559,7 +13559,7 @@
   ],
   "image": "/news/allergen-label-review.jpg",
   "imageAlt": "包裝食品標示與回收查核的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.563Z"
+  "fetchedAt": "2026-12-03T10:05:59.139Z"
  },
  {
   "id": "setn-news-1z0zy0x",
@@ -14565,7 +14565,7 @@
    "severity": {
     "level": 4,
     "label": "致命或重症",
-    "reason": "提及「大苦薯」"
+    "reason": "標題提及「大苦薯」"
    },
    "exposure": {
     "level": 1,
@@ -14589,7 +14589,7 @@
   "tags": [],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.766Z"
+  "fetchedAt": "2026-12-03T10:05:59.470Z"
  },
  {
   "id": "yahoo-taiwan-news-1fzl91g",
@@ -14622,7 +14622,7 @@
    "severity": {
     "level": 4,
     "label": "致命或重症",
-    "reason": "提及「大苦薯」"
+    "reason": "標題提及「大苦薯」"
    },
    "exposure": {
     "level": 1,
@@ -14648,7 +14648,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.766Z"
+  "fetchedAt": "2026-12-03T10:05:59.470Z"
  },
  {
   "id": "import-1puqm3o",
@@ -14823,7 +14823,7 @@
    "severity": {
     "level": 4,
     "label": "致命或重症",
-    "reason": "提及「大苦薯」"
+    "reason": "標題提及「大苦薯」"
    },
    "exposure": {
     "level": 1,
@@ -14849,7 +14849,7 @@
   ],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.766Z"
+  "fetchedAt": "2026-12-03T10:05:59.470Z"
  },
  {
   "id": "food-safety-news-1qirgnu",
@@ -14908,7 +14908,7 @@
   "sourceType": "國內媒體",
   "publishedAt": "2026-11-04T01:48:00.000Z",
   "risk": "high",
-  "riskScore": 79,
+  "riskScore": 77,
   "relevance": 67,
   "category": "食品中毒／微生物",
   "region": "台灣",
@@ -14927,9 +14927,9 @@
   "riskBreakdown": {
    "modelVersion": "gatekeeper-v3",
    "severity": {
-    "level": 4,
-    "label": "致命或重症",
-    "reason": "提及「大苦薯」"
+    "level": 3,
+    "label": "急性健康危害",
+    "reason": "標題提及「食物中毒」"
    },
    "exposure": {
     "level": 2,
@@ -14942,7 +14942,7 @@
    },
    "actionable": [],
    "adjustments": [],
-   "total": 79,
+   "total": 77,
    "notes": [
     "缺少品牌、批號等可比對資訊",
     "嚴重度與供應鏈關聯由規則判讀"
@@ -14955,7 +14955,7 @@
   ],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.766Z"
+  "fetchedAt": "2026-12-03T10:05:59.470Z"
  },
  {
   "id": "import-6rtpwt",
@@ -15127,7 +15127,7 @@
    "severity": {
     "level": 4,
     "label": "致命或重症",
-    "reason": "提及「大苦薯」"
+    "reason": "標題提及「大苦薯」"
    },
    "exposure": {
     "level": 1,
@@ -15151,7 +15151,7 @@
   "tags": [],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-03T09:05:52.766Z"
+  "fetchedAt": "2026-12-03T10:05:59.470Z"
  },
  {
   "id": "ebc-news-4vqdwm",
