@@ -1,5 +1,64 @@
 [
  {
+  "id": "yahoo-taiwan-news-1lrzn5h",
+  "title": "麗富康推動「瓶你一起綠動起來」 不到一個月回收逾千瓶保健食品空瓶",
+  "source": "Yahoo 奇摩新聞",
+  "sourceUrl": "https://tw.news.yahoo.com/%E9%BA%97%E5%AF%8C%E5%BA%B7%E6%8E%A8%E5%8B%95-%E7%93%B6%E4%BD%A0-%E8%B5%B7%E7%B6%A0%E5%8B%95%E8%B5%B7%E4%BE%86-%E4%B8%8D%E5%88%B0-%E5%80%8B%E6%9C%88%E5%9B%9E%E6%94%B6%E9%80%BE%E5%8D%83%E7%93%B6%E4%BF%9D%E5%81%A5%E9%A3%9F%E5%93%81%E7%A9%BA%E7%93%B6-014022401.html",
+  "sourceType": "國內媒體",
+  "publishedAt": "2026-12-03T01:40:22.000Z",
+  "risk": "low",
+  "riskScore": 13,
+  "relevance": 67,
+  "category": "產品下架／回收",
+  "region": "台灣",
+  "summary": "將 Yahoo 設為首選來源，在 Google 上查看更多我們的精彩報導 麗富康近期推出「瓶你一起綠動起來」空瓶回收活動。(圖片來源/麗富康) 從友善海洋配方、包裝減量到空瓶回收 讓永續理念延伸至產品生命週期 企業永續不只是一項口號。",
+  "details": "(圖片來源/麗富康) 從友善海洋配方、包裝減量到空瓶回收 讓永續理念延伸至產品生命週期 企業永續不只是一項口號，更可以落實在日常生活的每個選擇。麗富康國際將環境友善思維融入產品開發與企業行動，從產品配方、包裝減量到使用後的資源回收，逐步擴大永續行動的實踐範圍。近期推出「瓶你一起綠動起來」空瓶回收活動，自宣布啟動不到一個月，已累積回收超過上千瓶保健食品空瓶，其中更有經銷商店家主動號召顧客共同參與，展現企業、經銷商與消費者攜手響應環保的行動力。",
+  "titleIsFallback": false,
+  "eventKey": "event-pak10e",
+  "facts": {
+   "products": [],
+   "brands": [],
+   "batchNumbers": [],
+   "expiryDates": [],
+   "testResults": [],
+   "locations": [
+    "國際"
+   ]
+  },
+  "riskBreakdown": {
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 0,
+    "label": "無具體危害",
+    "reason": "未提及具體危害"
+   },
+   "exposure": {
+    "level": 2,
+    "label": "國內同類品項",
+    "reason": "國內多通路流通的產品"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 13,
+   "notes": [
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
+   ]
+  },
+  "whyItMatters": "產品回收可能涉及跨區域供應鏈，企業餐飲應確認是否使用相同品牌、批號或進口商。",
+  "suggestedAction": "比對品牌、批號、產地與供應商；相符品項先隔離停用，並保存進貨與庫存紀錄。",
+  "tags": [
+   "回收"
+  ],
+  "image": "/news/allergen-label-review.jpg",
+  "imageAlt": "包裝食品標示與回收查核的生成示意圖",
+  "fetchedAt": "2026-12-03T02:05:59.480Z"
+ },
+ {
   "id": "tvbs-news-1ed89uq",
   "title": "影音／宗教學校傳虐待！學生控遭「灌顏料掐脖」還被迫吃發霉饅頭",
   "source": "TVBS 新聞網",
@@ -166,7 +225,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-03T01:05:57.693Z"
+  "fetchedAt": "2026-12-03T02:05:59.343Z"
  },
  {
   "id": "food-safety-news-17g7jll",
@@ -225,7 +284,7 @@
   ],
   "image": "/news/frozen-blueberries-recall.jpg",
   "imageAlt": "食品回收與採樣檢測的生成示意圖",
-  "fetchedAt": "2026-12-03T01:05:57.693Z"
+  "fetchedAt": "2026-12-03T02:05:59.343Z"
  },
  {
   "id": "yahoo-taiwan-news-1mwav9y",
@@ -335,7 +394,7 @@
   "tags": [],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-03T01:05:57.842Z"
+  "fetchedAt": "2026-12-03T02:05:59.441Z"
  },
  {
   "id": "setn-news-1qsdwt9",
@@ -447,7 +506,7 @@
   ],
   "image": "/news/cold-chain-meal-inspection.jpg",
   "imageAlt": "冷鏈餐食批號與品質稽查的生成示意圖",
-  "fetchedAt": "2026-12-03T01:05:57.842Z"
+  "fetchedAt": "2026-12-03T02:05:59.441Z"
  },
  {
   "id": "setn-news-qfe7g1",
@@ -563,7 +622,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-03T01:05:57.810Z"
+  "fetchedAt": "2026-12-03T02:05:59.408Z"
  },
  {
   "id": "yahoo-taiwan-news-jaoc70",
@@ -618,7 +677,7 @@
   "tags": [],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-03T01:05:57.870Z"
+  "fetchedAt": "2026-12-03T02:05:59.480Z"
  },
  {
   "id": "yahoo-taiwan-news-14t01c1",
@@ -671,7 +730,7 @@
  },
  {
   "id": "food-safety-news-9vq60v",
-  "title": "對比爾馬勒 (Bill Marler) 2027 年計畫的回應：FDA 無法檢視全球食品安全供應的方式",
+  "title": "對比爾馬勒 (Bill Marler) 2027 年計畫的回應：FDA 無法檢查全球安全食品供應的方式",
   "source": "Food Safety News",
   "sourceUrl": "https://www.foodsafetynews.com/2026/12/a-response-to-bill-marlers-project-2027-fda-cannot-inspect-its-way-to-a-safe-global-food-supply/",
   "sourceType": "國際媒體",
@@ -681,10 +740,10 @@
   "relevance": 0,
   "category": "食品中毒／微生物",
   "region": "國際",
-  "summary": "對比爾馬勒 (Bill Marler) 2027 年計畫的回應：FDA 無法檢視全球食品安全供應的方式。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
-  "details": "對比爾馬勒 (Bill Marler) 2027 年計畫的回應：FDA 無法檢視全球食品安全供應的方式。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
+  "summary": "對比爾馬勒 (Bill Marler) 2027 年計畫的回應：FDA 無法檢查全球安全食品供應的方式。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
+  "details": "對比爾馬勒 (Bill Marler) 2027 年計畫的回應：FDA 無法檢查全球安全食品供應的方式。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
   "titleIsFallback": false,
-  "eventKey": "event-1vbb9x4",
+  "eventKey": "event-1x206q3",
   "facts": {
    "products": [],
    "brands": [],
@@ -726,7 +785,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-03T01:05:57.693Z"
+  "fetchedAt": "2026-12-03T02:05:59.343Z"
  },
  {
   "id": "food-safety-news-1dtuafm",
@@ -786,7 +845,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-03T01:05:57.693Z"
+  "fetchedAt": "2026-12-03T02:05:59.343Z"
  },
  {
   "id": "cti-news-1ryoqoq",
@@ -872,7 +931,7 @@
   ],
   "image": "/news/global-food-safety.jpg",
   "imageAlt": "蔬果食品安全實驗室檢測的生成示意圖",
-  "fetchedAt": "2026-12-03T01:05:57.757Z"
+  "fetchedAt": "2026-12-03T02:05:59.375Z"
  },
  {
   "id": "udn-news-6rqhe8",
