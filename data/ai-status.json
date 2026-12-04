@@ -1,202 +1,208 @@
 {
- "runAt": "2026-12-04T21:07:07.320Z",
+ "runAt": "2026-12-04T23:06:46.876Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 410,
- "pendingAfter": 391,
+ "pendingBefore": 392,
+ "pendingAfter": 373,
  "written": 19,
- "failed": 0,
+ "failed": 1,
  "minutes": 45.7,
- "averageSeconds": 144,
+ "averageSeconds": 128,
  "items": [
   {
-   "id": "uk-fsa-alerts-zvwywj",
-   "seconds": 145,
-   "ok": true,
-   "title": "美國 Flowers Foods 召回未標示牛奶過敏原的 Nature’s Own® 珩亞麵包",
-   "promptTokens": 821,
-   "outputTokens": 753,
-   "promptPerSecond": 63,
-   "outputPerSecond": 5.7
-  },
-  {
-   "id": "food-safety-news-18kbokl",
+   "id": "us-fda-food-recalls-bozjjm",
    "seconds": 107,
    "ok": true,
-   "title": "愛爾蘭推食品衛生等級評分制度，尚處規劃階段",
-   "promptTokens": 488,
-   "outputTokens": 582,
-   "promptPerSecond": 57,
-   "outputPerSecond": 5.9
+   "title": "墨西哥Novacab召回多款蛋糕產品潛藏李斯特菌風險",
+   "promptTokens": 533,
+   "outputTokens": 676,
+   "promptPerSecond": 82,
+   "outputPerSecond": 6.7
   },
   {
-   "id": "canada-cfia-recalls-15zmsrd",
-   "seconds": 131,
-   "ok": true,
-   "title": "英國ASDA召回冷凍產品因烹飪說明不充分及含尖刺莖",
-   "promptTokens": 399,
-   "outputTokens": 743,
-   "promptPerSecond": 60,
-   "outputPerSecond": 6
-  },
-  {
-   "id": "international-food-news-zh-11gsdtk",
-   "seconds": 140,
-   "ok": true,
-   "title": "日本宮城縣燒魚產品違規進口已封存",
-   "promptTokens": 574,
-   "outputTokens": 724,
-   "promptPerSecond": 53,
-   "outputPerSecond": 5.6
-  },
-  {
-   "id": "tfda-county-health-news-edes1q",
-   "seconds": 171,
-   "ok": true,
-   "title": "台北市抽驗中藥材發現1件枸杞農藥殘留超标",
-   "promptTokens": 809,
-   "outputTokens": 820,
-   "promptPerSecond": 55,
-   "outputPerSecond": 5.3
-  },
-  {
-   "id": "yahoo-taiwan-news-1527kbc",
-   "seconds": 158,
-   "ok": true,
-   "title": "中聯沙拉油苯並芘超標涉爭議，專家查廠背書遭質疑",
-   "promptTokens": 516,
-   "outputTokens": 844,
-   "promptPerSecond": 58,
-   "outputPerSecond": 5.7
-  },
-  {
-   "id": "food-safety-news-i1pidd",
-   "seconds": 151,
-   "ok": true,
-   "title": "美國冷凍軟糖三明治與麵條湯底因未申報蛋與魚被召回",
-   "promptTokens": 401,
-   "outputTokens": 834,
-   "promptPerSecond": 60,
-   "outputPerSecond": 5.8
-  },
-  {
-   "id": "setn-news-1eg869g",
-   "seconds": 131,
-   "ok": true,
-   "title": "基隆珍珠奶茶被指含大蟑螂 店家退費後回覆影射",
-   "promptTokens": 343,
-   "outputTokens": 735,
-   "promptPerSecond": 61,
-   "outputPerSecond": 5.9
-  },
-  {
-   "id": "hong-kong-cfs-food-alerts-1b8umjt",
-   "seconds": 123,
-   "ok": true,
-   "title": "香港停售含礦物油Olitalia橄欖油產品",
-   "promptTokens": 227,
-   "outputTokens": 719,
-   "promptPerSecond": 54,
-   "outputPerSecond": 6.1
-  },
-  {
-   "id": "yahoo-taiwan-news-4lerje",
-   "seconds": 127,
-   "ok": true,
-   "title": "中聯致癌油事件爭議：20%苯駢芘超標油品放行引發質疑",
-   "promptTokens": 296,
-   "outputTokens": 731,
-   "promptPerSecond": 59,
-   "outputPerSecond": 6
-  },
-  {
-   "id": "msn-taiwan-news-2b0q4m",
-   "seconds": 112,
-   "ok": true,
-   "title": "養樂多中壢廠遭指控衛生缺失及職場霸凌 公司強調食安無虞",
-   "promptTokens": 405,
-   "outputTokens": 634,
-   "promptPerSecond": 61,
-   "outputPerSecond": 6
-  },
-  {
-   "id": "cti-news-1q816c2",
-   "seconds": 216,
-   "ok": true,
-   "title": "OK超商豪華海陸總匯涼麵檢出沙門氏桿菌台北市",
-   "promptTokens": 1256,
-   "outputTokens": 898,
-   "promptPerSecond": 53,
-   "outputPerSecond": 4.8
-  },
-  {
-   "id": "food-safety-news-3azaai",
+   "id": "cti-news-p5n4dp",
    "seconds": 129,
    "ok": true,
-   "title": "環孢菌大規模爆發，美國多州確診超6000例",
-   "promptTokens": 306,
-   "outputTokens": 738,
-   "promptPerSecond": 60,
+   "title": "劣質手機殼由針筒輸液管回收製成 應急廣播揭露中國大陸",
+   "promptTokens": 411,
+   "outputTokens": 772,
+   "promptPerSecond": 77,
+   "outputPerSecond": 6.3
+  },
+  {
+   "id": "yahoo-taiwan-news-dykmwf",
+   "seconds": 193,
+   "ok": true,
+   "title": "中聯大豆沙拉油苯駢芘超標事件，台灣食安通報機制受質疑",
+   "promptTokens": 622,
+   "outputTokens": 1067,
+   "promptPerSecond": 72,
+   "outputPerSecond": 5.8
+  },
+  {
+   "id": "food-safety-news-131m6ty",
+   "seconds": 112,
+   "ok": true,
+   "title": "美國農業部警報：含墨西哥胡椒肉製品可能遭沙門氏菌污染",
+   "promptTokens": 208,
+   "outputTokens": 750,
+   "promptPerSecond": 77,
+   "outputPerSecond": 6.9
+  },
+  {
+   "id": "setn-news-awaz3r",
+   "seconds": 95,
+   "ok": true,
+   "title": "斯里蘭卡選美佳麗與保護類蟒蛇熱舞遭罰",
+   "promptTokens": 462,
+   "outputTokens": 589,
+   "promptPerSecond": 80,
+   "outputPerSecond": 6.6
+  },
+  {
+   "id": "setn-news-gydbn7",
+   "seconds": 132,
+   "ok": true,
+   "title": "翰霖苦茶油苯駢芘超標 新北下架封存",
+   "promptTokens": 335,
+   "outputTokens": 847,
+   "promptPerSecond": 80,
+   "outputPerSecond": 6.6
+  },
+  {
+   "id": "food-safety-news-51h7m3",
+   "seconds": 124,
+   "ok": true,
+   "title": "進口阿根廷生牛肉未復檢遭召回，涉佛羅里達與德克薩斯",
+   "promptTokens": 231,
+   "outputTokens": 838,
+   "promptPerSecond": 76,
+   "outputPerSecond": 6.9
+  },
+  {
+   "id": "food-safety-news-d22hn5",
+   "seconds": 120,
+   "ok": true,
+   "title": "美國召回2.5噸非法進口鯰魚麵包屑產品",
+   "promptTokens": 205,
+   "outputTokens": 801,
+   "promptPerSecond": 78,
+   "outputPerSecond": 6.8
+  },
+  {
+   "id": "yahoo-taiwan-news-1284ylw",
+   "seconds": 124,
+   "ok": true,
+   "title": "雲林羊隻檢出戴奧辛 污染源疑來自牧草",
+   "promptTokens": 428,
+   "outputTokens": 755,
+   "promptPerSecond": 78,
+   "outputPerSecond": 6.4
+  },
+  {
+   "id": "setn-news-1vrownt",
+   "seconds": 141,
+   "ok": true,
+   "title": "雲林羊肉戴奧辛超標1.8倍 食藥署查出飼料污染源",
+   "promptTokens": 584,
+   "outputTokens": 801,
+   "promptPerSecond": 72,
    "outputPerSecond": 6
   },
   {
-   "id": "setn-news-rin4il",
-   "seconds": 157,
+   "id": "msn-taiwan-news-166w3ma",
+   "seconds": 108,
    "ok": true,
-   "title": "蝦皮南蔬房朴菜防腐劑超標，雲林來源廠商遭查",
-   "promptTokens": 516,
-   "outputTokens": 831,
-   "promptPerSecond": 58,
-   "outputPerSecond": 5.6
+   "title": "台糖購入中聯粗油脂苯駢芘超標未通報",
+   "promptTokens": 375,
+   "outputTokens": 674,
+   "promptPerSecond": 79,
+   "outputPerSecond": 6.5
   },
   {
-   "id": "taipei-health-food-safety-1eips38",
-   "seconds": 189,
+   "id": "hsinchu-city-health-news-1qt7kt4",
+   "seconds": 117,
    "ok": true,
-   "title": "台北市網購朴菜檢出苯甲酸超標，來源為南蔬房商行",
-   "promptTokens": 1037,
-   "outputTokens": 831,
-   "promptPerSecond": 55,
-   "outputPerSecond": 5
-  },
-  {
-   "id": "taipei-health-food-safety-180yjkk",
-   "seconds": 155,
-   "ok": true,
-   "title": "台北士林豪華海陸總匯涼麵檢出沙門氏桿菌",
-   "promptTokens": 551,
-   "outputTokens": 793,
-   "promptPerSecond": 55,
-   "outputPerSecond": 5.5
-  },
-  {
-   "id": "food-safety-news-5a24k2",
-   "seconds": 121,
-   "ok": true,
-   "title": "美國召回逾一噸李斯特菌污染鹹牛肉產品",
-   "promptTokens": 229,
+   "title": "新竹市查無明好米（炊）粉市售，已下架回收",
+   "promptTokens": 414,
    "outputTokens": 712,
-   "promptPerSecond": 57,
+   "promptPerSecond": 80,
+   "outputPerSecond": 6.4
+  },
+  {
+   "id": "cti-news-51aeh",
+   "seconds": 133,
+   "ok": true,
+   "title": "台灣苦茶油苯駢芘超標 三品牌產品遭下架",
+   "promptTokens": 417,
+   "outputTokens": 788,
+   "promptPerSecond": 74,
+   "outputPerSecond": 6.2
+  },
+  {
+   "id": "cti-news-4wrfq5",
+   "seconds": 169,
+   "ok": true,
+   "title": "雲林羊肉戴奧辛超標，草料檢出0.353pg TEQ/g，8頭羊遭撲殺",
+   "promptTokens": 591,
+   "outputTokens": 935,
+   "promptPerSecond": 72,
+   "outputPerSecond": 5.8
+  },
+  {
+   "id": "setn-news-1swoszj",
+   "seconds": 133,
+   "ok": true,
+   "title": "雲林羊肉戴奧辛超標事件，牧草檢出偏高，已撲殺受污染羊隻",
+   "promptTokens": 360,
+   "outputTokens": 811,
+   "promptPerSecond": 74,
+   "outputPerSecond": 6.3
+  },
+  {
+   "id": "import-5m8rbb",
+   "seconds": 302,
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "id": "yahoo-taiwan-news-1tyoyt1",
+   "seconds": 134,
+   "ok": true,
+   "title": "中聯毒油事件衝擊校園午餐 安全控管受質疑",
+   "promptTokens": 490,
+   "outputTokens": 781,
+   "promptPerSecond": 74,
+   "outputPerSecond": 6.2
+  },
+  {
+   "id": "yahoo-taiwan-news-cy3848",
+   "seconds": 134,
+   "ok": true,
+   "title": "中聯油脂油品苯駢芘超標 台中食安處駁回復工申請",
+   "promptTokens": 321,
+   "outputTokens": 818,
+   "promptPerSecond": 73,
+   "outputPerSecond": 6.4
+  },
+  {
+   "id": "food-safety-news-1kfgfgp",
+   "seconds": 129,
+   "ok": true,
+   "title": "泰勒農場生菜遭指涉環孢菌爆發，美國15州受影響",
+   "promptTokens": 504,
+   "outputTokens": 743,
+   "promptPerSecond": 76,
    "outputPerSecond": 6.1
   },
   {
-   "id": "setn-news-sef5c2",
-   "seconds": 123,
+   "id": "food-safety-news-suywn9",
+   "seconds": 105,
    "ok": true,
-   "title": "隔夜黑咖啡飲用安全疑慮，台灣醫師澄清風險",
-   "promptTokens": 462,
-   "outputTokens": 660,
-   "promptPerSecond": 60,
-   "outputPerSecond": 5.8
-  },
-  {
-   "id": "yahoo-taiwan-news-17ju8ie",
-   "seconds": 159,
-   "ok": true,
-   "title": "台糖發現中聯粗膠原油苯駢芘超標未通報",
-   "promptTokens": 380,
-   "outputTokens": 876,
-   "promptPerSecond": 60,
-   "outputPerSecond": 5.8
+   "title": "美國食品業召回流程仍仰賴傳統方式，缺乏即時處置",
+   "promptTokens": 262,
+   "outputTokens": 666,
+   "promptPerSecond": 70,
+   "outputPerSecond": 6.6
   }
  ]
 }
