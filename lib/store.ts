@@ -24,6 +24,7 @@ import { ensureTraditionalChineseTitle, isConsentBoilerplate, summarizeNewsText 
 import { clusterEventKeys, sharedDistinctiveBigrams, titleBigrams, titleSimilarity } from "../app/crawlers/event-clustering";
 import { deriveEventKey, extractStructuredFacts } from "../app/crawlers/event-intelligence";
 import { assessRisk, rateRisk } from "../app/crawlers/risk-model";
+import { foreignRegion } from "../app/crawlers/regions";
 import { getLatestMonitoringSlot, MONITORING_GRACE_MS } from "../app/crawlers/monitoring-schedule";
 import { isPublishableFoodSafetyNews } from "../app/crawlers/news-filter";
 import { parseEffectiveDate } from "../app/crawlers/regulation-dates";
@@ -147,6 +148,10 @@ function normalizeReport(report: StoredReport): NewsItem {
     riskScore: rated.riskScore,
     relevance: Math.round((rated.breakdown.exposure.level / 3) * 100),
     riskBreakdown: rated.breakdown,
+    // 國內媒體報導的國外事件，地區改成事件發生的國家；國際媒體只標「國際」的新聞，也盡量標出國家。
+    region: (report.sourceType === "國內媒體" && report.region === "台灣") || report.region === "國際" || report.region === "全球"
+      ? foreignRegion(title) ?? report.region
+      : report.region,
   };
   item.eventKey = report.eventKey || deriveEventKey(item, facts);
   if (report.category === "法規更新") item.effectiveDate = parseEffectiveDate(`${title} ${summary} ${details}`, report.publishedAt);

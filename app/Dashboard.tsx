@@ -13,6 +13,7 @@ import {
   riskMeta,
   sourceGroups,
 } from "./data";
+import { isInternationalRegion } from "./crawlers/regions";
 import { RiskBadge, SiteFooter, SiteNav } from "./ui";
 import { actionMatrix, exposureLabels, levelToRisk, severityLabels } from "./crawlers/risk-model";
 
@@ -110,7 +111,7 @@ function NewsCard({ item }: { item: NewsItem }) {
       <h3>{item.title}</h3>
       <p>{item.summary}</p>
       <div className="news-card-foot">
-        <span>{item.category}</span>
+        <span>{isInternationalRegion(item.region, item.sourceType) ? `${item.region === "國際" ? "國際" : `國際・${item.region}`}・` : ""}{item.category}</span>
         <span>{(item.eventSourceCount ?? 1) > 1 ? `${item.eventSourceCount} 個來源・${item.reportCount} 則報導` : item.source}</span>
       </div>
     </Link>
@@ -138,6 +139,7 @@ export default function Dashboard({
 }) {
   const [risk, setRisk] = useState<RiskLevel | "all">("all");
   const [sourceType, setSourceType] = useState("all");
+  const [area, setArea] = useState<"all" | "domestic" | "international">("all");
   const [query, setQuery] = useState("");
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
 
@@ -156,9 +158,10 @@ export default function Dashboard({
     return news.filter((item) =>
       (risk === "all" || item.risk === risk)
       && (sourceType === "all" || item.sourceType === sourceType)
+      && (area === "all" || (area === "international") === isInternationalRegion(item.region, item.sourceType))
       && (!needle || [item.title, item.summary, item.source, item.category, item.region, ...item.tags].join(" ").toLowerCase().includes(needle)),
     );
-  }, [news, query, risk, sourceType]);
+  }, [news, query, risk, sourceType, area]);
 
   // Read the clock only in the browser: the static page is built hours earlier.
   const nextScan = useSyncExternalStore(subscribeToNothing, nextScanLabel, () => "");
@@ -260,6 +263,14 @@ export default function Dashboard({
               ))}
             </div>
             <div className="toolbar-right">
+              <label className="select-pill">
+                <span className="sr-only">地區</span>
+                <select value={area} onChange={(event) => { setArea(event.target.value as typeof area); setVisibleCount(PAGE_SIZE); }}>
+                  <option value="all">國內外</option>
+                  <option value="domestic">國內事件</option>
+                  <option value="international">國際事件</option>
+                </select>
+              </label>
               <label className="select-pill">
                 <span className="sr-only">來源類型</span>
                 <select value={sourceType} onChange={(event) => { setSourceType(event.target.value); setVisibleCount(PAGE_SIZE); }}>

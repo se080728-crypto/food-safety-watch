@@ -427,20 +427,27 @@ export const riskMeta: Record<RiskLevel, { label: string; short: string; descrip
 
 export const sourceGroups = [
   { label: "國內政府", sources: ["食藥署（新聞、食品法規、公告）", "臺北市衛生局", "臺中市衛生局", "新竹市衛生局", "農業部農糧署", "農業部動植物防疫檢疫署"] },
-  { label: "國際機構", sources: ["美國 FDA（回收、疫情）", "WHO", "歐盟執委會", "香港食物安全中心"] },
+  { label: "國際機構", sources: ["美國 FDA（回收、疫情）", "英國 FSA（召回、過敏原警訊）", "加拿大 CFIA（召回）", "WHO", "歐盟執委會", "香港食物安全中心"] },
   { label: "國內媒體", sources: ["三立", "東森", "中天", "TVBS", "聯合新聞網", "Yahoo 奇摩新聞", "MSN 新聞"] },
-  { label: "國際媒體", sources: ["Food Safety News"] },
+  { label: "國際媒體", sources: ["Food Safety News", "中文媒體的國際食安報導（Bing 新聞搜尋）"] },
 ];
 
+const taipeiParts = new Intl.DateTimeFormat("en-CA", {
+  year: "numeric",
+  month: "2-digit",
+  day: "2-digit",
+  hour: "2-digit",
+  minute: "2-digit",
+  hourCycle: "h23",
+  timeZone: "Asia/Taipei",
+});
+
+/**
+ * 2026/12/04 08:06（台北時間）。自己組字串，不用瀏覽器的預設格式：
+ * 建置網站的 Node 和瀏覽器在日期與時間之間放的空白字元不同，會讓 React 重新繪製整頁。
+ */
 export function formatDateTime(value: string) {
-  return new Intl.DateTimeFormat("zh-TW", {
-    year: "numeric",
-    month: "2-digit",
-    day: "2-digit",
-    hour: "2-digit",
-    minute: "2-digit",
-    hour12: false,
-    timeZone: "Asia/Taipei",
-  }).format(new Date(value));
+  const parts = Object.fromEntries(taipeiParts.formatToParts(new Date(value)).map((part) => [part.type, part.value]));
+  return `${parts.year}/${parts.month}/${parts.day} ${parts.hour}:${parts.minute}`;
 }
 

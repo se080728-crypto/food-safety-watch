@@ -159,3 +159,36 @@ export function parseMsnJson(json: string): ParsedEntry[] {
   visit(document);
   return [...new Map(entries.map((entry) => [entry.link, entry])).values()];
 }
+
+/** 英國食品標準局（FSA）食品警訊 API：召回、過敏原警訊。 */
+export function parseFsaAlerts(json: string): ParsedEntry[] {
+  const data = JSON.parse(json) as { items?: Array<Record<string, unknown>> };
+  return (data.items ?? []).map((item) => {
+    const problems = (item.problem as Array<{ riskStatement?: string }> | undefined) ?? [];
+    const products = (item.productDetails as Array<{ productName?: string }> | undefined) ?? [];
+    const risk = problems.map((problem) => problem.riskStatement ?? "").filter(Boolean).join(" ");
+    const names = products.map((product) => product.productName ?? "").filter(Boolean).slice(0, 5).join("; ");
+    return {
+      title: String(item.title ?? "").replace(/^Update \d+ - /, ""),
+      link: String(item.alertURL ?? item["@id"] ?? ""),
+      description: [risk, names ? `Products: ${names}.` : ""].filter(Boolean).join(" "),
+      publishedAt: String(item.modified ?? item.created ?? ""),
+    };
+  });
+}
+
+/** Bing 新聞搜尋的 RSS：連結是 Bing 的轉址，原文網址放在 url 參數裡；來源媒體在 News:Source。 */
+export function parseBingNewsRss(xml: string): ParsedEntry[] {
+  return [...xml.matchAll(/<item(?:\s[^>]*)?>([\s\S]*?)<\/item>/gi)].map((match) => {
+    const redirect = decodeEntities(tagValue(match[1], "link"));
+    let link = redirect;
+    try { link = new URL(redirect).searchParams.get("url") ?? redirect; } catch { /* keep the redirect */ }
+    return {
+      title: plainText(tagValue(match[1], "title")),
+      link,
+      description: plainText(tagValue(match[1], "description")),
+      publishedAt: plainText(tagValue(match[1], "pubDate")),
+      publisher: plainText(tagValue(match[1], "News:Source")) || undefined,
+    };
+  });
+}

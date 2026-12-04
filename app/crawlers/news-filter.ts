@@ -79,11 +79,11 @@ export function offTopicReason(title: string, summary = "", sourceType?: NewsIte
   if (awardOrPromotion.test(headline) && !hazardInTitle.test(headline)) return "得獎宣傳";
   if (pressReleaseWire.test(summary.trim()) && !officialFinding.test(headline)) return "付費新聞稿";
   const hasFoodSafetyTitle = generalFoodSafetyTitle.test(headline) || domesticFoodAnchor.test(titleWithoutAgency) || officialFinding.test(headline);
+  if (foodWasteFraming.test(headline) && !concreteIncidentEvidence.test(headline) && !/鼠|蟑|髒|噁|再出餐|分裝|回收再|發霉/.test(headline)) return "惜食環保";
   if (sourceType !== "國內媒體") return hasFoodSafetyTitle ? null : "標題無食安內容";
   if (!domesticFoodAnchor.test(titleWithoutAgency) && !officialFinding.test(headline)) return "標題無食品";
   // 標題有食物，但標題和導言都沒有任何食安訊號：美食、店家介紹、飲食文化、惜食環保等。
   if (!foodSafetySignal.test(context)) return "無食安訊號";
-  if (foodWasteFraming.test(headline) && !concreteIncidentEvidence.test(headline) && !/鼠|蟑|髒|噁|再出餐|分裝|回收再|發霉/.test(headline)) return "惜食環保";
   if (healthAdviceFraming.test(headline) && !concreteIncidentEvidence.test(headline)) return "衛教建議";
   if (opinionFraming.test(headline) && !concreteIncidentEvidence.test(headline)) return "評論";
   if (criticQuote.test(headline) && !concreteIncidentEvidence.test(headline.replace(criticQuote, ""))) return "評論";

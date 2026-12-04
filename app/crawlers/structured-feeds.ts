@@ -12,6 +12,8 @@ import {
   decodeEntities,
   fetchText,
   parseTfdaCountyNews,
+  parseFsaAlerts,
+  parseBingNewsRss,
   parseMsnJson,
   parseNewsSitemap,
   parseRss,
@@ -22,13 +24,14 @@ import {
 import { isCommentaryOnlyNews, isFoodRegulationUpdate, isPublishableFoodSafetyNews } from "./news-filter";
 import { deriveEventKey, extractStructuredFacts } from "./event-intelligence";
 import { assessRisk } from "./risk-model";
+import { foreignRegion } from "./regions";
 
 type FeedConfig = {
   key: string;
   name: string;
   url: string;
   additionalUrls?: string[];
-  format: "rss" | "news-sitemap" | "eu-news-page" | "yahoo-archive" | "msn-json" | "tfda-county-news";
+  format: "rss" | "news-sitemap" | "eu-news-page" | "yahoo-archive" | "msn-json" | "tfda-county-news" | "fsa-json" | "bing-news-rss";
   sourceType: NewsItem["sourceType"];
   region: string;
   language: "zh" | "en";
@@ -37,11 +40,18 @@ type FeedConfig = {
   kind?: "news" | "regulation";
   /** How far back to accept items (default 30 days). Regulation feeds update rarely, so they look further back. */
   maxAgeDays?: number;
+  /** Only keep stories about events outside Taiwan (used by the international search feeds). */
+  foreignOnly?: boolean;
   /** Request timeout; government sites can be slow from GitHub's overseas machines. */
   timeoutMs?: number;
 };
 
 const FEED_REQUEST_TIMEOUT_MS = 7_000;
+
+function bingNewsSearch(query: string) {
+  // 依時間排序，避免搜尋結果都是幾個月前的熱門舊聞。
+  return `https://www.bing.com/news/search?q=${encodeURIComponent(query)}&format=rss&setlang=zh-hant&cc=TW&qft=sortbydate%3d%221%22`;
+}
 
 export const structuredFeedConfigs: FeedConfig[] = [
   {
@@ -154,6 +164,28 @@ export const structuredFeedConfigs: FeedConfig[] = [
     allItemsRelevant: true,
   },
   {
+    key: "uk-fsa-alerts",
+    name: "UK Food Standards Agency",
+    url: "https://data.food.gov.uk/food-alerts/id?_limit=30&_sort=-created",
+    format: "fsa-json",
+    sourceType: "國際機構",
+    region: "英國",
+    language: "en",
+    allItemsRelevant: true,
+    timeoutMs: 15_000,
+  },
+  {
+    key: "canada-cfia-recalls",
+    name: "Canadian Food Inspection Agency",
+    url: "https://recalls-rappels.canada.ca/en/feed/cfia-alerts-recalls",
+    format: "rss",
+    sourceType: "國際機構",
+    region: "加拿大",
+    language: "en",
+    allItemsRelevant: true,
+    timeoutMs: 15_000,
+  },
+  {
     key: "who-news",
     name: "World Health Organization",
     url: "https://www.who.int/rss-feeds/news-english.xml",
@@ -253,6 +285,21 @@ export const structuredFeedConfigs: FeedConfig[] = [
     region: "台灣",
     language: "zh",
   },
+  {
+    // 中文媒體報導的國外食安事件（日、韓、中、港、美、歐等），補足只有英文官方來源的不足。
+    // 使用 Bing 新聞搜尋的 RSS（免費、不需金鑰），只保留標題寫明是國外事件的新聞。
+    key: "international-food-news-zh",
+    name: "中文媒體國際食安報導",
+    url: bingNewsSearch("食品 召回"),
+    additionalUrls: ["食安 日本", "食安 韓國", "食安 中國", "食安 香港", "食安 美國", "食安 歐洲", "食物中毒 國外", "沙門氏菌 召回", "李斯特菌 召回", "大腸桿菌 疫情", "農藥 超標 進口"]
+      .map(bingNewsSearch),
+    format: "bing-news-rss",
+    sourceType: "國際媒體",
+    region: "國際",
+    language: "zh",
+    foreignOnly: true,
+    timeoutMs: 15_000,
+  },
 ];
 
 export const monitoredChannelCount = structuredFeedConfigs.length + 1;
@@ -290,6 +337,7 @@ const enHazard = /unsafe|recall|outbreak|contamin|allergen|illness|death|listeri
 function relevant(entry: ParsedEntry, config: FeedConfig) {
   const text = `${entry.title} ${entry.description}`;
   if (config.kind === "regulation") return isFoodRegulationUpdate(entry.title);
+  if (config.foreignOnly && !foreignRegion(entry.title)) return false;
   if (/dog food|cat food|pet food|animal feed|canine|feline|milk replacer/i.test(text)) return false;
   if (!isPublishableFoodSafetyNews(entry.title, entry.description, config.sourceType)) return false;
   if (config.allItemsRelevant) return true;
@@ -372,6 +420,8 @@ export async function crawlStructuredFeed(config: FeedConfig): Promise<NewsItem[
     if (config.format === "eu-news-page") return parseEuNewsPage(document);
     if (config.format === "yahoo-archive") return parseYahooArchive(document);
     if (config.format === "tfda-county-news") return parseTfdaCountyNews(document);
+    if (config.format === "fsa-json") return parseFsaAlerts(document);
+    if (config.format === "bing-news-rss") return parseBingNewsRss(document);
     return parseMsnJson(document);
   }).map((entry) => [entry.link, entry])).values()];
   const cutoff = Date.now() - (config.maxAgeDays ?? 30) * 86_400_000;
@@ -433,7 +483,9 @@ export async function crawlStructuredFeed(config: FeedConfig): Promise<NewsItem[
         riskScore,
         relevance,
         category,
-        region: (entry.publisher && countyFromPublisher(entry.publisher)) || config.region,
+        region: (entry.publisher && countyFromPublisher(entry.publisher))
+          || (config.sourceType === "國內媒體" || config.foreignOnly ? foreignRegion(title) : null)
+          || config.region,
         summary,
         details,
         titleIsFallback: localizedTitle.fallback,
