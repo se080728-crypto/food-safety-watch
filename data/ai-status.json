@@ -1,212 +1,232 @@
 {
- "runAt": "2026-12-04T17:06:48.971Z",
+ "runAt": "2026-12-04T19:07:30.066Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 446,
- "pendingAfter": 426,
- "written": 20,
+ "pendingBefore": 427,
+ "pendingAfter": 405,
+ "written": 22,
  "failed": 0,
- "minutes": 45.4,
- "averageSeconds": 136,
+ "minutes": 46.3,
+ "averageSeconds": 126,
  "items": [
   {
    "id": "uk-fsa-alerts-zvwywj",
-   "seconds": 144,
+   "seconds": 162,
    "ok": true,
-   "title": "美國 Flowers Foods 回收未標示牛奶過敏原的 Nature’s Own® 珩亞麵包",
-   "promptTokens": 805,
-   "outputTokens": 713,
-   "promptPerSecond": 30,
-   "outputPerSecond": 6.1
-  },
-  {
-   "id": "us-fda-food-recalls-ln9h82",
-   "seconds": 135,
-   "ok": true,
-   "title": "加拿大Green Giant奶油玉米檢出塑膠碎片遭召回",
-   "promptTokens": 514,
-   "outputTokens": 710,
-   "promptPerSecond": 29,
-   "outputPerSecond": 6.1
-  },
-  {
-   "id": "us-fda-food-recalls-68wwge",
-   "seconds": 124,
-   "ok": true,
-   "title": "美國KIND召回含未申報花生的燕麥蜂蜜椰子穀物棒",
-   "promptTokens": 409,
-   "outputTokens": 691,
-   "promptPerSecond": 29,
-   "outputPerSecond": 6.3
-  },
-  {
-   "id": "ebc-news-1tn5nh0",
-   "seconds": 129,
-   "ok": true,
-   "title": "麻油車頂級冷壓苦茶油苯駢芘超標 北市預防性下架",
-   "promptTokens": 399,
-   "outputTokens": 731,
-   "promptPerSecond": 29,
-   "outputPerSecond": 6.3
-  },
-  {
-   "id": "us-fda-food-recalls-vstww9",
-   "seconds": 104,
-   "ok": true,
-   "title": "美國蛋類產品因未標示過敏原宣布回收",
-   "promptTokens": 184,
-   "outputTokens": 615,
-   "promptPerSecond": 29,
-   "outputPerSecond": 6.7
-  },
-  {
-   "id": "us-fda-food-recalls-bkgcrn",
-   "seconds": 105,
-   "ok": true,
-   "title": "加拿大Exotique Foods召回含未標示穀物的蔬菜脆片",
-   "promptTokens": 158,
-   "outputTokens": 657,
-   "promptPerSecond": 28,
-   "outputPerSecond": 6.6
-  },
-  {
-   "id": "setn-news-15cuwe7",
-   "seconds": 136,
-   "ok": true,
-   "title": "美國林肯號軍艦連續250天未靠港 環境惡劣官兵跳海",
-   "promptTokens": 495,
-   "outputTokens": 743,
-   "promptPerSecond": 29,
-   "outputPerSecond": 6.3
-  },
-  {
-   "id": "taipei-health-food-safety-163hnwh",
-   "seconds": 184,
-   "ok": true,
-   "title": "麥當勞海味揚蝦堡檢出硝基呋喃 全台暫停販售",
-   "promptTokens": 699,
-   "outputTokens": 912,
-   "promptPerSecond": 29,
-   "outputPerSecond": 5.8
-  },
-  {
-   "id": "setn-news-11x45qf",
-   "seconds": 177,
-   "ok": true,
-   "title": "7家苦茶油檢出苯駢芘超標 食藥署推動180度溫度管控",
-   "promptTokens": 528,
-   "outputTokens": 948,
-   "promptPerSecond": 29,
-   "outputPerSecond": 6
-  },
-  {
-   "id": "food-safety-news-1kqbawz",
-   "seconds": 111,
-   "ok": true,
-   "title": "美國葉菜類食品追溯規則延後引發安全關注",
-   "promptTokens": 270,
-   "outputTokens": 665,
-   "promptPerSecond": 29,
-   "outputPerSecond": 6.5
-  },
-  {
-   "id": "food-safety-news-1q23ywq",
-   "seconds": 98,
-   "ok": true,
-   "title": "冷凍食品涉嫌偽造標籤遭查封 該國調查中",
-   "promptTokens": 83,
-   "outputTokens": 646,
-   "promptPerSecond": 27,
-   "outputPerSecond": 6.8
-  },
-  {
-   "id": "food-safety-news-1cbuqda",
-   "seconds": 94,
-   "ok": true,
-   "title": "挪威與冰島食品管制評估顯示整體有效但存弱點",
-   "promptTokens": 91,
-   "outputTokens": 620,
-   "promptPerSecond": 27,
-   "outputPerSecond": 6.9
-  },
-  {
-   "id": "yahoo-taiwan-news-7m1asc",
-   "seconds": 135,
-   "ok": true,
-   "title": "麥當勞海味揚蝦堡蝦排檢出禁藥硝基呋喃代謝物 桃園市",
-   "promptTokens": 455,
-   "outputTokens": 725,
-   "promptPerSecond": 29,
-   "outputPerSecond": 6.1
-  },
-  {
-   "id": "food-safety-news-qbpssh",
-   "seconds": 120,
-   "ok": true,
-   "title": "美國呼籲成立獨立食安調查委員會",
-   "promptTokens": 281,
-   "outputTokens": 687,
-   "promptPerSecond": 29,
-   "outputPerSecond": 6.3
-  },
-  {
-   "id": "setn-news-j1j48y",
-   "seconds": 141,
-   "ok": true,
-   "title": "台北市蔬果農藥超標 3種蔬菜遭攔截銷毀",
-   "promptTokens": 427,
-   "outputTokens": 766,
-   "promptPerSecond": 29,
-   "outputPerSecond": 6.1
-  },
-  {
-   "id": "yahoo-taiwan-news-ersxwo",
-   "seconds": 187,
-   "ok": true,
-   "title": "麥當勞進口蝦排檢出硝基呋喃代謝物 桃園衛生局查處",
-   "promptTokens": 902,
-   "outputTokens": 844,
-   "promptPerSecond": 28,
-   "outputPerSecond": 5.5
-  },
-  {
-   "id": "food-safety-news-1nndonn",
-   "seconds": 108,
-   "ok": true,
-   "title": "澳洲活動中病態食品處理人員導致胃腸病毒爆發",
-   "promptTokens": 117,
-   "outputTokens": 675,
-   "promptPerSecond": 28,
-   "outputPerSecond": 6.5
-  },
-  {
-   "id": "food-safety-news-hwfgm2",
-   "seconds": 111,
-   "ok": true,
-   "title": "FDA警告美國市場含毒黃色夾竹桃的膳食補充品",
-   "promptTokens": 102,
-   "outputTokens": 698,
-   "promptPerSecond": 28,
-   "outputPerSecond": 6.5
-  },
-  {
-   "id": "food-safety-news-1gbcq1d",
-   "seconds": 135,
-   "ok": true,
-   "title": "美國FDA追蹤18起食安事件含30例沙門氏菌感染",
-   "promptTokens": 282,
-   "outputTokens": 742,
-   "promptPerSecond": 29,
+   "title": "美國 Flowers Foods 召回未標示牛奶過敏原的 Nature’s Own® 珩亞麵包",
+   "promptTokens": 827,
+   "outputTokens": 886,
+   "promptPerSecond": 76,
    "outputPerSecond": 5.9
   },
   {
-   "id": "yahoo-taiwan-news-6i53uf",
-   "seconds": 246,
+   "id": "yahoo-taiwan-news-zgh4oz",
+   "seconds": 123,
    "ok": true,
-   "title": "麥當勞台灣海味蝦堡檢出硝基呋喃下架並退款",
-   "promptTokens": 1351,
-   "outputTokens": 908,
-   "promptPerSecond": 26,
-   "outputPerSecond": 4.7
+   "title": "境外原料溯源漏洞導致食安風險，台灣推動進口控管",
+   "promptTokens": 356,
+   "outputTokens": 749,
+   "promptPerSecond": 70,
+   "outputPerSecond": 6.4
+  },
+  {
+   "id": "food-safety-news-os7g7",
+   "seconds": 134,
+   "ok": true,
+   "title": "墨西哥生菜環孢子蟲感染事件，美國CDC確認13,895例",
+   "promptTokens": 619,
+   "outputTokens": 738,
+   "promptPerSecond": 69,
+   "outputPerSecond": 5.9
+  },
+  {
+   "id": "food-safety-news-x3u52m",
+   "seconds": 105,
+   "ok": true,
+   "title": "加拿大乳酪產品未標示牛奶過敏原宣布回收",
+   "promptTokens": 164,
+   "outputTokens": 695,
+   "promptPerSecond": 66,
+   "outputPerSecond": 6.8
+  },
+  {
+   "id": "us-fda-food-recalls-1f6328x",
+   "seconds": 113,
+   "ok": true,
+   "title": "Kettle Cuisine 召回 Marketside 番茄濃湯套裝，疑含李斯特菌，僅在美國沃尔玛銷售",
+   "promptTokens": 247,
+   "outputTokens": 719,
+   "promptPerSecond": 69,
+   "outputPerSecond": 6.6
+  },
+  {
+   "id": "yahoo-taiwan-news-1eq33n",
+   "seconds": 159,
+   "ok": true,
+   "title": "台糖大豆沙拉油及烤酥油因中聯油事件預防性下架後恢復上架",
+   "promptTokens": 701,
+   "outputTokens": 841,
+   "promptPerSecond": 69,
+   "outputPerSecond": 5.7
+  },
+  {
+   "id": "ebc-news-ii2yew",
+   "seconds": 140,
+   "ok": true,
+   "title": "台糖沙拉油下架後恢復上架 仍將向福懋油求償",
+   "promptTokens": 579,
+   "outputTokens": 777,
+   "promptPerSecond": 70,
+   "outputPerSecond": 5.9
+  },
+  {
+   "id": "food-safety-news-1pokiq2",
+   "seconds": 86,
+   "ok": true,
+   "title": "美國擬訂超加工食品定義以應對慢性疾病",
+   "promptTokens": 153,
+   "outputTokens": 572,
+   "promptPerSecond": 70,
+   "outputPerSecond": 6.8
+  },
+  {
+   "id": "food-safety-news-1fv6xo9",
+   "seconds": 173,
+   "ok": true,
+   "title": "波蘭雞蛋引發法國四起沙門氏菌疫情，涉美產蛋品 recall",
+   "promptTokens": 691,
+   "outputTokens": 909,
+   "promptPerSecond": 66,
+   "outputPerSecond": 5.6
+  },
+  {
+   "id": "food-safety-news-d7b00h",
+   "seconds": 87,
+   "ok": true,
+   "title": "英國食品詐欺年損失高達20億英鎊",
+   "promptTokens": 151,
+   "outputTokens": 592,
+   "promptPerSecond": 72,
+   "outputPerSecond": 6.9
+  },
+  {
+   "id": "msn-taiwan-news-196xj2l",
+   "seconds": 134,
+   "ok": true,
+   "title": "台灣中央聯合油品事件暴露食安治理結構缺口",
+   "promptTokens": 318,
+   "outputTokens": 819,
+   "promptPerSecond": 78,
+   "outputPerSecond": 6.3
+  },
+  {
+   "id": "tfda-food-law-1w3bap3",
+   "seconds": 88,
+   "ok": true,
+   "title": "食藥署更新菊糖原料使用規範",
+   "promptTokens": 159,
+   "outputTokens": 590,
+   "promptPerSecond": 75,
+   "outputPerSecond": 6.9
+  },
+  {
+   "id": "yahoo-taiwan-news-1vww1mo",
+   "seconds": 123,
+   "ok": true,
+   "title": "饗賓攜33企業推洗手計畫，三年目標進全台校園",
+   "promptTokens": 703,
+   "outputTokens": 653,
+   "promptPerSecond": 75,
+   "outputPerSecond": 5.8
+  },
+  {
+   "id": "import-miwja1",
+   "seconds": 131,
+   "ok": true,
+   "title": "香港檢出天然之林瓶裝開心果醬過量黃曲霉毒素",
+   "promptTokens": 463,
+   "outputTokens": 756,
+   "promptPerSecond": 74,
+   "outputPerSecond": 6.1
+  },
+  {
+   "id": "ebc-news-1pjg2ys",
+   "seconds": 138,
+   "ok": true,
+   "title": "馬友友印度廚房進口香料粉農藥殘留超標",
+   "promptTokens": 665,
+   "outputTokens": 730,
+   "promptPerSecond": 69,
+   "outputPerSecond": 5.7
+  },
+  {
+   "id": "taipei-health-food-safety-1p9yor5",
+   "seconds": 131,
+   "ok": true,
+   "title": "台北市衛生局查無胖老爹使用問題油品跡象",
+   "promptTokens": 429,
+   "outputTokens": 753,
+   "promptPerSecond": 74,
+   "outputPerSecond": 6.2
+  },
+  {
+   "id": "yahoo-taiwan-news-1dbc0zq",
+   "seconds": 128,
+   "ok": true,
+   "title": "中聯油脂檢出苯並芘事件，問題源頭為中聯非台糖",
+   "promptTokens": 378,
+   "outputTokens": 753,
+   "promptPerSecond": 73,
+   "outputPerSecond": 6.2
+  },
+  {
+   "id": "food-safety-news-l1y104",
+   "seconds": 112,
+   "ok": true,
+   "title": "墨西哥Taylor Farms冰berg生菜引發環孢菌疫情，美國多州報告趨緩",
+   "promptTokens": 178,
+   "outputTokens": 716,
+   "promptPerSecond": 66,
+   "outputPerSecond": 6.6
+  },
+  {
+   "id": "food-safety-news-1z0zbbh",
+   "seconds": 98,
+   "ok": true,
+   "title": "黎巴嫩旋毛蟲疫情波及肉品採購安全",
+   "promptTokens": 128,
+   "outputTokens": 653,
+   "promptPerSecond": 71,
+   "outputPerSecond": 6.8
+  },
+  {
+   "id": "food-safety-news-ntig0y",
+   "seconds": 110,
+   "ok": true,
+   "title": "香港冬季諾羅病毒導致生蚝食物中毒事件",
+   "promptTokens": 130,
+   "outputTokens": 725,
+   "promptPerSecond": 63,
+   "outputPerSecond": 6.7
+  },
+  {
+   "id": "yahoo-taiwan-news-zkiq98",
+   "seconds": 149,
+   "ok": true,
+   "title": "食藥署邊境查驗發現中國杯蓋含螢光增白劑",
+   "promptTokens": 391,
+   "outputTokens": 863,
+   "promptPerSecond": 73,
+   "outputPerSecond": 6
+  },
+  {
+   "id": "setn-news-1doxzwk",
+   "seconds": 155,
+   "ok": true,
+   "title": "越南花生醬黃麴毒素超標、日本米果鎘超標，台灣食藥署攔截",
+   "promptTokens": 436,
+   "outputTokens": 887,
+   "promptPerSecond": 74,
+   "outputPerSecond": 6
   }
  ]
 }
