@@ -43,6 +43,10 @@ const domesticFoodAnchor = /拉肚子|莓|薯|萵|筍|粿|壽司|地瓜|汙染|�
 const foodWordInTitle = /食品|食物|食材|餐|吃|飲|喝|奶|乳|肉|蛋|油品|食用油|蔬|果|菜|米|麵|茶|魚|蝦|海鮮|水產|農藥|添加物|過敏原/;
 // 醫師、營養師、專家的衛教或生活建議；有具體事件（人數、機關處置）時不適用。
 const healthAdviceFraming = /醫(?:師)?(?:揭|示警|曝|喊|警告|提醒|點名|解析)|營養師|專家(?:警告|提醒|揭|解析|：)|譚敦慈|自救法|隱形殺手|洗法|別(?:吃|碰|再)|必看|危險清單|解答了|藏(?:過敏原|致癌)|[0-9０-９一二三四五六七八九十]+(?:大|類|種)(?:致癌|用品|食物|NG)|最忌|這樣(?:吃|洗|保存)/;
+// 食安訊號：危害、不合格、執法、中毒或回收。國內媒體的新聞至少要在標題或導言出現一個。
+const foodSafetySignal = /食安|食品安全|中毒|腹瀉|上吐下瀉|嘔吐|送醫|就醫|住院|不適|吊點滴|檢出|驗出|超標|不合格|不符|違規|違法|稽查|抽驗|抽查|查驗|檢驗|開罰|罰鍰|重罰|裁罰|下架|回收|召回|封存|銷毀|退運|停業(?:整頓|改善|處分)|令.{0,4}停業|勒令|[污汙]染|過期|逾期|竄改|改標|發霉|長霉|腐敗|酸敗|變質|異物|蟑螂|老鼠|蟲|頭髮|玻璃|金屬|塑膠|添加|添加物|防腐劑|色素|漂白|農藥|殘留|動物用藥|禁藥|重金屬|鎘|鉛|汞|砷|戴奧辛|苯駢芘|甲醛|黃麴|毒素|有毒|劇毒|毒|致癌|致命|菌|病毒|寄生蟲|感染|過敏|標示|食藥署|衛生局|食安處|食安中心|食藥|疑慮|爆料|黑心|假冒|摻|混充|掛羊頭|來源不明|走私|非法|鼠|蟑|髒亂|落地|衛生|疏失|釘書|咬到|吃出|喝出|撈出|喝到「|吃到「|問題油|毒油|致癌油|退費|預防性|產地|產證|偽標|冒充|驚見|蛞蝓|水溝|噁/;
+// 惜食、剩食、食物浪費、環保減塑：是環境議題，不是食品安全事件。
+const foodWasteFraming = /惜食|剩食|浪費|食物銀行|格外品|減塑|環保餐具|碳排|減碳/;
 const concreteIncidentEvidence = /違規|違法|不合格|檢出|驗出|超標|衛生局|食藥署|食安處|食安中心|稽查|抽驗|查驗|開罰|罰[0-9０-９]|下架|召回|退運|銷毀|停業|[0-9０-９]+(?:名|人|位)|[0-9０-９]*(?:學生|師生|員工|長輩)|送醫|住院|集體/;
 // 具體官方處置或檢驗結果；國內媒體標題即使沒有食品字詞也保留。
 const officialFinding = /自主通報|超標|不合格|退運|銷毀|檢出|驗出|抽驗|稽查|查驗|食藥署|衛生局|食安處|食安中心/;
@@ -77,6 +81,9 @@ export function offTopicReason(title: string, summary = "", sourceType?: NewsIte
   const hasFoodSafetyTitle = generalFoodSafetyTitle.test(headline) || domesticFoodAnchor.test(titleWithoutAgency) || officialFinding.test(headline);
   if (sourceType !== "國內媒體") return hasFoodSafetyTitle ? null : "標題無食安內容";
   if (!domesticFoodAnchor.test(titleWithoutAgency) && !officialFinding.test(headline)) return "標題無食品";
+  // 標題有食物，但標題和導言都沒有任何食安訊號：美食、店家介紹、飲食文化、惜食環保等。
+  if (!foodSafetySignal.test(context)) return "無食安訊號";
+  if (foodWasteFraming.test(headline) && !concreteIncidentEvidence.test(headline) && !/鼠|蟑|髒|噁|再出餐|分裝|回收再|發霉/.test(headline)) return "惜食環保";
   if (healthAdviceFraming.test(headline) && !concreteIncidentEvidence.test(headline)) return "衛教建議";
   if (opinionFraming.test(headline) && !concreteIncidentEvidence.test(headline)) return "評論";
   if (criticQuote.test(headline) && !concreteIncidentEvidence.test(headline.replace(criticQuote, ""))) return "評論";

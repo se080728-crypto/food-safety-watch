@@ -184,3 +184,16 @@ test("drops abuse and crime stories that only mention food, keeps whistleblower 
   assert.equal(offTopicReason("養樂多中壢工廠爆職場霸凌 日籍吹哨者揭「蟑螂汙染產品」慘離職", "", "國內媒體"), null);
   assert.equal(offTopicReason("幼兒園疑食物中毒 家長控園方虐待隱匿", "", "國內媒體"), null);
 });
+
+test("drops food culture, restaurant closures and food-waste campaigns without a food-safety signal", () => {
+  assert.equal(offTopicReason("如秋光消逝的基隆五層豬腸湯 還有中山二路的涎愛點心", "五層豬腸湯已於11月8日停業，西岸碼頭的美食風景缺了一塊。", "國內媒體"), "無食安訊號");
+  assert.equal(offTopicReason("必比登6連霸名店「阿坤麵」突停業 老饕急問：還吃得到嗎？", "", "國內媒體"), "無食安訊號");
+  assert.equal(offTopicReason("家戶每年浪費106個便當 環境部推「剛剛好」惜食", "主要原因是忘記冰箱存量而放到過期。", "國內媒體"), "惜食環保");
+});
+
+test("keeps hygiene, foreign-object and contamination stories from commercial media", () => {
+  assert.equal(offTopicReason("「1知名餐酒館」飲料驚見活蛞蝓！店員竟喊正常 業者急道歉停業", "", "國內媒體"), null);
+  assert.equal(offTopicReason("知名湯包店遭爆「剩食回收再出餐」! 噁照流出 網轟：老鼠竄腳邊", "", "國內媒體"), null);
+  assert.equal(offTopicReason("手搖飲喝到「釘書機」！清心福全認疏失 道歉：全台門市停用", "", "國內媒體"), null);
+  assert.equal(offTopicReason("成淵高中87學生腹瀉 疑營養午餐肉品釀食物中毒", "", "國內媒體"), null);
+});
