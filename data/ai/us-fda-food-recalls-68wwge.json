@@ -1,24 +1,24 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-03T02:25:01.401Z",
+ "generatedAt": "2026-12-04T06:43:29.853Z",
  "sourceUrls": [
   "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
   "https://www.foodsafetynews.com/2026/12/granola-recalled-because-of-undeclared-peanuts/"
  ],
- "title": "美國召回含未標示花生的KIND穀物鬆餅",
- "summary": "KIND公司因穀物鬆餅可能含未標示花生，宣布召回。消費者若對花生過敏，食用後可能引發嚴重甚至致命過敏反應。",
+ "title": "美國KIND召回含未申報花生的燕麥蜂蜜椰子穀物棒",
+ "summary": "KIND公司因產品可能含未申報花生，宣布召回美國市場的燕麥蜂蜜椰子穀物棒。此產品可能引發嚴重過敏反應，特別是對花生過敏者。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "KIND公司因收到消費者過敏反應投訴，主動召回其Oats & Honey with Toasted Coconut Granola穀物鬆餅。該產品可能含有未標示的花生，對有嚴重花生過敏者可能造成嚴重或致命的過敏反應。召回決定是基於實際消費者投訴，而非內部檢測發現。產品於2026年9月29日至11月16日期間，透過全美零售商銷售。"
+   "body": "KIND公司因收到消費者過敏反應的投訴，主動召回其在美國銷售的燕麥蜂蜜椰子穀物棒。該產品可能含有未申報的花生，對有花生過敏或嚴重敏感者可能引發嚴重甚至致命的過敏反應。召回決定是基於消費者投訴與產品安全風險評估，並非由官方機構強制執行。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "召回範圍為KIND品牌的Oats & Honey with Toasted Coconut Granola，包裝為17盎司的黃黑相間包裝。產品銷售期間為2026年9月29日至11月16日，僅限此期間生產的批次。召回僅針對此特定品項，其他日期生產的產品不受影響。美國食品藥物管理局（FDA）已公告此召回資訊，並提醒過敏患者避免食用。"
+   "body": "召回範圍為2026年9月29日至11月16日期間，於美國全國零售渠道銷售的17盎司黃黑包裝「燕麥蜂蜜椰子穀物棒」，產品名稱為Oats & Honey with Toasted Coconut Granola。此召回僅針對特定生產期間的產品，其他日期生產的產品不受影響。美國食品藥物管理局（FDA）已公告此召回資訊，並提醒過敏患者避免食用。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "企業供餐單位若曾使用或計劃供應此產品，需立即停止相關品項的使用，並檢視供應商清單與產品批次資訊。員工餐廳應確認所有穀物鬆餅類產品是否含過敏原，並加強過敏風險評估。職安部門應更新過敏原管理流程，並對相關供應商進行追蹤與確認，以避免類似事件重複發生。"
+   "body": "若企業採購或供應此產品至員工餐廳，可能涉及食品安全風險，特別是對花生過敏者。建議立即檢視供應商產品清單，確認是否含此品項，並暫停相關產品的使用。職安與採購部門應協調更新供應品目清單，以確保供餐安全。"
   }
  ],
  "facts": {
@@ -31,25 +31,23 @@
   "batchNumbers": [],
   "expiryDates": [],
   "testResults": [],
-  "locations": [
-   "美國"
-  ]
+  "locations": []
  },
  "actions": [
   {
    "audience": "採購",
    "title": "比對供應商產品清單",
-   "detail": "請比對所有穀物鬆餅類產品的成分表，確認是否含有花生或未標示過敏原，特別是KIND品牌相關品項。"
+   "detail": "請確認所有供應商提供的穀物棒產品是否為KIND的Oats & Honey with Toasted Coconut Granola，並核對其生產日期是否在2026年9月29日至11月16日之間。"
   },
   {
    "audience": "職安／員工",
-   "title": "確認過敏原標示完整性",
-   "detail": "請詢問供應商，該產品是否曾於其他批次或日期生產，並確認所有批次是否均標示花生過敏原。"
+   "title": "確認過敏風險",
+   "detail": "請詢問員工是否有花生過敏史，並評估餐廳供餐中是否使用該產品，以避免過敏事件發生。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "暫停使用相關品項",
-   "detail": "立即停止使用或供應KIND Oats & Honey with Toasted Coconut Granola，並檢視其他類似穀物鬆餅的過敏原標示。"
+   "title": "暫停相關產品供應",
+   "detail": "立即停止使用或供應該產品，並通知供應商暫停出貨，直至官方確認安全或完成風險評估。"
   }
  ]
 }
