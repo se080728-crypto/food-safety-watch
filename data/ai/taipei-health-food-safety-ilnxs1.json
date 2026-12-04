@@ -1,0 +1,89 @@
+{
+ "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+ "generatedAt": "2026-12-04T00:34:27.595Z",
+ "sourceUrls": [
+  "https://health.gov.taipei/News_Content.aspx?n=8D1F85E4BEFB0396&s=EB4792FC9C8E3DBA",
+  "https://tw.news.yahoo.com/%E5%8C%97%E5%B8%82%E6%88%90%E6%B7%B5%E9%AB%98%E4%B8%AD%E7%96%91%E9%A3%9F%E7%89%A9%E4%B8%AD%E6%AF%92-%E6%95%99%E8%82%B2%E5%B1%80%E7%A8%BD%E6%9F%A57%E6%A0%A1%E7%86%B1%E9%A3%9F%E9%83%A8-015205734.html",
+  "https://tw.news.yahoo.com/%E9%9B%86%E9%AB%94%E8%85%B9%E7%80%89-%E6%88%90%E6%B7%B5%E5%9C%8B%E4%B8%AD%E9%83%A8%E7%96%91%E7%88%86%E9%A3%9F%E7%89%A9%E4%B8%AD%E6%AF%92-232223695.html",
+  "https://tw.news.yahoo.com/%E6%88%90%E6%B7%B5%E9%AB%98%E4%B8%AD%E7%86%B1%E9%A3%9F%E9%83%A8%E7%96%91%E7%88%86%E9%A3%9F%E5%93%81%E4%B8%AD%E6%AF%92-%E8%A1%9B%E7%94%9F%E5%B1%80%E7%A8%BD%E6%9F%A5%E6%8F%AA5%E7%BC%BA%E5%A4%B1-%E5%B8%82%E5%BA%9C%E5%8B%92%E4%BB%A4%E5%81%9C%E6%A5%AD-115843738.html",
+  "https://tw.news.yahoo.com/%E5%8C%97%E5%B8%82%E6%88%90%E6%B7%B5%E9%AB%98%E4%B8%AD87%E5%90%8D%E5%AD%B8%E7%94%9F%E8%85%B9%E7%80%89%E4%B8%8D%E9%81%A9-%E7%96%91%E7%87%9F%E9%A4%8A%E5%8D%88%E9%A4%90%E8%82%89%E5%93%81%E9%87%80%E9%A3%9F%E7%89%A9%E4%B8%AD%E6%AF%92-113943493.html",
+  "https://www.msn.com/zh-tw/%E9%A3%9F%E7%89%A9%E8%88%87%E9%A3%B2%E6%96%99-/%E5%81%A5%E5%BA%B7%E7%83%B9%E9%A3%AA%E8%88%87%E9%A3%B2%E9%A3%9F/%E6%88%90%E6%B7%B5%E9%AB%98%E4%B8%AD87%E5%90%8D%E5%9C%8B%E4%B8%89%E7%94%9F%E7%96%91%E9%A3%9F%E7%89%A9%E4%B8%AD%E6%AF%92-%E8%A1%9B%E7%94%9F%E5%B1%80%E5%8B%92%E4%BB%A4%E5%81%9C%E9%A4%90/ar-AA2bNKNS",
+  "https://tw.news.yahoo.com/%E5%8C%97%E5%B8%82%E7%87%9F%E9%A4%8A%E5%8D%88%E9%A4%90%E5%87%BA%E5%A4%A7%E5%8C%85-87%E5%AD%B8%E7%94%9F%E9%9B%86%E9%AB%94%E8%85%B9%E7%80%89-%E8%A1%9B%E7%94%9F%E5%B1%80-%E5%8B%92%E4%BB%A4%E5%81%9C%E6%A5%AD-100645419.html",
+  "https://www.msn.com/zh-tw/%E9%A3%9F%E7%89%A9%E8%88%87%E9%A3%B2%E6%96%99-/%E4%B8%80%E8%88%AC/%E5%8C%97%E5%B8%82%E7%87%9F%E9%A4%8A%E5%8D%88%E9%A4%90%E5%87%BA%E5%A4%A7%E5%8C%85-87%E5%AD%B8%E7%94%9F%E9%9B%86%E9%AB%94%E8%85%B9%E7%80%89-%E8%A1%9B%E7%94%9F%E5%B1%80-%E5%8B%92%E4%BB%A4%E5%81%9C%E6%A5%AD/ar-AA2bNY3J",
+  "https://tw.news.yahoo.com/%E6%88%90%E6%B7%B5%E9%AB%98%E4%B8%AD87%E5%AD%B8%E7%94%9F%E7%96%91%E9%A3%9F%E7%89%A9%E4%B8%AD%E6%AF%92-%E8%A1%9B%E7%94%9F%E5%B1%80%E6%8F%AA%E7%86%9F%E9%A3%9F%E9%83%A85%E7%BC%BA%E5%A4%B1%E5%8B%92%E4%BB%A4%E5%81%9C%E6%A5%AD-095308598.html",
+  "https://www.msn.com/zh-tw/news/other/%E6%88%90%E6%B7%B5%E9%AB%98%E4%B8%AD87%E5%AD%B8%E7%94%9F%E7%96%91%E9%A3%9F%E7%89%A9%E4%B8%AD%E6%AF%92-%E8%A1%9B%E7%94%9F%E5%B1%80%E6%8F%AA%E7%86%9F%E9%A3%9F%E9%83%A85%E7%BC%BA%E5%A4%B1%E5%8B%92%E4%BB%A4%E5%81%9C%E6%A5%AD/ar-AA2bNCfO",
+  "https://tw.news.yahoo.com/%E6%88%90%E6%B7%B5%E9%AB%98%E4%B8%AD87%E5%AD%B8%E7%94%9F%E5%90%83%E5%AE%8C%E5%8D%88%E9%A4%90-%E9%9B%86%E9%AB%94%E8%85%B9%E7%80%89-%E5%86%B0%E7%AE%B1%E9%AB%92-%E5%9C%B0%E9%9D%A2%E7%A9%8D%E6%B0%B4-%E8%A1%9B%E7%94%9F%E5%B1%80%E6%8F%AA5%E7%BC%BA%E5%A4%B1-093503548.html",
+  "https://tw.news.yahoo.com/%E6%88%90%E6%B7%B5%E9%AB%98%E4%B8%AD87%E5%AD%B8%E7%94%9F%E5%90%83%E5%AE%8C%E5%8D%88%E9%A4%90-%E9%9B%86%E9%AB%94%E8%85%B9%E7%80%89-%E5%86%B0%E7%AE%B1%E9%AB%92-%E5%9C%B0%E9%9D%A2%E7%A9%8D%E6%B0%B4-%E8%A1%9B%E7%94%9F%E5%B1%80%E6%8F%AA5%E7%BC%BA%E5%A4%B1-093503878.html",
+  "https://ctinews.com/news/items/m0x7MPqzWv",
+  "https://tw.news.yahoo.com/%E6%88%90%E6%B7%B5%E9%AB%98%E4%B8%AD%E7%96%91%E4%BC%BC%E9%A3%9F%E5%93%81%E4%B8%AD%E6%AF%92-%E8%A1%9B%E7%94%9F%E5%B1%80%E6%8F%AA5%E7%BC%BA%E5%A4%B1-%E6%9C%80%E9%87%8D%E7%BD%B02%E5%84%84-093054187.html",
+  "https://tw.news.yahoo.com/%E6%88%90%E6%B7%B5%E9%AB%98%E4%B8%AD-%E8%87%AA%E8%A8%AD%E5%BB%9A%E6%88%BF-%E7%96%91%E7%88%86%E9%A3%9F%E7%89%A9%E4%B8%AD%E6%AF%92-%E8%A1%9B%E7%94%9F%E5%B1%80%E6%93%B4%E5%A4%A7%E7%A8%BD%E6%9F%A56%E6%A0%A1-%E6%8F%AA9%E7%BC%BA%E5%A4%B1-030334112.html",
+  "https://tw.news.yahoo.com/%E6%88%90%E6%B7%B5%E9%AB%98%E4%B8%AD-%E8%87%AA%E8%A8%AD%E5%BB%9A%E6%88%BF-%E7%96%91%E7%88%86%E9%A3%9F%E7%89%A9%E4%B8%AD%E6%AF%92-%E8%A1%9B%E7%94%9F%E5%B1%80%E6%93%B4%E5%A4%A7%E7%A8%BD%E6%9F%A56%E6%A0%A1-%E6%8F%AA9%E7%BC%BA%E5%A4%B1-030334481.html",
+  "https://tw.news.yahoo.com/%E6%88%90%E6%B7%B5%E9%AB%98%E4%B8%AD%E5%9C%8B%E4%B8%AD%E9%83%A8%E7%96%91%E9%A3%9F%E7%89%A9%E4%B8%AD%E6%AF%92-%E5%81%9C%E6%A5%AD%E5%BB%A0%E5%95%86%E4%BB%8D%E4%BE%9B%E9%A4%9011%E6%A0%A1-%E5%86%8D%E6%8F%AA6%E6%A0%A1%E7%86%B1%E9%A3%9F%E9%83%A8%E6%9C%89%E7%BC%BA%E5%A4%B1-022959580.html",
+  "https://www.msn.com/zh-tw/%E9%A3%9F%E7%89%A9%E8%88%87%E9%A3%B2%E6%96%99-/%E4%B8%80%E8%88%AC/%E6%88%90%E6%B7%B5%E9%AB%98%E4%B8%AD%E5%9C%8B%E4%B8%AD%E9%83%A8%E7%96%91%E9%A3%9F%E7%89%A9%E4%B8%AD%E6%AF%92-%E5%81%9C%E6%A5%AD%E5%BB%A0%E5%95%86%E4%BB%8D%E4%BE%9B%E9%A4%9011%E6%A0%A1-%E5%86%8D%E6%8F%AA6%E6%A0%A1%E7%86%B1%E9%A3%9F%E9%83%A8%E6%9C%89%E7%BC%BA%E5%A4%B1/ar-AA2bZbqd",
+  "https://tw.news.yahoo.com/%E6%88%90%E6%B7%B5%E9%AB%98%E4%B8%AD%E5%9C%8B%E4%B8%AD%E9%83%A8%E5%8D%88%E9%A4%90%E5%87%BA%E5%8C%85%E9%87%8087%E5%90%8D%E5%AD%B8%E7%94%9F%E8%85%B9%E7%80%89-%E5%8C%97%E5%B8%82%E5%BA%9C-%E6%9F%A5%E5%88%B05%E9%A0%85%E7%BC%BA%E5%A4%B1-%E5%8B%92%E4%BB%A4%E6%A5%AD%E8%80%85%E5%81%9C%E6%A5%AD-110400794.html",
+  "https://tw.news.yahoo.com/%E6%88%90%E6%B7%B5%E9%AB%98%E4%B8%AD87%E5%AD%B8%E7%94%9F%E7%96%91%E9%A3%9F%E7%89%A9%E4%B8%AD%E6%AF%92-%E8%A1%9B%E7%94%9F%E5%B1%80%E7%A8%BD%E6%9F%A5%E7%86%9F%E9%A3%9F%E9%83%A8%E6%8F%AA-5%E9%A0%85%E7%BC%BA%E5%A4%B1-%E5%8B%92%E4%BB%A4%E5%81%9C%E6%A5%AD-101858885.html",
+  "https://tw.news.yahoo.com/%E5%8C%97%E5%B8%82%E6%88%90%E6%B7%B5%E9%AB%98%E4%B8%AD87%E4%BA%BA%E7%96%91%E9%9B%86%E9%AB%94%E9%A3%9F%E5%93%81%E4%B8%AD%E6%AF%92-%E7%86%9F%E9%A3%9F%E9%83%A8%E9%81%AD%E6%8F%AA5%E9%A0%85%E7%BC%BA%E5%A4%B1%E5%8B%92%E4%BB%A4%E5%81%9C%E6%A5%AD-100433175.html",
+  "https://tw.news.yahoo.com/%E6%96%B0-%E6%88%90%E6%B7%B5%E9%AB%98%E4%B8%AD87%E5%AD%B8%E7%94%9F%E8%85%B9%E7%80%89-%E5%8C%97%E5%B8%82%E7%A8%BD%E6%9F%A5%E6%8F%AA-5%E8%A1%9B%E7%94%9F%E7%BC%BA%E5%A4%B1-%E5%8B%92%E4%BB%A4%E5%81%9C%E6%A5%AD-100300794.html",
+  "https://www.msn.com/zh-tw/health/%E4%B8%80%E8%88%AC/%E6%96%B0-%E6%88%90%E6%B7%B5%E9%AB%98%E4%B8%AD87%E5%AD%B8%E7%94%9F%E8%85%B9%E7%80%89-%E5%8C%97%E5%B8%82%E7%A8%BD%E6%9F%A5%E6%8F%AA-5%E8%A1%9B%E7%94%9F%E7%BC%BA%E5%A4%B1-%E5%8B%92%E4%BB%A4%E5%81%9C%E6%A5%AD-%E6%9C%80%E9%87%8D%E7%BD%B02%E5%84%84/ar-AA2bNsrT",
+  "https://www.setn.com/news/1903680",
+  "https://tw.news.yahoo.com/%E6%88%90%E6%B7%B5%E9%AB%98%E4%B8%AD87%E5%AD%B8%E7%94%9F%E8%85%B9%E7%80%89-%E5%8C%97%E5%B8%82%E7%A8%BD%E6%9F%A5%E5%87%BA%E7%88%90-5%E8%A1%9B%E7%94%9F%E7%BC%BA%E5%A4%B1-%E5%8B%92%E4%BB%A4%E5%81%9C%E6%A5%AD-093200875.html",
+  "https://tw.news.yahoo.com/%E6%88%90%E6%B7%B5%E9%AB%98%E4%B8%AD%E5%9C%8B%E4%B8%AD%E9%83%A8%E9%A9%9A%E5%82%B3%E7%96%91%E4%BC%BC%E9%A3%9F%E7%89%A9%E4%B8%AD%E6%AF%92-87%E5%90%8D%E5%AD%B8%E7%94%9F%E9%9B%86%E9%AB%94%E8%85%B9%E7%80%89-%E5%8C%97%E5%B8%82%E8%A1%9B%E7%94%9F%E5%B1%80-%E5%8B%92%E4%BB%A4%E6%A5%AD%E8%80%85%E5%81%9C%E6%AD%A2%E4%BE%9B%E9%A4%90-064506879.html",
+  "https://www.msn.com/zh-tw/%E9%A3%9F%E7%89%A9%E8%88%87%E9%A3%B2%E6%96%99-/%E4%B8%80%E8%88%AC/%E5%BF%AB%E8%A8%8A-%E6%88%90%E6%B7%B5%E9%AB%98%E4%B8%AD%E9%A3%9F%E5%AE%89%E6%A1%88%E7%8B%82%E7%87%92-%E5%8C%97%E5%B8%82%E5%BA%9C%E5%86%8D%E6%8F%AA6%E6%A0%A1%E7%86%B1%E9%A3%9F%E9%83%A8%E7%BC%BA%E5%A4%B1-%E5%BB%BA%E4%B8%AD%E6%99%AF%E7%BE%8E%E5%85%A8%E4%B8%AD%E6%A7%8D/ar-AA2bXhAd",
+  "https://ctinews.com/news/items/Bda0Rbw2nL",
+  "https://www.msn.com/zh-tw/%E9%A3%9F%E7%89%A9%E8%88%87%E9%A3%B2%E6%96%99-/%E4%B8%80%E8%88%AC/%E8%A1%9B%E7%94%9F%E5%B1%80%E6%8F%AA%E6%88%90%E6%B7%B5%E9%AB%98%E4%B8%AD%E7%86%B1%E9%A3%9F%E9%83%A85%E7%BC%BA%E5%A4%B1-%E5%8B%92%E4%BB%A4%E6%A5%AD%E8%80%85%E5%81%9C%E6%A5%AD/ar-AA2bNgtm",
+  "https://www.msn.com/zh-tw/news/other/%E5%8C%97%E5%B8%82%E7%84%A1%E9%A0%90%E8%AD%A6%E7%A8%BD%E6%9F%A57%E6%A0%A1%E7%86%B1%E9%A3%9F%E9%83%A8-%E5%A4%A7%E5%90%8C%E9%AB%98%E4%B8%AD%E5%9C%8B%E4%B8%AD%E9%83%A8-%E4%BE%9B%E9%A4%90%E6%A5%AD%E8%80%85%E8%A2%AB%E6%8A%934%E7%BC%BA%E5%A4%B1/ar-AA2bRqFD"
+ ],
+ "title": "成淵高中國中部營養午餐疑似中毒 停業並查出5項衛生缺失",
+ "summary": "成淵高中國中部學生食用午餐後出現腹瀉症狀，達87人，衛生局接報後勒令熱食部停業，查出冷藏設備不潔等5項衛生問題，並進行檢體抽驗以釐清原因。",
+ "sections": [
+  {
+   "heading": "事件經過",
+   "body": "台北市成淵高中國中部於2026年9月7日中午供餐後，有87名學生出現腹瀉等疑似食品中毒症狀，學校通報後，台北市衛生局立即派員前往調查，並抽驗食餘、環境及手部檢體。現場發現冷藏冰箱底部髒污、地面積水、層架與邊框髒污等5項衛生缺失，已勒令業者停業並限期改善。衛生局強調，事件需待檢體結果出爐後才能綜合判斷是否屬食品中毒，目前正進行進一步調查與分析。"
+  },
+  {
+   "heading": "產品範圍與官方處置",
+   "body": "事件涉及成淵高中國中部營養午餐，疑因午餐肉品等食材不潔引發症狀。衛生局對熱食部業者勒令停業，並要求限期改善衛生缺失，最重可處2億元罰鍰。教育局同步對全市7所完全中學國中部熱食部進行聯合稽查，其中1校被查出冰箱不潔等問題，已責令改善。另外，連大莊企業有限公司供應大同高中，被發現未提供食材驗收紀錄、冰箱底部不潔、食材未離地、未覆蓋等4項缺失，也須於9月12日前改善，否則將依食安法處罰。"
+  },
+  {
+   "heading": "對企業供餐的影響",
+   "body": "此事件凸顯校園供餐業者在食材管理、冷藏環境與清潔流程上的風險，若未嚴格遵守清潔、迅速、加熱或冷藏、避免疏忽四大原則，可能引發群體食安事件。企業需重視供餐流程的透明度與紀錄完整性，並加強對供應商的稽查與驗收。未來若再有類似事件，將影響企業信用與供餐權，甚至面臨停業與重罰，因此必須建立更嚴謹的食品安全管理機制。"
+  }
+ ],
+ "facts": {
+  "products": [
+   "營養午餐肉品"
+  ],
+  "brands": [
+   "連大莊企業有限公司"
+  ],
+  "batchNumbers": [],
+  "expiryDates": [],
+  "testResults": [],
+  "locations": [
+   "成淵高中國中部",
+   "大同高中國中部",
+   "北市大附中國中部",
+   "中崙高中國中部",
+   "萬芳高中國中部",
+   "師大附中國中部",
+   "臺灣戲曲學院國中部"
+  ]
+ },
+ "actions": [
+  {
+   "audience": "採購",
+   "title": "比對供應商食材驗收紀錄表是否完整",
+   "detail": "特別是連大莊企業有限公司的紀錄， 確認所有供應商是否均有提供食材進貨與驗收紀錄，並核對是否有類似衛生缺失。"
+  },
+  {
+   "audience": "職安／員工",
+   "title": "確認熱食部操作流程是否符合清潔、迅速、加熱或…",
+   "detail": "查閱現行操作流程，特別是食材儲存、分裝、保溫與留樣等環節是否符合衛生標準。"
+  },
+  {
+   "audience": "餐廳／團膳",
+   "title": "詢問供應商關於食材冷藏溫度與覆蓋方式",
+   "detail": "是否有定期檢測與紀錄， 要求供應商提供冷藏溫度與食材存放方式的紀錄，以確認是否符合安全標準。"
+  }
+ ]
+}

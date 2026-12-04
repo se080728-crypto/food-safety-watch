@@ -1,282 +1,202 @@
 {
- "runAt": "2026-12-03T23:06:15.835Z",
+ "runAt": "2026-12-04T01:06:36.628Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 654,
- "pendingAfter": 627,
- "written": 27,
+ "pendingBefore": 628,
+ "pendingAfter": 609,
+ "written": 19,
  "failed": 0,
- "minutes": 45.1,
- "averageSeconds": 100,
+ "minutes": 45.4,
+ "averageSeconds": 143,
  "items": [
   {
-   "id": "us-fda-food-recalls-ln9h82",
+   "id": "udn-news-vhy8ix",
    "seconds": 105,
    "ok": true,
-   "title": "Lidl 美國多州穀物產品未標示芝麻致召回",
-   "promptTokens": 877,
-   "outputTokens": 728,
-   "promptPerSecond": 40,
-   "outputPerSecond": 8.8
-  },
-  {
-   "id": "food-safety-news-1c3c0rm",
-   "seconds": 88,
-   "ok": true,
-   "title": "美國FDA指長葉生菜致E.coli疫情，已逾保質期",
-   "promptTokens": 268,
-   "outputTokens": 756,
-   "promptPerSecond": 38,
-   "outputPerSecond": 9.4
-  },
-  {
-   "id": "food-safety-news-1na8zl3",
-   "seconds": 81,
-   "ok": true,
-   "title": "美國芽苗菜種子供應商召回 alfalfa 种子",
-   "promptTokens": 208,
-   "outputTokens": 706,
-   "promptPerSecond": 38,
-   "outputPerSecond": 9.4
-  },
-  {
-   "id": "food-safety-news-1srsr5i",
-   "seconds": 85,
-   "ok": true,
-   "title": "波蘭香蒜醬檢出肉毒桿菌基因，啟動召回",
-   "promptTokens": 150,
-   "outputTokens": 776,
-   "promptPerSecond": 38,
-   "outputPerSecond": 9.6
-  },
-  {
-   "id": "yahoo-taiwan-news-1kb8rrb",
-   "seconds": 111,
-   "ok": true,
-   "title": "成淵與大理高中同供餐廠商再爆學生腸胃不適，台北市教育局介入調查",
-   "promptTokens": 646,
-   "outputTokens": 797,
-   "promptPerSecond": 38,
-   "outputPerSecond": 8.6
-  },
-  {
-   "id": "food-safety-news-1gw5pmo",
-   "seconds": 73,
-   "ok": true,
-   "title": "加拿大召回PK品牌烤檸檬辣椒花生，因沙門氏菌污染",
-   "promptTokens": 153,
-   "outputTokens": 663,
-   "promptPerSecond": 38,
-   "outputPerSecond": 9.7
-  },
-  {
-   "id": "setn-news-xuhiq8",
-   "seconds": 104,
-   "ok": true,
-   "title": "大巨蛋球賽出現老鼠亂竄 遠雄啟動清消與防治",
-   "promptTokens": 608,
-   "outputTokens": 742,
+   "title": "基隆五層豬腸湯店11月8日停業",
+   "promptTokens": 520,
+   "outputTokens": 645,
    "promptPerSecond": 39,
-   "outputPerSecond": 8.6
+   "outputPerSecond": 7.1
   },
   {
-   "id": "ebc-news-1xgiuxt",
-   "seconds": 122,
+   "id": "aphia-news-4ob62y",
+   "seconds": 128,
    "ok": true,
-   "title": "壓力大吃甜食引發內臟脂肪超標與胃食道逆流 台灣案例",
-   "promptTokens": 1019,
-   "outputTokens": 754,
+   "title": "非洲豬瘟防範：北臺灣郵件中心加強國際郵包檢疫",
+   "promptTokens": 511,
+   "outputTokens": 720,
    "promptPerSecond": 37,
-   "outputPerSecond": 8
+   "outputPerSecond": 6.4
   },
   {
-   "id": "yahoo-taiwan-news-oasorr",
-   "seconds": 123,
+   "id": "ebc-news-y8qsdg",
+   "seconds": 197,
    "ok": true,
-   "title": "桃園中秋食品抽驗328件全合格",
-   "promptTokens": 672,
-   "outputTokens": 880,
-   "promptPerSecond": 38,
-   "outputPerSecond": 8.4
+   "title": "香菜九層塔農藥違規多 食藥署查127件不合格品 食品安全監測報告",
+   "promptTokens": 1010,
+   "outputTokens": 926,
+   "promptPerSecond": 35,
+   "outputPerSecond": 5.5
   },
   {
-   "id": "yahoo-taiwan-news-1q0hho5",
-   "seconds": 88,
+   "id": "setn-news-18t1x9j",
+   "seconds": 159,
    "ok": true,
-   "title": "印尼免費營養餐廚房因未登記衛生認證遭停業",
-   "promptTokens": 325,
-   "outputTokens": 715,
-   "promptPerSecond": 38,
-   "outputPerSecond": 9.1
-  },
-  {
-   "id": "setn-news-l9ustl",
-   "seconds": 109,
-   "ok": true,
-   "title": "成淵高中學生腹瀉事件 連大莊企業供餐遭停業並遭多校稽查",
-   "promptTokens": 508,
-   "outputTokens": 828,
-   "promptPerSecond": 39,
-   "outputPerSecond": 8.6
-  },
-  {
-   "id": "food-safety-news-l73yn3",
-   "seconds": 80,
-   "ok": true,
-   "title": "美國環孢菌疫情擴大 至19595確診病例",
-   "promptTokens": 204,
-   "outputTokens": 699,
-   "promptPerSecond": 38,
-   "outputPerSecond": 9.3
-  },
-  {
-   "id": "food-safety-news-iquxut",
-   "seconds": 65,
-   "ok": true,
-   "title": "歐盟關注美國花生黃麴毒素問題",
-   "promptTokens": 104,
-   "outputTokens": 601,
-   "promptPerSecond": 38,
-   "outputPerSecond": 9.8
-  },
-  {
-   "id": "yahoo-taiwan-news-30y09u",
-   "seconds": 87,
-   "ok": true,
-   "title": "台灣真空包裝黃豆即食食品強化衛生規範",
-   "promptTokens": 339,
-   "outputTokens": 694,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.1
-  },
-  {
-   "id": "ebc-news-hyrdgw",
-   "seconds": 110,
-   "ok": true,
-   "title": "西門町阿珠媽韓式烤肉因租約到期10月11日停業",
-   "promptTokens": 503,
-   "outputTokens": 834,
-   "promptPerSecond": 39,
-   "outputPerSecond": 8.7
-  },
-  {
-   "id": "food-safety-news-y4n3u6",
-   "seconds": 84,
-   "ok": true,
-   "title": "哥倫比亞產炸豬排產品因違規進口遭召回",
-   "promptTokens": 224,
-   "outputTokens": 721,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.3
-  },
-  {
-   "id": "food-safety-news-16c9jo",
-   "seconds": 83,
-   "ok": true,
-   "title": "常青豆芽沙門氏菌爆發，涉美國愛達荷州等地",
-   "promptTokens": 352,
-   "outputTokens": 669,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9
-  },
-  {
-   "id": "yahoo-taiwan-news-llfzky",
-   "seconds": 104,
-   "ok": true,
-   "title": "桃園嚴管108家大型食品廠防致癌油事件",
-   "promptTokens": 384,
-   "outputTokens": 828,
-   "promptPerSecond": 40,
-   "outputPerSecond": 8.8
-  },
-  {
-   "id": "yahoo-taiwan-news-1kki9eq",
-   "seconds": 80,
-   "ok": true,
-   "title": "中國高麗菜等5類食材傳出甲醛浸泡風波",
-   "promptTokens": 237,
-   "outputTokens": 674,
-   "promptPerSecond": 38,
-   "outputPerSecond": 9.2
-  },
-  {
-   "id": "tfda-t634665",
-   "seconds": 95,
-   "ok": true,
-   "title": "食藥署舉辦APEC食品輸銷經驗分享研討會",
-   "promptTokens": 405,
-   "outputTokens": 730,
-   "promptPerSecond": 39,
-   "outputPerSecond": 8.9
-  },
-  {
-   "id": "ebc-news-1ru1d99",
-   "seconds": 123,
-   "ok": true,
-   "title": "藏壽司台北車站前店遭學生塞毛豆殼堵塞回收孔",
-   "promptTokens": 678,
-   "outputTokens": 859,
-   "promptPerSecond": 38,
-   "outputPerSecond": 8.3
-  },
-  {
-   "id": "food-safety-news-p0enkt",
-   "seconds": 75,
-   "ok": true,
-   "title": "FDA調整進口食品執法警報，針對乾辣椒與海鮮類產品",
-   "promptTokens": 119,
-   "outputTokens": 683,
-   "promptPerSecond": 37,
-   "outputPerSecond": 9.5
-  },
-  {
-   "id": "msn-taiwan-news-ygfil6",
-   "seconds": 73,
-   "ok": true,
-   "title": "台北市成淵高中營養午餐疑似中毒事件",
-   "promptTokens": 274,
-   "outputTokens": 602,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.2
-  },
-  {
-   "id": "cti-news-17iv77q",
-   "seconds": 171,
-   "ok": true,
-   "title": "台北9款飲冰品腸桿菌超標 含銀座杏子、滿大人、六扇門等店家",
-   "promptTokens": 1168,
-   "outputTokens": 1023,
+   "title": "寒舍艾美、林酒店蔬果農藥超標，台北台中遭查",
+   "promptTokens": 541,
+   "outputTokens": 890,
    "promptPerSecond": 36,
-   "outputPerSecond": 7.5
+   "outputPerSecond": 6.2
   },
   {
-   "id": "taipei-health-food-safety-mbl0i7",
-   "seconds": 169,
+   "id": "taipei-health-food-safety-ilnxs1",
+   "seconds": 203,
    "ok": true,
-   "title": "台北市散裝飲冰品及配料抽驗發現9件微生物不符，含防腐劑超標",
-   "promptTokens": 1337,
-   "outputTokens": 943,
-   "promptPerSecond": 36,
-   "outputPerSecond": 7.3
+   "title": "成淵高中國中部營養午餐疑似中毒 停業並查出5項衛生缺失",
+   "promptTokens": 1227,
+   "outputTokens": 881,
+   "promptPerSecond": 35,
+   "outputPerSecond": 5.3
   },
   {
-   "id": "yahoo-taiwan-news-1y5dl2p",
+   "id": "cti-news-17igl33",
    "seconds": 135,
    "ok": true,
-   "title": "台北市食安罰鍰3年累計611萬未收 過期未繳含寶林餐飲、果匠正庵",
-   "promptTokens": 862,
-   "outputTokens": 878,
-   "promptPerSecond": 37,
-   "outputPerSecond": 7.9
+   "title": "寒舍、新光三越等通路蔬果農藥殘留超標",
+   "promptTokens": 421,
+   "outputTokens": 802,
+   "promptPerSecond": 38,
+   "outputPerSecond": 6.6
   },
   {
-   "id": "us-fda-food-recalls-1cbre73",
-   "seconds": 83,
+   "id": "import-ucmw5x",
+   "seconds": 112,
    "ok": true,
-   "title": "FreshPoint 雞肉沙拉角三明治因誤標雞蛋過敏原召回",
-   "promptTokens": 231,
-   "outputTokens": 691,
+   "title": "北市居酒屋疑食物中毒 4人出現發燒腹瀉",
+   "promptTokens": 446,
+   "outputTokens": 654,
    "promptPerSecond": 38,
-   "outputPerSecond": 9.1
+   "outputPerSecond": 6.6
+  },
+  {
+   "id": "ebc-news-1rn5uau",
+   "seconds": 151,
+   "ok": true,
+   "title": "台北市某高中附設國中部學生腹瀉事件，熱食部暫停供餐",
+   "promptTokens": 607,
+   "outputTokens": 823,
+   "promptPerSecond": 37,
+   "outputPerSecond": 6.1
+  },
+  {
+   "id": "setn-news-cr16c7",
+   "seconds": 165,
+   "ok": true,
+   "title": "成淵高中87名學生疑似食物中毒，熱食部被勒令停業",
+   "promptTokens": 900,
+   "outputTokens": 792,
+   "promptPerSecond": 36,
+   "outputPerSecond": 5.7
+  },
+  {
+   "id": "cti-news-18xmvop",
+   "seconds": 135,
+   "ok": true,
+   "title": "台北市立高中國中部疑似食物中毒 87人腹瀉 1人請假",
+   "promptTokens": 639,
+   "outputTokens": 715,
+   "promptPerSecond": 36,
+   "outputPerSecond": 6.1
+  },
+  {
+   "id": "msn-taiwan-news-124r6y8",
+   "seconds": 167,
+   "ok": true,
+   "title": "台北某高中國中部營養午餐肉品異味致11學生腹瀉吐",
+   "promptTokens": 863,
+   "outputTokens": 822,
+   "promptPerSecond": 36,
+   "outputPerSecond": 5.8
+  },
+  {
+   "id": "yahoo-taiwan-news-ztint1",
+   "seconds": 108,
+   "ok": true,
+   "title": "台灣藏壽司學生塞毛豆進回收口引爭議",
+   "promptTokens": 369,
+   "outputTokens": 656,
+   "promptPerSecond": 38,
+   "outputPerSecond": 6.7
+  },
+  {
+   "id": "yahoo-taiwan-news-1knqdwy",
+   "seconds": 161,
+   "ok": true,
+   "title": "泰山企業告中聯等四家公司求償10億 兩油品異常未及時通報",
+   "promptTokens": 736,
+   "outputTokens": 818,
+   "promptPerSecond": 36,
+   "outputPerSecond": 5.8
+  },
+  {
+   "id": "food-safety-news-1k9iooz",
+   "seconds": 105,
+   "ok": true,
+   "title": "全國食品安全教育月聚焦食安規則與追蹤制度",
+   "promptTokens": 307,
+   "outputTokens": 662,
+   "promptPerSecond": 37,
+   "outputPerSecond": 6.9
+  },
+  {
+   "id": "food-safety-news-1rt6q3r",
+   "seconds": 99,
+   "ok": true,
+   "title": "法國南瓜子沙門氏菌爆發致81人感染",
+   "promptTokens": 160,
+   "outputTokens": 665,
+   "promptPerSecond": 36,
+   "outputPerSecond": 7
+  },
+  {
+   "id": "aphia-news-4ebkdz",
+   "seconds": 144,
+   "ok": true,
+   "title": "金門海漂豬檢出非洲豬瘟陽性，暫停豬肉產品輸往本島",
+   "promptTokens": 519,
+   "outputTokens": 796,
+   "promptPerSecond": 35,
+   "outputPerSecond": 6.2
+  },
+  {
+   "id": "taipei-health-food-safety-13oemnx",
+   "seconds": 222,
+   "ok": true,
+   "title": "台北麻油苯駢芘超標 4件產品含黑麻油與特級胡麻油",
+   "promptTokens": 659,
+   "outputTokens": 1151,
+   "promptPerSecond": 35,
+   "outputPerSecond": 5.7
+  },
+  {
+   "id": "yahoo-taiwan-news-tuzgdi",
+   "seconds": 118,
+   "ok": true,
+   "title": "台中市因中聯油事件啟動營業用油供應緊急調度",
+   "promptTokens": 399,
+   "outputTokens": 697,
+   "promptPerSecond": 36,
+   "outputPerSecond": 6.6
+  },
+  {
+   "id": "yahoo-taiwan-news-1xhb4pi",
+   "seconds": 107,
+   "ok": true,
+   "title": "台中營業用油短缺 市府協調大廠增產保供",
+   "promptTokens": 397,
+   "outputTokens": 629,
+   "promptPerSecond": 36,
+   "outputPerSecond": 6.6
   }
  ]
 }
