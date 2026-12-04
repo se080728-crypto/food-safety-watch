@@ -1,242 +1,272 @@
 {
- "runAt": "2026-12-04T07:57:28.413Z",
+ "runAt": "2026-12-04T09:08:17.441Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 565,
- "pendingAfter": 543,
- "written": 22,
- "failed": 1,
- "minutes": 46,
- "averageSeconds": 120,
+ "pendingBefore": 545,
+ "pendingAfter": 519,
+ "written": 26,
+ "failed": 0,
+ "minutes": 47.2,
+ "averageSeconds": 109,
  "items": [
   {
-   "id": "food-safety-news-12phreh",
-   "seconds": 127,
-   "ok": true,
-   "title": "德國大腸桿菌感染暴增，引發重大疫情",
-   "promptTokens": 869,
-   "outputTokens": 757,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.3
-  },
-  {
-   "id": "canada-cfia-recalls-15zmsrd",
-   "seconds": 94,
+   "id": "us-fda-food-recalls-ln9h82",
+   "seconds": 87,
    "ok": true,
    "title": "加拿大Green Giant奶油玉米因塑膠碎片召回",
-   "promptTokens": 433,
-   "outputTokens": 648,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.6
+   "promptTokens": 718,
+   "outputTokens": 627,
+   "promptPerSecond": 40,
+   "outputPerSecond": 9.1
   },
   {
-   "id": "food-safety-news-1p81lwe",
-   "seconds": 64,
+   "id": "us-fda-food-recalls-68wwge",
+   "seconds": 104,
    "ok": true,
-   "title": "香港警告台產包裝米粉含甲醛",
-   "promptTokens": 100,
-   "outputTokens": 557,
-   "promptPerSecond": 24,
-   "outputPerSecond": 9.3
-  },
-  {
-   "id": "setn-news-dwhwf9",
-   "seconds": 109,
-   "ok": true,
-   "title": "馬來西亞棕櫚油進口批遭查出縮水甘油脂肪酸酯超標",
-   "promptTokens": 411,
-   "outputTokens": 760,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.3
-  },
-  {
-   "id": "cti-news-93m49t",
-   "seconds": 97,
-   "ok": true,
-   "title": "馬祖發現非洲大蝸牛肆虐，縣府推每公斤10元回收",
-   "promptTokens": 466,
-   "outputTokens": 623,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.1
-  },
-  {
-   "id": "setn-news-1uwhjml",
-   "seconds": 182,
-   "ok": true,
-   "title": "周氏蝦捲台南安平店遭潑活蟑螂事件",
-   "promptTokens": 1396,
-   "outputTokens": 799,
-   "promptPerSecond": 22,
-   "outputPerSecond": 6.7
-  },
-  {
-   "id": "msn-taiwan-news-172vm6z",
-   "seconds": 119,
-   "ok": true,
-   "title": "嘉義市141家餐飲通過食安評核獲認證",
-   "promptTokens": 452,
+   "title": "美國KIND召回含未申報花生的燕麥蜂蜜椰子穀物棒",
+   "promptTokens": 548,
    "outputTokens": 781,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.9
-  },
-  {
-   "id": "food-safety-news-1agqawr",
-   "seconds": 90,
-   "ok": true,
-   "title": "美國FDA警告德州與新澤西三家食品進口商未建立FSVP程序",
-   "promptTokens": 157,
-   "outputTokens": 692,
-   "promptPerSecond": 22,
-   "outputPerSecond": 8.3
-  },
-  {
-   "id": "cti-news-188c6hk",
-   "seconds": 124,
-   "ok": true,
-   "title": "河北曝大白菜浸泡甲醛事件 5類黑心食材涉致癌",
-   "promptTokens": 381,
-   "outputTokens": 878,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.2
-  },
-  {
-   "id": "food-safety-news-1uf7v3v",
-   "seconds": 101,
-   "ok": true,
-   "title": "美國擬議新法規可能增加食品輻射污染風險",
-   "promptTokens": 194,
-   "outputTokens": 765,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.3
-  },
-  {
-   "id": "food-safety-news-x8l0y0",
-   "seconds": 94,
-   "ok": true,
-   "title": "美國沃尔玛銷售芒果因沙門氏菌被召回",
-   "promptTokens": 202,
-   "outputTokens": 721,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.5
-  },
-  {
-   "id": "afa-agriculture-news-6has85",
-   "seconds": 131,
-   "ok": true,
-   "title": "農糧署推產銷履歷米供應校園午餐 安全保障國產好米",
-   "promptTokens": 391,
-   "outputTokens": 884,
-   "promptPerSecond": 23,
-   "outputPerSecond": 8.2
-  },
-  {
-   "id": "msn-taiwan-news-ar4df6",
-   "seconds": 77,
-   "ok": true,
-   "title": "桃園吃到飽燒肉店顧客腹瀉 譯控業者態度消極",
-   "promptTokens": 266,
-   "outputTokens": 553,
-   "promptPerSecond": 23,
-   "outputPerSecond": 8.5
-  },
-  {
-   "id": "cti-news-dhwps3",
-   "seconds": 99,
-   "ok": true,
-   "title": "生雞肉清洗引交叉污染風險，台灣專家警告",
-   "promptTokens": 416,
-   "outputTokens": 649,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.1
-  },
-  {
-   "id": "setn-news-7pkyul",
-   "seconds": 116,
-   "ok": true,
-   "title": "台鐵高鐵左營站便當發現疑似無頭蟑螂",
-   "promptTokens": 412,
-   "outputTokens": 775,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.9
-  },
-  {
-   "id": "setn-news-1vp4zhu",
-   "seconds": 123,
-   "ok": true,
-   "title": "德國巴伐利亞麵包店半條賣少10克遭稽查",
-   "promptTokens": 389,
-   "outputTokens": 817,
-   "promptPerSecond": 23,
-   "outputPerSecond": 8.1
-  },
-  {
-   "id": "setn-news-yc6v4t",
-   "seconds": 154,
-   "ok": true,
-   "title": "新北市營養午餐蔬果農藥殘留不合格 質疑事前攔截不足",
-   "promptTokens": 855,
-   "outputTokens": 834,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.2
-  },
-  {
-   "id": "import-ycv0e9",
-   "seconds": 236,
-   "ok": true,
-   "title": "新東陽新竹米粉輸港驗出甲醛遭下架回收",
-   "promptTokens": 1765,
-   "outputTokens": 936,
-   "promptPerSecond": 22,
-   "outputPerSecond": 6.1
-  },
-  {
-   "id": "setn-news-1stsw8j",
-   "seconds": 98,
-   "ok": true,
-   "title": "不鏽鋼餐具殘留工業黑油 台灣家長警覺",
-   "promptTokens": 263,
-   "outputTokens": 701,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.1
-  },
-  {
-   "id": "setn-news-1s7xbm2",
-   "seconds": 124,
-   "ok": true,
-   "title": "台灣15家苦茶油與麻油苯駢芘超標，食藥署推動業者交流",
-   "promptTokens": 465,
-   "outputTokens": 783,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.5
-  },
-  {
-   "id": "cti-news-o1mv2z",
-   "seconds": 83,
-   "ok": true,
-   "title": "新北三寶駕駛逆向開車買麵包遭罰，無食品安全議題",
-   "promptTokens": 246,
-   "outputTokens": 591,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.3
-  },
-  {
-   "id": "import-ynqsva",
-   "seconds": 208,
-   "ok": true,
-   "title": "苦茶油苯駢芘超標累計8家，全台新北、嘉義等地涉事",
-   "promptTokens": 1360,
-   "outputTokens": 953,
-   "promptPerSecond": 22,
-   "outputPerSecond": 6.5
+   "promptPerSecond": 38,
+   "outputPerSecond": 8.7
   },
   {
    "id": "food-safety-news-4taex1",
-   "seconds": 112,
-   "ok": false,
-   "error": "answer did not pass checks: sections.3.body Too small: expected string to have >=10 characters",
+   "seconds": 89,
+   "ok": true,
+   "title": "美國總統推動農場自加工牛肉，涉漢堡肉大腸桿菌風險",
    "promptTokens": 334,
-   "outputTokens": 779,
-   "promptPerSecond": 23,
+   "outputTokens": 732,
+   "promptPerSecond": 39,
+   "outputPerSecond": 9.1
+  },
+  {
+   "id": "yahoo-taiwan-news-1muoyzl",
+   "seconds": 81,
+   "ok": true,
+   "title": "夏季熟食保存不當引發食安風險，台灣提醒正確處理方式",
+   "promptTokens": 242,
+   "outputTokens": 693,
+   "promptPerSecond": 39,
+   "outputPerSecond": 9.3
+  },
+  {
+   "id": "us-fda-food-recalls-dl23kl",
+   "seconds": 127,
+   "ok": true,
+   "title": "Panorama Produce 與 NatureBest 回收沙門氏菌污染芒果及辣椒產品",
+   "promptTokens": 543,
+   "outputTokens": 957,
+   "promptPerSecond": 38,
+   "outputPerSecond": 8.5
+  },
+  {
+   "id": "hong-kong-cfs-food-alerts-1qdm2et",
+   "seconds": 87,
+   "ok": true,
+   "title": "台灣新東陽新竹米粉檢出微量甲醛，香港食安中心介入",
+   "promptTokens": 248,
+   "outputTokens": 737,
+   "promptPerSecond": 39,
+   "outputPerSecond": 9.3
+  },
+  {
+   "id": "import-qynvhg",
+   "seconds": 109,
+   "ok": true,
+   "title": "台中爌肉飯店便當盒蓋現白蟲 食安處將稽查",
+   "promptTokens": 874,
+   "outputTokens": 694,
+   "promptPerSecond": 38,
+   "outputPerSecond": 8.2
+  },
+  {
+   "id": "yahoo-taiwan-news-173llx8",
+   "seconds": 122,
+   "ok": true,
+   "title": "苗栗校園午餐用油開學前稽查全數符合規範",
+   "promptTokens": 473,
+   "outputTokens": 940,
+   "promptPerSecond": 39,
+   "outputPerSecond": 8.6
+  },
+  {
+   "id": "food-safety-news-nmnaoy",
+   "seconds": 84,
+   "ok": true,
+   "title": "英國进口蛋品引沙門氏菌疫情，涉小餐飲業",
+   "promptTokens": 197,
+   "outputTokens": 734,
+   "promptPerSecond": 38,
+   "outputPerSecond": 9.3
+  },
+  {
+   "id": "food-safety-news-163rk6i",
+   "seconds": 81,
+   "ok": true,
+   "title": "丹麥沙門氏菌疫情致13人患病，來源不明",
+   "promptTokens": 146,
+   "outputTokens": 722,
+   "promptPerSecond": 38,
+   "outputPerSecond": 9.3
+  },
+  {
+   "id": "setn-news-7vsv8b",
+   "seconds": 71,
+   "ok": true,
+   "title": "越南娃娃菜恐含甲醛 火鍋業者預防性下架",
+   "promptTokens": 237,
+   "outputTokens": 592,
+   "promptPerSecond": 38,
+   "outputPerSecond": 9.2
+  },
+  {
+   "id": "yahoo-taiwan-news-1c1atjg",
+   "seconds": 121,
+   "ok": true,
+   "title": "新北市免費營養午餐開學上路，全面查核食用油品食安風險",
+   "promptTokens": 837,
+   "outputTokens": 782,
+   "promptPerSecond": 37,
    "outputPerSecond": 8
+  },
+  {
+   "id": "msn-taiwan-news-etp8dn",
+   "seconds": 74,
+   "ok": true,
+   "title": "大陸甲醛白菜風波 台灣好市多是否涉入未明確",
+   "promptTokens": 213,
+   "outputTokens": 637,
+   "promptPerSecond": 38,
+   "outputPerSecond": 9.3
+  },
+  {
+   "id": "ebc-news-l7hbx1",
+   "seconds": 97,
+   "ok": true,
+   "title": "台南老車因連日大雨車內皮革嚴重發霉",
+   "promptTokens": 586,
+   "outputTokens": 693,
+   "promptPerSecond": 38,
+   "outputPerSecond": 8.5
+  },
+  {
+   "id": "msn-taiwan-news-3vxa1l",
+   "seconds": 77,
+   "ok": true,
+   "title": "壽司郎員工爬收桌盆輸送帶引食安爭議",
+   "promptTokens": 305,
+   "outputTokens": 621,
+   "promptPerSecond": 39,
+   "outputPerSecond": 9
+  },
+  {
+   "id": "yahoo-taiwan-news-oh0oc8",
+   "seconds": 101,
+   "ok": true,
+   "title": "屏東校園午餐稽查聚焦食用油與原料來源",
+   "promptTokens": 321,
+   "outputTokens": 817,
+   "promptPerSecond": 39,
+   "outputPerSecond": 8.8
+  },
+  {
+   "id": "food-safety-news-12snt9j",
+   "seconds": 114,
+   "ok": true,
+   "title": "Jaime’s與Rooted in Rare蛋類產品因未標示過敏原遭回收",
+   "promptTokens": 410,
+   "outputTokens": 891,
+   "promptPerSecond": 38,
+   "outputPerSecond": 8.6
+  },
+  {
+   "id": "tfda-t634638",
+   "seconds": 227,
+   "ok": true,
+   "title": "麻油車冷壓黑麻油苯駢芘超標 360瓶售於聖德科斯",
+   "promptTokens": 2116,
+   "outputTokens": 1023,
+   "promptPerSecond": 33,
+   "outputPerSecond": 6.3
+  },
+  {
+   "id": "msn-taiwan-news-166ed23",
+   "seconds": 122,
+   "ok": true,
+   "title": "中國甲醛白菜疑遭洗產地流入台灣，食藥署加強邊境抽驗",
+   "promptTokens": 859,
+   "outputTokens": 771,
+   "promptPerSecond": 37,
+   "outputPerSecond": 7.9
+  },
+  {
+   "id": "msn-taiwan-news-5eoe7c",
+   "seconds": 103,
+   "ok": true,
+   "title": "中國甲醛白菜疑慮引台灣加強進口白菜甲醛抽驗",
+   "promptTokens": 575,
+   "outputTokens": 683,
+   "promptPerSecond": 37,
+   "outputPerSecond": 8.4
+  },
+  {
+   "id": "setn-news-uolu64",
+   "seconds": 86,
+   "ok": true,
+   "title": "越南產證中國菜流入全台市場與團膳",
+   "promptTokens": 258,
+   "outputTokens": 702,
+   "promptPerSecond": 38,
+   "outputPerSecond": 8.9
+  },
+  {
+   "id": "setn-news-1ycshrf",
+   "seconds": 106,
+   "ok": true,
+   "title": "中國河北白菜被爆非法添加甲醛，5類食物涉違規",
+   "promptTokens": 388,
+   "outputTokens": 815,
+   "promptPerSecond": 38,
+   "outputPerSecond": 8.6
+  },
+  {
+   "id": "yahoo-taiwan-news-6k0smp",
+   "seconds": 142,
+   "ok": true,
+   "title": "嘉義黑麻油苯駢芘超標 216瓶回收查流向",
+   "promptTokens": 926,
+   "outputTokens": 887,
+   "promptPerSecond": 37,
+   "outputPerSecond": 7.7
+  },
+  {
+   "id": "ebc-news-jpsewu",
+   "seconds": 138,
+   "ok": true,
+   "title": "麻油車黑麻油檢出一級致癌物苯駢芘超標",
+   "promptTokens": 1331,
+   "outputTokens": 732,
+   "promptPerSecond": 36,
+   "outputPerSecond": 7.3
+  },
+  {
+   "id": "setn-news-46knn1",
+   "seconds": 102,
+   "ok": true,
+   "title": "嘉義鄰田空心菜受害　無人機代噴農藥遭判負擔賠償",
+   "promptTokens": 442,
+   "outputTokens": 780,
+   "promptPerSecond": 39,
+   "outputPerSecond": 8.6
+  },
+  {
+   "id": "yahoo-taiwan-news-u7f418",
+   "seconds": 181,
+   "ok": true,
+   "title": "高雄中元節祭祀食品檢出4項防腐劑超標",
+   "promptTokens": 1456,
+   "outputTokens": 969,
+   "promptPerSecond": 36,
+   "outputPerSecond": 7
   }
  ]
 }
