@@ -1,0 +1,61 @@
+{
+ "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+ "generatedAt": "2026-12-04T02:52:56.497Z",
+ "sourceUrls": [
+  "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-55-2026",
+  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hardies-fresh-foods-recalls-jalapenos-because-possible-health-risk",
+  "https://www.foodsafetynews.com/2026/10/salmonella-outbreak-traced-to-jalapeno-has-ended/",
+  "https://www.foodsafetynews.com/2026/09/fda-warns-two-food-importers-about-failures-involving-peppers-candy-and-other-foods/",
+  "https://www.foodsafetynews.com/2026/08/jalapenos-recalled-from-costco-stores-because-of-salmonella/",
+  "https://www.foodsafetynews.com/2026/08/whole-foods-recalls-dozens-of-jalapeno-products-because-of-link-to-salmonella-outbreak/",
+  "https://www.foodsafetynews.com/2026/08/taylor-farms-recalls-20-products-containing-jalapenos-linked-to-outbreak/"
+ ],
+ "title": "Co-op與Hardie's Fresh Foods召回蝦辣椒及墨西哥辣椒，英國與美國",
+ "summary": "Co-op因錯誤使用日期召回大蝦辣椒與香菜醃料。Hardie's Fresh Foods因墨西哥辣椒可能含沙門氏菌而召回，與多州食源性疾病爆發有關。",
+ "sections": [
+  {
+   "heading": "事件經過",
+   "body": "英國Co-op公司因在產品標示上錯誤使用日期，宣布召回其大蝦辣椒與香菜醃料，以確保消費者安全。美國Hardie's Fresh Foods則因其墨西哥產的jalapeno辣椒可能受沙門氏菌污染，發出安全警告並啟動召回程序。美國疾控中心（CDC）調查發現，一場由墨西哥Sinaloa地區進口的辣椒引發的沙門氏菌疫情，累計488人感染，其中65人住院，無死亡病例。疫情高峰期為7月5日，感染時間從6月16日至8月26日，顯示產品可能在流通期間持續造成風險。"
+  },
+  {
+   "heading": "產品範圍與官方處置",
+   "body": "Co-op召回的產品為大蝦辣椒與香菜醃料，具體批次與標示資訊未明確提供。Hardie's Fresh Foods召回的產品為墨西哥產的jalapeno辣椒，包裝為透明塑料袋，標示為PEPPER JALAPENO 5#，由Coast Citrus Distributors中間分銷。美國FDA與CDC確認，該辣椒源於墨西哥Sinaloa，且與沙門氏菌Javiana株感染鏈路相符，相關下游廠商亦被要求同步召回。目前官方已確認產品存在潛在健康風險，尤其對免疫力較弱者可能引發嚴重感染。"
+  },
+  {
+   "heading": "對企業供餐的影響",
+   "body": "此兩起事件提醒企業供餐單位需嚴謹審核供應商產品標示與來源，特別是涉及日期標示與進口產品的風險。若採購或供應鏈中使用類似產品，應立即停止進貨並檢視現有庫存。員工餐廳與職安單位需加強對食材的風險評估，並建立對異常標示或召回資訊的即時應變機制，以避免潛在的食品安全事件與健康風險。"
+  }
+ ],
+ "facts": {
+  "products": [
+   "Co-op 大蝦辣椒",
+   "PEPPER JALAPENO 5#"
+  ],
+  "brands": [
+   "Co-op",
+   "Hardie's Fresh Foods",
+   "Coast Citrus Distributors"
+  ],
+  "batchNumbers": [],
+  "expiryDates": [],
+  "testResults": [],
+  "locations": []
+ },
+ "actions": [
+  {
+   "audience": "採購",
+   "title": "比對供應商產品標示",
+   "detail": "請比對Co-op與Hardie's Fresh Foods的產品標示，特別是日期標示與產品名稱，確認是否有類似錯誤或召回資訊。"
+  },
+  {
+   "audience": "職安／員工",
+   "title": "確認現有食材來源與批次",
+   "detail": "請職安與餐廳單位檢查目前供應的蝦辣椒、香菜醃料或辣椒類產品，確認是否來自上述召回品牌或地區。"
+  },
+  {
+   "audience": "餐廳／團膳",
+   "title": "建立召回資訊即時通報機制",
+   "detail": "請與供應商建立定期通報機制，確保一旦有召回公告，能立即獲知並採取應對措施。"
+  }
+ ]
+}
