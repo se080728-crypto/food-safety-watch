@@ -1,53 +1,58 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-03T08:24:10.485Z",
+ "generatedAt": "2026-12-04T04:24:05.751Z",
  "sourceUrls": [
   "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/prime-food-processing-llc-issues-safety-warning-regarding-uneviscerated-dried-herring-fish-0",
   "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/prime-food-processing-llc-issues-safety-warning-regarding-two-uneviscerated-dried-fish-products",
   "https://www.foodsafetynews.com/2026/12/dried-fish-recalled-because-of-botulism-risk/",
   "https://www.foodsafetynews.com/2026/09/catfish-skin-products-recalled-because-of-ineligible-import-status/"
  ],
- "title": "美國Prime Food Processing即食乾魚未徹底去內臟引發肉毒桿菌風險",
- "summary": "美國Prime Food Processing公司因乾魚未徹底去內臟，導致肉毒桿菌風險，已主動召回多批產品，分銷至多個州的亞洲雜貨店。",
+ "title": "美國Prime Food Processing即食乾魚未去內臟引發肉毒桿菌風險",
+ "summary": "美國Prime Food Processing公司因即食乾魚未充分去除內臟，導致肉毒桿菌風險，已主動召回多批產品。相關產品銷售於多個州的亞洲雜貨店，消費者若出現神經系統症狀應立即就醫。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "美國Prime Food Processing LLC公司因生產的乾魚產品未充分去除內臟，違反紐約州農業與市場規範，被發出安全警告。根據美國食藥署（FDA）公告，內臟部位較易集中肉毒桿菌孢子，可能引發肉毒中毒。公司已主動召回多批乾魚產品，包括乾鯖魚與乾鯨魚，並強調未去內臟的魚類與肉毒中毒之間存在關聯。相關產品已流入多個州的亞洲雜貨店，消費者若出現頭暈、視力模糊、吞嚥困難等症狀，應立即就醫。"
+   "body": "美國Prime Food Processing LLC因生產的即食乾魚未充分去除內臟，被發現存在肉毒桿菌孢子濃度較高的風險。根據紐約州農業與市場規範，銷售未去內臟的魚類屬違規行為，因這些孢子可能導致嚴重的肉毒桿菌中毒。公司已主動宣布召回兩批次產品，分別為乾鯖魚與乾鯨魚，問題出在加工過程中未達標去內臟步驟，可能引發食源性疾病。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "召回產品為Prime Food Processing LLC生產的乾鯖魚，分屬兩種不同商品編號，總計200案。產品主要銷售於美國多個州的亞洲雜貨店，包括加州、佛羅里達、紐約、德克薩斯等地。召回依據為紐約州農業與市場法規，禁止銷售未充分去內臟的魚類，因內臟可能藏有肉毒桿菌孢子，易引發嚴重中毒。美國食藥署已將此事件列為安全警示，並提醒相關業者及消費者注意風險。"
+   "body": "公司召回兩種即食乾魚產品：Dried Croaker Fish與Dried Herring Fish，涉及兩項不同品項編號，且均未經充分去內臟處理。召回產品已分銷至美國多個州的亞洲雜貨店，包括加州、佛羅里達、紐約、德州等。美國食品藥物管理局（FDA）確認此為違規行為，並強調未去內臟的魚類可能導致肉毒桿菌中毒，相關症狀包括視力模糊、說話困難、呼吸困難及腹脹等，消費者若出現症狀應立即就醫。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "若企業採購的即食魚類原料來自該公司或其供應鏈，可能涉及產品風險，尤其在供應鏈中若未嚴格驗證去內臟流程，恐引發食品安全危機。員工餐廳若使用相關產品，應立即停止使用並檢視供應商來源。職安單位需加強對員工的中毒症狀教育，並建立異常症狀報告機制，以降低潛在風險。"
+   "body": "若企業採購或供應此類乾魚產品，可能面臨食品安全風險與法律責任。建議立即檢視供應商產品清單，確認是否涉及上述品項，並評估供應鏈中是否有類似加工流程缺陷。若產品已用於員工餐廳或職安餐點，應立即停止使用並通知相關單位，並啟動消費者警示與醫療聯繫機制，以降低潛在健康風險。"
   }
  ],
  "facts": {
-  "products": [],
+  "products": [
+   "Dried Croaker Fish",
+   "Dried Herring Fish"
+  ],
   "brands": [
    "Prime Food Processing LLC"
   ],
   "batchNumbers": [],
   "expiryDates": [],
   "testResults": [],
-  "locations": []
+  "locations": [
+   "CA, CT, FL, GA, HI, IL, KS, MA, MI, MD, MO, NC, NJ, NV, NY, OK, OR, PA, TN, TX, WA"
+  ]
  },
  "actions": [
   {
    "audience": "採購",
    "title": "比對供應商產品清單",
-   "detail": "請比對Prime Food Processing LLC的產品項目與編號，確認我方採購的乾鯖魚或乾鯨魚是否在召回範圍內。"
+   "detail": "請立即比對所有即食乾魚產品的品項與編號，確認是否包含Dried Croaker Fish或Dried Herring Fish，並查核其加工流程是否包含完整去內臟步驟。"
   },
   {
    "audience": "職安／員工",
-   "title": "確認員工接觸產品情況",
-   "detail": "請詢問員工餐廳是否使用該供應商的乾魚產品，並確認相關產品是否已停止使用。"
+   "title": "確認供餐產品來源",
+   "detail": "請詢問供應商是否曾提供Prime Food Processing的乾魚產品，並確認該產品是否在召回範圍內，若有，應立即中止使用並通知相關單位。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "檢視供餐單與原料來源",
-   "detail": "請檢查當前供餐單中是否有使用該品牌乾魚，並立即停止使用，並通知供應商確認產品狀態。"
+   "title": "評估使用產品風險",
+   "detail": "請檢查過去供餐中是否使用過上述產品，若有，應立即停止供應，並向消費者發出警示，並建議出現症狀者立即就醫。"
   }
  ]
 }

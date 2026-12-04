@@ -1,232 +1,362 @@
 {
- "runAt": "2026-12-04T03:06:13.766Z",
+ "runAt": "2026-12-04T05:07:02.712Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 620,
- "pendingAfter": 598,
- "written": 22,
- "failed": 0,
- "minutes": 45.1,
- "averageSeconds": 123,
+ "pendingBefore": 607,
+ "pendingAfter": 573,
+ "written": 34,
+ "failed": 1,
+ "minutes": 45.8,
+ "averageSeconds": 78,
  "items": [
   {
    "id": "international-food-news-zh-1o7kxtf",
-   "seconds": 150,
+   "seconds": 83,
    "ok": true,
    "title": "越南進口乾製黃魚乾內臟未除藏肉毒桿菌 美國紐約州召回",
-   "promptTokens": 680,
-   "outputTokens": 895,
-   "promptPerSecond": 77,
-   "outputPerSecond": 6.4
+   "promptTokens": 1093,
+   "outputTokens": 768,
+   "promptPerSecond": 72,
+   "outputPerSecond": 11.4
   },
   {
-   "id": "international-food-news-zh-1tsuqkx",
-   "seconds": 110,
+   "id": "import-jomlin",
+   "seconds": 86,
    "ok": true,
-   "title": "土耳其伊斯坦堡飯店使用非法殺蟲劑致旅客死亡",
-   "promptTokens": 218,
-   "outputTokens": 728,
-   "promptPerSecond": 79,
-   "outputPerSecond": 6.8
+   "title": "美國Prime Food Processing即食乾魚未去內臟引發肉毒桿菌風險",
+   "promptTokens": 807,
+   "outputTokens": 849,
+   "promptPerSecond": 70,
+   "outputPerSecond": 11.4
   },
   {
-   "id": "tfda-county-health-news-454xhr",
-   "seconds": 201,
+   "id": "yahoo-taiwan-news-1tvy7t9",
+   "seconds": 90,
    "ok": true,
-   "title": "台東校園午餐抽驗全合格，無細菌或防腐劑超標",
-   "promptTokens": 1505,
-   "outputTokens": 861,
-   "promptPerSecond": 64,
-   "outputPerSecond": 4.9
-  },
-  {
-   "id": "tfda-announcements-12jcgyz",
-   "seconds": 87,
-   "ok": true,
-   "title": "修正金黃色葡萄球菌檢驗方法，適用於台灣食品",
-   "promptTokens": 186,
-   "outputTokens": 583,
-   "promptPerSecond": 76,
-   "outputPerSecond": 7.1
+   "title": "寶林茶室台北信義區粿條邦克列酸中毒案5人判刑北檢提上訴",
+   "promptTokens": 960,
+   "outputTokens": 823,
+   "promptPerSecond": 70,
+   "outputPerSecond": 11
   },
   {
    "id": "msn-taiwan-news-1x0o0yj",
-   "seconds": 196,
+   "seconds": 102,
    "ok": true,
-   "title": "小松孕哺兒與潭酵天地益生菌標示違規遭罰",
-   "promptTokens": 1204,
-   "outputTokens": 926,
-   "promptPerSecond": 67,
-   "outputPerSecond": 5.2
-  },
-  {
-   "id": "us-fda-food-recalls-ln9h82",
-   "seconds": 147,
-   "ok": true,
-   "title": "Lidl 美國多州穀物產品未標示芝麻致召回",
-   "promptTokens": 418,
-   "outputTokens": 892,
-   "promptPerSecond": 73,
-   "outputPerSecond": 6.3
+   "title": "小松孕哺兒與龍潭蔬果發酵液標示違規遭罰",
+   "promptTokens": 923,
+   "outputTokens": 947,
+   "promptPerSecond": 68,
+   "outputPerSecond": 10.8
   },
   {
    "id": "uk-fsa-alerts-1ctro0v",
-   "seconds": 132,
-   "ok": true,
-   "title": "Abdallah Candies 巧克力堅果棒未標示核桃，美國多地召回",
-   "promptTokens": 502,
-   "outputTokens": 777,
-   "promptPerSecond": 72,
-   "outputPerSecond": 6.2
-  },
-  {
-   "id": "food-safety-news-1cbb52m",
-   "seconds": 106,
-   "ok": true,
-   "title": "冰島食品資訊管控被指需改善，英倫檢測造假案曝光",
-   "promptTokens": 254,
-   "outputTokens": 687,
-   "promptPerSecond": 75,
-   "outputPerSecond": 6.7
-  },
-  {
-   "id": "canada-cfia-recalls-1u5dznu",
-   "seconds": 101,
-   "ok": true,
-   "title": "加拿大Green Giant奶油玉米因塑膠碎片召回",
-   "promptTokens": 127,
-   "outputTokens": 687,
-   "promptPerSecond": 74,
-   "outputPerSecond": 7
-  },
-  {
-   "id": "international-food-news-zh-11jkvz9",
-   "seconds": 143,
-   "ok": true,
-   "title": "歐盟嬰兒配方奶與素食餐飲遭李斯特菌及大腸桿菌污染",
-   "promptTokens": 450,
-   "outputTokens": 857,
-   "promptPerSecond": 73,
-   "outputPerSecond": 6.2
-  },
-  {
-   "id": "international-food-news-zh-y7jgb2",
-   "seconds": 120,
-   "ok": true,
-   "title": "美國阿卜杜拉糖果公司巧克力軟糖因含核桃過敏原被召回",
-   "promptTokens": 327,
-   "outputTokens": 749,
-   "promptPerSecond": 72,
-   "outputPerSecond": 6.5
-  },
-  {
-   "id": "international-food-news-zh-bw6jhm",
-   "seconds": 115,
-   "ok": true,
-   "title": "英國調查赴埃及旅客感染產志賀毒素大腸桿菌事件",
-   "promptTokens": 425,
-   "outputTokens": 713,
-   "promptPerSecond": 73,
-   "outputPerSecond": 6.5
-  },
-  {
-   "id": "international-food-news-zh-1tt4wll",
-   "seconds": 139,
-   "ok": true,
-   "title": "雀巢Alfamino Junior 1+年配方奶檢出仙人掌桿菌毒素 紐西蘭召回103罐",
-   "promptTokens": 441,
-   "outputTokens": 855,
-   "promptPerSecond": 78,
-   "outputPerSecond": 6.5
-  },
-  {
-   "id": "uk-fsa-alerts-1gx82jz",
-   "seconds": 161,
-   "ok": true,
-   "title": "Co-op與Hardie's Fresh Foods召回蝦辣椒及墨西哥辣椒，英國與美國",
-   "promptTokens": 687,
-   "outputTokens": 893,
-   "promptPerSecond": 72,
-   "outputPerSecond": 5.9
-  },
-  {
-   "id": "uk-fsa-alerts-v7hb19",
-   "seconds": 92,
+   "seconds": 60,
    "ok": true,
    "title": "英國Healthy Fit召回含花生未申報的純素蛋白棒",
-   "promptTokens": 127,
-   "outputTokens": 634,
-   "promptPerSecond": 73,
-   "outputPerSecond": 7
-  },
-  {
-   "id": "international-food-news-zh-1ln9fs0",
-   "seconds": 94,
-   "ok": true,
-   "title": "日本進口水產輻射檢測無超標，港府持續監測",
-   "promptTokens": 146,
+   "promptTokens": 469,
    "outputTokens": 636,
-   "promptPerSecond": 73,
-   "outputPerSecond": 6.9
+   "promptPerSecond": 71,
+   "outputPerSecond": 12
   },
   {
-   "id": "international-food-news-zh-194irwk",
+   "id": "canada-cfia-recalls-15zmsrd",
+   "seconds": 72,
+   "ok": true,
+   "title": "Lidl 美國多州穀物產品未標示芝麻致召回",
+   "promptTokens": 337,
+   "outputTokens": 802,
+   "promptPerSecond": 71,
+   "outputPerSecond": 12
+  },
+  {
+   "id": "international-food-news-zh-hf5dp",
+   "seconds": 64,
+   "ok": true,
+   "title": "愛爾蘭擬推餐飲衛生分級標章提升食安信任",
+   "promptTokens": 359,
+   "outputTokens": 700,
+   "promptPerSecond": 70,
+   "outputPerSecond": 12.1
+  },
+  {
+   "id": "international-food-news-zh-11gsdtk",
+   "seconds": 57,
+   "ok": true,
+   "title": "日本宮城縣燒魚產品疑違規進口 已封存",
+   "promptTokens": 290,
+   "outputTokens": 636,
+   "promptPerSecond": 70,
+   "outputPerSecond": 12.2
+  },
+  {
+   "id": "uk-fsa-alerts-x2vyri",
+   "seconds": 50,
+   "ok": true,
+   "title": "Hotel Chocolat 巧克力產品因潛在沙門氏菌問題遭召回",
+   "promptTokens": 134,
+   "outputTokens": 601,
+   "promptPerSecond": 68,
+   "outputPerSecond": 12.6
+  },
+  {
+   "id": "food-safety-news-wqgm35",
+   "seconds": 58,
+   "ok": true,
+   "title": "印尼學校膳食計劃引發逾4萬兒童中毒事件",
+   "promptTokens": 171,
+   "outputTokens": 683,
+   "promptPerSecond": 68,
+   "outputPerSecond": 12.4
+  },
+  {
+   "id": "food-safety-news-19q59lk",
+   "seconds": 77,
+   "ok": true,
+   "title": "意大利產即食豬肉因李斯特菌污染召回",
+   "promptTokens": 257,
+   "outputTokens": 897,
+   "promptPerSecond": 71,
+   "outputPerSecond": 12.3
+  },
+  {
+   "id": "setn-news-r1lp6c",
+   "seconds": 78,
+   "ok": true,
+   "title": "中國甘肅榆中縣萵筍違規著色事件",
+   "promptTokens": 722,
+   "outputTokens": 754,
+   "promptPerSecond": 71,
+   "outputPerSecond": 11.2
+  },
+  {
+   "id": "setn-news-1qa1v62",
+   "seconds": 85,
+   "ok": true,
+   "title": "中國甘肅染色嫩莖萵苣事件，涉使用亮藍與檸檬黃著色劑",
+   "promptTokens": 431,
+   "outputTokens": 902,
+   "promptPerSecond": 70,
+   "outputPerSecond": 11.5
+  },
+  {
+   "id": "setn-news-g1o6y6",
+   "seconds": 78,
+   "ok": true,
+   "title": "內蒙古2歲男童誤飲劇毒農藥巴拉刈致重傷",
+   "promptTokens": 490,
+   "outputTokens": 820,
+   "promptPerSecond": 70,
+   "outputPerSecond": 11.5
+  },
+  {
+   "id": "cti-news-1bkii8c",
+   "seconds": 64,
+   "ok": true,
+   "title": "台灣濕熱天氣下發霉糕點與熟食食用安全警示",
+   "promptTokens": 378,
+   "outputTokens": 680,
+   "promptPerSecond": 70,
+   "outputPerSecond": 11.7
+  },
+  {
+   "id": "us-fda-food-recalls-h9a7j3",
+   "seconds": 60,
+   "ok": true,
+   "title": "Foods Alive 回收含沙門氏菌風險的有機辣木葉粉",
+   "promptTokens": 253,
+   "outputTokens": 675,
+   "promptPerSecond": 69,
+   "outputPerSecond": 11.9
+  },
+  {
+   "id": "ebc-news-1y2yzma",
+   "seconds": 81,
+   "ok": false,
+   "error": "answer did not pass checks: sections.3.body Too small: expected string to have >=10 characters",
+   "promptTokens": 615,
+   "outputTokens": 814,
+   "promptPerSecond": 69,
+   "outputPerSecond": 11.3
+  },
+  {
+   "id": "taipei-health-food-safety-9xwy8g",
+   "seconds": 137,
+   "ok": true,
+   "title": "桃園惠家香南瓜籽油苯駢芘超標、農耕牌大燕麥粉絲檢出甲醛北市全面下架",
+   "promptTokens": 1925,
+   "outputTokens": 969,
+   "promptPerSecond": 64,
+   "outputPerSecond": 9.3
+  },
+  {
+   "id": "setn-news-u3j6h5",
+   "seconds": 103,
+   "ok": true,
+   "title": "新北查獲17件寵物食品違規 標示與廣告問題最嚴重",
+   "promptTokens": 1078,
+   "outputTokens": 896,
+   "promptPerSecond": 67,
+   "outputPerSecond": 10.5
+  },
+  {
+   "id": "import-uxp7xq",
    "seconds": 115,
    "ok": true,
-   "title": "美國泰勒農場墨西哥結球萵苣因環孢子蟲引發召回",
-   "promptTokens": 431,
-   "outputTokens": 693,
-   "promptPerSecond": 74,
-   "outputPerSecond": 6.4
+   "title": "印尼中爪哇免費營養午餐曝食物中毒 777師生腹瀉",
+   "promptTokens": 1460,
+   "outputTokens": 912,
+   "promptPerSecond": 68,
+   "outputPerSecond": 9.9
   },
   {
-   "id": "uk-fsa-alerts-zj6c65",
-   "seconds": 104,
+   "id": "yahoo-taiwan-news-nbz5dj",
+   "seconds": 70,
    "ok": true,
-   "title": "英國Card Factory召回紅色與白色拐杖糖，疑含金屬碎片",
-   "promptTokens": 133,
-   "outputTokens": 712,
-   "promptPerSecond": 66,
-   "outputPerSecond": 7
+   "title": "印尼免費營養餐爆發食物中毒 印尼中爪哇省高中752名學生及教師出現症狀",
+   "promptTokens": 269,
+   "outputTokens": 785,
+   "promptPerSecond": 70,
+   "outputPerSecond": 12.1
   },
   {
-   "id": "uk-fsa-alerts-1bk2n38",
-   "seconds": 92,
+   "id": "us-fda-food-recalls-1vv3af2",
+   "seconds": 68,
    "ok": true,
-   "title": "英國Baxters召回Cullen Skink湯，因生產缺陷恐致腐敗與罐頭破裂",
-   "promptTokens": 153,
-   "outputTokens": 630,
-   "promptPerSecond": 75,
-   "outputPerSecond": 7
-  },
-  {
-   "id": "uk-fsa-alerts-rzh5jk",
-   "seconds": 82,
-   "ok": true,
-   "title": "AG Barr 蔬果產品未標示過敏原遭回收（英國）",
-   "promptTokens": 118,
-   "outputTokens": 570,
-   "promptPerSecond": 69,
-   "outputPerSecond": 7.1
-  },
-  {
-   "id": "yahoo-taiwan-news-57nv5",
-   "seconds": 97,
-   "ok": true,
-   "title": "中聯油脂董事長總經理更動 食安背景成新條件",
-   "promptTokens": 273,
-   "outputTokens": 633,
-   "promptPerSecond": 75,
-   "outputPerSecond": 6.8
-  },
-  {
-   "id": "cti-news-1j2v34h",
-   "seconds": 121,
-   "ok": true,
-   "title": "孕婦食用冷藏即食食品恐感染李斯特菌 桃園市",
-   "promptTokens": 377,
+   "title": "美國召回三批腎上腺素注射液，疑含顆粒物且無菌不足",
+   "promptTokens": 349,
    "outputTokens": 740,
-   "promptPerSecond": 73,
-   "outputPerSecond": 6.5
+   "promptPerSecond": 71,
+   "outputPerSecond": 11.8
+  },
+  {
+   "id": "hong-kong-cfs-food-alerts-aevylq",
+   "seconds": 102,
+   "ok": true,
+   "title": "法國Paturages Comtois芝士三批可能受李斯特菌污染 香港食安中心警告",
+   "promptTokens": 786,
+   "outputTokens": 940,
+   "promptPerSecond": 69,
+   "outputPerSecond": 10.8
+  },
+  {
+   "id": "us-fda-food-recalls-1lxkzue",
+   "seconds": 69,
+   "ok": true,
+   "title": "SUPPLX.com 回收男性藥丸含未申報育亨賓",
+   "promptTokens": 292,
+   "outputTokens": 753,
+   "promptPerSecond": 72,
+   "outputPerSecond": 11.8
+  },
+  {
+   "id": "yahoo-taiwan-news-m2r6bz",
+   "seconds": 72,
+   "ok": true,
+   "title": "日本東京麻布十番蟹肉冷麵引食物中毒 700份剩菜隔天續售",
+   "promptTokens": 365,
+   "outputTokens": 759,
+   "promptPerSecond": 69,
+   "outputPerSecond": 11.5
+  },
+  {
+   "id": "food-safety-news-1d899zh",
+   "seconds": 66,
+   "ok": true,
+   "title": "FRESH Act 預備條款可能取代州級食品規範",
+   "promptTokens": 271,
+   "outputTokens": 714,
+   "promptPerSecond": 67,
+   "outputPerSecond": 11.6
+  },
+  {
+   "id": "food-safety-news-1dxcc7u",
+   "seconds": 69,
+   "ok": true,
+   "title": "美國FDA調查墨西哥塔利爾農場冰berg生菜致 Cyclospora 感染",
+   "promptTokens": 273,
+   "outputTokens": 745,
+   "promptPerSecond": 69,
+   "outputPerSecond": 11.5
+  },
+  {
+   "id": "food-safety-news-6p7r3n",
+   "seconds": 69,
+   "ok": true,
+   "title": "德國餐廳致命蠟狀芽孢桿菌疫情 linked to 肉餡義大利麵",
+   "promptTokens": 200,
+   "outputTokens": 768,
+   "promptPerSecond": 68,
+   "outputPerSecond": 11.7
+  },
+  {
+   "id": "food-safety-news-dntocv",
+   "seconds": 58,
+   "ok": true,
+   "title": "東南亞國家演練跨境食品污染應對",
+   "promptTokens": 138,
+   "outputTokens": 662,
+   "promptPerSecond": 69,
+   "outputPerSecond": 12
+  },
+  {
+   "id": "us-fda-food-recalls-om3pxd",
+   "seconds": 73,
+   "ok": true,
+   "title": "智利公司召回含大腸桿菌O145污染的有機三重漿果混合物",
+   "promptTokens": 290,
+   "outputTokens": 777,
+   "promptPerSecond": 70,
+   "outputPerSecond": 11.5
+  },
+  {
+   "id": "import-1wjslsg",
+   "seconds": 88,
+   "ok": true,
+   "title": "永豐餘苦茶油自主檢出苯駢芘超標，流向曝光",
+   "promptTokens": 777,
+   "outputTokens": 796,
+   "promptPerSecond": 67,
+   "outputPerSecond": 10.5
+  },
+  {
+   "id": "setn-news-5pgrj9",
+   "seconds": 127,
+   "ok": true,
+   "title": "康達盛通「皇金雞」抗生素超標、山東小館謊標大比目魚賣",
+   "promptTokens": 1505,
+   "outputTokens": 953,
+   "promptPerSecond": 64,
+   "outputPerSecond": 9.3
+  },
+  {
+   "id": "yahoo-taiwan-news-1r4xs76",
+   "seconds": 77,
+   "ok": true,
+   "title": "苗栗姜太公苦茶油苯駢芘未檢出，信眾爭相採購",
+   "promptTokens": 480,
+   "outputTokens": 759,
+   "promptPerSecond": 70,
+   "outputPerSecond": 11
+  },
+  {
+   "id": "food-safety-news-1gmu1ig",
+   "seconds": 77,
+   "ok": true,
+   "title": "新西蘭雞肉檢出沙門氏菌耐藥性問題",
+   "promptTokens": 270,
+   "outputTokens": 816,
+   "promptPerSecond": 68,
+   "outputPerSecond": 11.3
+  },
+  {
+   "id": "cti-news-1cfqrzs",
+   "seconds": 62,
+   "ok": true,
+   "title": "屏東暴雨破2500毫米致山區發霉",
+   "promptTokens": 383,
+   "outputTokens": 635,
+   "promptPerSecond": 69,
+   "outputPerSecond": 11.4
   }
  ]
 }

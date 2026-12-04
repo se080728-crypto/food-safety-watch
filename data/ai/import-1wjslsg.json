@@ -1,0 +1,101 @@
+{
+ "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+ "generatedAt": "2026-12-04T05:01:19.543Z",
+ "sourceUrls": [
+  "https://www.msn.com/zh-tw/%E5%85%AC%E5%85%B1%E5%AE%89%E5%85%A8%E8%88%87%E7%B7%8A%E6%80%A5%E7%8B%80%E6%B3%81/%E5%81%A5%E5%BA%B7%E8%88%87%E5%AE%89%E5%85%A8%E8%AD%A6%E7%A4%BA/%E6%9D%8E%E3%BC%88%E4%B9%9F%E6%84%9B-%E5%A7%9C%E5%A4%AA%E5%85%AC%E5%AE%A2%E5%AE%B6%E5%A4%A7%E9%99%A2%E8%8B%A6%E8%8C%B6%E6%B2%B9%E8%87%AA%E4%B8%BB%E9%80%81%E9%A9%97-%E7%B5%90%E6%9E%9C%E6%9B%9D%E5%85%89-%E4%B8%BB%E5%B8%AD-%E4%B8%8D%E8%83%BD%E5%8F%AA%E9%9D%A0%E7%A5%9E/ar-AA2bpW8q",
+  "https://tw.news.yahoo.com/%E6%9D%8E%E3%BC%88%E4%B9%9F%E6%84%9B-%E5%A7%9C%E5%A4%AA%E5%85%AC%E5%AE%A2%E5%AE%B6%E5%A4%A7%E9%99%A2%E8%8B%A6%E8%8C%B6%E6%B2%B9%E4%B9%9F%E6%8D%B2%E9%A3%9F%E5%AE%89%E9%A2%A8%E6%9A%B4-%E8%87%AA%E4%B8%BB%E9%80%81%E9%A9%97-%E7%B5%90%E6%9E%9C%E6%9B%9D%E5%85%89-123000510.html",
+  "https://ctinews.com/news/items/yDa2G4JKxK",
+  "https://www.setn.com/news/1897870",
+  "https://tw.news.yahoo.com/%E5%BD%B0%E5%8C%96%E8%8B%A6%E8%8C%B6%E6%B2%B9%E8%8B%AF%E9%A7%A2%E8%8A%98%E8%B6%85%E6%A8%9910%E5%80%8D-%E6%A5%AD%E8%80%85%E9%81%AD%E5%8B%92%E4%BB%A4%E5%81%9C%E5%B7%A5-%E4%B8%8B%E6%9E%B6%E5%9B%9E%E6%94%B6-065012315.html",
+  "https://tw.news.yahoo.com/%E5%8D%97%E6%8A%95%E7%B8%A3%E8%BE%B2%E6%9C%83%E8%8B%A6%E8%8C%B6%E6%B2%B9%E4%B9%9F%E5%87%BA%E5%8C%85-%E5%BD%B0%E5%8C%96%E8%A1%9B%E7%94%9F%E5%B1%80%E6%9F%A5%E5%87%BA%E8%8B%AF%E9%A7%A2%E8%8A%98%E8%B6%85%E6%A8%99-080300168.html",
+  "https://ctinews.com/news/items/byWjjBLzWY",
+  "https://tw.news.yahoo.com/%E8%8B%A6%E8%8C%B6%E6%B2%B9%E8%8B%AF%E9%A7%A2%E8%8A%98%E8%B6%85%E6%A8%99-%E9%87%91%E9%96%80%E8%A1%9B%E7%94%9F%E5%B1%80%E5%AE%8C%E6%88%90%E6%B8%85%E6%9F%A5-%E6%9C%AA%E6%B5%81%E5%85%A5%E7%B8%A3%E5%85%A7-%E5%B0%87%E6%8C%81%E7%BA%8C%E6%9F%A5%E6%A0%B8-025900696.html",
+  "https://tw.news.yahoo.com/%E8%8B%A6%E8%8C%B6%E6%B2%B9%E8%87%AA%E4%B8%BB%E6%AA%A2%E9%A9%97%E7%95%B0%E5%B8%B8-%E5%98%89%E7%B8%A3%E6%A5%AD%E8%80%85%E4%B8%BB%E5%8B%95%E9%80%9A%E5%A0%B1%E8%BF%85%E9%80%9F%E6%9F%A5%E6%A0%B8%E5%9B%9E%E6%94%B6-072919412.html",
+  "https://www.msn.com/zh-tw/health/%E4%B8%80%E8%88%AC/%E8%8B%A6%E8%8C%B6%E6%B2%B9%E8%87%AA%E4%B8%BB%E6%AA%A2%E9%A9%97%E7%95%B0%E5%B8%B8-%E5%98%89%E7%B8%A3%E6%A5%AD%E8%80%85%E4%B8%BB%E5%8B%95%E9%80%9A%E5%A0%B1%E8%BF%85%E9%80%9F%E6%9F%A5%E6%A0%B8%E5%9B%9E%E6%94%B6/ar-AA29w5pW",
+  "https://tw.news.yahoo.com/%E5%8F%B0%E5%8D%97%E8%8B%A6%E8%8C%B6%E6%B2%B9%E6%AA%A2%E5%87%BA%E8%8B%AF%E9%A7%A2%E8%8A%98%E8%B6%85%E6%A8%99-%E4%B8%AD%E5%B8%82%E6%93%B4%E5%A4%A7%E8%BF%BD%E6%9F%A5-113438659.html",
+  "https://tw.news.yahoo.com/%E8%AA%AA%E5%A5%BD%E7%9A%84%E6%B2%92%E6%B5%81%E5%85%A5-%E5%95%8F%E9%A1%8C%E8%8B%A6%E8%8C%B6%E6%B2%B9%E6%94%BB%E9%99%B7%E5%8F%B0%E6%9D%B1-%E8%A1%9B%E7%94%9F%E5%B1%80%E6%80%A5%E4%B8%8B%E6%9E%B6%E5%9B%9E%E6%94%B6-100309560.html",
+  "https://udn.com/news/story/124940/9671471",
+  "https://www.msn.com/zh-tw/news/other/%E8%8B%A6%E8%8C%B6%E6%B2%B9%E9%A3%9F%E5%AE%89%E9%A2%A8%E6%9A%B4%E5%BB%B6%E7%87%92%E9%9B%B2%E6%9E%972%E6%A5%AD%E8%80%85-%E5%88%86%E8%A3%9D%E8%B2%BC%E6%A8%99%E6%9C%AA%E8%A3%BD%E9%80%A0-432%E5%85%AC%E5%8D%87%E5%B0%81%E5%AD%98/ar-AA29ncIp",
+  "https://tw.news.yahoo.com/%E8%8B%A6%E8%8C%B6%E6%B2%B9%E9%80%A3%E7%92%B0%E7%88%86-%E8%BE%B2%E4%B8%83%E5%8D%81-%E8%8B%AF%E9%A7%A2%E8%8A%98%E8%B6%85%E6%A8%99-%E8%A1%9B%E7%94%9F%E5%B1%80%E5%95%9F%E5%8B%95%E4%B8%8B%E6%9E%B6%E5%9B%9E%E6%94%B6-083734808.html",
+  "https://tw.news.yahoo.com/%E5%8D%97%E5%B8%82%E8%A1%9B%E7%94%9F%E5%B1%80%E4%B8%BB%E5%8B%95%E6%9F%A5%E5%87%BA3%E4%BB%B6%E8%8B%A6%E8%8C%B6%E6%B2%B9%E8%8B%AF%E9%A7%A2%E8%8A%98%E8%B6%85%E6%A8%99-%E5%B7%B2%E8%A6%81%E6%B1%82%E4%B8%8B%E6%9E%B6%E4%B8%A6%E8%BF%BD%E8%B9%A4%E5%9B%9E%E6%94%B6-071734111.html",
+  "https://www.setn.com/news/1883517",
+  "https://ctinews.com/news/items/89xpjQPXWe",
+  "https://ctinews.com/news/items/MyWkw9A9W6",
+  "https://ctinews.com/news/items/KwnK08m0WY",
+  "https://tw.news.yahoo.com/%E9%A3%9F%E5%AE%89%E9%A2%A8%E6%9A%B4%E6%93%B4%E5%A4%A7-%E8%8B%A6%E8%8C%B6%E6%B2%B9%E8%8B%AF%E9%A7%A2%E8%8A%98%E8%B6%85%E6%A8%99-%E6%BA%90%E6%98%A5%E8%A3%BD%E6%B2%B9%E5%BB%A0%E6%80%A5%E5%81%9C%E6%A5%AD%E5%95%9F%E5%8B%95%E9%80%80%E8%B2%A8-143324452.html",
+  "https://www.setn.com/news/1882382",
+  "https://news.ebc.net.tw/news/living/564217",
+  "https://ctinews.com/news/items/Q8n8by8Gao",
+  "https://tw.news.yahoo.com/%E8%8B%A6%E8%8C%B6%E6%B2%B9%E9%A9%97%E5%87%BA%E8%87%B4%E7%99%8C%E7%89%A9%E8%B6%85%E6%A8%99-%E9%A3%9F%E8%97%A5%E7%BD%B2%E6%80%A5%E4%B8%8B%E6%9E%B6%E5%9B%9E%E6%94%B6-%E6%BA%90%E6%98%A5%E8%A3%BD%E6%B2%B9%E5%BB%A0%E9%81%AD%E5%81%9C%E5%B7%A5-080300346.html",
+  "https://news.ebc.net.tw/news/living/564131",
+  "https://www.setn.com/news/1882197",
+  "https://ctinews.com/news/items/57nGV8XXxk",
+  "https://ctinews.com/news/items/zMW5R2OJaN",
+  "https://tw.news.yahoo.com/%E5%8F%B0%E7%81%A3%E8%8B%A6%E8%8C%B6%E6%B2%B9%E8%8B%AF%E9%A7%A2%E8%8A%98%E8%B6%85%E6%A8%99-%E6%96%B0%E5%8C%97%E8%A1%9B%E7%94%9F%E5%B1%80-%E5%85%A8%E9%9D%A2%E4%B8%8B%E6%9E%B6%E5%9B%9E%E6%94%B6-130000077.html",
+  "https://www.msn.com/zh-tw/%E9%A3%9F%E7%89%A9%E8%88%87%E9%A3%B2%E6%96%99-/%E4%B8%80%E8%88%AC/%E6%B0%B8%E8%B1%90%E9%A4%98%E8%8B%A6%E8%8C%B6%E6%B2%B9-%E8%8B%AF%E9%A7%A2%E8%8A%98-%E8%B6%85%E6%A8%99-%E5%98%89%E7%B8%A3%E8%A1%9B%E7%94%9F%E5%B1%80%E9%87%8D%E6%8B%B3%E5%87%BA%E6%93%8A%E8%AD%B7%E9%A3%9F%E5%AE%89/ar-AA2954yf",
+  "https://www.setn.com/news/1881233",
+  "https://tw.news.yahoo.com/%E8%8B%A6%E8%8C%B6%E6%B2%B9%E6%AA%A2%E5%87%BA%E8%8B%AF%E9%A7%A2%E8%8A%98%E8%B6%85%E6%A8%99-%E5%98%89%E7%B8%A3%E8%B7%A8%E5%96%AE%E4%BD%8D%E8%BF%BD%E6%9F%A5%E6%B5%81%E5%90%91%E5%9A%B4%E9%98%B2%E6%B5%81%E5%85%A5%E5%B8%82%E9%9D%A2-094231566.html",
+  "https://tw.news.yahoo.com/%E8%87%AA%E4%B8%BB%E9%A9%97%E8%8B%A6%E8%8C%B6%E6%B2%B9%E4%B9%9F%E5%87%BA%E5%8C%85-%E6%B0%B8%E8%B1%90%E9%A4%98%E7%94%9F%E6%8A%80-%E5%85%A8%E9%9D%A2%E5%9B%9E%E6%94%B6%E8%A3%9C%E5%84%9F-094219718.html",
+  "https://www.setn.com/news/1881197",
+  "https://ctinews.com/news/items/4OaZmZ2jW6",
+  "https://www.setn.com/news/1880878",
+  "https://news.tvbs.com.tw/life/3271641",
+  "https://www.setn.com/news/1880673",
+  "https://tw.news.yahoo.com/%E9%80%A3%E6%B7%A8%E8%8B%A6%E8%8C%B6%E6%B2%B9%E9%A9%97%E5%87%BA%E8%87%B4%E7%99%8C%E7%89%A9%E8%8B%AF%E9%A7%A2%E8%8A%98%E8%B6%85%E6%A8%99-%E9%A3%9F%E8%97%A5%E7%BD%B2-4%E6%89%B9%E4%B8%8D%E5%90%88%E6%A0%BC%E4%B8%8B%E6%9E%B6%E5%9B%9E%E6%94%B6%E9%8A%B7%E6%AF%80-231804935.html",
+  "https://ctinews.com/news/items/rPnvL2gvaY",
+  "https://news.ebc.net.tw/news/living/562791",
+  "https://www.setn.com/news/1877368",
+  "https://ctinews.com/news/items/BexXKBQpab",
+  "https://www.setn.com/news/1877213",
+  "https://www.msn.com/zh-tw/%E9%A3%9F%E7%89%A9%E8%88%87%E9%A3%B2%E6%96%99-/%E4%B8%80%E8%88%AC/%E5%86%B7%E5%A3%93%E8%8B%A6%E8%8C%B6%E6%B2%B9%E4%BB%8D%E5%8F%AF%E8%83%BD%E7%84%99%E7%82%92-%E9%A3%9F%E5%AE%89%E5%AD%B8%E8%80%85-%E7%9B%B4%E7%81%AB-%E6%81%90%E5%A2%9E%E8%87%B4%E7%99%8C%E7%89%A9/ar-AA28vrMb",
+  "https://news.ebc.net.tw/news/living/562625",
+  "https://ctinews.com/news/items/89xpjJvQWe",
+  "https://tw.news.yahoo.com/%E9%80%A3%E6%B7%A8%E8%8B%A6%E8%8C%B6%E6%B2%B9%E7%96%91%E8%8B%AF%E9%A7%A2%E8%8A%98%E8%B6%85%E6%A8%99-%E6%A5%AD%E8%80%85%E4%B8%BB%E5%8B%95%E9%80%9A%E5%A0%B1%E4%B8%A6%E5%85%A8%E9%9D%A2%E4%B8%8B%E6%9E%B6%E5%9B%9E%E6%94%B6-132332813.html",
+  "https://news.ebc.net.tw/news/living/562569"
+ ],
+ "title": "永豐餘苦茶油自主檢出苯駢芘超標，流向曝光",
+ "summary": "永豐餘生技自7月1日起銷售的苦茶油被自檢發現苯駢芘超標，引發食安疑慮。北市衛生局接獲通報後介入，並持續追蹤問題產品流向。",
+ "sections": [
+  {
+   "heading": "事件經過",
+   "body": "永豐餘生技股份有限公司於7月1日起開始出貨販售「在地金花小菓苦茶油」，後於8月29日主動通報，其產品在自主檢查中發現苯駢芘含量超出法定限量。此事件發生在近期多起苦茶油苯駢芘超標案之後，引發消費者對國產苦茶油品質的擔憂。地方衛生局接獲通報後，已介入調查並掌握部分產品的銷售流向，目前尚未有進一步的官方抽驗結果公布。"
+  },
+  {
+   "heading": "產品範圍與官方處置",
+   "body": "問題產品為永豐餘生技生產的「在地金花小菓苦茶油」，有效日期至2028年5月25日。北市衛生局已接獲自主通報並進行初步處理，但尚未公布具體處置措施。食藥署雖對多起苦茶油超標案進行脂肪酸組成分析，結果未發現混油疑慮，仍持續監控相關產品品質。地方衛生局已對部分違規產品下架並勒令停工，但未明確指出涉及哪些品牌或批次。"
+  },
+  {
+   "heading": "對企業供餐的影響",
+   "body": "此事件可能影響企業員工餐廳對苦茶油的採購決策，尤其在供餐用油選擇上更趨謹慎。若該產品被列為供餐用油，將面臨消費者信任危機與潛在法律風險。職安與採購單位需評估是否暫停使用該品項，並加強對供應商的品質檢驗與溯源管理，以降低食安風險。"
+  }
+ ],
+ "facts": {
+  "products": [
+   "在地金花小菓苦茶油"
+  ],
+  "brands": [
+   "永豐餘生技"
+  ],
+  "batchNumbers": [],
+  "expiryDates": [],
+  "testResults": [],
+  "locations": []
+ },
+ "actions": [
+  {
+   "audience": "採購",
+   "title": "比對供應商提供的苦茶油批次與有效日期",
+   "detail": "確認是否包含2028年5月25日前的產品， 請確認所有採購的苦茶油是否為永豐餘生技「在地金花小菓」系列，並核對有效日期與出貨時間。"
+  },
+  {
+   "audience": "職安／員工",
+   "title": "詢問供應商是否已知該產品檢出苯駢芘超標",
+   "detail": "並取得其品質聲明與檢驗報告， 請向永豐餘生技要求提供該產品的自主檢驗報告與後續處理方案，以判斷是否可繼續使用。"
+  },
+  {
+   "audience": "餐廳／團膳",
+   "title": "暫停使用該苦茶油品項",
+   "detail": "並評估替代品的來源與安全性， 立即停用該品項，並檢視現有供餐用油清單，尋找其他符合食安標準的替代品。"
+  }
+ ]
+}

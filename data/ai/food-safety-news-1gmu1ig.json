@@ -1,0 +1,53 @@
+{
+ "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+ "generatedAt": "2026-12-04T05:06:00.410Z",
+ "sourceUrls": [
+  "https://www.foodsafetynews.com/2026/09/small-new-zealand-study-calls-attention-to-campylobacter-in-chicken/",
+  "https://www.foodsafetynews.com/2026/08/spaghetti-and-chicken-cobbler-recalled-because-of-consumer-complaint-about-metal-pieces/"
+ ],
+ "title": "新西蘭雞肉檢出沙門氏菌耐藥性問題",
+ "summary": "新西蘭研究發現50%雞肉樣本含沙門氏菌，且對四環素與環丙沙星具耐藥性。相關產品已遭召回，涉事品項為烤義大利麵與雞肉燉飯。",
+ "sections": [
+  {
+   "heading": "事件經過",
+   "body": "在新西蘭進行的研究中，24個雞肉樣本中有半數檢出沙門氏菌，且其中確診菌株對四環素和環丙沙星呈現高耐藥性，但大多數對紅霉素仍具敏感性。此發現顯示雞肉產品存在潛在的細菌污染與抗藥性風險，可能影響食品安全與消費者健康。研究結果反映全球雞肉供應鏈中細菌污染與抗藥性問題的嚴重性，需進一步監測與管控。"
+  },
+  {
+   "heading": "產品範圍與官方處置",
+   "body": "美國農業部食品與檢驗服務局（FSIS）已召回一批來自弗吉尼亞州里奇蒙的Ukrop's Homestyle Foods生產的烤義大利麵與雞肉燉飯，總重量達22,880磅，生產期間為7月1日至7月29日。召回原因是消費者投訴產品中發現金屬碎屑，經檢驗確認為異物污染。該產品已配送至北卡羅來納州、維吉尼亞州、西維吉尼亞州、美國國防部及線上銷售平台。官方已啟動召回程序並通知相關銷售點。"
+  },
+  {
+   "heading": "對企業供餐的影響",
+   "body": "雞肉產品若涉及供餐系統，可能面臨細菌污染與異物風險，影響員工健康與公司形象。尤其在耐藥性問題出現時，將增加食品安全風險評估與檢測成本。企業需重新審視供應鏈來源，加強對原料檢測與供應商品質管理，並建立更嚴格的進貨驗收與異物控制流程，以確保供餐安全。"
+  }
+ ],
+ "facts": {
+  "products": [
+   "雞肉"
+  ],
+  "brands": [
+   "Ukrop's Homestyle Foods"
+  ],
+  "batchNumbers": [],
+  "expiryDates": [],
+  "testResults": [],
+  "locations": []
+ },
+ "actions": [
+  {
+   "audience": "採購",
+   "title": "比對供應商提供的雞肉產品是否來自新西蘭或美國",
+   "detail": "並確認其檢測報告中是否有沙門氏菌或抗藥性細菌的相關紀錄， 需確認供應商是否提供近期的細菌檢測報告，特別是針對Campylobacter與抗生素耐藥性項目。"
+  },
+  {
+   "audience": "職安／員工",
+   "title": "詢問員工餐廳是否曾使用Ukrop's Hom…",
+   "detail": "並確認相關產品的生產日期與批次， 若曾使用，應立即停止使用並通知供應商，並進行內部食品安全風險評估。"
+  },
+  {
+   "audience": "餐廳／團膳",
+   "title": "檢查現有供餐單中是否包含雞肉類產品",
+   "detail": "並評估是否需暫停或更換來源， 針對可能涉及異物或細菌污染的產品，應立即暫停使用並尋求替代供應商。"
+  }
+ ]
+}
