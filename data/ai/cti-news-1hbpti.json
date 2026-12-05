@@ -1,0 +1,81 @@
+{
+ "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+ "generatedAt": "2026-12-05T03:09:41.753Z",
+ "sourceUrls": [
+  "https://ctinews.com/news/items/rPnvLJRXaY",
+  "https://news.ebc.net.tw/news/living/564079",
+  "https://ctinews.com/news/items/dynydpKgxZ",
+  "https://ctinews.com/news/items/JmxNmO05a8",
+  "https://news.ebc.net.tw/news/living/563732",
+  "https://tw.news.yahoo.com/%E6%B0%B8%E8%B1%90%E9%A4%98%E8%8B%A6%E8%8C%B6%E6%B2%B9%E8%87%AA%E4%B8%BB%E9%A9%97%E5%87%BA%E8%8B%AF%E9%A7%A2%E8%8A%98%E8%B6%85%E6%A8%99-%E5%8C%97%E5%B8%82%E8%A1%9B%E7%94%9F%E5%B1%80%E5%85%A8%E9%9D%A2%E5%9B%9E%E6%94%B6%E4%B8%8B%E6%9E%B6-133925487.html",
+  "https://news.ebc.net.tw/news/living/563723",
+  "https://tw.news.yahoo.com/%E5%9C%8B%E9%9A%9B%E6%A9%9F%E8%83%BD%E5%85%AC%E5%8F%B8%E8%8B%A6%E8%8C%B6%E6%B2%B9%E8%8B%AF%E9%A7%A2%E8%8A%98%E8%B6%85%E6%A8%99-%E6%96%B0%E5%8C%97%E5%B8%82%E8%A1%9B%E7%94%9F%E5%B1%80%E8%A6%81%E6%B1%82%E6%A5%AD%E8%80%85%E4%B8%8B%E6%9E%B6%E5%9B%9E%E6%94%B6-144736282.html",
+  "https://tw.news.yahoo.com/%E5%9C%8B%E9%9A%9B%E6%A9%9F%E8%83%BD%E9%A3%9F%E5%93%81%E9%80%9A%E5%A0%B1%E8%8B%A6%E8%8C%B6%E6%B2%B9%E8%8B%AF%E9%A7%A2%E8%8A%98%E8%B6%85%E6%A8%99-%E6%96%B0%E5%8C%97%E8%A1%9B%E7%94%9F%E5%B1%80-%E5%85%A8%E9%9D%A2%E4%B8%8B%E6%9E%B6-072315169.html",
+  "https://tw.news.yahoo.com/%E8%87%AA%E4%B8%BB%E9%80%9A%E5%A0%B1%E8%87%AA%E5%94%AE%E8%8B%A6%E8%8C%B6%E6%B2%B9%E6%AA%A2%E5%87%BA%E8%8B%AF%E9%A7%A2%E8%8A%98-%E6%96%B0%E5%8C%97%E8%A1%9B%E7%94%9F%E5%B1%80%E5%B7%B2%E8%A6%81%E6%B1%82%E4%B8%8B%E6%9E%B6%E5%9B%9E%E6%94%B6-050149047.html",
+  "https://ctinews.com/news/items/byWjj90bWY",
+  "https://tw.news.yahoo.com/%E5%8F%B0%E7%81%A3%E8%8B%A6%E8%8C%B6%E6%B2%B9-%E9%A9%97%E5%87%BA%E8%8B%AF%E9%A7%A2%E8%8A%98%E8%B6%85%E6%A8%99-%E6%96%B0%E5%8C%97%E8%A1%9B%E7%94%9F%E5%B1%80%E5%8B%92%E4%BB%A4%E5%85%A8%E9%9D%A2%E4%B8%8B%E6%9E%B6%E5%9B%9E%E6%94%B6-121338666.html",
+  "https://news.ebc.net.tw/news/living/564050",
+  "https://ctinews.com/news/items/D0xdjEGOWY",
+  "https://www.setn.com/news/1882784",
+  "https://www.setn.com/news/1882189",
+  "https://tw.news.yahoo.com/%E6%96%B0%E5%8C%97%E6%8E%A5%E7%8D%B2%E5%9C%8B%E9%9A%9B%E6%A9%9F%E8%83%BD%E5%85%AC%E5%8F%B8%E8%87%AA%E4%B8%BB%E9%80%9A%E5%A0%B1%E8%8B%A6%E8%8C%B6%E6%B2%B9%E8%8B%AF%E9%A7%A2%E8%8A%98%E8%B6%85%E6%A8%99-%E8%A1%9B%E7%94%9F%E5%B1%80%E8%A6%81%E6%B1%82%E4%B8%8B%E6%9E%B6%E5%9B%9E%E6%94%B6-113436068.html",
+  "https://www.setn.com/news/1881949",
+  "https://tw.news.yahoo.com/%E5%90%8C%E8%A3%BD%E6%B2%B9%E5%BB%A0%E7%94%A2%E5%93%81%E5%86%8D%E7%88%86%E9%A3%9F%E5%AE%89%E7%96%91%E6%85%AE-%E6%96%B0%E5%8C%97%E4%B8%8B%E6%9E%B6%E8%8B%A6%E8%8C%B6%E6%B2%B9%E4%B8%A6%E8%BF%BD%E6%9F%A5%E6%B1%A1%E6%9F%93%E5%8E%9F%E5%9B%A0-111006314.html"
+ ],
+ "title": "永豐餘及農七十苦茶油苯駢芘超標 北市衛生局全面下架回收",
+ "summary": "兩家苦茶油廠商產品檢出苯駢芘超標，衛生局啟動下架與退貨機制，消費者可申請全額退費並獲購物金補償。",
+ "sections": [
+  {
+   "heading": "事件經過",
+   "body": "台北市衛生局接獲永豐餘生技自主通報，其生產的「在地金花小菓苦茶油」檢出苯駢芘2.9 μg/kg，超過法定2.0 μg/kg標準，同時農七十生物科技有限公司亦通報其「冬化技研苦茶油」檢出苯駢芘6.4 μg/kg，同樣超出標準。兩案皆於2026年7月間被發現，業者立即主動下架相關產品，並通知下游業者與消費者停止食用。衛生局隨即介入查核，確認問題產品流向包括電商平台與自有門市，並要求全面回收與退貨。"
+  },
+  {
+   "heading": "產品範圍與官方處置",
+   "body": "永豐餘問題產品為「在地金花小菓苦茶油」，有效日期為2028年5月25日，共2349瓶，銷售至台北市7家餐廳及長庚生物18家門市，威加國際倉存790瓶已封存。農七十生產的「冬化技研苦茶油」有效日期為2028年6月1日，共157瓶，售出131瓶，26瓶已下架封存。衛生局要求相關業者全面停售，並需提交改善報告，若複檢仍不合格，將處以新台幣3萬元以上、300萬元以下罰鍰，同時源春製油廠已自主停工待查。"
+  },
+  {
+   "heading": "對企業供餐的影響",
+   "body": "多間餐廳與門市曾使用該批苦茶油作為烹調用油，現需立即檢視供應鏈與產品來源，避免繼續使用問題油品。企業應主動查核員工餐廳或外包供應商是否採購上述批次苦茶油，並依衛生局指引暫停使用，同時啟動退貨與消費者溝通機制。若未及時處理，可能面臨食品安全違規風險，甚至被列為違規供應商，影響企業營運與公信力。"
+  }
+ ],
+ "facts": {
+  "products": [
+   "高仰三苦茶油",
+   "在地金花小菓苦茶油",
+   "冬化技研苦茶油"
+  ],
+  "brands": [
+   "永豐餘生技",
+   "農七十生物科技",
+   "威加國際",
+   "中聯油脂",
+   "源春製油廠"
+  ],
+  "batchNumbers": [],
+  "expiryDates": [
+   "2028/06/01"
+  ],
+  "testResults": [],
+  "locations": [
+   "台北市",
+   "新北市"
+  ]
+ },
+ "actions": [
+  {
+   "audience": "採購",
+   "title": "立即比對供應商提供的苦茶油品項與批號",
+   "detail": "請比對所有苦茶油供應商的產品名稱、有效日期與批號，確認是否包含「高仰三苦茶油」、「在地金花小菓苦茶油」或「冬化技研苦茶油」，並查閱來源是否為源春製油廠或農七十生物科技生產。"
+  },
+  {
+   "audience": "職安／員工",
+   "title": "檢視員工餐廳使用油品清單",
+   "detail": "請確認員工餐廳或外包供應商所使用的苦茶油是否為上述問題批次，若為相關品項，應立即停用並通知相關單位，並協助消費者退費與補償。"
+  },
+  {
+   "audience": "餐廳／團膳",
+   "title": "主動聯絡供應商查詢產品來源與流向",
+   "detail": "請向供應商詢問其苦茶油是否來自永豐餘、農七十或源春製油廠，並確認是否已知悉相關檢出事件，以確保供餐安全。"
+  }
+ ]
+}

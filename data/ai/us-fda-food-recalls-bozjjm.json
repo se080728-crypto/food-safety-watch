@@ -1,51 +1,70 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-04T22:22:52.315Z",
+ "generatedAt": "2026-12-05T02:23:31.013Z",
  "sourceUrls": [
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk"
+  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk",
+  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gias-foods-inc-recalls-bettergoods-authentic-italian-lemon-alfredo-fettuccine-because-possible",
+  "https://www.foodsafetynews.com/2026/10/lidl-recalls-gelato-because-of-listeria-contamination/",
+  "https://www.foodsafetynews.com/2026/10/pasta-recall-expanded-to-include-all-lots-sold-at-walmart-stores/",
+  "https://www.foodsafetynews.com/2026/08/home-delivered-meals-linked-to-uk-listeria-death/"
  ],
- "title": "墨西哥Novacab召回多款蛋糕產品潛藏李斯特菌風險",
- "summary": "墨西哥Novacab公司因蛋糕產品可能受李斯特菌污染，宣布召回。產品透過美國亞利桑那與加利福尼亞州Suspiros Cake門市銷售，銷售期間為2026年11月20日至12月2日。",
+ "title": "墨西哥Novacab蛋糕產品潛藏李斯特菌風險，美國多州銷售",
+ "summary": "墨西哥Novacab公司召回多款蛋糕產品，因檢出李斯特菌，產品透過美國零售點銷售。相關產品曾於多州Lidl門店銷售，消費者可能因長保質期誤存於冰箱。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "墨西哥Novacab S.A.P.I. de C.V.公司因多款蛋糕產品可能被李斯特菌污染，宣布召回。李斯特菌可導致免疫力較弱者出現嚴重甚至致命感染，尤其對嬰幼兒、長者及孕婦風險較高。公司指出，受影響產品曾在美國亞利桑那與加利福尼亞州的Suspiros Cake門市以冷櫃展示方式銷售，銷售時間為2026年11月20日至12月2日之間。"
+   "body": "墨西哥Novacab公司因產品檢測發現李斯特菌污染，宣布召回多款蛋糕產品。該問題產品曾透過美國零售點銷售，包括Suspiros Cake門店及Lidl美國各州門店，銷售時間從2026年11月20日至12月2日，以及更早的7月19日至10月15日。李斯特菌可導致免疫力低下者嚴重感染，甚至懷孕婦女流產或死胎，雖目前無確診病例，但風險仍具高度警示性。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "本次召回涵蓋Novacab品牌多種蛋糕產品，銷售通路為Suspiros Cake在美國亞利桑那與加州的零售門市。產品透過冷櫃展示銷售，消費者可能在該期間內購得。美國食品藥物管理局（FDA）已公告此召回資訊，並提醒相關人員注意產品安全。公司尚未公布具體產品名稱或批次資訊，僅說明存在潛在健康風險。"
+   "body": "受召回影響的蛋糕產品由墨西哥Novacab公司生產，經由Suspiros Cake在亞利桑那州與加利福尼亞州銷售，同時也透過Lidl美國多州門店（包括德拉瓦、馬里蘭、喬治亞、紐澤西、紐約、北卡羅來納、賓夕法尼亞、南卡羅來納與維吉尼亞）銷售。召回因例行品質檢測發現李斯特菌污染而啟動，產品在冷凍展示櫃中銷售，消費者可能誤以為可長期保存。美國食藥署（FDA）已公告此事件，並提醒相關消費者注意。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "若公司員工餐廳曾從Suspiros Cake購買或使用該品牌蛋糕作為供餐品，可能涉及食品安全風險。尤其若供餐對象包含孕婦、長者或免疫力低下者，需立即評估風險並停止使用相關產品。建議相關部門與供應商確認產品來源與銷售時間，以避免潛在健康危害。"
+   "body": "企業供餐單位若使用或供應Novacab蛋糕產品，可能涉及食品安全風險，尤其對高風險族群如長者、孕婦或免疫低下者。建議立即檢查供應清單，確認是否採購或提供相關產品。若供應商為Novacab或其經銷商，應立即聯絡確認產品批次與銷售時間，並評估是否需暫停相關品項。此事件凸顯供應鏈品質管控與風險評估的重要性。"
   }
  ],
  "facts": {
-  "products": [],
+  "products": [
+   "bettergoods Authentic Italian Lemon Alfredo Fettuccine"
+  ],
   "brands": [
-   "Novacab",
-   "Suspiros Cake"
+   "Novacab S.A.P.I. de C.V.",
+   "Gias Foods"
   ],
   "batchNumbers": [],
   "expiryDates": [],
   "testResults": [],
-  "locations": []
+  "locations": [
+   "Arizona",
+   "California",
+   "Delaware",
+   "District of Columbia",
+   "Georgia",
+   "Maryland",
+   "New Jersey",
+   "New York",
+   "North Carolina",
+   "Pennsylvania",
+   "South Carolina",
+   "Virginia"
+  ]
  },
  "actions": [
   {
    "audience": "採購",
-   "title": "比對供應商產品清單",
-   "detail": "請比對所有來自Suspiros Cake的蛋糕品項，確認是否有被召回的產品名稱或類別。"
+   "title": "比對供應商品項",
+   "detail": "立即比對所有供應商提供的蛋糕與義大利麵產品，確認是否為Novacab或Gias Foods生產，並查閱其產品批次與銷售時間。"
   },
   {
    "audience": "職安／員工",
-   "title": "確認供餐品項",
-   "detail": "請查核員工餐廳近期供餐中是否使用過Novacab或Suspiros Cake的蛋糕，並立即停止使用相關品項。"
+   "title": "確認供餐內容",
+   "detail": "詢問餐廳管理人員，確認當前供餐中是否有Novacab蛋糕或bettergoods義大利麵，並評估是否需暫停供應。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "詢問供應商銷售時間",
-   "detail": "請向供應商確認其產品銷售時間是否落在2026年11月20日至12月2日之間，以判斷是否涉及風險。"
+   "title": "查閱產品來源與銷售日期",
+   "detail": "要求供應商提供產品批次、生產與銷售日期，以判斷是否在召回期間內。"
   }
  ]
 }
