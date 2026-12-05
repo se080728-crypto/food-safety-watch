@@ -1,9 +1,10 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-04T20:27:46.620Z",
+ "generatedAt": "2026-12-05T18:27:21.441Z",
  "sourceUrls": [
   "https://recalls-rappels.canada.ca/en/alert-recall/landwash-brewery-brand-ruby-line-raspberry-lime-sour-ale-and-landwash-fan-favourites",
   "https://rsams-drupal-nginx/en/alert-recall/landwash-brewery-brand-ruby-line-raspberry-lime-sour-ale-and-landwash-fan-favourites",
+  "https://recalls-rappels.canada.ca/en/alert-recall/green-giant-brand-cream-style-corn-recalled-due-pieces-plastic",
   "https://recalls-rappels.canada.ca/en/alert-recall/prana-organic-brand-chia-love-protein-overnight-chia-oats-blueberry-muffin-recalled",
   "https://rsams-drupal-nginx/en/alert-recall/green-giant-brand-cream-style-corn-recalled-due-pieces-plastic",
   "https://rsams-drupal-nginx/en/alert-recall/prana-organic-brand-chia-love-protein-overnight-chia-oats-blueberry-muffin-recalled",
@@ -23,53 +24,52 @@
   "https://www.foodsafetynews.com/2026/08/the-last-mile-of-a-food-safety-recall-it-is-not-complete-until-consumers-are-protected/",
   "https://www.foodsafetynews.com/2026/08/bread-recalled-after-pallet-nail-found-in-product/"
  ],
- "title": "英國ASDA召回冷凍產品因烹飪說明不充分及含尖刺莖",
- "summary": "英國ASDA因冷凍產品烹飪說明不足及產品含尖刺莖，召回多款Exceptional by ASDA產品。事件涉及兩類產品，分別因安全風險與結構問題被回收。",
+ "title": "美國FDA召回Raw Shrooms Rest Blend Gummies含毒蘑菇風險",
+ "summary": "美國FDA因產品含禁用毒蘑菇Amanita muscaria宣布召回，可能引發呼吸困難與昏迷。加拿大食安局同步提醒勿使用或銷售，並指出罐體異常問題。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "英國ASDA宣布召回多款Exceptional by ASDA冷凍產品，主要因烹飪說明不充分，可能導致消費者誤操作，引發食品安全風險。同時，另一批次產品因發現含有尖銳的木質莖，存在食用傷害風險，亦被列為召回範圍。兩項問題皆由英國食品標準局公告，並由加拿大食品檢驗局同步發布資訊。事件顯示供應鏈中產品品質與標示資訊需更嚴謹把關。"
+   "body": "美國食品藥品管理局（FDA）宣布召回Raw Shrooms Rest Blend Gummies，原因是產品中檢出禁用的毒蘑菇Amanita muscaria，此物質可能導致食用者出現呼吸困難、意識模糊甚至昏迷等嚴重中毒症狀。加拿大食安局同步發出警告，建議民眾勿使用或銷售該產品，並指出產品罐體出現膨脹與塑膠碎片等異常現象，顯示可能存在封裝或製程問題。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "召回產品包括Ruby Line Raspberry Lime Sour Ale（Landwash Brewery品牌）與Chia Love Protein Overnight Chia Oats - Blueberry Muffin（Prana Organic品牌）。其中，前者因罐體膨脹被召回，後者因含尖銳木質莖被回收。官方明確要求不得使用、銷售、供應或分發相關產品。目前具體批次與流向仍以英國官方公告為準，企業應持續追蹤更新資訊以確保供應安全。"
+   "body": "召回範圍涵蓋所有批次的Raw Shrooms Rest Blend Gummies，產品因含有禁用毒蘑菇被判定為食品安全風險，已由美國FDA正式宣布回收。加拿大食安局強調不得再使用或銷售，並建議相關業者立即停止供應與分發。產品罐體出現膨脹與塑膠碎片問題，可能影響消費者安全與產品完整性，官方已要求相關單位進行調查與追溯。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "企業採購與員工餐廳若使用上述產品，可能面臨供應中斷與食品安全責任風險。職安人員需評估現有供餐單中是否含涉事品項，並立即停止相關食材使用。同時，應加強對供應商的驗證與烹飪說明審核，避免類似事件重複發生，確保員工用餐安全與公司責任符合標準。"
+   "body": "若企業供餐系統曾採購或使用該產品，將面臨潛在食品安全風險與法律責任。員工餐廳若未及時檢視供應品項，可能導致員工暴露於毒蘑菇風險中。職安與採購部門需立即確認供應商產品清單，並檢視是否有類似品項流入供餐系統，以避免內部風險擴大。"
   }
  ],
  "facts": {
   "products": [
-   "Ruby Line Raspberry Lime Sour Ale",
-   "Chia Love Protein Overnight Chia Oats - Blueberry Muffin"
+   "Raw Shrooms Rest Blend Gummies"
   ],
   "brands": [
-   "Landwash Brewery",
-   "Prana Organic"
+   "Raw Shrooms"
   ],
   "batchNumbers": [],
   "expiryDates": [],
   "testResults": [],
   "locations": [
-   "英國"
+   "美國",
+   "加拿大"
   ]
  },
  "actions": [
   {
    "audience": "採購",
    "title": "比對供應商產品清單",
-   "detail": "請比對現有供應商提供的Exceptional by ASDA與Prana Organic產品清單，確認是否有涉事品項，並立即停止採購相關批次。"
+   "detail": "請立即比對所有供應商提供的產品目錄，確認是否有Raw Shrooms Rest Blend Gummies或類似品項。"
   },
   {
    "audience": "職安／員工",
-   "title": "檢視供餐單內容",
-   "detail": "請職安人員與餐廳管理單位檢視當前供餐單，確認是否包含涉事產品，並立即下架或更換替代品。"
+   "title": "確認供餐產品來源",
+   "detail": "請職安與員工餐廳確認當前供餐品項，並確認是否曾使用或供應該產品。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "確認烹飪說明完整性",
-   "detail": "請各餐廳單位審查所有冷凍食品的烹飪說明，確保內容清晰、完整，並符合食品安全指引。"
+   "title": "檢視產品批次與標示",
+   "detail": "請檢查所有供餐食品的標示與來源，特別留意是否有毒蘑菇或異常封裝問題。"
   }
  ]
 }
