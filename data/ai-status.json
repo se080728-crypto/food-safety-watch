@@ -1,52 +1,32 @@
 {
- "runAt": "2026-12-06T10:28:29.331Z",
+ "runAt": "2026-12-06T12:25:44.476Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 4,
+ "pendingBefore": 2,
  "pendingAfter": 0,
- "written": 4,
+ "written": 2,
  "failed": 0,
- "minutes": 7.4,
- "averageSeconds": 111,
+ "minutes": 4.3,
+ "averageSeconds": 129,
  "items": [
   {
-   "id": "tvbs-news-tnq64j",
-   "seconds": 111,
-   "ok": true,
-   "title": "美國佛羅里達州母親鎖冰箱櫥櫃禁食6童遭逮捕",
-   "promptTokens": 632,
-   "outputTokens": 822,
-   "promptPerSecond": 40,
-   "outputPerSecond": 8.6
-  },
-  {
-   "id": "yahoo-taiwan-news-gmkig4",
-   "seconds": 99,
-   "ok": true,
-   "title": "英國男子因食用杏桃仁氰化物中毒身亡，呼籲禁售",
-   "promptTokens": 387,
-   "outputTokens": 785,
-   "promptPerSecond": 36,
-   "outputPerSecond": 8.9
-  },
-  {
-   "id": "canada-cfia-recalls-1d8x6am",
-   "seconds": 135,
-   "ok": true,
-   "title": "美國乳酪因李斯特菌污染召回，涉華盛頓與俄勒岡地區",
-   "promptTokens": 617,
-   "outputTokens": 983,
-   "promptPerSecond": 38,
-   "outputPerSecond": 8.3
-  },
-  {
    "id": "uk-fsa-alerts-zvwywj",
-   "seconds": 99,
+   "seconds": 133,
    "ok": true,
    "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
-   "promptTokens": 535,
-   "outputTokens": 724,
-   "promptPerSecond": 38,
-   "outputPerSecond": 8.5
+   "promptTokens": 744,
+   "outputTokens": 766,
+   "promptPerSecond": 76,
+   "outputPerSecond": 6.2
+  },
+  {
+   "id": "us-fda-food-recalls-68wwge",
+   "seconds": 124,
+   "ok": true,
+   "title": "美國KIND燕麥蜂蜜椰子穀物棒未標示花生遭召回",
+   "promptTokens": 335,
+   "outputTokens": 778,
+   "promptPerSecond": 76,
+   "outputPerSecond": 6.5
   }
  ]
 }
