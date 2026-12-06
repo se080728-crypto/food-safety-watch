@@ -1,32 +1,22 @@
 {
- "runAt": "2026-12-06T12:25:44.476Z",
+ "runAt": "2026-12-06T16:23:43.986Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 2,
+ "pendingBefore": 1,
  "pendingAfter": 0,
- "written": 2,
+ "written": 1,
  "failed": 0,
- "minutes": 4.3,
- "averageSeconds": 129,
+ "minutes": 2.1,
+ "averageSeconds": 128,
  "items": [
   {
-   "id": "uk-fsa-alerts-zvwywj",
-   "seconds": 133,
+   "id": "setn-news-6o87i8",
+   "seconds": 128,
    "ok": true,
-   "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
-   "promptTokens": 744,
-   "outputTokens": 766,
-   "promptPerSecond": 76,
-   "outputPerSecond": 6.2
-  },
-  {
-   "id": "us-fda-food-recalls-68wwge",
-   "seconds": 124,
-   "ok": true,
-   "title": "美國KIND燕麥蜂蜜椰子穀物棒未標示花生遭召回",
-   "promptTokens": 335,
-   "outputTokens": 778,
-   "promptPerSecond": 76,
-   "outputPerSecond": 6.5
+   "title": "上海千里香餛飩店被曝用狗屁股抹布擦料理檯，品牌終止合作",
+   "promptTokens": 698,
+   "outputTokens": 745,
+   "promptPerSecond": 83,
+   "outputPerSecond": 6.3
   }
  ]
 }
