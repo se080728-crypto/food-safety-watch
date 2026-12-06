@@ -1,152 +1,52 @@
 {
- "runAt": "2026-12-06T08:43:04.784Z",
+ "runAt": "2026-12-06T10:28:29.331Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 14,
+ "pendingBefore": 4,
  "pendingAfter": 0,
- "written": 14,
+ "written": 4,
  "failed": 0,
- "minutes": 22.1,
- "averageSeconds": 95,
+ "minutes": 7.4,
+ "averageSeconds": 111,
  "items": [
   {
-   "id": "canada-cfia-recalls-4hrwak",
-   "seconds": 162,
+   "id": "tvbs-news-tnq64j",
+   "seconds": 111,
    "ok": true,
-   "title": "美國乳酪因李斯特菌污染召回，涉華盛頓與俄勒岡地區",
-   "promptTokens": 1023,
-   "outputTokens": 894,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.5
-  },
-  {
-   "id": "uk-fsa-alerts-zvwywj",
-   "seconds": 137,
-   "ok": true,
-   "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
-   "promptTokens": 570,
-   "outputTokens": 885,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.8
-  },
-  {
-   "id": "us-fda-food-recalls-1762h6e",
-   "seconds": 71,
-   "ok": true,
-   "title": "Bear Stewart LLC 回收未申報大豆的棕色奶油巧克力塊",
-   "promptTokens": 135,
-   "outputTokens": 589,
-   "promptPerSecond": 24,
-   "outputPerSecond": 9.1
-  },
-  {
-   "id": "tfda-food-law-1wdawe2",
-   "seconds": 106,
-   "ok": true,
-   "title": "基因改造乳糖原料使用限制更新，適用於台灣食品",
-   "promptTokens": 339,
-   "outputTokens": 754,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.3
-  },
-  {
-   "id": "aphia-news-150y9ga",
-   "seconds": 119,
-   "ok": true,
-   "title": "台灣大賣場發芽馬鈴薯非美國進口所致",
-   "promptTokens": 395,
-   "outputTokens": 814,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.1
-  },
-  {
-   "id": "us-fda-food-recalls-10ldtkk",
-   "seconds": 94,
-   "ok": true,
-   "title": "晨星農場美國等地召回雞塊與辣味香腸因疑含塑料",
-   "promptTokens": 180,
-   "outputTokens": 747,
-   "promptPerSecond": 24,
+   "title": "美國佛羅里達州母親鎖冰箱櫥櫃禁食6童遭逮捕",
+   "promptTokens": 632,
+   "outputTokens": 822,
+   "promptPerSecond": 40,
    "outputPerSecond": 8.6
   },
   {
-   "id": "us-fda-food-recalls-7l3jyu",
-   "seconds": 113,
+   "id": "yahoo-taiwan-news-gmkig4",
+   "seconds": 99,
    "ok": true,
-   "title": "美國Clover Hill Dairy乳酪擴大召回，疑含李斯特菌",
-   "promptTokens": 285,
-   "outputTokens": 842,
-   "promptPerSecond": 23,
+   "title": "英國男子因食用杏桃仁氰化物中毒身亡，呼籲禁售",
+   "promptTokens": 387,
+   "outputTokens": 785,
+   "promptPerSecond": 36,
+   "outputPerSecond": 8.9
+  },
+  {
+   "id": "canada-cfia-recalls-1d8x6am",
+   "seconds": 135,
+   "ok": true,
+   "title": "美國乳酪因李斯特菌污染召回，涉華盛頓與俄勒岡地區",
+   "promptTokens": 617,
+   "outputTokens": 983,
+   "promptPerSecond": 38,
    "outputPerSecond": 8.3
   },
   {
-   "id": "tfda-food-law-1vlrstj",
-   "seconds": 73,
+   "id": "uk-fsa-alerts-zvwywj",
+   "seconds": 99,
    "ok": true,
-   "title": "食藥署更新農藥殘留容許量標準",
-   "promptTokens": 120,
-   "outputTokens": 610,
-   "promptPerSecond": 24,
-   "outputPerSecond": 9
-  },
-  {
-   "id": "tfda-food-law-1o4u9ai",
-   "seconds": 75,
-   "ok": true,
-   "title": "水產加工食品業須符合食品安全管制系統規範",
-   "promptTokens": 118,
-   "outputTokens": 614,
-   "promptPerSecond": 21,
-   "outputPerSecond": 8.9
-  },
-  {
-   "id": "tfda-food-law-1nuunlj",
-   "seconds": 68,
-   "ok": true,
-   "title": "肉類加工食品業須符合食品安全管制系統準則",
-   "promptTokens": 110,
-   "outputTokens": 558,
-   "promptPerSecond": 23,
-   "outputPerSecond": 8.9
-  },
-  {
-   "id": "tfda-food-law-1l2ymnt",
-   "seconds": 81,
-   "ok": true,
-   "title": "熱殺菌密閉容器食品工廠須符合食品安全管制系統規範",
-   "promptTokens": 149,
-   "outputTokens": 643,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.7
-  },
-  {
-   "id": "tfda-food-law-1rmq7zz",
-   "seconds": 86,
-   "ok": true,
-   "title": "乳品加工業須符合食品安全管制系統規範",
-   "promptTokens": 110,
-   "outputTokens": 697,
-   "promptPerSecond": 23,
-   "outputPerSecond": 8.7
-  },
-  {
-   "id": "tfda-food-law-ev98x9",
-   "seconds": 67,
-   "ok": true,
-   "title": "食藥署更新食品回收銷毀處理辦法",
-   "promptTokens": 103,
-   "outputTokens": 551,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.9
-  },
-  {
-   "id": "tfda-food-law-1yts3zq",
-   "seconds": 72,
-   "ok": true,
-   "title": "食藥署更新食品業者登錄辦法，適用對象與條文以公告為準",
-   "promptTokens": 91,
-   "outputTokens": 595,
-   "promptPerSecond": 23,
-   "outputPerSecond": 8.9
+   "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
+   "promptTokens": 535,
+   "outputTokens": 724,
+   "promptPerSecond": 38,
+   "outputPerSecond": 8.5
   }
  ]
 }
