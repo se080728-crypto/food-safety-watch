@@ -1,32 +1,22 @@
 {
- "runAt": "2026-12-06T20:25:02.720Z",
+ "runAt": "2026-12-06T21:56:41.439Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 2,
+ "pendingBefore": 1,
  "pendingAfter": 0,
- "written": 2,
+ "written": 1,
  "failed": 0,
- "minutes": 3.9,
- "averageSeconds": 118,
+ "minutes": 1.4,
+ "averageSeconds": 86,
  "items": [
   {
    "id": "canada-cfia-recalls-swj6kq",
-   "seconds": 120,
+   "seconds": 86,
    "ok": true,
    "title": "美國KIND燕麥蜂蜜椰子穀物棒未標示花生遭召回",
-   "promptTokens": 536,
-   "outputTokens": 725,
-   "promptPerSecond": 38,
-   "outputPerSecond": 6.9
-  },
-  {
-   "id": "us-fda-food-recalls-68wwge",
-   "seconds": 115,
-   "ok": true,
-   "title": "美國KIND燕麥蜂蜜椰子穀物棒未標示花生遭召回",
-   "promptTokens": 421,
-   "outputTokens": 683,
-   "promptPerSecond": 36,
-   "outputPerSecond": 6.7
+   "promptTokens": 748,
+   "outputTokens": 636,
+   "promptPerSecond": 40,
+   "outputPerSecond": 9.5
   }
  ]
 }
