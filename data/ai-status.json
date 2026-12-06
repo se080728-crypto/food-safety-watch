@@ -1,22 +1,42 @@
 {
- "runAt": "2026-12-06T21:56:41.439Z",
+ "runAt": "2026-12-06T22:27:10.064Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 1,
+ "pendingBefore": 3,
  "pendingAfter": 0,
- "written": 1,
+ "written": 3,
  "failed": 0,
- "minutes": 1.4,
- "averageSeconds": 86,
+ "minutes": 5.8,
+ "averageSeconds": 115,
  "items": [
   {
+   "id": "uk-fsa-alerts-zvwywj",
+   "seconds": 150,
+   "ok": true,
+   "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
+   "promptTokens": 841,
+   "outputTokens": 883,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.6
+  },
+  {
    "id": "canada-cfia-recalls-swj6kq",
-   "seconds": 86,
+   "seconds": 93,
    "ok": true,
    "title": "美國KIND燕麥蜂蜜椰子穀物棒未標示花生遭召回",
-   "promptTokens": 748,
-   "outputTokens": 636,
-   "promptPerSecond": 40,
-   "outputPerSecond": 9.5
+   "promptTokens": 244,
+   "outputTokens": 678,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.2
+  },
+  {
+   "id": "us-fda-food-recalls-68wwge",
+   "seconds": 103,
+   "ok": true,
+   "title": "美國KIND燕麥蜂蜜椰子穀物棒未標示花生遭召回",
+   "promptTokens": 421,
+   "outputTokens": 691,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.1
   }
  ]
 }
