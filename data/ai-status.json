@@ -1,238 +1,352 @@
 {
- "runAt": "2026-12-06T04:02:21.932Z",
+ "runAt": "2026-12-06T05:07:02.153Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 92,
- "pendingAfter": 70,
- "written": 22,
- "failed": 1,
- "minutes": 45.5,
- "averageSeconds": 110,
+ "pendingBefore": 74,
+ "pendingAfter": 40,
+ "written": 34,
+ "failed": 0,
+ "minutes": 46.1,
+ "averageSeconds": 81,
  "items": [
   {
-   "id": "canada-cfia-recalls-swj6kq",
-   "seconds": 117,
+   "id": "uk-fsa-alerts-zvwywj",
+   "seconds": 84,
+   "ok": true,
+   "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
+   "promptTokens": 841,
+   "outputTokens": 853,
+   "promptPerSecond": 73,
+   "outputPerSecond": 11.8
+  },
+  {
+   "id": "international-food-news-zh-9qb9qj",
+   "seconds": 66,
+   "ok": true,
+   "title": "美國阿肯色州開發雞隻沙門氏菌疫苗技術",
+   "promptTokens": 333,
+   "outputTokens": 742,
+   "promptPerSecond": 70,
+   "outputPerSecond": 12.2
+  },
+  {
+   "id": "us-fda-food-recalls-68wwge",
+   "seconds": 60,
    "ok": true,
    "title": "美國KIND燕麥蜂蜜椰子穀物棒未標示花生遭召回",
-   "promptTokens": 728,
-   "outputTokens": 742,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.5
-  },
-  {
-   "id": "cti-news-1pne4f7",
-   "seconds": 104,
-   "ok": true,
-   "title": "中聯油脂沙拉油苯並芘超標 台灣證交所罰泰山福壽福懋油南僑",
-   "promptTokens": 373,
-   "outputTokens": 735,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.4
-  },
-  {
-   "id": "tfda-t634517",
-   "seconds": 96,
-   "ok": true,
-   "title": "食藥署澄清中聯油脂未被阻止查廠，強調依法稽查",
-   "promptTokens": 322,
-   "outputTokens": 703,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.6
-  },
-  {
-   "id": "msn-taiwan-news-m0swf7",
-   "seconds": 44,
-   "ok": true,
-   "title": "來源未提及事件，僅涉及政治評論",
-   "promptTokens": 118,
-   "outputTokens": 362,
-   "promptPerSecond": 24,
-   "outputPerSecond": 9.3
-  },
-  {
-   "id": "msn-taiwan-news-n1rb7x",
-   "seconds": 67,
-   "ok": true,
-   "title": "南僑食品查廠抽驗責任屬地政府",
-   "promptTokens": 115,
-   "outputTokens": 562,
-   "promptPerSecond": 24,
-   "outputPerSecond": 9
-  },
-  {
-   "id": "yahoo-taiwan-news-ob90ra",
-   "seconds": 145,
-   "ok": true,
-   "title": "中聯油脂大豆沙拉油苯駢芘事件 台中市追查下游業者",
-   "promptTokens": 739,
-   "outputTokens": 876,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.8
+   "promptTokens": 421,
+   "outputTokens": 637,
+   "promptPerSecond": 70,
+   "outputPerSecond": 11.9
   },
   {
    "id": "taipei-health-food-safety-irg2ct",
-   "seconds": 303,
-   "ok": false,
-   "error": "fetch failed"
-  },
-  {
-   "id": "udn-news-uao1n9",
-   "seconds": 129,
+   "seconds": 147,
    "ok": true,
-   "title": "中聯5批問題大豆油流入台中多家餐廳與超市",
-   "promptTokens": 460,
-   "outputTokens": 868,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8
-  },
-  {
-   "id": "yahoo-taiwan-news-5p8jqi",
-   "seconds": 151,
-   "ok": true,
-   "title": "曾拌麵兩款調味包涉異常油品回收並退費",
-   "promptTokens": 888,
-   "outputTokens": 841,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.5
-  },
-  {
-   "id": "us-fda-food-recalls-1vopw3u",
-   "seconds": 101,
-   "ok": true,
-   "title": "Taylor Farms Mexico 捲心菜因可能含 Cyclospora 被召回",
-   "promptTokens": 296,
-   "outputTokens": 747,
-   "promptPerSecond": 23,
-   "outputPerSecond": 8.5
-  },
-  {
-   "id": "food-safety-news-1q3wlzh",
-   "seconds": 63,
-   "ok": true,
-   "title": "歐盟國家難以落實食品安全文化控管",
-   "promptTokens": 109,
-   "outputTokens": 515,
-   "promptPerSecond": 24,
+   "title": "中聯大豆沙拉油苯駢芘超標案 台北市下架逾13.2萬公斤問題油品與再製品",
+   "promptTokens": 2415,
+   "outputTokens": 934,
+   "promptPerSecond": 60,
    "outputPerSecond": 8.9
   },
   {
-   "id": "taipei-health-food-safety-12upjxs",
-   "seconds": 146,
+   "id": "food-safety-news-nkrtrt",
+   "seconds": 42,
    "ok": true,
-   "title": "台北市抽驗發現1件花生製品黃麴毒素超标",
-   "promptTokens": 522,
-   "outputTokens": 951,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.8
+   "title": "馬恩島推食品衛生評級涵蓋300家餐飲",
+   "promptTokens": 111,
+   "outputTokens": 532,
+   "promptPerSecond": 69,
+   "outputPerSecond": 13.2
   },
   {
-   "id": "food-safety-news-4ohgc",
-   "seconds": 116,
+   "id": "food-safety-news-qt66e1",
+   "seconds": 57,
    "ok": true,
-   "title": "密西根州發現環孢子蟲感染爆增，疑似與生菜及沙拉有關",
-   "promptTokens": 457,
-   "outputTokens": 789,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.2
+   "title": "美國亞基馬慶典活動確診沙門氏菌感染",
+   "promptTokens": 232,
+   "outputTokens": 683,
+   "promptPerSecond": 69,
+   "outputPerSecond": 12.7
   },
   {
-   "id": "us-fda-food-recalls-9sezl3",
-   "seconds": 79,
+   "id": "food-safety-news-nnq5uz",
+   "seconds": 57,
    "ok": true,
-   "title": "美國召回含未標示花生的飯糰產品",
-   "promptTokens": 175,
-   "outputTokens": 614,
-   "promptPerSecond": 22,
-   "outputPerSecond": 8.7
+   "title": "越南Khong Guan公司召回含未申報花生飯糰",
+   "promptTokens": 115,
+   "outputTokens": 694,
+   "promptPerSecond": 68,
+   "outputPerSecond": 12.7
   },
   {
-   "id": "yahoo-taiwan-news-1lhhvbr",
-   "seconds": 148,
+   "id": "tfda-31599",
+   "seconds": 96,
    "ok": true,
-   "title": "台灣中聯致癌油事件 5批超標 被下架440筆",
-   "promptTokens": 939,
-   "outputTokens": 782,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.3
+   "title": "中聯油品隱匿4月批次未報，遭食藥署重罰300萬",
+   "promptTokens": 572,
+   "outputTokens": 950,
+   "promptPerSecond": 65,
+   "outputPerSecond": 11.2
   },
   {
-   "id": "aphia-news-13wzuoe",
-   "seconds": 114,
+   "id": "us-fda-food-recalls-1t64n0h",
+   "seconds": 62,
    "ok": true,
-   "title": "金門海漂豬檢出非洲豬瘟病毒 屬中國新型重組株",
-   "promptTokens": 478,
-   "outputTokens": 744,
-   "promptPerSecond": 23,
-   "outputPerSecond": 8.1
-  },
-  {
-   "id": "yahoo-taiwan-news-1t5tyc3",
-   "seconds": 140,
-   "ok": true,
-   "title": "金門中聯油脂5批沙拉油苯駢芘超標，已回收1831公斤",
-   "promptTokens": 576,
-   "outputTokens": 903,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.8
-  },
-  {
-   "id": "yahoo-taiwan-news-zqbhap",
-   "seconds": 114,
-   "ok": true,
-   "title": "高雄佳琪食品涉使用中聯疑慮油品 7月1日停用並配合調查",
-   "promptTokens": 532,
-   "outputTokens": 725,
-   "promptPerSecond": 23,
-   "outputPerSecond": 8
-  },
-  {
-   "id": "yahoo-taiwan-news-11yp68v",
-   "seconds": 161,
-   "ok": true,
-   "title": "中聯大豆沙拉油苯駢芘超標 南市下架回收3913公斤",
-   "promptTokens": 758,
-   "outputTokens": 947,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.4
-  },
-  {
-   "id": "tvbs-news-1osjbfe",
-   "seconds": 122,
-   "ok": true,
-   "title": "韓國可可口味烤布蕾冰淇淋運輸破損疑有品質異常 韓國產",
-   "promptTokens": 571,
-   "outputTokens": 750,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.8
-  },
-  {
-   "id": "food-safety-news-rov21e",
-   "seconds": 100,
-   "ok": true,
-   "title": "美國參議員呼籲恢復食品安全監測計畫",
+   "title": "美國召回含未申報花生的飯糰產品",
    "promptTokens": 282,
-   "outputTokens": 726,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.2
+   "outputTokens": 705,
+   "promptPerSecond": 70,
+   "outputPerSecond": 12.2
   },
   {
-   "id": "food-safety-news-1qvjm8s",
-   "seconds": 90,
+   "id": "cti-news-1n5jp0v",
+   "seconds": 54,
    "ok": true,
-   "title": "美國Raw Farm LLC起司被指含大腸桿菌致九人感染",
-   "promptTokens": 216,
-   "outputTokens": 681,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.4
+   "title": "台中餐廳稽查遭控態度惡劣，環保局將檢討",
+   "promptTokens": 145,
+   "outputTokens": 627,
+   "promptPerSecond": 70,
+   "outputPerSecond": 12.6
   },
   {
-   "id": "food-safety-news-do2zrs",
-   "seconds": 79,
+   "id": "yahoo-taiwan-news-a5i3lu",
+   "seconds": 72,
    "ok": true,
-   "title": "越南學校食物中毒事件引發廚房管理憂慮",
-   "promptTokens": 84,
+   "title": "中聯沙拉油苯駢芘事件擴大 台南六十二家業者受波及",
+   "promptTokens": 327,
+   "outputTokens": 801,
+   "promptPerSecond": 68,
+   "outputPerSecond": 12.1
+  },
+  {
+   "id": "food-safety-news-126pixx",
+   "seconds": 63,
+   "ok": true,
+   "title": "芬蘭宣布印度發酵苜蓿種子沙門氏菌疫情終止",
+   "promptTokens": 214,
+   "outputTokens": 734,
+   "promptPerSecond": 69,
+   "outputPerSecond": 12.3
+  },
+  {
+   "id": "food-safety-news-9n8xtc",
+   "seconds": 56,
+   "ok": true,
+   "title": "歐盟五月報告糖果中THC與CBD潛在詐欺警報",
+   "promptTokens": 197,
+   "outputTokens": 655,
+   "promptPerSecond": 68,
+   "outputPerSecond": 12.4
+  },
+  {
+   "id": "hong-kong-cfs-food-alerts-jw2lhy",
+   "seconds": 98,
+   "ok": true,
+   "title": "美國Spice Hunter紅辣椒碎及印度Barnes牛至驗出環氧乙烷",
+   "promptTokens": 789,
+   "outputTokens": 952,
+   "promptPerSecond": 69,
+   "outputPerSecond": 11.2
+  },
+  {
+   "id": "taipei-health-food-safety-1qyvx7i",
+   "seconds": 144,
+   "ok": true,
+   "title": "中聯問題大豆沙拉油流入北市 17家下游業者遭下架",
+   "promptTokens": 1969,
+   "outputTokens": 1055,
+   "promptPerSecond": 64,
+   "outputPerSecond": 9.4
+  },
+  {
+   "id": "yahoo-taiwan-news-1u3tuzg",
+   "seconds": 73,
+   "ok": true,
+   "title": "中國成都火鍋店回收口水油熬湯賣一年被控犯罪",
+   "promptTokens": 555,
+   "outputTokens": 739,
+   "promptPerSecond": 67,
+   "outputPerSecond": 11.6
+  },
+  {
+   "id": "cti-news-1pghecb",
+   "seconds": 78,
+   "ok": true,
+   "title": "中聯油脂致癌油事件 食藥署公布重新上架三原則",
+   "promptTokens": 344,
+   "outputTokens": 860,
+   "promptPerSecond": 70,
+   "outputPerSecond": 12
+  },
+  {
+   "id": "food-safety-news-19ow9k4",
+   "seconds": 55,
+   "ok": true,
+   "title": "密西根州懷疑沙拉綠葉菜引發環孢菌疫情",
+   "promptTokens": 203,
+   "outputTokens": 653,
+   "promptPerSecond": 71,
+   "outputPerSecond": 12.5
+  },
+  {
+   "id": "afa-agriculture-news-13upanj",
+   "seconds": 76,
+   "ok": true,
+   "title": "農糧署強化公糧倉庫稽查確保稻米品質與儲存安全",
+   "promptTokens": 389,
+   "outputTokens": 755,
+   "promptPerSecond": 69,
+   "outputPerSecond": 12
+  },
+  {
+   "id": "tfda-t634488",
+   "seconds": 97,
+   "ok": true,
+   "title": "中聯油脂油品事件預防性下架產品研議重新上架",
+   "promptTokens": 720,
+   "outputTokens": 967,
+   "promptPerSecond": 71,
+   "outputPerSecond": 11.4
+  },
+  {
+   "id": "aphia-news-14qynrb",
+   "seconds": 76,
+   "ok": true,
+   "title": "防檢署舉辦獸醫倫理論壇強調誠信與專業責任",
+   "promptTokens": 603,
+   "outputTokens": 744,
+   "promptPerSecond": 70,
+   "outputPerSecond": 11.5
+  },
+  {
+   "id": "ebc-news-1ofl4o9",
+   "seconds": 111,
+   "ok": true,
+   "title": "四川火鍋店回收口水油再販售 5人被判刑",
+   "promptTokens": 1502,
+   "outputTokens": 837,
+   "promptPerSecond": 65,
+   "outputPerSecond": 9.7
+  },
+  {
+   "id": "ebc-news-1xavgnp",
+   "seconds": 129,
+   "ok": true,
+   "title": "中聯大豆沙拉油苯駢芘超標擴大 667業者受影響",
+   "promptTokens": 1258,
+   "outputTokens": 1079,
+   "promptPerSecond": 65,
+   "outputPerSecond": 9.9
+  },
+  {
+   "id": "tvbs-news-fwqmrc",
+   "seconds": 92,
+   "ok": true,
+   "title": "基隆廟口泡泡冰被曝含蟑螂腳 業者承認疏失停業清消",
+   "promptTokens": 1002,
+   "outputTokens": 787,
+   "promptPerSecond": 67,
+   "outputPerSecond": 10.5
+  },
+  {
+   "id": "yahoo-taiwan-news-8g07ur",
+   "seconds": 73,
+   "ok": true,
+   "title": "中國四川火鍋店違規使用回收口水油賣出114萬新台幣",
+   "promptTokens": 387,
+   "outputTokens": 772,
+   "promptPerSecond": 68,
+   "outputPerSecond": 11.5
+  },
+  {
+   "id": "food-safety-news-1e51jjh",
+   "seconds": 57,
+   "ok": true,
+   "title": "美國FDA警告Flax & More公司膳食補充品違規",
+   "promptTokens": 182,
+   "outputTokens": 655,
+   "promptPerSecond": 69,
+   "outputPerSecond": 12
+  },
+  {
+   "id": "food-safety-news-lre7vr",
+   "seconds": 57,
+   "ok": true,
+   "title": "葡萄牙乳酪產品與沙門氏菌群聚感染有關",
+   "promptTokens": 219,
    "outputTokens": 632,
-   "promptPerSecond": 23,
-   "outputPerSecond": 8.5
+   "promptPerSecond": 68,
+   "outputPerSecond": 11.9
+  },
+  {
+   "id": "setn-news-ti9zee",
+   "seconds": 95,
+   "ok": true,
+   "title": "台鐵便當涉致癌沙拉油風波 未使用問題批號油",
+   "promptTokens": 1187,
+   "outputTokens": 746,
+   "promptPerSecond": 66,
+   "outputPerSecond": 9.9
+  },
+  {
+   "id": "taipei-health-food-safety-1ar6el5",
+   "seconds": 88,
+   "ok": true,
+   "title": "台北調味料抽驗70件全合格，無違規問題",
+   "promptTokens": 635,
+   "outputTokens": 849,
+   "promptPerSecond": 69,
+   "outputPerSecond": 11
+  },
+  {
+   "id": "taipei-health-food-safety-1h7vfrt",
+   "seconds": 77,
+   "ok": true,
+   "title": "台北市麵製品抽驗全數符合規定",
+   "promptTokens": 462,
+   "outputTokens": 778,
+   "promptPerSecond": 69,
+   "outputPerSecond": 11.3
+  },
+  {
+   "id": "tfda-31597",
+   "seconds": 70,
+   "ok": true,
+   "title": "食藥署駁斥蘋果芬普尼殘留標準放寬謠言",
+   "promptTokens": 463,
+   "outputTokens": 700,
+   "promptPerSecond": 69,
+   "outputPerSecond": 11.4
+  },
+  {
+   "id": "cti-news-dnuu7v",
+   "seconds": 86,
+   "ok": true,
+   "title": "中聯油脂大豆油苯並芘超標 泰山食品6442筆油品流向波及台灣知名餐飲與通路",
+   "promptTokens": 469,
+   "outputTokens": 886,
+   "promptPerSecond": 70,
+   "outputPerSecond": 11.2
+  },
+  {
+   "id": "setn-news-gdd55n",
+   "seconds": 82,
+   "ok": true,
+   "title": "中聯大豆油致癌物超標 3批號遭檢出 台灣",
+   "promptTokens": 459,
+   "outputTokens": 837,
+   "promptPerSecond": 68,
+   "outputPerSecond": 11.1
+  },
+  {
+   "id": "import-1cx2mj3",
+   "seconds": 134,
+   "ok": true,
+   "title": "中聯油脂苯(a)駢芘超標案，台灣多批油品遭預防性下架",
+   "promptTokens": 1275,
+   "outputTokens": 1061,
+   "promptPerSecond": 64,
+   "outputPerSecond": 9.5
   }
  ]
 }
