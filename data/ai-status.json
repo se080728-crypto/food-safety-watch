@@ -1,52 +1,42 @@
 {
- "runAt": "2026-12-07T08:31:24.844Z",
+ "runAt": "2026-12-07T10:27:23.332Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 4,
- "pendingAfter": 1,
+ "pendingBefore": 3,
+ "pendingAfter": 0,
  "written": 3,
- "failed": 1,
- "minutes": 10.2,
- "averageSeconds": 157,
+ "failed": 0,
+ "minutes": 5.9,
+ "averageSeconds": 117,
  "items": [
   {
-   "id": "yahoo-taiwan-news-10uifvb",
-   "seconds": 175,
+   "id": "yahoo-taiwan-news-1wx1g4u",
+   "seconds": 138,
    "ok": true,
-   "title": "韓國延世牛奶鮮奶油包驗出金黃色葡萄球菌 台灣7-ELEVEN引進商品遭回收",
-   "promptTokens": 1215,
-   "outputTokens": 807,
-   "promptPerSecond": 39,
-   "outputPerSecond": 5.6
+   "title": "韓國延世牛奶鮮奶油包驗出金黃色葡萄球菌 台灣7-ELEVEN商品遭回收",
+   "promptTokens": 1601,
+   "outputTokens": 745,
+   "promptPerSecond": 37,
+   "outputPerSecond": 7.9
   },
   {
    "id": "setn-news-u97tnf",
-   "seconds": 142,
-   "ok": false,
-   "error": "answer did not pass checks: sections.3.body Too small: expected string to have >=10 characters",
-   "promptTokens": 441,
-   "outputTokens": 832,
-   "promptPerSecond": 38,
-   "outputPerSecond": 6.4
-  },
-  {
-   "id": "tvbs-news-8idvof",
-   "seconds": 135,
+   "seconds": 116,
    "ok": true,
-   "title": "蝦皮平台蛋白粉與雞胸肉抽驗發現3樣品標示不符",
-   "promptTokens": 365,
-   "outputTokens": 824,
-   "promptPerSecond": 38,
-   "outputPerSecond": 6.6
+   "title": "冷凍藍莓花青素提升25％，營養吸收更佳",
+   "promptTokens": 441,
+   "outputTokens": 935,
+   "promptPerSecond": 39,
+   "outputPerSecond": 8.9
   },
   {
    "id": "uk-fsa-alerts-zvwywj",
-   "seconds": 160,
+   "seconds": 97,
    "ok": true,
    "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
-   "promptTokens": 570,
-   "outputTokens": 879,
-   "promptPerSecond": 36,
-   "outputPerSecond": 6.1
+   "promptTokens": 535,
+   "outputTokens": 727,
+   "promptPerSecond": 38,
+   "outputPerSecond": 8.8
   }
  ]
 }
