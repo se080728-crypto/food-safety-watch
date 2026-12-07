@@ -1,12 +1,11 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-07T15:27:36.168Z",
+ "generatedAt": "2026-12-07T20:26:36.782Z",
  "sourceUrls": [
   "https://recalls-rappels.canada.ca/en/alert-recall/amrit-brand-organic-natural-hing-recalled-due-undeclared-wheat",
   "https://rsams-drupal-nginx/en/alert-recall/amrit-brand-organic-natural-hing-recalled-due-undeclared-wheat",
   "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-54-2026-update-1",
   "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abdallah-candies-issues-voluntary-recall-plain-chocolate-fudge-due-undeclared-allergen",
   "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-55-2026",
   "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/advanced-nutritional-supplements-llc-issues-nationwide-recall-pre-formance-black-due-undeclared-dmaa",
   "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-52-2026",
@@ -17,19 +16,19 @@
   "https://www.foodsafetynews.com/2026/09/potato-chips-recalled-because-of-undeclared-soy/"
  ],
  "title": "KIND格蘭諾拉麥片未申報花生遭召回，美國市場",
- "summary": "KIND主動召回美國市場的Oats & Honey with Toasted Coconut Granola，因產品可能含未申報花生，過敏者食用可能引發嚴重甚至致命反應。",
+ "summary": "KIND主動召回美國市場Oats & Honey with Toasted Coconut Granola，因可能含未申報花生，對過敏者有嚴重健康風險。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "KIND公司因美國市場的Oats & Honey with Toasted Coconut Granola產品可能含有未申報的花生，主動發起召回。此問題可能對花生過敏者造成嚴重甚至致命的過敏反應，因此公司立即採取行動，並提醒相關消費者避免食用。事件由公司自行發起，並非由官方強制介入。"
+   "body": "KIND公司因其美國市場銷售的Oats & Honey with Toasted Coconut Granola產品可能含有未申報的花生，主動發起召回。此問題可能導致對花生過敏者食用後引發嚴重甚至致命的過敏反應。事件由公司自行發現並啟動，未涉及其他過敏原如麩質的標示缺失，但相關產品因未明示過敏原而被列為風險。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "召回範圍為美國市場銷售的KIND Oats & Honey with Toasted Coconut Granola產品，因未在標示中明確標示花生過敏原，導致潛在風險。加拿大食品檢驗局與英國食品標準局均確認此事件，並指出相關產品因未標示過敏原而被回收。目前官方未提供具體批號或有效日期，處置方式為全面下架與消費者通知。"
+   "body": "召回範圍為美國市場銷售的KIND Oats & Honey with Toasted Coconut Granola產品，因未標示花生過敏原而被宣布回收。所有對花生過敏者均被明確警告不得食用。加拿大與英國食安單位已確認此事件，並建議依原始公告內容為準，目前尚無提及具體批號或有效日期。官方處置為主動召回，並強調消費者應避免食用相關產品。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "企業供餐單位若使用該產品，可能對過敏員工構成安全風險，應立即停止供應並檢視供應商產品標示。員工餐廳需評估現有庫存與供應清單，確認是否涉及此產品，並加強過敏原標示的審核流程，以避免類似事件重複發生。"
+   "body": "企業若在員工餐廳或供餐系統中使用該產品，可能對過敏族群構成健康風險，需立即停止相關品項的供應與分發。建議全面檢視供應商清單，確認是否涉及此類產品，並加強過敏原標示的審核流程，以避免類似事件重演。"
   }
  ],
  "facts": {
@@ -49,18 +48,18 @@
  "actions": [
   {
    "audience": "採購",
-   "title": "比對供應商產品標示",
-   "detail": "請比對KIND Oats & Honey with Toasted Coconut Granola產品是否標示花生過敏原，確認是否仍在採購清單中。"
+   "title": "比對供應商清單",
+   "detail": "請確認所有KIND產品的來源與品項，特別是Oats & Honey with Toasted Coconut Granola是否仍在供應中。"
   },
   {
    "audience": "職安／員工",
-   "title": "確認員工過敏狀況",
-   "detail": "請詢問員工餐廳是否有人對花生過敏，並確認現有供餐品項是否涉及該產品。"
+   "title": "檢視過敏原標示",
+   "detail": "請詢問供應商該產品是否確有花生成分，並確認所有過敏原是否依規定標示於包裝。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "暫停使用並核對清單",
-   "detail": "立即停止使用該產品，並全面檢視所有供餐品項，確認是否包含此類未標示過敏原的產品。"
+   "title": "暫停使用該品項",
+   "detail": "立即停止所有含KIND Oats & Honey with Toasted Coconut Granola的供餐作業，並確認替代品是否安全。"
   }
  ]
 }
