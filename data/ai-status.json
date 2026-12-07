@@ -1,82 +1,122 @@
 {
- "runAt": "2026-12-07T04:29:12.731Z",
+ "runAt": "2026-12-07T06:46:15.364Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 7,
+ "pendingBefore": 11,
  "pendingAfter": 0,
- "written": 7,
+ "written": 11,
  "failed": 0,
- "minutes": 8.1,
- "averageSeconds": 69,
+ "minutes": 25.2,
+ "averageSeconds": 138,
  "items": [
   {
-   "id": "tvbs-news-15zkib",
-   "seconds": 83,
+   "id": "yahoo-taiwan-news-j7bdda",
+   "seconds": 125,
    "ok": true,
-   "title": "明川蛋品「涼藏又冷藏」標示誤導遭罰，新北市裁罰4萬元",
-   "promptTokens": 754,
-   "outputTokens": 857,
-   "promptPerSecond": 76,
-   "outputPerSecond": 11.8
+   "title": "韓國延世生乳包檢出金黃色葡萄球菌 全面停售",
+   "promptTokens": 616,
+   "outputTokens": 820,
+   "promptPerSecond": 25,
+   "outputPerSecond": 8.3
   },
   {
-   "id": "udn-news-1rp33gl",
-   "seconds": 74,
+   "id": "canada-cfia-recalls-1d8x6am",
+   "seconds": 163,
    "ok": true,
-   "title": "嘉義萬家福美食街查出過期唐揚粉與黑芝麻仁",
-   "promptTokens": 500,
-   "outputTokens": 778,
-   "promptPerSecond": 72,
-   "outputPerSecond": 11.7
+   "title": "美國乳酪因李斯特菌污染召回，涉華盛頓與俄勒岡地區",
+   "promptTokens": 666,
+   "outputTokens": 1006,
+   "promptPerSecond": 23,
+   "outputPerSecond": 7.5
   },
   {
-   "id": "udn-news-11a3bue",
-   "seconds": 70,
+   "id": "yahoo-taiwan-news-1esrlku",
+   "seconds": 159,
    "ok": true,
-   "title": "食藥署查出明川3款雞蛋標示誤解，富有蛋行罰6萬元",
-   "promptTokens": 460,
-   "outputTokens": 778,
-   "promptPerSecond": 74,
-   "outputPerSecond": 12.2
+   "title": "台灣珍有福日式餐廳藏過期唐揚粉與黑芝麻仁，嘉義美食街遭查",
+   "promptTokens": 462,
+   "outputTokens": 1075,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.7
   },
   {
-   "id": "setn-news-zxa7gn",
-   "seconds": 57,
+   "id": "food-safety-news-4irijg",
+   "seconds": 117,
    "ok": true,
-   "title": "快樂音樂餐館老板行賄噪音稽查員被起訴",
-   "promptTokens": 424,
-   "outputTokens": 624,
-   "promptPerSecond": 74,
-   "outputPerSecond": 12.3
+   "title": "愛爾蘭規劃食品衛生等級評分制度，尚處初期階段",
+   "promptTokens": 701,
+   "outputTokens": 666,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.6
   },
   {
-   "id": "yahoo-taiwan-news-10k1b31",
-   "seconds": 65,
+   "id": "food-safety-news-13ai9gw",
+   "seconds": 81,
    "ok": true,
-   "title": "愛買基隆店口福美鐵板燒大麥紅茶腸桿菌科超標150倍",
-   "promptTokens": 424,
-   "outputTokens": 694,
-   "promptPerSecond": 71,
-   "outputPerSecond": 12
+   "title": "美國紐約兩家水產品公司違規未實施HACCP計畫",
+   "promptTokens": 150,
+   "outputTokens": 657,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.9
+  },
+  {
+   "id": "food-safety-news-ehv1i5",
+   "seconds": 109,
+   "ok": true,
+   "title": "美國FDA警告Once Upon A Farm兒童零食可能致窒息",
+   "promptTokens": 420,
+   "outputTokens": 737,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.1
+  },
+  {
+   "id": "tvbs-news-172l0r1",
+   "seconds": 240,
+   "ok": true,
+   "title": "愛買基隆店口福美鐵板燒大麥紅茶腸桿菌超標150倍",
+   "promptTokens": 1472,
+   "outputTokens": 1120,
+   "promptPerSecond": 23,
+   "outputPerSecond": 6.4
+  },
+  {
+   "id": "tvbs-news-11imnvn",
+   "seconds": 197,
+   "ok": true,
+   "title": "嘉義萬家福過期食品及基隆鐵板燒腸桿菌超標事件",
+   "promptTokens": 996,
+   "outputTokens": 1048,
+   "promptPerSecond": 23,
+   "outputPerSecond": 6.9
+  },
+  {
+   "id": "uk-fsa-alerts-zvwywj",
+   "seconds": 117,
+   "ok": true,
+   "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
+   "promptTokens": 558,
+   "outputTokens": 719,
+   "promptPerSecond": 23,
+   "outputPerSecond": 7.7
   },
   {
    "id": "canada-cfia-recalls-swj6kq",
-   "seconds": 54,
-   "ok": true,
-   "title": "美國KIND燕麥蜂蜜椰子穀物棒未標示小麥遭召回",
-   "promptTokens": 246,
-   "outputTokens": 640,
-   "promptPerSecond": 70,
-   "outputPerSecond": 12.6
-  },
-  {
-   "id": "us-fda-food-recalls-68wwge",
-   "seconds": 83,
+   "seconds": 116,
    "ok": true,
    "title": "美國KIND燕麥蜂蜜椰子穀物棒未標示花生與小麥遭召回",
-   "promptTokens": 556,
-   "outputTokens": 862,
-   "promptPerSecond": 71,
-   "outputPerSecond": 11.5
+   "promptTokens": 496,
+   "outputTokens": 751,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.8
+  },
+  {
+   "id": "food-safety-news-17g7jll",
+   "seconds": 90,
+   "ok": true,
+   "title": "KIND格蘭諾拉麥片未申報花生遭召回，美國市場",
+   "promptTokens": 171,
+   "outputTokens": 702,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.5
   }
  ]
 }
