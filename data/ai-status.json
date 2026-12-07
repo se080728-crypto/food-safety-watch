@@ -1,62 +1,22 @@
 {
- "runAt": "2026-12-07T12:31:10.929Z",
+ "runAt": "2026-12-07T14:24:49.255Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 5,
+ "pendingBefore": 1,
  "pendingAfter": 0,
- "written": 5,
+ "written": 1,
  "failed": 0,
- "minutes": 10.1,
- "averageSeconds": 121,
+ "minutes": 2.5,
+ "averageSeconds": 151,
  "items": [
   {
-   "id": "setn-news-9sdjz8",
-   "seconds": 150,
+   "id": "tvbs-news-18jku8j",
+   "seconds": 151,
    "ok": true,
-   "title": "韓國延世牛奶鮮奶油包驗出金黃色葡萄球菌 台灣7-ELEVEN商品遭回收",
-   "promptTokens": 1680,
-   "outputTokens": 849,
-   "promptPerSecond": 37,
-   "outputPerSecond": 8.1
-  },
-  {
-   "id": "udn-news-4xeyqw",
-   "seconds": 137,
-   "ok": true,
-   "title": "台東毒小米粽案：農藥托福松誤入食材致5人死亡",
-   "promptTokens": 1068,
-   "outputTokens": 903,
-   "promptPerSecond": 36,
-   "outputPerSecond": 8.5
-  },
-  {
-   "id": "msn-taiwan-news-1j4mka5",
-   "seconds": 152,
-   "ok": true,
-   "title": "愛買基隆店口福美鐵板燒大麥紅茶腸桿菌超標150倍",
-   "promptTokens": 1244,
-   "outputTokens": 962,
-   "promptPerSecond": 36,
-   "outputPerSecond": 8.2
-  },
-  {
-   "id": "international-food-news-zh-jjmn2z",
-   "seconds": 79,
-   "ok": true,
-   "title": "邢台網餐嚴查入網資質與後廚衛生",
-   "promptTokens": 424,
-   "outputTokens": 652,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.7
-  },
-  {
-   "id": "us-fda-food-recalls-68wwge",
-   "seconds": 86,
-   "ok": true,
-   "title": "KIND格蘭諾拉麥片未申報花生遭召回，美國市場",
-   "promptTokens": 419,
-   "outputTokens": 715,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.6
+   "title": "台東阿粨小米粽含劇毒農藥致5死，中毒源為小米",
+   "promptTokens": 663,
+   "outputTokens": 793,
+   "promptPerSecond": 31,
+   "outputPerSecond": 6.1
   }
  ]
 }
