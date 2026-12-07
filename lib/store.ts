@@ -292,6 +292,38 @@ export function eventIdByReportId(now = new Date()): Map<string, string> {
   return map;
 }
 
+/** The time windows the site lists events for: hero, home, map and archive. */
+const EVENT_WINDOWS = [7, 30, 90, ARCHIVE_DAYS];
+let eventPageCache: Map<string, NewsItem> | null = null;
+
+/**
+ * Event pages by id. A shorter window can choose a different report to stand
+ * for an event than the full archive does (an older report falls outside it),
+ * so every id that any list links to gets a page, showing the full event.
+ */
+function eventPages(now = new Date()) {
+  if (!eventPageCache) {
+    const events = new Map(listEvents(ARCHIVE_DAYS, now).map((event) => [event.id, event]));
+    const eventIds = eventIdByReportId(now);
+    eventPageCache = new Map(events);
+    for (const days of EVENT_WINDOWS) {
+      for (const { id } of listEvents(days, now)) {
+        const event = events.get(eventIds.get(id) ?? id);
+        if (event && !eventPageCache.has(id)) eventPageCache.set(id, event);
+      }
+    }
+  }
+  return eventPageCache;
+}
+
+export function eventPageIds(now = new Date()) {
+  return [...eventPages(now).keys()];
+}
+
+export function eventForPage(id: string, now = new Date()) {
+  return eventPages(now).get(id);
+}
+
 export function getDashboardStats(days = 30, now = new Date()): DashboardStats {
   const reports = listReports(days, now);
   const events = groupNewsEvents(reports);

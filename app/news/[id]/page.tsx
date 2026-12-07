@@ -2,18 +2,18 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { buildActionItems, formatDateTime, riskMeta } from "../../data";
 import { RiskBadge, SiteFooter, SiteNav } from "../../ui";
-import { ARCHIVE_DAYS, getMonitoringHealth, listEvents, storylineFor } from "../../../lib/store";
+import { eventForPage, eventPageIds, getMonitoringHealth, storylineFor } from "../../../lib/store";
 
 export const dynamic = "force-static";
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return listEvents(ARCHIVE_DAYS).map((event) => ({ id: event.id }));
+  return eventPageIds().map((id) => ({ id }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
-  const item = listEvents(ARCHIVE_DAYS).find((event) => event.id === id);
+  const item = eventForPage(id);
   return item ? { title: `${item.title}｜食先知`, description: item.summary } : {};
 }
 
@@ -28,7 +28,7 @@ function splitParagraphs(text: string) {
 
 export default async function NewsDetail({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
-  const item = listEvents(ARCHIVE_DAYS).find((event) => event.id === id);
+  const item = eventForPage(id);
   if (!item) notFound();
 
   const details = item.details?.trim() && item.details.trim() !== item.summary.trim() ? item.details.trim() : "";

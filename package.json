@@ -9,7 +9,7 @@
     "dev": "next dev",
     "build": "next build",
     "crawl": "tsx scripts/crawl.ts",
-    "test": "node --test tests/*.test.mjs",
+    "test": "node --import tsx --test tests/*.test.mjs",
     "eval": "node eval/run-eval.mjs",
     "lint": "eslint . --ignore-pattern out --ignore-pattern .next",
     "check": "npm run lint && npm test && npm run build",
