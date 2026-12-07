@@ -19,6 +19,11 @@ import { actionMatrix, exposureLabels, levelToRisk, severityLabels } from "./cra
 
 const riskOrder: RiskLevel[] = ["critical", "high", "medium", "low"];
 const PAGE_SIZE = 12;
+const areaOptions = [
+  { value: "all", label: "國內外" },
+  { value: "domestic", label: "國內" },
+  { value: "international", label: "國際" },
+] as const;
 
 const matrixExposure = ([0, 1, 2, 3] as const).map((level) => `E${level} ${exposureLabels[level]}`);
 const matrixRows = ([4, 3, 2, 1, 0] as const).map((severity) => [
@@ -139,7 +144,7 @@ export default function Dashboard({
 }) {
   const [risk, setRisk] = useState<RiskLevel | "all">("all");
   const [sourceType, setSourceType] = useState("all");
-  const [area, setArea] = useState<"all" | "domestic" | "international">("all");
+  const [area, setArea] = useState<(typeof areaOptions)[number]["value"]>("all");
   const [query, setQuery] = useState("");
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
 
@@ -152,6 +157,11 @@ export default function Dashboard({
   const trend = dashboardStats?.trend ?? [];
   const maxTrend = Math.max(1, ...trend.map((point) => point.eventCount));
   const topEvent = useMemo(() => [...news].sort((a, b) => b.riskScore - a.riskScore || b.publishedAt.localeCompare(a.publishedAt))[0], [news]);
+
+  const areaCounts = useMemo(() => {
+    const international = news.filter((item) => isInternationalRegion(item.region, item.sourceType)).length;
+    return { all: news.length, domestic: news.length - international, international };
+  }, [news]);
 
   const filtered = useMemo(() => {
     const needle = query.trim().toLowerCase();
@@ -255,6 +265,14 @@ export default function Dashboard({
             <p className="eyebrow">近 30 天快訊</p>
             <h2>每一則，都附上來源與原文。</h2>
           </div>
+          <div className="area-switch">
+            <span className="area-switch-label">地區</span>
+            <div className="segmented" role="tablist" aria-label="依地區篩選">
+              {areaOptions.map((option) => (
+                <button type="button" role="tab" aria-selected={area === option.value} key={option.value} className={area === option.value ? "is-active" : ""} onClick={() => { setArea(option.value); setVisibleCount(PAGE_SIZE); }}>{option.label} <b>{areaCounts[option.value]}</b></button>
+              ))}
+            </div>
+          </div>
           <div className="toolbar">
             <div className="segmented" role="tablist" aria-label="依風險篩選">
               <button type="button" role="tab" aria-selected={risk === "all"} className={risk === "all" ? "is-active" : ""} onClick={() => setFilterRisk("all")}>全部 <b>{totalEvents}</b></button>
@@ -263,14 +281,6 @@ export default function Dashboard({
               ))}
             </div>
             <div className="toolbar-right">
-              <label className="select-pill">
-                <span className="sr-only">地區</span>
-                <select value={area} onChange={(event) => { setArea(event.target.value as typeof area); setVisibleCount(PAGE_SIZE); }}>
-                  <option value="all">國內外</option>
-                  <option value="domestic">國內事件</option>
-                  <option value="international">國際事件</option>
-                </select>
-              </label>
               <label className="select-pill">
                 <span className="sr-only">來源類型</span>
                 <select value={sourceType} onChange={(event) => { setSourceType(event.target.value); setVisibleCount(PAGE_SIZE); }}>

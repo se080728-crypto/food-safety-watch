@@ -245,6 +245,8 @@ main { display: block; }
 
 /* ---------- 快訊 ---------- */
 
+.area-switch { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+.area-switch-label { flex: none; white-space: nowrap; font-size: 14px; font-weight: 600; color: var(--muted); }
 .toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-bottom: 28px; }
 .toolbar-right { display: flex; gap: 12px; margin-left: auto; flex: 1 1 320px; justify-content: flex-end; }
 .toolbar-right .search { flex: 0 1 280px; }
@@ -432,6 +434,7 @@ main { display: block; }
   .toolbar-right { flex-wrap: wrap; justify-content: flex-start; margin-left: 0; }
   .toolbar-right .search, .toolbar-archive .search { flex: 1 1 100%; }
   .segmented { max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+  .area-switch .segmented { min-width: 0; }
   .stat-row { gap: 12px 28px; }
   .stat-row strong { font-size: 32px; }
   .stat-row-wide .fine { margin-left: 0; flex-basis: 100%; }
