@@ -1,32 +1,82 @@
 {
- "runAt": "2026-12-07T03:35:58.101Z",
+ "runAt": "2026-12-07T04:29:12.731Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 2,
+ "pendingBefore": 7,
  "pendingAfter": 0,
- "written": 2,
+ "written": 7,
  "failed": 0,
- "minutes": 2.9,
- "averageSeconds": 86,
+ "minutes": 8.1,
+ "averageSeconds": 69,
  "items": [
   {
-   "id": "udn-news-c2bvl7",
-   "seconds": 95,
+   "id": "tvbs-news-15zkib",
+   "seconds": 83,
    "ok": true,
-   "title": "音樂餐館負責人行賄環保稽查人員 被台北地檢署起訴",
-   "promptTokens": 731,
-   "outputTokens": 728,
-   "promptPerSecond": 40,
-   "outputPerSecond": 9.5
+   "title": "明川蛋品「涼藏又冷藏」標示誤導遭罰，新北市裁罰4萬元",
+   "promptTokens": 754,
+   "outputTokens": 857,
+   "promptPerSecond": 76,
+   "outputPerSecond": 11.8
+  },
+  {
+   "id": "udn-news-1rp33gl",
+   "seconds": 74,
+   "ok": true,
+   "title": "嘉義萬家福美食街查出過期唐揚粉與黑芝麻仁",
+   "promptTokens": 500,
+   "outputTokens": 778,
+   "promptPerSecond": 72,
+   "outputPerSecond": 11.7
+  },
+  {
+   "id": "udn-news-11a3bue",
+   "seconds": 70,
+   "ok": true,
+   "title": "食藥署查出明川3款雞蛋標示誤解，富有蛋行罰6萬元",
+   "promptTokens": 460,
+   "outputTokens": 778,
+   "promptPerSecond": 74,
+   "outputPerSecond": 12.2
+  },
+  {
+   "id": "setn-news-zxa7gn",
+   "seconds": 57,
+   "ok": true,
+   "title": "快樂音樂餐館老板行賄噪音稽查員被起訴",
+   "promptTokens": 424,
+   "outputTokens": 624,
+   "promptPerSecond": 74,
+   "outputPerSecond": 12.3
+  },
+  {
+   "id": "yahoo-taiwan-news-10k1b31",
+   "seconds": 65,
+   "ok": true,
+   "title": "愛買基隆店口福美鐵板燒大麥紅茶腸桿菌科超標150倍",
+   "promptTokens": 424,
+   "outputTokens": 694,
+   "promptPerSecond": 71,
+   "outputPerSecond": 12
   },
   {
    "id": "canada-cfia-recalls-swj6kq",
-   "seconds": 77,
+   "seconds": 54,
+   "ok": true,
+   "title": "美國KIND燕麥蜂蜜椰子穀物棒未標示小麥遭召回",
+   "promptTokens": 246,
+   "outputTokens": 640,
+   "promptPerSecond": 70,
+   "outputPerSecond": 12.6
+  },
+  {
+   "id": "us-fda-food-recalls-68wwge",
+   "seconds": 83,
    "ok": true,
    "title": "美國KIND燕麥蜂蜜椰子穀物棒未標示花生與小麥遭召回",
-   "promptTokens": 484,
-   "outputTokens": 615,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.6
+   "promptTokens": 556,
+   "outputTokens": 862,
+   "promptPerSecond": 71,
+   "outputPerSecond": 11.5
   }
  ]
 }
