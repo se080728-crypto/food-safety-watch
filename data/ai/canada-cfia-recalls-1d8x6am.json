@@ -1,9 +1,11 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-06T10:26:50.045Z",
+ "generatedAt": "2026-12-07T06:25:51.079Z",
  "sourceUrls": [
   "https://recalls-rappels.canada.ca/en/alert-recall/fromage-au-village-inc-brand-fleurs-ail-cheese-recalled-due-listeria-monocytogenes",
   "https://rsams-drupal-nginx/en/alert-recall/fromage-au-village-inc-brand-fleurs-ail-cheese-recalled-due-listeria-monocytogenes",
+  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/grand-strand-sandwich-company-recalls-lunch-box-bacon-egg-and-cheese-biscuit-lunch-box-jumbo-sausage",
+  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/fresh-ready-foods-llc-expands-recall-include-fresh-you-brand-sausage-egg-cheese-biscuit-sandwich-and",
   "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/la-ceiba-foods-latin-market-inc-recalls-cottage-cheese-products-because-possible-health-risk",
   "https://www.foodsafetynews.com/2026/12/cheese-recalled-in-canada-because-of-positive-test-for-listeria/",
   "https://www.foodsafetynews.com/2026/11/cheese-linked-to-swiss-listeria-infections/",
@@ -18,49 +20,52 @@
  "sections": [
   {
    "heading": "事件經過",
-   "body": "美國兩家乳酪公司因產品可能含有李斯特菌（Listeria monocytogenes）宣布召回，相關產品在華盛頓與俄勒岡地區市場被撤銷。其中涉及未熟乳酪、卡夫塔奶酪及蛋奶三明治等品項，這些產品因存在潛在健康風險而被下架。李斯特菌可導致年輕兒童、老年人、孕婦及免疫力低下者出現嚴重感染，甚至引發胎兒失敗或死亡。相關公告由加拿大食品檢驗局與美國食藥監署發布，強調消費者應避免食用、銷售或分發受影響產品。"
+   "body": "美國兩家乳酪公司因產品可能含有李斯特菌（Listeria monocytogenes）宣布召回，涉華盛頓與俄勒岡地區市場。相關產品包含未熟乳酪、卡夫塔奶酪及蛋奶三明治，其中一款為名為「Fleurs d'ail - Unripened Firm Cheese - Garlic flower seasonning」的乳酪，標示生產日期為2027年3月23日，有效日期為2027年3月23日。FDA確認這些產品在2026年3月2日至11月10日期間已分發至零售便利商店、自動售貨機等渠道，存在對免疫力低下者或孕婦造成嚴重健康風險的潛在危險。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "召回範圍涵蓋來自美國的未熟乳酪、卡夫塔奶酪及蛋奶三明治，品牌包括La Colonia與Selectos Latinos，產品批號為「Date de fab. N 310」與「Meilleur avant 23JN2027」。產品曾分銷至華盛頓、俄勒岡及馬里蘭、維吉尼亞州等地的超市、零售店與餐廳。官方已要求市場立即下架並停止銷售，消費者應避免食用，且相關供應鏈需進行追溯與清理。目前尚未提供確切的檢驗結果或污染程度，但風險評估顯示對特定族群構成嚴重威脅。"
+   "body": "召回範圍涵蓋多種乳酪與三明治產品，包括未熟乳酪、卡夫塔奶酪及多款蛋奶三明治，如雞肉香腸三明治、香腸蛋奶三明治、大號香腸三明治與培根蛋奶三明治。這些產品均以透明塑料包裝，銷售於零售便利商店與自動售貨機。官方已公告產品可能因李斯特菌污染導致嚴重感染，尤其對孕婦、長者與免疫低下者構成風險。相關公司已主動發出召回，並建議消費者停止食用、銷售或分發。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "企業員工餐廳若使用上述受影響乳酪品項，可能違反食品安全規範，並面臨健康風險與法律責任。職安與採購部門應立即核查供應商提供的產品清單與批次資訊，確認是否涉及召回品項。若發現相關產品已進入供餐流程，需立即中止使用並啟動替代方案，同時加強對高風險族群用餐的風險評估與標示。此事件也提醒應建立更嚴謹的供應鏈監控與即時資訊追蹤機制。"
+   "body": "企業供餐單位若使用上述產品，可能面臨食品安全責任與健康風險。特別是員工餐廳若曾採購或供應含李斯特菌風險的乳酪或三明治，需立即查核供應品項與批次，並停止使用相關產品。職安與採購部門應立即確認供應商產品清單，避免供應受影響品項，並加強對高風險食品的來源與檢驗資訊審查，以確保員工飲食安全。"
   }
  ],
  "facts": {
   "products": [
    "Fleurs d'ail - Unripened Firm Cheese - Garlic flower seasonning",
-   "Requesón Salvadoreño (Salvadoran Cottage Cheese)",
-   "Requesón Mexicano (Mexican Cottage Cheese)",
-   "卡夫塔奶酪",
-   "蛋奶三明治"
+   "Lunch Box Chicken Sausage Biscuit 3.75 oz package",
+   "Lunch Box Sausage Egg & Cheese Biscuit 5 oz package",
+   "Lunch Box Jumbo Sausage Biscuit 4 oz package",
+   "Lunch Box Bacon Egg and Cheese Biscuit 4 oz package"
   ],
   "brands": [
-   "La Colonia",
-   "Selectos Latinos"
+   "Grand Strand Sandwich Company Inc."
   ],
   "batchNumbers": [],
-  "expiryDates": [],
+  "expiryDates": [
+   "23JN2027"
+  ],
   "testResults": [],
-  "locations": []
+  "locations": [
+   "俄勒岡地區"
+  ]
  },
  "actions": [
   {
    "audience": "採購",
-   "title": "比對供應商提供的產品名稱與批次",
-   "detail": "請比對所有乳酪類產品的品項與批號，特別是「Fleurs d'ail」、「Requesón」系列，確認是否在召回範圍內。"
+   "title": "比對供應商產品清單",
+   "detail": "請立即比對所有乳酪與三明治產品的品項與規格，確認是否有「Fleurs d'ail」或「Grand Strand Sandwich Company Inc.」相關產品，特別是未熟乳酪與蛋奶三明治類型。"
   },
   {
    "audience": "職安／員工",
-   "title": "檢查供餐單與食材清單",
-   "detail": "請立即查閱近期供餐單，確認是否有使用受影響的未熟乳酪或卡夫塔奶酪，並通知相關部門立即停止使用。"
+   "title": "確認供餐產品來源與批次",
+   "detail": "請職安部門與員工餐廳主管確認近期供應的乳酪與三明治品項，並查閱是否有涉及召回範圍的產品，如含未熟乳酪或蛋奶三明治，並立即停止使用。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "確認產品來源與流向",
-   "detail": "請向供應商詢問產品的分銷地點與流向，確認是否涉及華盛頓、俄勒岡或馬里蘭等地，以判斷是否受影響。"
+   "title": "更新供應商資訊與檢驗紀錄",
+   "detail": "請要求供應商提供所有乳酪與三明治產品的檢驗報告與批次資訊，以確認是否在召回範圍內，並建立風險品項的追蹤機制。"
   }
  ]
 }
