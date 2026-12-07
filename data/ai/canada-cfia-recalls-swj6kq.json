@@ -1,40 +1,33 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-07T00:28:36.492Z",
+ "generatedAt": "2026-12-07T02:32:08.280Z",
  "sourceUrls": [
   "https://recalls-rappels.canada.ca/en/alert-recall/amrit-brand-organic-natural-hing-recalled-due-undeclared-wheat",
-  "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-54-2026-update-1",
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abdallah-candies-issues-voluntary-recall-plain-chocolate-fudge-due-undeclared-allergen",
-  "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-55-2026",
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/advanced-nutritional-supplements-llc-issues-nationwide-recall-pre-formance-black-due-undeclared-dmaa",
-  "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-52-2026",
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/pan-pepin-inc-issues-allergy-alert-para-bien-al-grano-due-undeclared-sesame",
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/oliva-llc-issues-allergy-alert-undeclared-sesame-baba-ghanouj-spicy-baba-ghanouj-and-hummus",
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ap-creations-llc-issues-nationwide-recall-biq-fel-due-undeclared-sildenafil-and-tadalafil",
-  "https://www.foodsafetynews.com/2026/09/flour-and-baking-mixes-recalled-because-of-wheat-gluten/",
-  "https://www.foodsafetynews.com/2026/09/potato-chips-recalled-because-of-undeclared-soy/"
+  "https://rsams-drupal-nginx/en/alert-recall/amrit-brand-organic-natural-hing-recalled-due-undeclared-wheat"
  ],
  "title": "美國KIND燕麥蜂蜜椰子穀物棒未標示花生遭召回",
- "summary": "美國KIND因燕麥蜂蜜椰子穀物棒可能含未申報花生，宣布召回。過敏者食用可能引發嚴重過敏反應。",
+ "summary": "美國KIND因燕麥蜂蜜椰子穀物棒未申報花生，宣布召回，過敏者食用可能引發嚴重反應。產品亦因未標示小麥被另類召回。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "美國KIND公司主動召回其燕麥蜂蜜椰子穀物棒，原因是產品可能含有未申報的花生，對花生過敏者構成嚴重健康風險。該產品在2026年9月29日至11月16日期間，透過全美零售商銷售，包裝為17盎司的黃黑相間設計。消費者若對花生過敏或敏感，應立即停止食用，以免引發嚴重或危及生命的過敏反應。"
+   "body": "美國KIND公司宣布召回其燕麥蜂蜜椰子穀物棒，原因是產品可能含有未申報的花生，對過敏者可能引發嚴重過敏反應。同時，另一品牌Amrit有機天然興因產品未標示小麥，也發出召回。此類事件由公司主動啟動，並由加拿大食品檢驗署發布資訊，提醒消費者避免食用相關產品。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "召回範圍為KIND品牌的燕麥蜂蜜椰子穀物棒（Oats & Honey with Toasted Coconut Granola），包裝為17盎司黃黑相間，銷售期間為2026年9月29日至11月16日。產品因未標示花生成分，被美國食品藥物管理局（FDA）列為安全警報，並由公司主動提出市場撤銷。相關資訊由加拿大及英國食安機構同步發布，強調過敏風險與標示缺失問題。"
+   "body": "召回範圍涵蓋美國KIND品牌的燕麥蜂蜜椰子穀物棒，因可能含未申報花生，且對小麥未標示，導致相關產品被列為風險。加拿大食品檢驗署已確認此事件，並要求消費者勿食用，特別是對花生或小麥過敏者。官方已通知市場並推動產品下架與召回流程。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "企業採購與員工餐廳若曾採購或供應此產品，須立即停用並檢視供應清單。職安人員應確認員工是否有花生過敏史，並檢視供餐流程中是否存在未標示過敏原的風險。此事件凸顯過敏原標示不完整可能導致重大健康危機，未來需加強供應商產品檢驗與過敏原聲明審核。"
+   "body": "企業供餐單位若使用此類產品，需立即停用並檢視供應商清單。員工若有花生或小麥過敏史，應加強風險評估與標示確認。建議供餐部門與供應商即時對照產品標示與成分表，確保符合過敏原標示規範，避免引發職場健康風險。"
   }
  ],
  "facts": {
-  "products": [],
+  "products": [
+   "燕麥蜂蜜椰子穀物棒"
+  ],
   "brands": [
-   "KIND"
+   "KIND",
+   "Amrit"
   ],
   "batchNumbers": [],
   "expiryDates": [],
@@ -46,18 +39,18 @@
  "actions": [
   {
    "audience": "採購",
-   "title": "比對供應商產品清單",
-   "detail": "請立即比對所有供應商提供的KIND燕麥蜂蜜椰子穀物棒產品，確認其標示是否包含花生成分，並核實銷售期間與包裝資訊。"
+   "title": "比對供應商產品標示",
+   "detail": "請確認KIND燕麥蜂蜜椰子穀物棒是否標示花生與小麥，並核對最新批次成分表。"
   },
   {
    "audience": "職安／員工",
-   "title": "確認過敏原風險",
-   "detail": "請詢問供應商，該產品是否曾於任何批次中檢出花生，並確認所有供餐品項是否有完整過敏原標示。"
+   "title": "檢視過敏者清單",
+   "detail": "請與職安單位確認是否有員工對花生或小麥過敏，並評估供餐中相關產品風險。"
   },
   {
    "audience": "餐廳／團膳",
    "title": "暫停使用並更新供餐清單",
-   "detail": "即時停用該產品，並更新供餐品項清單，確保所有供餐食品均符合過敏原標示規範。"
+   "detail": "立即停止使用該產品，並更新供餐清單，確保所有供餐品項皆符合過敏原標示要求。"
   }
  ]
 }

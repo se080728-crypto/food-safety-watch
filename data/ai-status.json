@@ -1,52 +1,72 @@
 {
- "runAt": "2026-12-07T00:28:36.493Z",
+ "runAt": "2026-12-07T02:33:43.995Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 4,
+ "pendingBefore": 6,
  "pendingAfter": 0,
- "written": 4,
+ "written": 6,
  "failed": 0,
- "minutes": 7.4,
- "averageSeconds": 111,
+ "minutes": 12.5,
+ "averageSeconds": 125,
  "items": [
   {
-   "id": "international-food-news-zh-19h23zw",
-   "seconds": 92,
+   "id": "international-food-news-zh-1h99iui",
+   "seconds": 143,
    "ok": true,
    "title": "加拿大召回蒜味未熟成奶酪，疑含李斯特菌",
-   "promptTokens": 435,
-   "outputTokens": 619,
-   "promptPerSecond": 25,
-   "outputPerSecond": 8.3
+   "promptTokens": 783,
+   "outputTokens": 956,
+   "promptPerSecond": 37,
+   "outputPerSecond": 7.9
   },
   {
-   "id": "yahoo-taiwan-news-dumx0g",
-   "seconds": 111,
+   "id": "tfda-county-health-news-4p44vp",
+   "seconds": 176,
    "ok": true,
-   "title": "中聯油脂問題油風暴 台中市食安局啟動復工審查",
-   "promptTokens": 338,
-   "outputTokens": 754,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.8
+   "title": "台北市抽驗發現1件蛋白粉粗蛋白不足、3件冷凍雞胸肉標示不符",
+   "promptTokens": 1290,
+   "outputTokens": 941,
+   "promptPerSecond": 34,
+   "outputPerSecond": 6.9
+  },
+  {
+   "id": "taipei-health-food-safety-f6p0n9",
+   "seconds": 128,
+   "ok": true,
+   "title": "台北市咖啡產品真菌毒素監測全數符合規定",
+   "promptTokens": 474,
+   "outputTokens": 876,
+   "promptPerSecond": 36,
+   "outputPerSecond": 7.7
   },
   {
    "id": "uk-fsa-alerts-zvwywj",
-   "seconds": 123,
+   "seconds": 128,
    "ok": true,
    "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
-   "promptTokens": 535,
-   "outputTokens": 741,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.5
+   "promptTokens": 570,
+   "outputTokens": 839,
+   "promptPerSecond": 33,
+   "outputPerSecond": 7.6
   },
   {
    "id": "canada-cfia-recalls-swj6kq",
-   "seconds": 119,
+   "seconds": 80,
    "ok": true,
    "title": "美國KIND燕麥蜂蜜椰子穀物棒未標示花生遭召回",
-   "promptTokens": 475,
-   "outputTokens": 745,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.6
+   "promptTokens": 242,
+   "outputTokens": 617,
+   "promptPerSecond": 37,
+   "outputPerSecond": 8.4
+  },
+  {
+   "id": "us-fda-food-recalls-68wwge",
+   "seconds": 96,
+   "ok": true,
+   "title": "美國KIND燕麥蜂蜜椰子穀物棒未標示花生遭召回",
+   "promptTokens": 421,
+   "outputTokens": 668,
+   "promptPerSecond": 37,
+   "outputPerSecond": 8
   }
  ]
 }
