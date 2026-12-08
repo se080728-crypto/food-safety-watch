@@ -1,142 +1,62 @@
 {
- "runAt": "2026-12-08T06:54:30.769Z",
+ "runAt": "2026-12-08T08:32:09.035Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 13,
+ "pendingBefore": 5,
  "pendingAfter": 0,
- "written": 13,
+ "written": 5,
  "failed": 0,
- "minutes": 33.2,
- "averageSeconds": 153,
+ "minutes": 11.1,
+ "averageSeconds": 133,
  "items": [
   {
-   "id": "yahoo-taiwan-news-oqthul",
-   "seconds": 163,
+   "id": "udn-news-135imkc",
+   "seconds": 197,
    "ok": true,
-   "title": "法國杯蓋溶出物超標遭退運 台中慕溏代理商涉違規",
-   "promptTokens": 1151,
-   "outputTokens": 743,
-   "promptPerSecond": 37,
-   "outputPerSecond": 5.7
+   "title": "法國杯蓋溶出超標、秘魯藍莓農藥超標 台灣食藥署要求退運",
+   "promptTokens": 1307,
+   "outputTokens": 986,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7
   },
   {
-   "id": "canada-cfia-recalls-1d8x6am",
-   "seconds": 172,
+   "id": "tfda-county-health-news-316ipv",
+   "seconds": 134,
    "ok": true,
-   "title": "美國乳酪因李斯特菌污染召回，涉華盛頓與俄勒岡地區",
-   "promptTokens": 595,
-   "outputTokens": 918,
-   "promptPerSecond": 36,
-   "outputPerSecond": 5.9
-  },
-  {
-   "id": "cti-news-1kc9k2d",
-   "seconds": 106,
-   "ok": true,
-   "title": "新北市米克斯犬遭鼬獾追逐 飼主違規遭罰3.3萬",
-   "promptTokens": 259,
-   "outputTokens": 664,
-   "promptPerSecond": 36,
-   "outputPerSecond": 6.7
-  },
-  {
-   "id": "setn-news-hqca2q",
-   "seconds": 173,
-   "ok": true,
-   "title": "台東賓茂部落毒小米粽案致5死，農藥污染引神經損傷",
-   "promptTokens": 513,
-   "outputTokens": 947,
-   "promptPerSecond": 37,
-   "outputPerSecond": 6
-  },
-  {
-   "id": "food-safety-news-1e78aa6",
-   "seconds": 139,
-   "ok": true,
-   "title": "加州乳品廠乳粉因沙門氏菌污染局部召回",
-   "promptTokens": 315,
-   "outputTokens": 850,
-   "promptPerSecond": 37,
-   "outputPerSecond": 6.5
-  },
-  {
-   "id": "food-safety-news-rhhov9",
-   "seconds": 152,
-   "ok": true,
-   "title": "英國列當菌抗藥性升級，食安署呼籲加強追蹤",
-   "promptTokens": 599,
-   "outputTokens": 799,
-   "promptPerSecond": 37,
-   "outputPerSecond": 5.9
-  },
-  {
-   "id": "food-safety-news-pswvng",
-   "seconds": 186,
-   "ok": true,
-   "title": "美國維吉尼亞州沙門氏菌污染牡蠣宣布回收",
-   "promptTokens": 844,
-   "outputTokens": 891,
-   "promptPerSecond": 35,
-   "outputPerSecond": 5.5
-  },
-  {
-   "id": "food-safety-news-ndjdgi",
-   "seconds": 157,
-   "ok": true,
-   "title": "德國大腸桿菌感染暴增，涉美國生菜與立陶宛沙門氏菌疫情",
-   "promptTokens": 629,
-   "outputTokens": 825,
-   "promptPerSecond": 36,
-   "outputPerSecond": 5.9
-  },
-  {
-   "id": "food-safety-news-5fns0n",
-   "seconds": 128,
-   "ok": true,
-   "title": "美國FDA警告Once Upon A Farm兒童零食可能致窒息",
-   "promptTokens": 540,
-   "outputTokens": 692,
-   "promptPerSecond": 36,
-   "outputPerSecond": 6.2
-  },
-  {
-   "id": "food-safety-news-1bzux78",
-   "seconds": 219,
-   "ok": true,
-   "title": "美國召回92噸雞肉維也納香腸，疑含中國來源雞粉",
-   "promptTokens": 766,
-   "outputTokens": 1101,
-   "promptPerSecond": 36,
-   "outputPerSecond": 5.6
-  },
-  {
-   "id": "udn-news-1fqm6bo",
-   "seconds": 141,
-   "ok": true,
-   "title": "花蓮和仁部落地震後飲水濁度升高 環保局兩度抽驗合格仍籲煮沸",
-   "promptTokens": 474,
-   "outputTokens": 801,
-   "promptPerSecond": 36,
-   "outputPerSecond": 6.3
+   "title": "桃園湯圓與火鍋料抽驗222件全數合格",
+   "promptTokens": 557,
+   "outputTokens": 812,
+   "promptPerSecond": 23,
+   "outputPerSecond": 7.7
   },
   {
    "id": "us-fda-food-recalls-qaxj3d",
-   "seconds": 121,
+   "seconds": 104,
    "ok": true,
    "title": "美國召回22種兒童麥片，涉Great Value與Malt-O-Meal品牌",
    "promptTokens": 466,
-   "outputTokens": 692,
-   "promptPerSecond": 37,
-   "outputPerSecond": 6.4
+   "outputTokens": 670,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8
   },
   {
-   "id": "uk-fsa-alerts-zvwywj",
-   "seconds": 137,
+   "id": "canada-cfia-recalls-swj6kq",
+   "seconds": 103,
    "ok": true,
-   "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
-   "promptTokens": 535,
-   "outputTokens": 760,
-   "promptPerSecond": 36,
-   "outputPerSecond": 6.2
+   "title": "KIND格蘭諾拉麥片未標示花生遭召回，美國市場",
+   "promptTokens": 418,
+   "outputTokens": 686,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8
+  },
+  {
+   "id": "international-food-news-zh-1gnjouw",
+   "seconds": 126,
+   "ok": true,
+   "title": "美國麻州Belwing火雞農場因蒼蠅群聚與重包裝被勒令停業",
+   "promptTokens": 548,
+   "outputTokens": 780,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.6
   }
  ]
 }
