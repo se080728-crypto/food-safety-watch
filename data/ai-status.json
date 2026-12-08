@@ -1,102 +1,142 @@
 {
- "runAt": "2026-12-08T04:41:39.672Z",
+ "runAt": "2026-12-08T06:54:30.769Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 9,
+ "pendingBefore": 13,
  "pendingAfter": 0,
- "written": 9,
+ "written": 13,
  "failed": 0,
- "minutes": 20.3,
- "averageSeconds": 136,
+ "minutes": 33.2,
+ "averageSeconds": 153,
  "items": [
   {
-   "id": "tvbs-news-ntpivz",
-   "seconds": 182,
+   "id": "yahoo-taiwan-news-oqthul",
+   "seconds": 163,
    "ok": true,
-   "title": "法國杯蓋溶出物超標60公斤遭退運 台中慕溏代理商涉違規",
-   "promptTokens": 1283,
-   "outputTokens": 864,
-   "promptPerSecond": 23,
-   "outputPerSecond": 6.9
+   "title": "法國杯蓋溶出物超標遭退運 台中慕溏代理商涉違規",
+   "promptTokens": 1151,
+   "outputTokens": 743,
+   "promptPerSecond": 37,
+   "outputPerSecond": 5.7
   },
   {
-   "id": "canada-cfia-recalls-4hrwak",
-   "seconds": 159,
+   "id": "canada-cfia-recalls-1d8x6am",
+   "seconds": 172,
    "ok": true,
    "title": "美國乳酪因李斯特菌污染召回，涉華盛頓與俄勒岡地區",
-   "promptTokens": 785,
-   "outputTokens": 901,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.2
+   "promptTokens": 595,
+   "outputTokens": 918,
+   "promptPerSecond": 36,
+   "outputPerSecond": 5.9
   },
   {
-   "id": "setn-news-1qat60q",
-   "seconds": 119,
+   "id": "cti-news-1kc9k2d",
+   "seconds": 106,
    "ok": true,
-   "title": "中聯油脂停工致沙拉油供應短缺 台灣三大油企虧損",
-   "promptTokens": 421,
-   "outputTokens": 786,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.8
+   "title": "新北市米克斯犬遭鼬獾追逐 飼主違規遭罰3.3萬",
+   "promptTokens": 259,
+   "outputTokens": 664,
+   "promptPerSecond": 36,
+   "outputPerSecond": 6.7
   },
   {
-   "id": "udn-news-135imkc",
-   "seconds": 146,
+   "id": "setn-news-hqca2q",
+   "seconds": 173,
    "ok": true,
-   "title": "秘魯藍莓農藥超標、法國杯蓋溶出不合格 台灣食藥署要求退運",
-   "promptTokens": 641,
-   "outputTokens": 875,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.4
+   "title": "台東賓茂部落毒小米粽案致5死，農藥污染引神經損傷",
+   "promptTokens": 513,
+   "outputTokens": 947,
+   "promptPerSecond": 37,
+   "outputPerSecond": 6
   },
   {
-   "id": "food-safety-news-nqnf7f",
-   "seconds": 103,
+   "id": "food-safety-news-1e78aa6",
+   "seconds": 139,
    "ok": true,
-   "title": "Augason Farms 蔬菜混合品未標示穀物過敏原宣布回收",
-   "promptTokens": 225,
-   "outputTokens": 767,
-   "promptPerSecond": 23,
-   "outputPerSecond": 8.2
+   "title": "加州乳品廠乳粉因沙門氏菌污染局部召回",
+   "promptTokens": 315,
+   "outputTokens": 850,
+   "promptPerSecond": 37,
+   "outputPerSecond": 6.5
   },
   {
-   "id": "food-safety-news-xvfgp5",
-   "seconds": 89,
+   "id": "food-safety-news-rhhov9",
+   "seconds": 152,
    "ok": true,
-   "title": "美國零食產品未標示過敏原宣布回收",
-   "promptTokens": 97,
-   "outputTokens": 700,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.3
+   "title": "英國列當菌抗藥性升級，食安署呼籲加強追蹤",
+   "promptTokens": 599,
+   "outputTokens": 799,
+   "promptPerSecond": 37,
+   "outputPerSecond": 5.9
   },
   {
-   "id": "tfda-t634803",
-   "seconds": 148,
+   "id": "food-safety-news-pswvng",
+   "seconds": 186,
    "ok": true,
-   "title": "春節期間瓜子、香菇等年節食品加強邊境與國內稽查",
-   "promptTokens": 605,
-   "outputTokens": 859,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.2
+   "title": "美國維吉尼亞州沙門氏菌污染牡蠣宣布回收",
+   "promptTokens": 844,
+   "outputTokens": 891,
+   "promptPerSecond": 35,
+   "outputPerSecond": 5.5
   },
   {
-   "id": "international-food-news-zh-44b04v",
-   "seconds": 153,
+   "id": "food-safety-news-ndjdgi",
+   "seconds": 157,
    "ok": true,
-   "title": "爭鮮加拿大海膽卵鎘超標 依法退運銷毀",
-   "promptTokens": 659,
-   "outputTokens": 866,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7
+   "title": "德國大腸桿菌感染暴增，涉美國生菜與立陶宛沙門氏菌疫情",
+   "promptTokens": 629,
+   "outputTokens": 825,
+   "promptPerSecond": 36,
+   "outputPerSecond": 5.9
+  },
+  {
+   "id": "food-safety-news-5fns0n",
+   "seconds": 128,
+   "ok": true,
+   "title": "美國FDA警告Once Upon A Farm兒童零食可能致窒息",
+   "promptTokens": 540,
+   "outputTokens": 692,
+   "promptPerSecond": 36,
+   "outputPerSecond": 6.2
+  },
+  {
+   "id": "food-safety-news-1bzux78",
+   "seconds": 219,
+   "ok": true,
+   "title": "美國召回92噸雞肉維也納香腸，疑含中國來源雞粉",
+   "promptTokens": 766,
+   "outputTokens": 1101,
+   "promptPerSecond": 36,
+   "outputPerSecond": 5.6
+  },
+  {
+   "id": "udn-news-1fqm6bo",
+   "seconds": 141,
+   "ok": true,
+   "title": "花蓮和仁部落地震後飲水濁度升高 環保局兩度抽驗合格仍籲煮沸",
+   "promptTokens": 474,
+   "outputTokens": 801,
+   "promptPerSecond": 36,
+   "outputPerSecond": 6.3
   },
   {
    "id": "us-fda-food-recalls-qaxj3d",
-   "seconds": 122,
+   "seconds": 121,
    "ok": true,
    "title": "美國召回22種兒童麥片，涉Great Value與Malt-O-Meal品牌",
-   "promptTokens": 451,
-   "outputTokens": 770,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.5
+   "promptTokens": 466,
+   "outputTokens": 692,
+   "promptPerSecond": 37,
+   "outputPerSecond": 6.4
+  },
+  {
+   "id": "uk-fsa-alerts-zvwywj",
+   "seconds": 137,
+   "ok": true,
+   "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
+   "promptTokens": 535,
+   "outputTokens": 760,
+   "promptPerSecond": 36,
+   "outputPerSecond": 6.2
   }
  ]
 }

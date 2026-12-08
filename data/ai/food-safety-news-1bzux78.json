@@ -1,0 +1,65 @@
+{
+ "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+ "generatedAt": "2026-12-08T06:47:52.129Z",
+ "sourceUrls": [
+  "https://www.foodsafetynews.com/2026/12/usda-investigating-botulism-outbreak-fails-to-reveal-any-information/",
+  "https://www.foodsafetynews.com/2026/10/more-than-1-5-million-pounds-of-hot-dogs-bacon-sausage-turkey-breasts-and-more-meat-products-of-various-brands-recalled/",
+  "https://www.foodsafetynews.com/2026/09/chicken-stew-from-korea-recalled-because-of-inspection-problem/",
+  "https://www.foodsafetynews.com/2026/08/boston-company-recalls-more-than-12-tons-of-buffalo-chicken-products-because-of-lack-of-inspection/"
+ ],
+ "title": "美國召回92噸雞肉維也納香腸，疑含中國來源雞粉",
+ "summary": "美國農業部調查一宗可能與即食肉製品有關的肉毒桿菌中毒事件，涉事產品包括雞肉維也納香腸，部分產品因儲存溫度問題被召回，且被懷疑含有中國來源雞粉。",
+ "sections": [
+  {
+   "heading": "事件經過",
+   "body": "美國農業部農產品安全檢驗局（FSIS）正在調查一起肉毒桿菌中毒事件，初步調查顯示可能與即食肉類產品有關，但尚未公布確切病例數、地點或產品類別。FSIS表示，若調查發現與其管轄範圍內產品相關，將在出處追蹤表中列示。目前僅知相關產品屬於即食肉類或禽肉製品，且可能因儲存溫度問題導致風險。報導指出，部分產品被懷疑含有中國來源雞粉，但此說法未經官方明確確認。"
+  },
+  {
+   "heading": "產品範圍與官方處置",
+   "body": "美國凱姆食品公司（Kayem Foods Inc.）召回超過150萬磅即食肉製品，包括維也納香腸、香腸、火腿、雞胸肉等，生產時間為2026年3月31日至10月7日，產品標示廠號為EST. M/P 7839、EST. P 20935A及EST. M 9520，已銷往美國各地及香港。另有一宗召回涉及來自韓國的即食雞湯產品，生產日期為2026年3月30日，最佳食用日期為2027年9月29日，廠號為GIA15001，運輸標記為MK-2026-0422-01，分發至美國多州。此類召回皆由FSIS在例行監測中發現。"
+  },
+  {
+   "heading": "對企業供餐的影響",
+   "body": "若企業供餐單位使用上述召回產品，將面臨食品安全風險與法律責任。尤其即食肉製品若未妥善儲存，可能引發肉毒桿菌污染，對員工健康構成威脅。供應商若未明確標示原料來源，或未提供完整追溯資訊，將增加供餐風險。企業應立即檢視供應鏈中是否涉及上述廠號或產品類別，並加強對即食肉品的進貨驗證與儲存條件管理。"
+  }
+ ],
+ "facts": {
+  "products": [
+   "雞肉維也納香腸",
+   "香腸"
+  ],
+  "brands": [
+   "Kayem Foods Inc.",
+   "Sempio Food Services Inc."
+  ],
+  "batchNumbers": [
+   "EST. M/P 7839",
+   "EST. P 20935A",
+   "EST. M 9520",
+   "GIA15001",
+   "MK-2026-0422-01"
+  ],
+  "expiryDates": [],
+  "testResults": [],
+  "locations": [
+   "美國"
+  ]
+ },
+ "actions": [
+  {
+   "audience": "採購",
+   "title": "比對供應商產品標示",
+   "detail": "請比對所有即食肉製品（如維也納香腸、香腸）的廠號是否為EST. M/P 7839、EST. P 20935A或EST. M 9520，並確認是否來自美國凱姆食品公司。"
+  },
+  {
+   "audience": "職安／員工",
+   "title": "檢查供餐產品來源與儲存條件",
+   "detail": "請確認員工餐廳供應的即食肉品是否含有中國或韓國來源雞粉，並查閱產品標籤是否標示原料來源與生產日期。"
+  },
+  {
+   "audience": "餐廳／團膳",
+   "title": "立即停用可疑批次產品",
+   "detail": "若發現產品標示廠號或批次與召回名單相符，應立即停止使用並通報供應商與食品安全單位。"
+  }
+ ]
+}
