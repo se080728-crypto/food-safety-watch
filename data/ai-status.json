@@ -1,52 +1,32 @@
 {
- "runAt": "2026-12-07T22:28:46.342Z",
+ "runAt": "2026-12-08T00:24:35.771Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 4,
+ "pendingBefore": 2,
  "pendingAfter": 0,
- "written": 4,
+ "written": 2,
  "failed": 0,
- "minutes": 7.3,
- "averageSeconds": 109,
+ "minutes": 3.2,
+ "averageSeconds": 96,
  "items": [
   {
-   "id": "us-fda-food-recalls-19ip2s5",
+   "id": "us-fda-food-recalls-qaxj3d",
    "seconds": 94,
    "ok": true,
-   "title": "美國Kitchen Kettle產品未標示過敏原宣布回收",
-   "promptTokens": 425,
-   "outputTokens": 698,
-   "promptPerSecond": 26,
+   "title": "美國FDA召回Raw Shrooms Rest Blend Gummies含毒蘑菇風險",
+   "promptTokens": 719,
+   "outputTokens": 688,
+   "promptPerSecond": 40,
    "outputPerSecond": 9.1
   },
   {
    "id": "uk-fsa-alerts-zvwywj",
-   "seconds": 125,
+   "seconds": 97,
    "ok": true,
    "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
-   "promptTokens": 570,
-   "outputTokens": 813,
-   "promptPerSecond": 23,
-   "outputPerSecond": 8.3
-  },
-  {
-   "id": "us-fda-food-recalls-ln9h82",
-   "seconds": 118,
-   "ok": true,
-   "title": "美國FDA召回Raw Shrooms Rest Blend Gummies含毒蘑菇風險",
-   "promptTokens": 499,
-   "outputTokens": 807,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.4
-  },
-  {
-   "id": "us-fda-food-recalls-68wwge",
-   "seconds": 100,
-   "ok": true,
-   "title": "KIND格蘭諾拉麥片未申報花生遭召回，美國市場",
-   "promptTokens": 405,
-   "outputTokens": 703,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.5
+   "promptTokens": 535,
+   "outputTokens": 740,
+   "promptPerSecond": 38,
+   "outputPerSecond": 9.1
   }
  ]
 }
