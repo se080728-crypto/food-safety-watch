@@ -1,22 +1,32 @@
 {
- "runAt": "2026-12-08T12:23:11.522Z",
+ "runAt": "2026-12-08T14:24:56.990Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 1,
+ "pendingBefore": 2,
  "pendingAfter": 0,
- "written": 1,
+ "written": 2,
  "failed": 0,
- "minutes": 2,
- "averageSeconds": 119,
+ "minutes": 3.9,
+ "averageSeconds": 116,
  "items": [
   {
    "id": "us-fda-food-recalls-qaxj3d",
    "seconds": 119,
    "ok": true,
    "title": "美國召回Raw Shrooms兒童膠囊糖果，含禁用真菌Amanita muscaria",
-   "promptTokens": 725,
-   "outputTokens": 688,
-   "promptPerSecond": 25,
-   "outputPerSecond": 7.7
+   "promptTokens": 740,
+   "outputTokens": 742,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.3
+  },
+  {
+   "id": "uk-fsa-alerts-zvwywj",
+   "seconds": 113,
+   "ok": true,
+   "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
+   "promptTokens": 535,
+   "outputTokens": 743,
+   "promptPerSecond": 23,
+   "outputPerSecond": 8.3
   }
  ]
 }
