@@ -1,22 +1,42 @@
 {
- "runAt": "2026-12-08T16:23:22.204Z",
+ "runAt": "2026-12-08T18:25:55.409Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 1,
+ "pendingBefore": 3,
  "pendingAfter": 0,
- "written": 1,
+ "written": 3,
  "failed": 0,
- "minutes": 2.1,
- "averageSeconds": 129,
+ "minutes": 4.8,
+ "averageSeconds": 96,
  "items": [
   {
-   "id": "international-food-news-zh-f8uscg",
-   "seconds": 129,
+   "id": "uk-fsa-alerts-9uiudu",
+   "seconds": 91,
    "ok": true,
-   "title": "美國 Harris Teeter 雞肉香腸標示不實含牛奶過敏原",
-   "promptTokens": 731,
-   "outputTokens": 800,
+   "title": "Cloudwater Brew Co 飲品未標示過敏原遭回收（英國）",
+   "promptTokens": 405,
+   "outputTokens": 636,
+   "promptPerSecond": 25,
+   "outputPerSecond": 8.5
+  },
+  {
+   "id": "udn-news-1crzapw",
+   "seconds": 90,
+   "ok": true,
+   "title": "個人健康飲食與運動習慣分享",
+   "promptTokens": 404,
+   "outputTokens": 585,
    "promptPerSecond": 23,
-   "outputPerSecond": 8.3
+   "outputPerSecond": 8.1
+  },
+  {
+   "id": "canada-cfia-recalls-swj6kq",
+   "seconds": 108,
+   "ok": true,
+   "title": "KIND格蘭諾拉麥片未標示花生遭召回，美國市場",
+   "promptTokens": 420,
+   "outputTokens": 699,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.7
   }
  ]
 }
