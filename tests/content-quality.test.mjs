@@ -197,3 +197,8 @@ test("keeps hygiene, foreign-object and contamination stories from commercial me
   assert.equal(offTopicReason("手搖飲喝到「釘書機」！清心福全認疏失 道歉：全台門市停用", "", "國內媒體"), null);
   assert.equal(offTopicReason("成淵高中87學生腹瀉 疑營養午餐肉品釀食物中毒", "", "國內媒體"), null);
 });
+
+test("consumer electronics launches are not food news", () => {
+  assert.equal(offTopicReason("AirPods 5與小米手環限量開售，地標網通台北華山店開幕當日"), "非食品事件");
+  assert.equal(offTopicReason("新店開幕首日爆食物中毒 20人送醫"), null);
+});

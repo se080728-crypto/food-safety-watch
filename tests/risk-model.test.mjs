@@ -92,3 +92,16 @@ test("a body hazard counts when the headline reports a recall or distribution li
   const caterer = rate("天母國中學生午餐不適 該校團膳業者愛欣食品遭稽查");
   assert.equal(caterer.risk, "high");
 });
+
+test("homemade food shared in a family or village is tracked, not checked", () => {
+  const zongzi = rate("台東阿粨小米粽含劇毒農藥致5死，中毒源為小米", "台東賓茂部落中秋期間發生集體中毒事件，因自製小米粽含高濃度有機磷農藥托福松，導致5人死亡。");
+  assert.equal(zongzi.risk, "medium");
+  assert.equal(zongzi.breakdown.exposure.level, 1);
+
+  const prosecutors = rate("台東毒小米粽案 檢方認定意外", "老婦人誤將含農藥的小米混入小米粽。");
+  assert.equal(prosecutors.breakdown.status.key, "follow_up");
+
+  // A shop selling its own homemade product is still a market product.
+  const shop = rate("自製辣椒醬檢出蘇丹紅 業者販售流向全台", "衛生局要求下架回收。");
+  assert.ok(shop.breakdown.exposure.level >= 2);
+});

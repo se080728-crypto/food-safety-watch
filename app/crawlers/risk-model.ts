@@ -72,6 +72,9 @@ const failure = /不合格|不符|超標|檢出|驗出|違規/;
 // 動物疫病不是人吃的食安危害；自己採摘或非市售來源與公司供應鏈無關。
 const animalDisease = /非洲豬瘟|豬瘟|禽流感|口蹄疫|狂犬病/;
 const nonCommercial = /大苦薯|油桐|毒菇|野菇|姑婆芋|親友採|自行採|自己採|採來|山區|野生|自己加菜|自家種/;
+/** 家中自製、部落或親友間分享的食物：不是市售商品，不會進入公司供應鏈。 */
+const household = /自製(?!.{0,4}(?:販售|出售|販賣|商品|產品))|自家(?:製作|做|包|煮)|自行(?:製作|包|煮)|家中|家裡|部落|祭典|親友|家族|鄰居|分送|老婦|阿嬤|婆婆/;
+const commercialSale = /販售|出售|販賣|網購|網拍|市售|上架|下架|回收|召回|流向|業者|商家|批發/;
 const notInMarket = /台灣未輸入|未輸入台灣|未輸台|國內未(?:進口|販售|輸入)|台灣(?:沒|未)(?:販售|賣)|無輸入紀錄|未流入(?:市面|國內|市場)|未進入國內|未上市/;
 const borderStopped = /邊境(?:查驗)?(?:攔截|不合格|退運|銷毀)|退運或銷毀|退運.{0,4}銷毀|遭攔截/;
 const foreignPlace = /紐澳|美國|歐盟|英國|日本|韓國|南韓|中國|大陸|陸(?:媒|企|製|小學|國)|香港|澳洲|紐西蘭|加拿大|印度|印尼|泰國|越南|菲律賓|德國|法國|義大利|西班牙|荷蘭|丹麥|瑞典|墨西哥|巴西|智利|甘肅|河北|武漢/;
@@ -91,7 +94,7 @@ const notFoodAtAll = /電子菸|香氛|口罩|爽身粉|化妝品|牙膏|寵物|
 // 標題中的具體事件訊號：有這些，才可以參考內文提到的危害。
 const incidentInTitle = /不合格|不符|超標|檢出|驗出|中毒|腹瀉|送醫|下架|回收|召回|[污汙]染|添加|殘留|過期|流向|退換貨|追查|問題油|毒油|致癌油/;
 const institutional = /團膳|學校午餐|營養午餐|熱食部|員工餐廳|餐盒|便當工廠|中央廚房/;
-const followUp = /恢復|重新上架|准.{0,8}上架|解除|判\s*\d|判.{0,3}(?:年|月)|理賠|墊付|起訴|判決|判處|宣判|求刑|判刑|定讞|求償|賠償|交保|偵結|上訴|一審|二審|三審|地檢|審判|國賠|聲請|訴願/;
+const followUp = /恢復|檢方|檢察官|不起訴|簽結|相驗|重新上架|准.{0,8}上架|解除|判\s*\d|判.{0,3}(?:年|月)|理賠|墊付|起訴|判決|判處|宣判|求刑|判刑|定讞|求償|賠償|交保|偵結|上訴|一審|二審|三審|地檢|審判|國賠|聲請|訴願/;
 const investigating = /疑似|疑|調查中|待驗|送驗|釐清|追查|研判/;
 const allegation = /爆料|網友|PO文|po文|踢爆|網傳|網紅|網曝|直擊|影片瘋傳/;
 const officialActor = /食藥署|衛生局|食安處|食安中心|農業部|防檢署|農糧署|衛福部|FDA|USDA|CDC|食物安全中心|公告|抽驗|檢出|驗出|召回|回收|下架|勒令|開罰/;
@@ -147,6 +150,8 @@ export function inferRiskSignals(input: { title: string; text: string; sourceTyp
   let exposureReason: string;
   if (nonCommercial.test(title)) {
     exposure = 1; exposureReason = "非市售來源（自行採摘或自備食材）";
+  } else if (household.test(text) && !commercialSale.test(text) && !singleVendor.test(text) && !institutional.test(text)) {
+    exposure = 1; exposureReason = `非市售食品（「${firstMatch(household, text)}」），未進入一般供應鏈`;
   } else if (notInMarket.test(text)) {
     exposure = 0; exposureReason = `「${firstMatch(notInMarket, text)}」`;
   } else if (international || foreignTitle) {
