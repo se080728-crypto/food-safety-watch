@@ -1,30 +1,20 @@
 {
- "runAt": "2026-12-08T14:24:56.990Z",
+ "runAt": "2026-12-08T16:23:22.204Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 2,
+ "pendingBefore": 1,
  "pendingAfter": 0,
- "written": 2,
+ "written": 1,
  "failed": 0,
- "minutes": 3.9,
- "averageSeconds": 116,
+ "minutes": 2.1,
+ "averageSeconds": 129,
  "items": [
   {
-   "id": "us-fda-food-recalls-qaxj3d",
-   "seconds": 119,
+   "id": "international-food-news-zh-f8uscg",
+   "seconds": 129,
    "ok": true,
-   "title": "美國召回Raw Shrooms兒童膠囊糖果，含禁用真菌Amanita muscaria",
-   "promptTokens": 740,
-   "outputTokens": 742,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.3
-  },
-  {
-   "id": "uk-fsa-alerts-zvwywj",
-   "seconds": 113,
-   "ok": true,
-   "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
-   "promptTokens": 535,
-   "outputTokens": 743,
+   "title": "美國 Harris Teeter 雞肉香腸標示不實含牛奶過敏原",
+   "promptTokens": 731,
+   "outputTokens": 800,
    "promptPerSecond": 23,
    "outputPerSecond": 8.3
   }
