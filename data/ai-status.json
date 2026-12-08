@@ -1,52 +1,102 @@
 {
- "runAt": "2026-12-08T02:29:31.498Z",
+ "runAt": "2026-12-08T04:41:39.672Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 4,
+ "pendingBefore": 9,
  "pendingAfter": 0,
- "written": 4,
+ "written": 9,
  "failed": 0,
- "minutes": 8.4,
- "averageSeconds": 127,
+ "minutes": 20.3,
+ "averageSeconds": 136,
  "items": [
   {
-   "id": "food-safety-news-14nkjyx",
-   "seconds": 100,
+   "id": "tvbs-news-ntpivz",
+   "seconds": 182,
    "ok": true,
-   "title": "美國召回22種兒童麥片，含沃尔玛Great Value及Malt-O-Meal品牌",
-   "promptTokens": 440,
-   "outputTokens": 654,
-   "promptPerSecond": 40,
-   "outputPerSecond": 7.3
-  },
-  {
-   "id": "setn-news-1jq3cek",
-   "seconds": 126,
-   "ok": true,
-   "title": "高雄早午餐店吐司餡料混入螺絲，涉過期蘑菇醬被罰",
-   "promptTokens": 490,
-   "outputTokens": 765,
-   "promptPerSecond": 37,
-   "outputPerSecond": 6.8
-  },
-  {
-   "id": "uk-fsa-alerts-zvwywj",
-   "seconds": 150,
-   "ok": true,
-   "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
-   "promptTokens": 570,
-   "outputTokens": 910,
-   "promptPerSecond": 36,
-   "outputPerSecond": 6.8
-  },
-  {
-   "id": "us-fda-food-recalls-ln9h82",
-   "seconds": 130,
-   "ok": true,
-   "title": "美國FDA召回Raw Shrooms Rest Blend Gummies含毒蘑菇風險",
-   "promptTokens": 516,
-   "outputTokens": 797,
-   "promptPerSecond": 37,
+   "title": "法國杯蓋溶出物超標60公斤遭退運 台中慕溏代理商涉違規",
+   "promptTokens": 1283,
+   "outputTokens": 864,
+   "promptPerSecond": 23,
    "outputPerSecond": 6.9
+  },
+  {
+   "id": "canada-cfia-recalls-4hrwak",
+   "seconds": 159,
+   "ok": true,
+   "title": "美國乳酪因李斯特菌污染召回，涉華盛頓與俄勒岡地區",
+   "promptTokens": 785,
+   "outputTokens": 901,
+   "promptPerSecond": 23,
+   "outputPerSecond": 7.2
+  },
+  {
+   "id": "setn-news-1qat60q",
+   "seconds": 119,
+   "ok": true,
+   "title": "中聯油脂停工致沙拉油供應短缺 台灣三大油企虧損",
+   "promptTokens": 421,
+   "outputTokens": 786,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.8
+  },
+  {
+   "id": "udn-news-135imkc",
+   "seconds": 146,
+   "ok": true,
+   "title": "秘魯藍莓農藥超標、法國杯蓋溶出不合格 台灣食藥署要求退運",
+   "promptTokens": 641,
+   "outputTokens": 875,
+   "promptPerSecond": 23,
+   "outputPerSecond": 7.4
+  },
+  {
+   "id": "food-safety-news-nqnf7f",
+   "seconds": 103,
+   "ok": true,
+   "title": "Augason Farms 蔬菜混合品未標示穀物過敏原宣布回收",
+   "promptTokens": 225,
+   "outputTokens": 767,
+   "promptPerSecond": 23,
+   "outputPerSecond": 8.2
+  },
+  {
+   "id": "food-safety-news-xvfgp5",
+   "seconds": 89,
+   "ok": true,
+   "title": "美國零食產品未標示過敏原宣布回收",
+   "promptTokens": 97,
+   "outputTokens": 700,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.3
+  },
+  {
+   "id": "tfda-t634803",
+   "seconds": 148,
+   "ok": true,
+   "title": "春節期間瓜子、香菇等年節食品加強邊境與國內稽查",
+   "promptTokens": 605,
+   "outputTokens": 859,
+   "promptPerSecond": 23,
+   "outputPerSecond": 7.2
+  },
+  {
+   "id": "international-food-news-zh-44b04v",
+   "seconds": 153,
+   "ok": true,
+   "title": "爭鮮加拿大海膽卵鎘超標 依法退運銷毀",
+   "promptTokens": 659,
+   "outputTokens": 866,
+   "promptPerSecond": 23,
+   "outputPerSecond": 7
+  },
+  {
+   "id": "us-fda-food-recalls-qaxj3d",
+   "seconds": 122,
+   "ok": true,
+   "title": "美國召回22種兒童麥片，涉Great Value與Malt-O-Meal品牌",
+   "promptTokens": 451,
+   "outputTokens": 770,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.5
   }
  ]
 }
