@@ -1,62 +1,52 @@
 {
- "runAt": "2026-12-08T08:32:09.035Z",
+ "runAt": "2026-12-08T10:29:53.474Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 5,
+ "pendingBefore": 4,
  "pendingAfter": 0,
- "written": 5,
+ "written": 4,
  "failed": 0,
- "minutes": 11.1,
- "averageSeconds": 133,
+ "minutes": 8.6,
+ "averageSeconds": 130,
  "items": [
   {
    "id": "udn-news-135imkc",
-   "seconds": 197,
+   "seconds": 193,
    "ok": true,
    "title": "法國杯蓋溶出超標、秘魯藍莓農藥超標 台灣食藥署要求退運",
-   "promptTokens": 1307,
-   "outputTokens": 986,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7
+   "promptTokens": 2036,
+   "outputTokens": 996,
+   "promptPerSecond": 36,
+   "outputPerSecond": 7.3
   },
   {
-   "id": "tfda-county-health-news-316ipv",
-   "seconds": 134,
+   "id": "international-food-news-zh-446h7n",
+   "seconds": 110,
    "ok": true,
-   "title": "桃園湯圓與火鍋料抽驗222件全數合格",
-   "promptTokens": 557,
-   "outputTokens": 812,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.7
+   "title": "韓國韓貞仙及多間炸雞品牌廚房衛生不合格",
+   "promptTokens": 416,
+   "outputTokens": 914,
+   "promptPerSecond": 39,
+   "outputPerSecond": 9.3
   },
   {
-   "id": "us-fda-food-recalls-qaxj3d",
-   "seconds": 104,
+   "id": "uk-fsa-alerts-zvwywj",
+   "seconds": 115,
    "ok": true,
-   "title": "美國召回22種兒童麥片，涉Great Value與Malt-O-Meal品牌",
-   "promptTokens": 466,
-   "outputTokens": 670,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8
+   "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
+   "promptTokens": 570,
+   "outputTokens": 890,
+   "promptPerSecond": 37,
+   "outputPerSecond": 9
   },
   {
-   "id": "canada-cfia-recalls-swj6kq",
-   "seconds": 103,
+   "id": "us-fda-food-recalls-ln9h82",
+   "seconds": 100,
    "ok": true,
-   "title": "KIND格蘭諾拉麥片未標示花生遭召回，美國市場",
-   "promptTokens": 418,
-   "outputTokens": 686,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8
-  },
-  {
-   "id": "international-food-news-zh-1gnjouw",
-   "seconds": 126,
-   "ok": true,
-   "title": "美國麻州Belwing火雞農場因蒼蠅群聚與重包裝被勒令停業",
-   "promptTokens": 548,
-   "outputTokens": 780,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.6
+   "title": "美國召回Raw Shrooms兒童膠囊糖果，含禁用真菌成分",
+   "promptTokens": 528,
+   "outputTokens": 789,
+   "promptPerSecond": 38,
+   "outputPerSecond": 9.2
   }
  ]
 }
