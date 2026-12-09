@@ -202,3 +202,12 @@ test("consumer electronics launches are not food news", () => {
   assert.equal(offTopicReason("AirPods 5與小米手環限量開售，地標網通台北華山店開幕當日"), "非食品事件");
   assert.equal(offTopicReason("新店開幕首日爆食物中毒 20人送醫"), null);
 });
+
+test("price, inflation and animal-control news are not food safety", () => {
+  assert.equal(offTopicReason("11月通膨率2.53%連七月超標 外食費連六月上漲3%", "主計總處公布CPI年增率。", "國內媒體"), "物價經濟");
+  assert.equal(offTopicReason("影/米克斯犬遭鼬獾追逐恐染狂犬病 飼主違規恐遭罰3.3萬", "未定期施打狂犬病疫苗。", "國內媒體"), "動物防疫");
+  // Kept: hazards in livestock, hygiene in a shop, and shortages that reach school lunches.
+  assert.equal(offTopicReason("冒用牧場名義送宰病羊！又驗出戴奧辛超標 黑心飼主3萬元交保", "", "國內媒體"), null);
+  assert.equal(offTopicReason("上海餛飩店爆噁心畫面！抹布擦完狗屁股又擦料理檯 連鎖品牌急切割", "", "國內媒體"), null);
+  assert.notEqual(offTopicReason("食用油漲價風暴1／食用油一日三價有錢未必買得到 全校動員排隊才保住營養午餐", "", "國內媒體"), "物價經濟");
+});
