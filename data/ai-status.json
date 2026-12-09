@@ -1,22 +1,42 @@
 {
- "runAt": "2026-12-08T22:23:13.468Z",
+ "runAt": "2026-12-09T00:26:54.634Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 1,
+ "pendingBefore": 3,
  "pendingAfter": 0,
- "written": 1,
+ "written": 3,
  "failed": 0,
- "minutes": 1.8,
- "averageSeconds": 110,
+ "minutes": 5.8,
+ "averageSeconds": 116,
  "items": [
   {
-   "id": "us-fda-food-recalls-ln9h82",
-   "seconds": 110,
+   "id": "cti-news-hfqjkh",
+   "seconds": 111,
    "ok": true,
-   "title": "美國召回Raw Shrooms兒童膠囊糖果，含禁用真菌Amanita muscaria",
-   "promptTokens": 801,
-   "outputTokens": 810,
-   "promptPerSecond": 40,
-   "outputPerSecond": 8.9
+   "title": "外食費連續六月漲超3% 国內通膨溫和",
+   "promptTokens": 666,
+   "outputTokens": 672,
+   "promptPerSecond": 25,
+   "outputPerSecond": 8
+  },
+  {
+   "id": "international-food-news-zh-1de7s0k",
+   "seconds": 113,
+   "ok": true,
+   "title": "港式奶茶咖啡因高達220毫克 食安中心提醒每日勿超400毫克",
+   "promptTokens": 524,
+   "outputTokens": 701,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.7
+  },
+  {
+   "id": "uk-fsa-alerts-zvwywj",
+   "seconds": 125,
+   "ok": true,
+   "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
+   "promptTokens": 535,
+   "outputTokens": 791,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.7
   }
  ]
 }
