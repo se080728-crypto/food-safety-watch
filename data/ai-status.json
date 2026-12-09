@@ -1,52 +1,72 @@
 {
- "runAt": "2026-12-09T06:31:19.614Z",
+ "runAt": "2026-12-09T08:36:19.989Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 4,
+ "pendingBefore": 6,
  "pendingAfter": 0,
- "written": 4,
+ "written": 6,
  "failed": 0,
- "minutes": 9.7,
- "averageSeconds": 146,
+ "minutes": 14.9,
+ "averageSeconds": 149,
  "items": [
   {
-   "id": "cti-news-vmgd75",
-   "seconds": 147,
+   "id": "udn-news-4kz65f",
+   "seconds": 125,
    "ok": true,
-   "title": "貴族世家港港餐飲館紅茶腸桿菌超標74倍，台東遭罰",
-   "promptTokens": 688,
-   "outputTokens": 858,
-   "promptPerSecond": 85,
-   "outputPerSecond": 6.2
+   "title": "台灣稽查大桶食用油零售價格異常",
+   "promptTokens": 680,
+   "outputTokens": 712,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.5
+  },
+  {
+   "id": "yahoo-taiwan-news-dpbmtu",
+   "seconds": 117,
+   "ok": true,
+   "title": "新北食品供餐午餐遭曝鼠患，雙北34校涉議",
+   "promptTokens": 333,
+   "outputTokens": 723,
+   "promptPerSecond": 22,
+   "outputPerSecond": 7.1
+  },
+  {
+   "id": "yahoo-taiwan-news-1f9lb2d",
+   "seconds": 139,
+   "ok": true,
+   "title": "台北市營養午餐供應廠發現鼠糞 9所國中小受波及",
+   "promptTokens": 360,
+   "outputTokens": 866,
+   "promptPerSecond": 22,
+   "outputPerSecond": 7.1
+  },
+  {
+   "id": "udn-news-10slevz",
+   "seconds": 118,
+   "ok": true,
+   "title": "中國「中國天眼」基地違規有償參觀 涉事酒店停業",
+   "promptTokens": 438,
+   "outputTokens": 678,
+   "promptPerSecond": 24,
+   "outputPerSecond": 6.9
   },
   {
    "id": "ebc-news-1v9dh9p",
-   "seconds": 239,
+   "seconds": 263,
    "ok": true,
    "title": "青山手搖飲及龍恩焢肉飯未投保與GHP不合格",
-   "promptTokens": 1842,
-   "outputTokens": 939,
-   "promptPerSecond": 64,
-   "outputPerSecond": 4.5
+   "promptTokens": 1830,
+   "outputTokens": 928,
+   "promptPerSecond": 21,
+   "outputPerSecond": 5.3
   },
   {
-   "id": "food-safety-news-1diham6",
-   "seconds": 85,
+   "id": "us-fda-food-recalls-qaxj3d",
+   "seconds": 132,
    "ok": true,
-   "title": "歐洲警告零食中含非法色素與尼古丁",
-   "promptTokens": 91,
-   "outputTokens": 603,
-   "promptPerSecond": 74,
-   "outputPerSecond": 7.2
-  },
-  {
-   "id": "food-safety-news-ju7vnr",
-   "seconds": 112,
-   "ok": true,
-   "title": "愛爾蘭規劃食品衛生等級評分制度，尚處初期階段",
-   "promptTokens": 516,
-   "outputTokens": 645,
-   "promptPerSecond": 74,
-   "outputPerSecond": 6.1
+   "title": "美國召回Raw Shrooms兒童膠囊糖果，含禁用真菌Amanita muscaria",
+   "promptTokens": 469,
+   "outputTokens": 771,
+   "promptPerSecond": 23,
+   "outputPerSecond": 6.9
   }
  ]
 }
