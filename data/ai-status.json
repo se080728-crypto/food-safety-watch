@@ -1,52 +1,32 @@
 {
- "runAt": "2026-12-09T18:28:42.197Z",
+ "runAt": "2026-12-09T20:23:35.944Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 4,
+ "pendingBefore": 2,
  "pendingAfter": 0,
- "written": 4,
+ "written": 2,
  "failed": 0,
- "minutes": 7.6,
- "averageSeconds": 114,
+ "minutes": 2.3,
+ "averageSeconds": 70,
  "items": [
   {
-   "id": "yahoo-taiwan-news-oqthul",
-   "seconds": 174,
+   "id": "uk-fsa-alerts-hqyfkh",
+   "seconds": 67,
    "ok": true,
-   "title": "法國杯蓋溶出超標、秘魯藍莓農藥超標 台灣食藥署要求退運",
-   "promptTokens": 1603,
-   "outputTokens": 1025,
-   "promptPerSecond": 37,
-   "outputPerSecond": 7.9
+   "title": "KIND格蘭諾拉麥片未標示花生與穀物遭召回，美國市場",
+   "promptTokens": 657,
+   "outputTokens": 696,
+   "promptPerSecond": 73,
+   "outputPerSecond": 12.3
   },
   {
-   "id": "uk-fsa-alerts-1d3r9pu",
-   "seconds": 91,
-   "ok": true,
-   "title": "KIND格蘭諾拉麥片未標示花生遭召回，美國市場",
-   "promptTokens": 418,
-   "outputTokens": 742,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.4
-  },
-  {
-   "id": "us-fda-food-recalls-qaxj3d",
-   "seconds": 89,
+   "id": "us-fda-food-recalls-ln9h82",
+   "seconds": 72,
    "ok": true,
    "title": "美國召回Raw Shrooms兒童膠囊糖果，含禁用真菌Amanita muscaria",
-   "promptTokens": 469,
-   "outputTokens": 715,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.4
-  },
-  {
-   "id": "uk-fsa-alerts-zvwywj",
-   "seconds": 103,
-   "ok": true,
-   "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
-   "promptTokens": 537,
-   "outputTokens": 811,
-   "promptPerSecond": 38,
-   "outputPerSecond": 9.1
+   "promptTokens": 530,
+   "outputTokens": 762,
+   "promptPerSecond": 68,
+   "outputPerSecond": 12
   }
  ]
 }
