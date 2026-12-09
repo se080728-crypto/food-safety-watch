@@ -1,62 +1,42 @@
 {
- "runAt": "2026-12-09T10:30:07.130Z",
+ "runAt": "2026-12-09T12:27:34.236Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 5,
+ "pendingBefore": 3,
  "pendingAfter": 0,
- "written": 5,
+ "written": 3,
  "failed": 0,
- "minutes": 9,
- "averageSeconds": 108,
+ "minutes": 6.3,
+ "averageSeconds": 125,
  "items": [
   {
-   "id": "ebc-news-13fnzdn",
-   "seconds": 126,
+   "id": "udn-news-1rywuuz",
+   "seconds": 113,
    "ok": true,
-   "title": "隔夜菜細菌風險警示：台灣醫師提醒保存與加熱要當心",
-   "promptTokens": 1300,
-   "outputTokens": 765,
-   "promptPerSecond": 39,
-   "outputPerSecond": 8.3
-  },
-  {
-   "id": "yahoo-taiwan-news-jpod4g",
-   "seconds": 103,
-   "ok": true,
-   "title": "成淵高中食物中毒後新北食品供餐廠曝鼠害疑雲，涉雙北34校",
-   "promptTokens": 431,
-   "outputTokens": 835,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.1
-  },
-  {
-   "id": "yahoo-taiwan-news-120qts9",
-   "seconds": 127,
-   "ok": true,
-   "title": "新北食品供應台北9校午餐遭發現鼠糞與啃咬痕跡",
-   "promptTokens": 1068,
-   "outputTokens": 792,
-   "promptPerSecond": 36,
-   "outputPerSecond": 8.2
-  },
-  {
-   "id": "tvbs-news-muezk5",
-   "seconds": 88,
-   "ok": true,
-   "title": "桃園新屋市場桶裝沙拉油價格稽查未發現異常",
-   "promptTokens": 425,
-   "outputTokens": 713,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.2
-  },
-  {
-   "id": "uk-fsa-alerts-zvwywj",
-   "seconds": 95,
-   "ok": true,
-   "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
-   "promptTokens": 535,
-   "outputTokens": 732,
-   "promptPerSecond": 38,
+   "title": "中聯油脂停工致沙拉油價格波動 台灣調查局聯合稽查囤積情事",
+   "promptTokens": 764,
+   "outputTokens": 842,
+   "promptPerSecond": 40,
    "outputPerSecond": 9
+  },
+  {
+   "id": "msn-taiwan-news-12pzcqk",
+   "seconds": 73,
+   "ok": true,
+   "title": "新北食品公司乾料庫房發現疑似鼠糞，致歉並下架受影響食材",
+   "promptTokens": 235,
+   "outputTokens": 653,
+   "promptPerSecond": 39,
+   "outputPerSecond": 9.8
+  },
+  {
+   "id": "ebc-news-1v9dh9p",
+   "seconds": 190,
+   "ok": true,
+   "title": "青山手搖飲及龍恩焢肉飯未投保與GHP不合格",
+   "promptTokens": 1813,
+   "outputTokens": 992,
+   "promptPerSecond": 35,
+   "outputPerSecond": 7.2
   }
  ]
 }
