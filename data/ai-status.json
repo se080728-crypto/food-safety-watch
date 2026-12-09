@@ -1,62 +1,52 @@
 {
- "runAt": "2026-12-09T04:37:41.243Z",
+ "runAt": "2026-12-09T06:31:19.614Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 5,
+ "pendingBefore": 4,
  "pendingAfter": 0,
- "written": 5,
+ "written": 4,
  "failed": 0,
- "minutes": 16.5,
- "averageSeconds": 198,
+ "minutes": 9.7,
+ "averageSeconds": 146,
  "items": [
   {
-   "id": "udn-news-135imkc",
-   "seconds": 297,
+   "id": "cti-news-vmgd75",
+   "seconds": 147,
    "ok": true,
-   "title": "法國杯蓋溶出超標、秘魯藍莓農藥超標 台灣食藥署要求退運",
-   "promptTokens": 2036,
-   "outputTokens": 1064,
-   "promptPerSecond": 57,
-   "outputPerSecond": 4.1
+   "title": "貴族世家港港餐飲館紅茶腸桿菌超標74倍，台東遭罰",
+   "promptTokens": 688,
+   "outputTokens": 858,
+   "promptPerSecond": 85,
+   "outputPerSecond": 6.2
   },
   {
-   "id": "tfda-county-health-news-2r6x0w",
-   "seconds": 148,
+   "id": "ebc-news-1v9dh9p",
+   "seconds": 239,
    "ok": true,
-   "title": "南投加水站加強水質檢測 10家初驗不符後改善通過",
-   "promptTokens": 425,
-   "outputTokens": 804,
+   "title": "青山手搖飲及龍恩焢肉飯未投保與GHP不合格",
+   "promptTokens": 1842,
+   "outputTokens": 939,
    "promptPerSecond": 64,
-   "outputPerSecond": 5.8
+   "outputPerSecond": 4.5
   },
   {
-   "id": "setn-news-16v2m5d",
-   "seconds": 204,
+   "id": "food-safety-news-1diham6",
+   "seconds": 85,
    "ok": true,
-   "title": "手搖飲「青山」及龍恩焢肉飯違規未投保與GHP不合格",
-   "promptTokens": 964,
-   "outputTokens": 902,
-   "promptPerSecond": 57,
-   "outputPerSecond": 4.8
+   "title": "歐洲警告零食中含非法色素與尼古丁",
+   "promptTokens": 91,
+   "outputTokens": 603,
+   "promptPerSecond": 74,
+   "outputPerSecond": 7.2
   },
   {
-   "id": "uk-fsa-alerts-zvwywj",
-   "seconds": 178,
+   "id": "food-safety-news-ju7vnr",
+   "seconds": 112,
    "ok": true,
-   "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
-   "promptTokens": 570,
-   "outputTokens": 891,
-   "promptPerSecond": 57,
-   "outputPerSecond": 5.3
-  },
-  {
-   "id": "us-fda-food-recalls-ln9h82",
-   "seconds": 163,
-   "ok": true,
-   "title": "美國召回Raw Shrooms兒童膠囊糖果，含禁用真菌Amanita muscaria",
-   "promptTokens": 530,
-   "outputTokens": 845,
-   "promptPerSecond": 61,
-   "outputPerSecond": 5.5
+   "title": "愛爾蘭規劃食品衛生等級評分制度，尚處初期階段",
+   "promptTokens": 516,
+   "outputTokens": 645,
+   "promptPerSecond": 74,
+   "outputPerSecond": 6.1
   }
  ]
 }
