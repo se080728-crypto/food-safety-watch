@@ -1,42 +1,62 @@
 {
- "runAt": "2026-12-09T02:27:16.135Z",
+ "runAt": "2026-12-09T04:37:41.243Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 3,
+ "pendingBefore": 5,
  "pendingAfter": 0,
- "written": 3,
+ "written": 5,
  "failed": 0,
- "minutes": 5.9,
- "averageSeconds": 119,
+ "minutes": 16.5,
+ "averageSeconds": 198,
  "items": [
   {
-   "id": "udn-news-1e169yk",
-   "seconds": 117,
+   "id": "udn-news-135imkc",
+   "seconds": 297,
    "ok": true,
-   "title": "嘉義兩校午餐花椰菜發現菜蟲 卫生局要求加強清洗管理",
-   "promptTokens": 666,
-   "outputTokens": 724,
-   "promptPerSecond": 25,
-   "outputPerSecond": 8.2
+   "title": "法國杯蓋溶出超標、秘魯藍莓農藥超標 台灣食藥署要求退運",
+   "promptTokens": 2036,
+   "outputTokens": 1064,
+   "promptPerSecond": 57,
+   "outputPerSecond": 4.1
   },
   {
-   "id": "msn-taiwan-news-14ec36b",
-   "seconds": 120,
+   "id": "tfda-county-health-news-2r6x0w",
+   "seconds": 148,
    "ok": true,
-   "title": "基隆珍珠奶茶被指含大蟑螂 店家退費後影射消費者自加",
-   "promptTokens": 505,
-   "outputTokens": 773,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.8
+   "title": "南投加水站加強水質檢測 10家初驗不符後改善通過",
+   "promptTokens": 425,
+   "outputTokens": 804,
+   "promptPerSecond": 64,
+   "outputPerSecond": 5.8
   },
   {
-   "id": "us-fda-food-recalls-qaxj3d",
-   "seconds": 120,
+   "id": "setn-news-16v2m5d",
+   "seconds": 204,
+   "ok": true,
+   "title": "手搖飲「青山」及龍恩焢肉飯違規未投保與GHP不合格",
+   "promptTokens": 964,
+   "outputTokens": 902,
+   "promptPerSecond": 57,
+   "outputPerSecond": 4.8
+  },
+  {
+   "id": "uk-fsa-alerts-zvwywj",
+   "seconds": 178,
+   "ok": true,
+   "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
+   "promptTokens": 570,
+   "outputTokens": 891,
+   "promptPerSecond": 57,
+   "outputPerSecond": 5.3
+  },
+  {
+   "id": "us-fda-food-recalls-ln9h82",
+   "seconds": 163,
    "ok": true,
    "title": "美國召回Raw Shrooms兒童膠囊糖果，含禁用真菌Amanita muscaria",
-   "promptTokens": 469,
-   "outputTokens": 789,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.9
+   "promptTokens": 530,
+   "outputTokens": 845,
+   "promptPerSecond": 61,
+   "outputPerSecond": 5.5
   }
  ]
 }
