@@ -1,42 +1,22 @@
 {
- "runAt": "2026-12-09T12:27:34.236Z",
+ "runAt": "2026-12-09T14:23:43.239Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 3,
+ "pendingBefore": 1,
  "pendingAfter": 0,
- "written": 3,
+ "written": 1,
  "failed": 0,
- "minutes": 6.3,
- "averageSeconds": 125,
+ "minutes": 2.2,
+ "averageSeconds": 134,
  "items": [
   {
-   "id": "udn-news-1rywuuz",
-   "seconds": 113,
+   "id": "cti-news-1fwysfp",
+   "seconds": 134,
    "ok": true,
-   "title": "中聯油脂停工致沙拉油價格波動 台灣調查局聯合稽查囤積情事",
-   "promptTokens": 764,
-   "outputTokens": 842,
-   "promptPerSecond": 40,
-   "outputPerSecond": 9
-  },
-  {
-   "id": "msn-taiwan-news-12pzcqk",
-   "seconds": 73,
-   "ok": true,
-   "title": "新北食品公司乾料庫房發現疑似鼠糞，致歉並下架受影響食材",
-   "promptTokens": 235,
-   "outputTokens": 653,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.8
-  },
-  {
-   "id": "ebc-news-1v9dh9p",
-   "seconds": 190,
-   "ok": true,
-   "title": "青山手搖飲及龍恩焢肉飯未投保與GHP不合格",
-   "promptTokens": 1813,
-   "outputTokens": 992,
-   "promptPerSecond": 35,
-   "outputPerSecond": 7.2
+   "title": "台灣稽查大桶食用油價格異常與囤貨疑慮",
+   "promptTokens": 855,
+   "outputTokens": 758,
+   "promptPerSecond": 23,
+   "outputPerSecond": 7.9
   }
  ]
 }
