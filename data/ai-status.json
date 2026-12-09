@@ -1,22 +1,42 @@
 {
- "runAt": "2026-12-09T14:23:43.239Z",
+ "runAt": "2026-12-09T16:29:43.425Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 1,
+ "pendingBefore": 3,
  "pendingAfter": 0,
- "written": 1,
+ "written": 3,
  "failed": 0,
- "minutes": 2.2,
- "averageSeconds": 134,
+ "minutes": 8.1,
+ "averageSeconds": 161,
  "items": [
   {
-   "id": "cti-news-1fwysfp",
-   "seconds": 134,
+   "id": "yahoo-taiwan-news-159n7hd",
+   "seconds": 195,
    "ok": true,
-   "title": "台灣稽查大桶食用油價格異常與囤貨疑慮",
-   "promptTokens": 855,
-   "outputTokens": 758,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.9
+   "title": "新北食品供應雙北9校午餐遭發現鼠糞與啃咬痕跡",
+   "promptTokens": 1388,
+   "outputTokens": 856,
+   "promptPerSecond": 74,
+   "outputPerSecond": 4.9
+  },
+  {
+   "id": "uk-fsa-alerts-zvwywj",
+   "seconds": 144,
+   "ok": true,
+   "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
+   "promptTokens": 574,
+   "outputTokens": 792,
+   "promptPerSecond": 68,
+   "outputPerSecond": 5.8
+  },
+  {
+   "id": "us-fda-food-recalls-ln9h82",
+   "seconds": 145,
+   "ok": true,
+   "title": "美國召回Raw Shrooms兒童膠囊糖果，含禁用真菌Amanita muscaria",
+   "promptTokens": 530,
+   "outputTokens": 824,
+   "promptPerSecond": 73,
+   "outputPerSecond": 6
   }
  ]
 }
