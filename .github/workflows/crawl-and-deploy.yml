@@ -34,7 +34,10 @@ jobs:
     outputs:
       built: ${{ steps.build.outcome == 'success' }}
     steps:
+      # 排隊等候的執行要拿最新的 main（前一輪剛存的資料），否則會重複抓同一時段、存檔時衝突。
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'push' && github.sha || 'main' }}
 
       - uses: actions/setup-node@v4
         with:
@@ -62,8 +65,12 @@ jobs:
           git add data
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "data: 監測更新 $(TZ=Asia/Taipei date '+%Y-%m-%d %H:%M')"
-          git pull --rebase origin main
-          git push origin HEAD:main
+          for attempt in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep $((attempt * 10))
+          done
+          exit 1
 
       - name: Build site
         id: build
