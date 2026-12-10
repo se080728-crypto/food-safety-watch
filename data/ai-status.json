@@ -1,62 +1,112 @@
 {
- "runAt": "2026-12-10T08:32:41.707Z",
+ "runAt": "2026-12-10T10:35:46.010Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 5,
+ "pendingBefore": 10,
  "pendingAfter": 0,
- "written": 5,
+ "written": 10,
  "failed": 0,
- "minutes": 11.4,
- "averageSeconds": 137,
+ "minutes": 14.5,
+ "averageSeconds": 87,
  "items": [
   {
-   "id": "cti-news-17xizym",
-   "seconds": 153,
+   "id": "udn-news-1rb2azi",
+   "seconds": 105,
    "ok": true,
-   "title": "桃園竹北高雄火鍋店及市場蔬菜農藥超標事件",
-   "promptTokens": 823,
-   "outputTokens": 935,
-   "promptPerSecond": 25,
-   "outputPerSecond": 7.9
+   "title": "新北稽查營業用桶裝沙拉油供應短缺與價格上漲問題",
+   "promptTokens": 1436,
+   "outputTokens": 870,
+   "promptPerSecond": 66,
+   "outputPerSecond": 10.5
   },
   {
-   "id": "setn-news-19jmrs4",
-   "seconds": 157,
+   "id": "cti-news-1jh9r9o",
+   "seconds": 94,
    "ok": true,
-   "title": "印度泰倫加納州棕櫚酒受污染引立百病毒5死，台灣疾管署發出醫界通函",
-   "promptTokens": 782,
-   "outputTokens": 906,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.4
+   "title": "新北食品供應雙北9校午餐發現鼠糞與啃咬痕跡",
+   "promptTokens": 1115,
+   "outputTokens": 811,
+   "promptPerSecond": 67,
+   "outputPerSecond": 10.6
   },
   {
-   "id": "yahoo-taiwan-news-1obcgkd",
-   "seconds": 87,
+   "id": "canada-cfia-recalls-1d8x6am",
+   "seconds": 98,
    "ok": true,
-   "title": "生菜沙拉農藥檢驗未標示，家長疑慮栽培環境安全",
-   "promptTokens": 295,
-   "outputTokens": 626,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.4
+   "title": "美國乳酪因李斯特菌污染召回，涉華盛頓與俄勒岡地區",
+   "promptTokens": 665,
+   "outputTokens": 962,
+   "promptPerSecond": 68,
+   "outputPerSecond": 11
+  },
+  {
+   "id": "yahoo-taiwan-news-1tepzv4",
+   "seconds": 66,
+   "ok": true,
+   "title": "吉百利聖誕月曆英國版改用易剝鋁箔並加回收提醒",
+   "promptTokens": 369,
+   "outputTokens": 700,
+   "promptPerSecond": 70,
+   "outputPerSecond": 11.7
+  },
+  {
+   "id": "food-safety-news-1ivevvf",
+   "seconds": 80,
+   "ok": true,
+   "title": "美國生菜引發德國大腸桿菌疫情，涉沙門氏菌污染",
+   "promptTokens": 624,
+   "outputTokens": 790,
+   "promptPerSecond": 69,
+   "outputPerSecond": 11.2
   },
   {
    "id": "uk-fsa-alerts-hqyfkh",
-   "seconds": 108,
+   "seconds": 75,
    "ok": true,
    "title": "KIND格蘭諾拉麥片美國市場未標示過敏原遭召回",
    "promptTokens": 385,
-   "outputTokens": 746,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.2
+   "outputTokens": 787,
+   "promptPerSecond": 68,
+   "outputPerSecond": 11.4
   },
   {
    "id": "canada-cfia-recalls-aucfjk",
-   "seconds": 178,
+   "seconds": 112,
    "ok": true,
    "title": "美國Post公司召回含禁用真菌Raw Shrooms兒童膠囊糖果",
    "promptTokens": 692,
-   "outputTokens": 1080,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.3
+   "outputTokens": 1068,
+   "promptPerSecond": 67,
+   "outputPerSecond": 10.5
+  },
+  {
+   "id": "food-safety-news-ndjdgi",
+   "seconds": 83,
+   "ok": true,
+   "title": "美國生菜涉沙門氏菌污染，德國與立陶宛報告病例",
+   "promptTokens": 662,
+   "outputTokens": 769,
+   "promptPerSecond": 67,
+   "outputPerSecond": 10.6
+  },
+  {
+   "id": "uk-fsa-alerts-zvwywj",
+   "seconds": 73,
+   "ok": true,
+   "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
+   "promptTokens": 562,
+   "outputTokens": 711,
+   "promptPerSecond": 66,
+   "outputPerSecond": 11
+  },
+  {
+   "id": "uk-fsa-alerts-x2vyri",
+   "seconds": 87,
+   "ok": true,
+   "title": "美國召回兩款萵苣種子因沙門氏菌污染風險",
+   "promptTokens": 661,
+   "outputTokens": 822,
+   "promptPerSecond": 68,
+   "outputPerSecond": 10.7
   }
  ]
 }
