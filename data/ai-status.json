@@ -1,52 +1,52 @@
 {
- "runAt": "2026-12-10T20:30:04.932Z",
+ "runAt": "2026-12-10T22:26:43.592Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
  "pendingBefore": 4,
  "pendingAfter": 0,
  "written": 4,
  "failed": 0,
- "minutes": 8.3,
- "averageSeconds": 125,
+ "minutes": 5.5,
+ "averageSeconds": 83,
  "items": [
   {
-   "id": "canada-cfia-recalls-88pe7s",
-   "seconds": 140,
+   "id": "canada-cfia-recalls-7ah94q",
+   "seconds": 93,
    "ok": true,
    "title": "美國召回92噸雞肉維也納香腸，疑含中國來源雞粉",
-   "promptTokens": 964,
-   "outputTokens": 986,
-   "promptPerSecond": 39,
-   "outputPerSecond": 8.5
+   "promptTokens": 841,
+   "outputTokens": 848,
+   "promptPerSecond": 68,
+   "outputPerSecond": 10.6
   },
   {
-   "id": "canada-cfia-recalls-l278n",
-   "seconds": 144,
+   "id": "canada-cfia-recalls-18iz3md",
+   "seconds": 99,
    "ok": true,
    "title": "美國Post公司召回含禁用真菌Raw Shrooms兒童膠囊糖果",
-   "promptTokens": 691,
-   "outputTokens": 1057,
-   "promptPerSecond": 38,
-   "outputPerSecond": 8.4
+   "promptTokens": 503,
+   "outputTokens": 965,
+   "promptPerSecond": 67,
+   "outputPerSecond": 10.6
   },
   {
-   "id": "us-fda-food-recalls-ln9h82",
-   "seconds": 106,
+   "id": "uk-fsa-alerts-hqyfkh",
+   "seconds": 67,
    "ok": true,
-   "title": "美國Post公司召回含禁用真菌Raw Shrooms兒童膠囊糖果",
-   "promptTokens": 520,
-   "outputTokens": 807,
-   "promptPerSecond": 39,
-   "outputPerSecond": 8.8
+   "title": "KIND格蘭諾拉麥片美國市場未標示過敏原遭召回",
+   "promptTokens": 387,
+   "outputTokens": 694,
+   "promptPerSecond": 65,
+   "outputPerSecond": 11.3
   },
   {
-   "id": "import-12928vq",
-   "seconds": 108,
+   "id": "us-fda-food-recalls-q3ge9c",
+   "seconds": 74,
    "ok": true,
-   "title": "美國 Flowers Foods 回收未標示牛奶過敏原的 Nature’s Own® 珩亞麵包",
-   "promptTokens": 573,
-   "outputTokens": 774,
-   "promptPerSecond": 37,
-   "outputPerSecond": 8.4
+   "title": "NUWATI HERBALS Toxaway 茶因可能含沙門氏菌召回美國多州",
+   "promptTokens": 302,
+   "outputTokens": 792,
+   "promptPerSecond": 66,
+   "outputPerSecond": 11.5
   }
  ]
 }
