@@ -1,32 +1,52 @@
 {
- "runAt": "2026-12-10T18:25:22.698Z",
+ "runAt": "2026-12-10T20:30:04.932Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 2,
+ "pendingBefore": 4,
  "pendingAfter": 0,
- "written": 2,
+ "written": 4,
  "failed": 0,
- "minutes": 4.1,
- "averageSeconds": 123,
+ "minutes": 8.3,
+ "averageSeconds": 125,
  "items": [
   {
-   "id": "udn-news-1jeof78",
-   "seconds": 130,
+   "id": "canada-cfia-recalls-88pe7s",
+   "seconds": 140,
    "ok": true,
-   "title": "新北食品營養午餐廠房疑鼠害 双北市府通報時序爭議",
-   "promptTokens": 772,
-   "outputTokens": 808,
-   "promptPerSecond": 25,
-   "outputPerSecond": 8.2
+   "title": "美國召回92噸雞肉維也納香腸，疑含中國來源雞粉",
+   "promptTokens": 964,
+   "outputTokens": 986,
+   "promptPerSecond": 39,
+   "outputPerSecond": 8.5
   },
   {
-   "id": "uk-fsa-alerts-hqyfkh",
-   "seconds": 116,
+   "id": "canada-cfia-recalls-l278n",
+   "seconds": 144,
    "ok": true,
-   "title": "KIND格蘭諾拉麥片美國市場未標示過敏原遭召回",
-   "promptTokens": 422,
-   "outputTokens": 815,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.3
+   "title": "美國Post公司召回含禁用真菌Raw Shrooms兒童膠囊糖果",
+   "promptTokens": 691,
+   "outputTokens": 1057,
+   "promptPerSecond": 38,
+   "outputPerSecond": 8.4
+  },
+  {
+   "id": "us-fda-food-recalls-ln9h82",
+   "seconds": 106,
+   "ok": true,
+   "title": "美國Post公司召回含禁用真菌Raw Shrooms兒童膠囊糖果",
+   "promptTokens": 520,
+   "outputTokens": 807,
+   "promptPerSecond": 39,
+   "outputPerSecond": 8.8
+  },
+  {
+   "id": "import-12928vq",
+   "seconds": 108,
+   "ok": true,
+   "title": "美國 Flowers Foods 回收未標示牛奶過敏原的 Nature’s Own® 珩亞麵包",
+   "promptTokens": 573,
+   "outputTokens": 774,
+   "promptPerSecond": 37,
+   "outputPerSecond": 8.4
   }
  ]
 }
