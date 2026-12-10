@@ -1,72 +1,32 @@
 {
- "runAt": "2026-12-10T16:36:46.727Z",
+ "runAt": "2026-12-10T18:25:22.698Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 6,
+ "pendingBefore": 2,
  "pendingAfter": 0,
- "written": 6,
+ "written": 2,
  "failed": 0,
- "minutes": 15,
- "averageSeconds": 150,
+ "minutes": 4.1,
+ "averageSeconds": 123,
  "items": [
   {
-   "id": "tfda-county-health-news-1fk0ohz",
-   "seconds": 216,
+   "id": "udn-news-1jeof78",
+   "seconds": 130,
    "ok": true,
-   "title": "台北市香菜、白蘿蔔等蔬果農藥超標事件",
-   "promptTokens": 1577,
-   "outputTokens": 947,
-   "promptPerSecond": 23,
-   "outputPerSecond": 6.5
-  },
-  {
-   "id": "setn-news-2pcywv",
-   "seconds": 136,
-   "ok": true,
-   "title": "新北稽查營業用桶裝沙拉油供應穩定，價格近兩月漲約1成",
-   "promptTokens": 616,
-   "outputTokens": 848,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.7
-  },
-  {
-   "id": "msn-taiwan-news-174qu5v",
-   "seconds": 147,
-   "ok": true,
-   "title": "新北食品營養午餐曝鼠害，雙北34校受影響",
-   "promptTokens": 823,
-   "outputTokens": 819,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.4
-  },
-  {
-   "id": "udn-news-ruhfjg",
-   "seconds": 169,
-   "ok": true,
-   "title": "苗栗校園午餐用油開學前稽查全數符合規範",
-   "promptTokens": 897,
-   "outputTokens": 922,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.2
-  },
-  {
-   "id": "setn-news-1cc9w3y",
-   "seconds": 118,
-   "ok": true,
-   "title": "長輩在餐廳追AI狗血短劇致噪音干擾，台灣",
-   "promptTokens": 648,
-   "outputTokens": 693,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.7
+   "title": "新北食品營養午餐廠房疑鼠害 双北市府通報時序爭議",
+   "promptTokens": 772,
+   "outputTokens": 808,
+   "promptPerSecond": 25,
+   "outputPerSecond": 8.2
   },
   {
    "id": "uk-fsa-alerts-hqyfkh",
    "seconds": 116,
    "ok": true,
-   "title": "KIND格蘭諾拉麥片美國市場未標示花生及穀物過敏原遭召回",
-   "promptTokens": 465,
-   "outputTokens": 766,
+   "title": "KIND格蘭諾拉麥片美國市場未標示過敏原遭召回",
+   "promptTokens": 422,
+   "outputTokens": 815,
    "promptPerSecond": 24,
-   "outputPerSecond": 7.9
+   "outputPerSecond": 8.3
   }
  ]
 }
