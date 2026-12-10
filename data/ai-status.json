@@ -1,42 +1,32 @@
 {
- "runAt": "2026-12-10T02:26:46.830Z",
+ "runAt": "2026-12-10T04:23:53.589Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 3,
+ "pendingBefore": 2,
  "pendingAfter": 0,
- "written": 3,
+ "written": 2,
  "failed": 0,
- "minutes": 5.5,
- "averageSeconds": 110,
+ "minutes": 2.7,
+ "averageSeconds": 83,
  "items": [
   {
-   "id": "canada-cfia-recalls-1d8x6am",
-   "seconds": 122,
+   "id": "yahoo-taiwan-news-1aq64ao",
+   "seconds": 100,
    "ok": true,
-   "title": "美國乳酪因李斯特菌污染召回，涉華盛頓與俄勒岡地區",
-   "promptTokens": 975,
-   "outputTokens": 786,
-   "promptPerSecond": 39,
-   "outputPerSecond": 8.7
+   "title": "新北食品供應雙北9校午餐發現鼠糞與啃咬痕跡",
+   "promptTokens": 1521,
+   "outputTokens": 774,
+   "promptPerSecond": 69,
+   "outputPerSecond": 10
   },
   {
-   "id": "canada-cfia-recalls-aucfjk",
-   "seconds": 123,
+   "id": "yahoo-taiwan-news-1h94mcb",
+   "seconds": 65,
    "ok": true,
-   "title": "美國Post公司召回Raw Shrooms兒童膠囊糖果，含禁用真菌Amanita muscaria",
-   "promptTokens": 689,
-   "outputTokens": 895,
-   "promptPerSecond": 38,
-   "outputPerSecond": 8.5
-  },
-  {
-   "id": "food-safety-news-ju7vnr",
-   "seconds": 85,
-   "ok": true,
-   "title": "愛爾蘭規劃食品衛生等級評分制度，尚處初期階段",
-   "promptTokens": 534,
-   "outputTokens": 646,
-   "promptPerSecond": 38,
-   "outputPerSecond": 9.1
+   "title": "新北食品營養午餐廠房發現鼠糞 雙北30校受影響",
+   "promptTokens": 342,
+   "outputTokens": 722,
+   "promptPerSecond": 68,
+   "outputPerSecond": 12.2
   }
  ]
 }
