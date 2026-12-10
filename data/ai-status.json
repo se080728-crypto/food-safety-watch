@@ -1,42 +1,52 @@
 {
- "runAt": "2026-12-09T22:28:46.538Z",
+ "runAt": "2026-12-10T00:30:03.004Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 3,
+ "pendingBefore": 4,
  "pendingAfter": 0,
- "written": 3,
+ "written": 4,
  "failed": 0,
- "minutes": 7.2,
- "averageSeconds": 144,
+ "minutes": 8.7,
+ "averageSeconds": 130,
  "items": [
   {
-   "id": "uk-fsa-alerts-1t7bxa0",
-   "seconds": 101,
+   "id": "import-yihfya",
+   "seconds": 184,
    "ok": true,
-   "title": "COOK牛肉產品未標示過敏原於英國宣布回收",
-   "promptTokens": 399,
-   "outputTokens": 624,
-   "promptPerSecond": 31,
-   "outputPerSecond": 7.1
+   "title": "美國乳酪因李斯特菌污染召回，涉華盛頓與俄勒岡地區",
+   "promptTokens": 1066,
+   "outputTokens": 1026,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.4
   },
   {
-   "id": "canada-cfia-recalls-aucfjk",
-   "seconds": 169,
+   "id": "canada-cfia-recalls-1wd95ty",
+   "seconds": 103,
    "ok": true,
    "title": "美國召回Raw Shrooms兒童膠囊糖果，含禁用真菌Amanita muscaria",
-   "promptTokens": 732,
-   "outputTokens": 872,
-   "promptPerSecond": 29,
-   "outputPerSecond": 6.1
+   "promptTokens": 555,
+   "outputTokens": 619,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.8
   },
   {
-   "id": "uk-fsa-alerts-zvwywj",
-   "seconds": 162,
+   "id": "international-food-news-zh-ewr5wv",
+   "seconds": 129,
    "ok": true,
-   "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
-   "promptTokens": 560,
-   "outputTokens": 894,
-   "promptPerSecond": 29,
-   "outputPerSecond": 6.3
+   "title": "英國Cloudwater精釀無酒精啤酒漏標麩質遭召回",
+   "promptTokens": 423,
+   "outputTokens": 883,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.9
+  },
+  {
+   "id": "food-safety-news-4irijg",
+   "seconds": 103,
+   "ok": true,
+   "title": "愛爾蘭規劃食品衛生等級評分制度，尚處初期階段",
+   "promptTokens": 713,
+   "outputTokens": 552,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.6
   }
  ]
 }
