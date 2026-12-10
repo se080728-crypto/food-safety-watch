@@ -1,32 +1,82 @@
 {
- "runAt": "2026-12-10T04:23:53.589Z",
+ "runAt": "2026-12-10T06:38:32.543Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 2,
+ "pendingBefore": 7,
  "pendingAfter": 0,
- "written": 2,
+ "written": 7,
  "failed": 0,
- "minutes": 2.7,
- "averageSeconds": 83,
+ "minutes": 17.5,
+ "averageSeconds": 150,
  "items": [
   {
-   "id": "yahoo-taiwan-news-1aq64ao",
-   "seconds": 100,
+   "id": "udn-news-1slaygd",
+   "seconds": 147,
    "ok": true,
-   "title": "新北食品供應雙北9校午餐發現鼠糞與啃咬痕跡",
-   "promptTokens": 1521,
-   "outputTokens": 774,
-   "promptPerSecond": 69,
-   "outputPerSecond": 10
+   "title": "調查局稽查台北等地食用油價格異動",
+   "promptTokens": 747,
+   "outputTokens": 851,
+   "promptPerSecond": 81,
+   "outputPerSecond": 6.2
   },
   {
-   "id": "yahoo-taiwan-news-1h94mcb",
-   "seconds": 65,
+   "id": "food-safety-news-1ivevvf",
+   "seconds": 138,
    "ok": true,
-   "title": "新北食品營養午餐廠房發現鼠糞 雙北30校受影響",
-   "promptTokens": 342,
-   "outputTokens": 722,
-   "promptPerSecond": 68,
-   "outputPerSecond": 12.2
+   "title": "美國生菜引發德國大腸桿菌疫情，涉沙門氏菌污染",
+   "promptTokens": 677,
+   "outputTokens": 771,
+   "promptPerSecond": 75,
+   "outputPerSecond": 6
+  },
+  {
+   "id": "uk-fsa-alerts-1t7bxa0",
+   "seconds": 148,
+   "ok": true,
+   "title": "英國與美國召回COOK牛肉紅酒肉醬未標示過敏原",
+   "promptTokens": 408,
+   "outputTokens": 904,
+   "promptPerSecond": 79,
+   "outputPerSecond": 6.3
+  },
+  {
+   "id": "uk-fsa-alerts-hqyfkh",
+   "seconds": 129,
+   "ok": true,
+   "title": "KIND格蘭諾拉麥片美國市場未標示過敏原遭召回",
+   "promptTokens": 397,
+   "outputTokens": 794,
+   "promptPerSecond": 78,
+   "outputPerSecond": 6.4
+  },
+  {
+   "id": "international-food-news-zh-1eiecqd",
+   "seconds": 184,
+   "ok": true,
+   "title": "英國Cloudwater無酒精啤酒漏標麩質遭召回",
+   "promptTokens": 837,
+   "outputTokens": 946,
+   "promptPerSecond": 67,
+   "outputPerSecond": 5.5
+  },
+  {
+   "id": "us-fda-food-recalls-ln9h82",
+   "seconds": 130,
+   "ok": true,
+   "title": "美國Post公司召回含禁用真菌Raw Shrooms兒童膠囊糖果",
+   "promptTokens": 534,
+   "outputTokens": 753,
+   "promptPerSecond": 71,
+   "outputPerSecond": 6.1
+  },
+  {
+   "id": "import-tgeadh",
+   "seconds": 172,
+   "ok": true,
+   "title": "美國召回兩款萵苣種子因沙門氏菌與大腸桿菌污染風險",
+   "promptTokens": 862,
+   "outputTokens": 882,
+   "promptPerSecond": 75,
+   "outputPerSecond": 5.5
   }
  ]
 }
