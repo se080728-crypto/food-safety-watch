@@ -1,52 +1,42 @@
 {
- "runAt": "2026-12-10T00:30:03.004Z",
+ "runAt": "2026-12-10T02:26:46.830Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 4,
+ "pendingBefore": 3,
  "pendingAfter": 0,
- "written": 4,
+ "written": 3,
  "failed": 0,
- "minutes": 8.7,
- "averageSeconds": 130,
+ "minutes": 5.5,
+ "averageSeconds": 110,
  "items": [
   {
-   "id": "import-yihfya",
-   "seconds": 184,
+   "id": "canada-cfia-recalls-1d8x6am",
+   "seconds": 122,
    "ok": true,
    "title": "美國乳酪因李斯特菌污染召回，涉華盛頓與俄勒岡地區",
-   "promptTokens": 1066,
-   "outputTokens": 1026,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.4
+   "promptTokens": 975,
+   "outputTokens": 786,
+   "promptPerSecond": 39,
+   "outputPerSecond": 8.7
   },
   {
-   "id": "canada-cfia-recalls-1wd95ty",
-   "seconds": 103,
+   "id": "canada-cfia-recalls-aucfjk",
+   "seconds": 123,
    "ok": true,
-   "title": "美國召回Raw Shrooms兒童膠囊糖果，含禁用真菌Amanita muscaria",
-   "promptTokens": 555,
-   "outputTokens": 619,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.8
+   "title": "美國Post公司召回Raw Shrooms兒童膠囊糖果，含禁用真菌Amanita muscaria",
+   "promptTokens": 689,
+   "outputTokens": 895,
+   "promptPerSecond": 38,
+   "outputPerSecond": 8.5
   },
   {
-   "id": "international-food-news-zh-ewr5wv",
-   "seconds": 129,
-   "ok": true,
-   "title": "英國Cloudwater精釀無酒精啤酒漏標麩質遭召回",
-   "promptTokens": 423,
-   "outputTokens": 883,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.9
-  },
-  {
-   "id": "food-safety-news-4irijg",
-   "seconds": 103,
+   "id": "food-safety-news-ju7vnr",
+   "seconds": 85,
    "ok": true,
    "title": "愛爾蘭規劃食品衛生等級評分制度，尚處初期階段",
-   "promptTokens": 713,
-   "outputTokens": 552,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.6
+   "promptTokens": 534,
+   "outputTokens": 646,
+   "promptPerSecond": 38,
+   "outputPerSecond": 9.1
   }
  ]
 }
