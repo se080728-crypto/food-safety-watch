@@ -1,82 +1,62 @@
 {
- "runAt": "2026-12-10T06:38:32.543Z",
+ "runAt": "2026-12-10T08:32:41.707Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 7,
+ "pendingBefore": 5,
  "pendingAfter": 0,
- "written": 7,
+ "written": 5,
  "failed": 0,
- "minutes": 17.5,
- "averageSeconds": 150,
+ "minutes": 11.4,
+ "averageSeconds": 137,
  "items": [
   {
-   "id": "udn-news-1slaygd",
-   "seconds": 147,
+   "id": "cti-news-17xizym",
+   "seconds": 153,
    "ok": true,
-   "title": "調查局稽查台北等地食用油價格異動",
-   "promptTokens": 747,
-   "outputTokens": 851,
-   "promptPerSecond": 81,
-   "outputPerSecond": 6.2
+   "title": "桃園竹北高雄火鍋店及市場蔬菜農藥超標事件",
+   "promptTokens": 823,
+   "outputTokens": 935,
+   "promptPerSecond": 25,
+   "outputPerSecond": 7.9
   },
   {
-   "id": "food-safety-news-1ivevvf",
-   "seconds": 138,
+   "id": "setn-news-19jmrs4",
+   "seconds": 157,
    "ok": true,
-   "title": "美國生菜引發德國大腸桿菌疫情，涉沙門氏菌污染",
-   "promptTokens": 677,
-   "outputTokens": 771,
-   "promptPerSecond": 75,
-   "outputPerSecond": 6
+   "title": "印度泰倫加納州棕櫚酒受污染引立百病毒5死，台灣疾管署發出醫界通函",
+   "promptTokens": 782,
+   "outputTokens": 906,
+   "promptPerSecond": 23,
+   "outputPerSecond": 7.4
   },
   {
-   "id": "uk-fsa-alerts-1t7bxa0",
-   "seconds": 148,
+   "id": "yahoo-taiwan-news-1obcgkd",
+   "seconds": 87,
    "ok": true,
-   "title": "英國與美國召回COOK牛肉紅酒肉醬未標示過敏原",
-   "promptTokens": 408,
-   "outputTokens": 904,
-   "promptPerSecond": 79,
-   "outputPerSecond": 6.3
+   "title": "生菜沙拉農藥檢驗未標示，家長疑慮栽培環境安全",
+   "promptTokens": 295,
+   "outputTokens": 626,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.4
   },
   {
    "id": "uk-fsa-alerts-hqyfkh",
-   "seconds": 129,
+   "seconds": 108,
    "ok": true,
    "title": "KIND格蘭諾拉麥片美國市場未標示過敏原遭召回",
-   "promptTokens": 397,
-   "outputTokens": 794,
-   "promptPerSecond": 78,
-   "outputPerSecond": 6.4
+   "promptTokens": 385,
+   "outputTokens": 746,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.2
   },
   {
-   "id": "international-food-news-zh-1eiecqd",
-   "seconds": 184,
-   "ok": true,
-   "title": "英國Cloudwater無酒精啤酒漏標麩質遭召回",
-   "promptTokens": 837,
-   "outputTokens": 946,
-   "promptPerSecond": 67,
-   "outputPerSecond": 5.5
-  },
-  {
-   "id": "us-fda-food-recalls-ln9h82",
-   "seconds": 130,
+   "id": "canada-cfia-recalls-aucfjk",
+   "seconds": 178,
    "ok": true,
    "title": "美國Post公司召回含禁用真菌Raw Shrooms兒童膠囊糖果",
-   "promptTokens": 534,
-   "outputTokens": 753,
-   "promptPerSecond": 71,
-   "outputPerSecond": 6.1
-  },
-  {
-   "id": "import-tgeadh",
-   "seconds": 172,
-   "ok": true,
-   "title": "美國召回兩款萵苣種子因沙門氏菌與大腸桿菌污染風險",
-   "promptTokens": 862,
-   "outputTokens": 882,
-   "promptPerSecond": 75,
-   "outputPerSecond": 5.5
+   "promptTokens": 692,
+   "outputTokens": 1080,
+   "promptPerSecond": 23,
+   "outputPerSecond": 7.3
   }
  ]
 }
