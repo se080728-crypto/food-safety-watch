@@ -1,22 +1,32 @@
 {
- "runAt": "2026-12-11T18:22:55.421Z",
+ "runAt": "2026-12-11T20:25:04.347Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 1,
+ "pendingBefore": 2,
  "pendingAfter": 0,
- "written": 1,
+ "written": 2,
  "failed": 0,
- "minutes": 1.7,
- "averageSeconds": 99,
+ "minutes": 3.7,
+ "averageSeconds": 112,
  "items": [
   {
-   "id": "canada-cfia-recalls-11zmx6z",
-   "seconds": 99,
+   "id": "international-food-news-zh-1djgpqx",
+   "seconds": 103,
    "ok": true,
-   "title": "美國召回偽裝USDA標章的牛肉與豬肉產品",
-   "promptTokens": 590,
-   "outputTokens": 815,
-   "promptPerSecond": 40,
-   "outputPerSecond": 9.6
+   "title": "多國禽肉禽蛋暫停輸港 因禽流感風險",
+   "promptTokens": 511,
+   "outputTokens": 701,
+   "promptPerSecond": 25,
+   "outputPerSecond": 8.4
+  },
+  {
+   "id": "canada-cfia-recalls-12fz66h",
+   "seconds": 120,
+   "ok": true,
+   "title": "英國與美國召回COOK牛肉紅酒肉醬未標示過敏原",
+   "promptTokens": 384,
+   "outputTokens": 850,
+   "promptPerSecond": 25,
+   "outputPerSecond": 8.1
   }
  ]
 }
