@@ -1,11 +1,14 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-10T22:25:29.612Z",
+ "generatedAt": "2026-12-11T00:31:14.373Z",
  "sourceUrls": [
   "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-58-2026",
   "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-54-2026-update-2",
   "https://recalls-rappels.canada.ca/en/alert-recall/amrit-brand-organic-natural-hing-recalled-due-undeclared-wheat",
   "https://rsams-drupal-nginx/en/alert-recall/amrit-brand-organic-natural-hing-recalled-due-undeclared-wheat",
+  "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-54-2026-update-1",
+  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
+  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abdallah-candies-issues-voluntary-recall-plain-chocolate-fudge-due-undeclared-allergen",
   "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-55-2026",
   "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/advanced-nutritional-supplements-llc-issues-nationwide-recall-pre-formance-black-due-undeclared-dmaa",
   "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-52-2026",
@@ -15,53 +18,52 @@
   "https://www.foodsafetynews.com/2026/09/flour-and-baking-mixes-recalled-because-of-wheat-gluten/",
   "https://www.foodsafetynews.com/2026/09/potato-chips-recalled-because-of-undeclared-soy/"
  ],
- "title": "KIND格蘭諾拉麥片美國市場未標示過敏原遭召回",
- "summary": "KIND格蘭諾拉麥片在美國因未標示花生及穀物過敏原遭召回，可能引發過敏反應。產品因未申報小麦導致加拿大與美國市場同步採取回收措施。",
+ "title": "KIND格蘭諾拉麥片美國與加拿大市場未標示過敏原遭召回",
+ "summary": "KIND格蘭諾拉麥片因未標示花生及穀物過敏原，在美國與加拿大同步召回，可能引發過敏反應，尤其對乳糜瀰漫病或穀物過敏者有風險。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "KIND格蘭諾拉麥片在美國市場因未標示花生及穀物過敏原被召回，可能導致過敏者出現過敏反應。加拿大食品檢驗局亦確認，部分產品未在標籤上申報小麥成分，觸發召回。公司主動發起回收行動，強調相關產品對有過敏或乳糜瀰漫症患者具風險。消費者被明確提醒，若對花生、小麥或穀物過敏，應避免食用。"
+   "body": "KIND格蘭諾拉麥片在美國與加拿大市場因未標示花生及穀物過敏原被召回，產品實際含有小麥，但標籤未申報此成分。此問題導致過敏者可能引發嚴重過敏反應，尤其對乳糜瀰漫病或穀物過敏者風險較高。召回由公司主動發起，並由加拿大與美國兩國食安單位確認後同步執行。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "召回範圍涵蓋美國與加拿大市場的KIND格蘭諾拉麥片，問題出在產品未標示花生與小麥等過敏原。加拿大官方指出，所有標籤未申報小麥的包裝均被納入召回。公司主動發起回收，並建議消費者勿食用相關產品，尤其對過敏或乳糜瀰漫症敏感者。官方資訊強調，所有處置進度以官方公告為準，未提供具體批次或有效日期。"
+   "body": "召回範圍涵蓋KIND格蘭諾拉麥片在美國與加拿大市場銷售之所有批次，問題核心為小麥成分未於標籤上明示。官方已明確警告消費者，若對小麥或花生過敏，應避免食用。加拿大食安局指出，所有未標示小麥的包裝均被列為召回產品，並要求消費者立即停止食用。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "企業供餐單位若使用該產品，可能面臨過敏風險，尤其在員工中有過敏史者。建議立即檢視目前供餐清單中是否包含KIND格蘭諾拉麥片，並評估替代品。職安與採購部門應確認供應商是否已更新標示，並加強過敏原標示稽核流程，避免類似事件重複發生。"
+   "body": "企業供餐單位若使用該產品，可能導致過敏風險擴大，特別是員工中存在乳糜瀰漫病或穀物過敏者。建議立即檢視目前供餐清單中是否包含此品項，並確認所有過敏原標示是否完整。若已使用，應立即停用並更換替代品，以確保員工用餐安全。"
   }
  ],
  "facts": {
   "products": [
-   "KIND格蘭諾拉麥片",
-   "Healthy Fit 相關食品產品"
+   "KIND格蘭諾拉麥片"
   ],
   "brands": [
-   "KIND",
-   "Healthy Fit"
+   "KIND"
   ],
   "batchNumbers": [],
   "expiryDates": [],
   "testResults": [],
   "locations": [
-   "美國"
+   "美國",
+   "加拿大"
   ]
  },
  "actions": [
   {
    "audience": "採購",
-   "title": "確認供應商是否已更新產品標示",
-   "detail": "請比對KIND格蘭諾拉麥片與Healthy Fit產品的過敏原標示是否完整，特別是花生與小麥是否明確標示。"
+   "title": "比對供應商產品標示",
+   "detail": "請比對KIND格蘭諾拉麥片的過敏原標示是否完整，特別確認是否標示小麥、花生等成分。"
   },
   {
    "audience": "職安／員工",
-   "title": "檢視現行供餐清單",
-   "detail": "請查核餐廳供餐中是否包含KIND或Healthy Fit產品，並評估是否有過敏風險。"
+   "title": "確認員工過敏狀況",
+   "detail": "請詢問員工餐廳是否有人對小麥或花生過敏，以評估是否需停用該產品。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "建立過敏原標示查核流程",
-   "detail": "建議建立定期稽核機制，確保所有供應食品均完整標示過敏原，避免類似事件發生。"
+   "title": "檢視供餐清單",
+   "detail": "立即檢查當前供餐品項中是否有KIND格蘭諾拉麥片，若有應立即停用並更換替代品。"
   }
  ]
 }
