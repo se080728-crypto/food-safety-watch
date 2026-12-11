@@ -1,42 +1,72 @@
 {
- "runAt": "2026-12-11T10:30:23.599Z",
+ "runAt": "2026-12-11T12:34:33.081Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 3,
+ "pendingBefore": 6,
  "pendingAfter": 0,
- "written": 3,
+ "written": 6,
  "failed": 0,
- "minutes": 9,
- "averageSeconds": 179,
+ "minutes": 12.8,
+ "averageSeconds": 128,
  "items": [
   {
-   "id": "tfda-county-health-news-1fk0ohz",
-   "seconds": 254,
+   "id": "canada-cfia-recalls-nwxzfb",
+   "seconds": 150,
    "ok": true,
-   "title": "台北市香菜、白蘿蔔等蔬果農藥超標事件",
-   "promptTokens": 1577,
-   "outputTokens": 1058,
-   "promptPerSecond": 34,
-   "outputPerSecond": 5.1
+   "title": "美國乳酪因李斯特菌污染召回，涉華盛頓與俄勒岡地區",
+   "promptTokens": 775,
+   "outputTokens": 908,
+   "promptPerSecond": 25,
+   "outputPerSecond": 7.7
   },
   {
-   "id": "setn-news-1nf7j5m",
-   "seconds": 153,
+   "id": "msn-taiwan-news-8q7kmz",
+   "seconds": 94,
    "ok": true,
-   "title": "紅燒牛肉麵湯底鈉超標，台灣青壯年男性日攝取量達3900毫克",
-   "promptTokens": 503,
-   "outputTokens": 872,
-   "promptPerSecond": 37,
-   "outputPerSecond": 6.3
+   "title": "中國餛飩店員工用狗屁股抹布擦檯面，品牌終止合作",
+   "promptTokens": 351,
+   "outputTokens": 644,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.1
+  },
+  {
+   "id": "canada-cfia-recalls-18iz3md",
+   "seconds": 133,
+   "ok": true,
+   "title": "美國Post公司召回含禁用真菌Raw Shrooms兒童膠囊糖果",
+   "promptTokens": 520,
+   "outputTokens": 851,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.7
   },
   {
    "id": "uk-fsa-alerts-hqyfkh",
-   "seconds": 131,
+   "seconds": 101,
    "ok": true,
    "title": "KIND格蘭諾拉麥片美加市場未標示過敏原遭召回",
    "promptTokens": 382,
-   "outputTokens": 786,
-   "promptPerSecond": 37,
-   "outputPerSecond": 6.6
+   "outputTokens": 694,
+   "promptPerSecond": 25,
+   "outputPerSecond": 8.1
+  },
+  {
+   "id": "uk-fsa-alerts-zvwywj",
+   "seconds": 115,
+   "ok": true,
+   "title": "美國 Flowers Foods 回收未標示牛奶過敏原的 Nature’s Own® 珩亞麵包",
+   "promptTokens": 523,
+   "outputTokens": 720,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.8
+  },
+  {
+   "id": "us-fda-food-recalls-q3ge9c",
+   "seconds": 175,
+   "ok": true,
+   "title": "NUWATI HERBALS Toxaway茶因潛藏沙門氏菌污染召回美國多州",
+   "promptTokens": 837,
+   "outputTokens": 987,
+   "promptPerSecond": 23,
+   "outputPerSecond": 7.1
   }
  ]
 }

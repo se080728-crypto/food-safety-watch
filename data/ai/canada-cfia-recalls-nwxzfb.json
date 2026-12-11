@@ -1,10 +1,12 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-11T05:57:25.098Z",
+ "generatedAt": "2026-12-11T12:24:14.740Z",
  "sourceUrls": [
   "https://recalls-rappels.canada.ca/en/alert-recall/fromage-au-village-brand-freshfun-fantastic-brand-and-fromagerie-taiga-brand-cheese-0",
+  "https://rsams-drupal-nginx/en/alert-recall/fromage-au-village-brand-freshfun-fantastic-brand-and-fromagerie-taiga-brand-cheese-0",
   "https://recalls-rappels.canada.ca/en/alert-recall/fromage-au-village-inc-brand-fleurs-ail-cheese-recalled-due-listeria-monocytogenes",
   "https://rsams-drupal-nginx/en/alert-recall/fromage-au-village-inc-brand-fleurs-ail-cheese-recalled-due-listeria-monocytogenes",
+  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/grand-strand-sandwich-company-recalls-lunch-box-bacon-egg-and-cheese-biscuit-lunch-box-jumbo-sausage",
   "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/la-ceiba-foods-latin-market-inc-recalls-cottage-cheese-products-because-possible-health-risk",
   "https://www.foodsafetynews.com/2026/12/cheese-recalled-in-canada-because-of-positive-test-for-listeria/",
   "https://www.foodsafetynews.com/2026/11/cheese-linked-to-swiss-listeria-infections/",
@@ -19,15 +21,15 @@
  "sections": [
   {
    "heading": "事件經過",
-   "body": "加拿大食品檢驗局於2026年12月5日及10日公告，美國兩家乳酪公司生產的產品因可能含有李斯特菌污染，已宣布召回。其中明確提及品牌「Le coeur du Village Fromage du Témiscamingue」生產的未熟化乳酪，批號範圍為N301至N362，生產日期為2026年8月18日至2026年10月5日，有效期限為2027年3月21日至2027年10月6日。此事件被歸類為乳酪產品因李斯特菌污染風險宣布回收，可能對高風險族群造成嚴重健康風險。"
+   "body": "加拿大食品檢驗局於2026年12月宣布，一批來自美國的乳酪產品因檢測出李斯特菌污染而被召回。該產品為法語品牌Le coeur du Village Fromage du Témiscamingue生產的未熟化乳酪，生產批次範圍為N301至N362，生產日期介於2026年10月18日至2026年10月5日，有效日期為2027年3月21日至2027年10月6日。此事件被歸類為高風險食品安全事件，可能對特定族群造成健康危害。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "召回產品為來自美國的「Le coeur du Village Fromage du Témiscamingue」未熟化乳酪，批號N301至N362，生產日期介於2026年8月18日至10月5日，有效日期至2027年3月21日至10月6日，影響地區包括華盛頓與俄勒岡，部分資訊亦提及馬里蘭與維吉尼亞。官方已明確要求不得消費、使用、銷售或分發該產品，並強調所有相關單位應依公告執行處置。"
+   "body": "召回範圍明確為Le coeur du Village Fromage du Témiscamingue品牌的未熟化乳酪，批次號碼為N301至N362，生產日期為2026年10月18日至10月5日，有效日期為2027年3月21日至10月6日。加拿大食品檢驗局已下令禁止消費、使用、銷售、供應或分發該產品，並建議相關業者立即停止使用與分發，以防止風險擴散。目前官方尚未公布進一步的檢驗結果或具體傷害案例，但強調高風險族群需特別注意。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "企業供餐單位若曾採購或使用上述乳酪產品，需立即停止使用並徹底檢查供應鏈，特別是涉及高風險族群如長者、孕婦或免疫功能低下者之餐點。餐廳與採購部門應立即核對現存庫存與供應商資料，確認是否有相關批次產品流入，並主動聯繫供應商取得更新資訊，以避免員工或顧客暴露於潛在健康風險中。"
+   "body": "此召回事件可能影響企業供餐單位，尤其是涉及美國乳酪作為食材的餐廳或食堂。若企業採購或供應鏈中包含上述批次產品，將需立即停用並進行清查。員工餐廳應檢視菜單與食材清單，確認是否使用該品牌乳酪，並加強對高風險族群（如長者、孕婦、免疫低下者）的飲食警示。職安與採購部門需與供應商確認產品來源與批次，以確保供餐安全，避免潛在健康風險。"
   }
  ],
  "facts": {
@@ -38,28 +40,23 @@
   "batchNumbers": [],
   "expiryDates": [],
   "testResults": [],
-  "locations": [
-   "華盛頓",
-   "俄勒岡",
-   "馬里蘭",
-   "維吉尼亞"
-  ]
+  "locations": []
  },
  "actions": [
   {
    "audience": "採購",
-   "title": "比對供應商提供的乳酪產品批次與批號",
-   "detail": "請比對所有來自美國的乳酪供應商，確認其產品批號是否落在N301至N362範圍內，並確認是否有類似品牌或品項的產品流入。"
+   "title": "比對供應商提供的乳酪產品批次與品牌",
+   "detail": "請確認所有採購的乳酪產品是否為Le coeur du Village Fromage du Témiscamingue品牌，批次號碼是否在N301至N362之間，並立即停用相關批次。"
   },
   {
    "audience": "職安／員工",
-   "title": "檢查餐廳現有餐點與原料使用記錄",
-   "detail": "請查核員工餐廳近期菜單與原料使用記錄，確認是否有使用上述被召回的乳酪產品，並立即下架或更換相關食材。"
+   "title": "檢視供餐菜單與食材清單",
+   "detail": "請核對員工餐廳或食堂的菜單，確認是否使用該品牌乳酪，並對高風險族群提供飲食警示。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "主動聯繫供應商索取更新資訊",
-   "detail": "請主動詢問供應商是否已收到加拿大食品檢驗局公告，並確認其產品是否涉及召回範圍，以確保供餐安全。"
+   "title": "立即停止使用並通知供應商",
+   "detail": "若發現使用該產品，應立即停止供應，並通知供應商與當地食品檢驗單位，以確保風險管控。"
   }
  ]
 }
