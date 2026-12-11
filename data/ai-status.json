@@ -1,32 +1,22 @@
 {
- "runAt": "2026-12-11T05:59:22.855Z",
+ "runAt": "2026-12-11T06:22:44.804Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 2,
+ "pendingBefore": 1,
  "pendingAfter": 0,
- "written": 2,
+ "written": 1,
  "failed": 0,
- "minutes": 4,
- "averageSeconds": 121,
+ "minutes": 1.5,
+ "averageSeconds": 92,
  "items": [
   {
-   "id": "canada-cfia-recalls-nwxzfb",
-   "seconds": 123,
+   "id": "international-food-news-zh-s149ih",
+   "seconds": 92,
    "ok": true,
-   "title": "美國乳酪因李斯特菌污染召回，涉華盛頓與俄勒岡地區",
-   "promptTokens": 800,
-   "outputTokens": 911,
-   "promptPerSecond": 40,
-   "outputPerSecond": 8.9
-  },
-  {
-   "id": "food-safety-news-1fjec54",
-   "seconds": 118,
-   "ok": true,
-   "title": "美國生菜涉沙門氏菌污染，德國與立陶宛報告病例",
-   "promptTokens": 785,
-   "outputTokens": 815,
-   "promptPerSecond": 38,
-   "outputPerSecond": 8.4
+   "title": "印度散裝食用油維生素D過量致腎傷害",
+   "promptTokens": 718,
+   "outputTokens": 781,
+   "promptPerSecond": 60,
+   "outputPerSecond": 9.7
   }
  ]
 }
