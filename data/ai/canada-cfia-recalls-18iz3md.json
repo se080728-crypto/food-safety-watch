@@ -1,8 +1,9 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-11T22:26:52.880Z",
+ "generatedAt": "2026-12-11T23:39:09.609Z",
  "sourceUrls": [
   "https://recalls-rappels.canada.ca/en/alert-recall/cold-grind-brand-organic-turmeric-powder-recalled-due-non-permitted-colour",
+  "https://recalls-rappels.canada.ca/en/alert-recall/quoriom-brand-probiotics-honey-herb-recalled-due-yeast-and-mold",
   "https://rsams-drupal-nginx/en/alert-recall/cold-grind-brand-organic-turmeric-powder-recalled-due-non-permitted-colour",
   "https://rsams-drupal-nginx/en/alert-recall/quoriom-brand-probiotics-honey-herb-recalled-due-yeast-and-mold",
   "https://recalls-rappels.canada.ca/en/alert-recall/various-brands-walnuts-recalled-due-shell-fragments",
@@ -31,31 +32,37 @@
   "https://www.foodsafetynews.com/2026/08/the-last-mile-of-a-food-safety-recall-it-is-not-complete-until-consumers-are-protected/",
   "https://www.foodsafetynews.com/2026/08/bread-recalled-after-pallet-nail-found-in-product/"
  ],
- "title": "美國Post公司召回含禁用真菌Amanita muscaria兒童膠囊糖果",
- "summary": "加拿大食品檢驗局宣布美國Post公司召回兒童膠囊糖果，因含禁用真菌Amanita muscaria，可能引發頭暈至昏迷等中毒症狀，已下令停止銷售與供應。",
+ "title": "美國Post公司召回含禁用真菌兒童膠囊糖果，加拿大發佈公告",
+ "summary": "加拿大食品檢驗局宣布美國Post公司召回含禁用真菌Amanita muscaria的兒童膠囊糖果，可能引發頭暈至昏迷等中毒症狀，已下令停止銷售與供應。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "加拿大食品檢驗局於2026年12月10日宣布，美國Post公司因兒童膠囊糖果中檢出禁用真菌Amanita muscaria，存在食品安全風險，已發出召回通知。該真菌可能導致食用者出現頭暈、意識模糊至昏迷等嚴重中毒症狀，因此要求所有相關單位不得使用、銷售、供應或分發此產品。事件已由官方正式確認，並強調消費者應避免接觸此類食品。"
+   "body": "加拿大食品檢驗局於2026年12月10日宣布，美國Post公司因兒童膠囊糖果中檢出禁用真菌Amanita muscaria，存在食品安全風險，已下令全面停止銷售與供應。該真菌可能導致頭暈、昏迷等中毒症狀，對兒童尤其危險。相關產品被列為高風險，所有相關單位需立即停止使用、銷售或分發。此事件為國際食品安全公告，由加拿大官方發布，並強調消費者與供應商應依公告內容採取行動。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "召回產品為美國Post公司生產的兒童膠囊糖果，因含有被禁用的真菌Amanita muscaria，被列為高風險食品。加拿大食品檢驗局已明確要求停止所有銷售與分發行為，並建議相關供應商與零售商立即下架。官方提供公眾諮詢管道，包括電話1-613-773-2342與電子郵件information@inspection.gc.ca，以協助追蹤與確認產品流向。目前仍以原始公告為準，進一步資訊將持續更新。"
+   "body": "召回產品為美國Post公司生產的兒童膠囊糖果，因含有禁用真菌Amanita muscaria，可能引發嚴重健康風險。官方列出的批號包括LOT# 260916-099d (C1)、(C2)、260916-099e (C1)、(C2)，有效日期皆為10-30-2027。此外，另一產品Quoriom+品牌益生菌蜂蜜草本產品也因酵母與霉菌問題被召回，但此與Amanita muscaria事件無直接關聯。官方已下令所有相關渠道停止銷售與供應，並提供公眾查詢電話與電子郵件以獲取進一步資訊。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "企業若在員工餐廳或供餐系統中使用此類產品，可能面臨食品安全違規風險，甚至引發職安事件。建議立即檢視供餐單中是否包含Post公司生產的兒童膠囊糖果，並暫停相關品項的使用與供應。同時應加強對供應商的來源追蹤，確認是否涉及此批次產品，以避免潛在健康危害與法律責任。"
+   "body": "企業採購與員工餐廳若曾採購或供應該產品，需立即停止使用並確認供應鏈中是否有相關批次。職安人員應評估員工接觸風險，特別是兒童或有健康敏感群體，並加強食品安全風險評估。建議立即與供應商確認產品來源、批號與有效日期，並建立對類似禁用物質的檢測標準，以避免未來類似事件發生。"
   }
  ],
  "facts": {
-  "products": [
-   "兒童膠囊糖果"
-  ],
+  "products": [],
   "brands": [
-   "Post"
+   "Post",
+   "Quoriom+"
   ],
-  "batchNumbers": [],
-  "expiryDates": [],
+  "batchNumbers": [
+   "260916-099d (C1)",
+   "260916-099d (C2)",
+   "260916-099e (C1)",
+   "260916-099e (C2)"
+  ],
+  "expiryDates": [
+   "10-30-2027"
+  ],
   "testResults": [],
   "locations": [
    "加拿大"
@@ -65,17 +72,17 @@
   {
    "audience": "採購",
    "title": "比對供應商產品清單",
-   "detail": "請比對所有供應商提供的產品目錄，確認是否包含美國Post公司生產的兒童膠囊糖果。"
+   "detail": "立即比對Post公司兒童膠囊糖果的產品名稱、批號與有效日期，確認是否有260916-099d或260916-099e批次的產品在供應清單中。"
   },
   {
    "audience": "職安／員工",
-   "title": "確認供餐內容",
-   "detail": "請詢問餐廳團隊，當前供餐中是否有使用Post公司兒童膠囊糖果，並立即下架可疑品項。"
+   "title": "確認供應鏈中是否含禁用真菌",
+   "detail": "詢問供應商是否曾使用或處理過Amanita muscaria等禁用真菌，並確認相關產品的原料與製程是否符合食品安全標準。"
   },
   {
-   "audience": "採購",
-   "title": "聯絡供應商確認來源",
-   "detail": "請向Post公司供應商詢問產品原料來源與是否曾使用禁用真菌Amanita muscaria。"
+   "audience": "餐廳／團膳",
+   "title": "檢視供餐清單",
+   "detail": "全面檢查近期供餐單中是否有Post公司兒童膠囊糖果或相關產品，若存在，立即停用並通知相關單位。"
   }
  ]
 }
