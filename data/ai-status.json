@@ -1,22 +1,62 @@
 {
- "runAt": "2026-12-11T06:22:44.804Z",
+ "runAt": "2026-12-11T08:29:41.863Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 1,
+ "pendingBefore": 5,
  "pendingAfter": 0,
- "written": 1,
+ "written": 5,
  "failed": 0,
- "minutes": 1.5,
- "averageSeconds": 92,
+ "minutes": 8.5,
+ "averageSeconds": 102,
  "items": [
   {
-   "id": "international-food-news-zh-s149ih",
-   "seconds": 92,
+   "id": "udn-news-lh3clm",
+   "seconds": 101,
    "ok": true,
-   "title": "印度散裝食用油維生素D過量致腎傷害",
-   "promptTokens": 718,
-   "outputTokens": 781,
-   "promptPerSecond": 60,
-   "outputPerSecond": 9.7
+   "title": "餐廳要求顧客收餐盤引發網友爭議",
+   "promptTokens": 791,
+   "outputTokens": 575,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.6
+  },
+  {
+   "id": "cti-news-sppj7q",
+   "seconds": 115,
+   "ok": true,
+   "title": "牛肉麵湯底與滷味醬汁鈉含量偏高 台灣外食問題",
+   "promptTokens": 449,
+   "outputTokens": 803,
+   "promptPerSecond": 22,
+   "outputPerSecond": 8.6
+  },
+  {
+   "id": "international-food-news-zh-13eefhw",
+   "seconds": 82,
+   "ok": true,
+   "title": "中國餛飩店員工用狗屁股抹布擦檯面，品牌終止合作",
+   "promptTokens": 200,
+   "outputTokens": 664,
+   "promptPerSecond": 22,
+   "outputPerSecond": 9.1
+  },
+  {
+   "id": "international-food-news-zh-1cc56tp",
+   "seconds": 100,
+   "ok": true,
+   "title": "美國進口食品下架不等於召回 食安機制差異說明",
+   "promptTokens": 467,
+   "outputTokens": 655,
+   "promptPerSecond": 21,
+   "outputPerSecond": 8.5
+  },
+  {
+   "id": "uk-fsa-alerts-hqyfkh",
+   "seconds": 114,
+   "ok": true,
+   "title": "KIND格蘭諾拉麥片美加市場未標示過敏原遭召回",
+   "promptTokens": 414,
+   "outputTokens": 806,
+   "promptPerSecond": 22,
+   "outputPerSecond": 8.5
   }
  ]
 }
