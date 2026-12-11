@@ -1,72 +1,52 @@
 {
- "runAt": "2026-12-11T00:36:16.104Z",
+ "runAt": "2026-12-11T02:30:01.005Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 6,
+ "pendingBefore": 4,
  "pendingAfter": 0,
- "written": 6,
+ "written": 4,
  "failed": 0,
- "minutes": 15,
- "averageSeconds": 151,
+ "minutes": 8.8,
+ "averageSeconds": 133,
  "items": [
   {
    "id": "cti-news-1fwysfp",
-   "seconds": 187,
+   "seconds": 132,
    "ok": true,
    "title": "台灣稽查大桶食用油價格異常與囤貨疑慮",
-   "promptTokens": 1264,
-   "outputTokens": 848,
-   "promptPerSecond": 37,
-   "outputPerSecond": 5.6
-  },
-  {
-   "id": "canada-cfia-recalls-18iz3md",
-   "seconds": 142,
-   "ok": true,
-   "title": "美國Post公司召回含禁用真菌Raw Shrooms兒童膠囊糖果",
-   "promptTokens": 520,
-   "outputTokens": 796,
-   "promptPerSecond": 37,
-   "outputPerSecond": 6.3
-  },
-  {
-   "id": "international-food-news-zh-4kurox",
-   "seconds": 157,
-   "ok": true,
-   "title": "美國召回186萬箱受李斯特菌污染早餐比司吉產品",
-   "promptTokens": 453,
-   "outputTokens": 917,
-   "promptPerSecond": 37,
-   "outputPerSecond": 6.3
+   "promptTokens": 870,
+   "outputTokens": 743,
+   "promptPerSecond": 83,
+   "outputPerSecond": 6.1
   },
   {
    "id": "uk-fsa-alerts-hqyfkh",
-   "seconds": 115,
+   "seconds": 129,
    "ok": true,
-   "title": "KIND格蘭諾拉麥片美國與加拿大市場未標示過敏原遭召回",
-   "promptTokens": 391,
-   "outputTokens": 682,
-   "promptPerSecond": 36,
-   "outputPerSecond": 6.6
+   "title": "KIND格蘭諾拉麥片美國加拿大市場未標示過敏原遭召回",
+   "promptTokens": 423,
+   "outputTokens": 783,
+   "promptPerSecond": 77,
+   "outputPerSecond": 6.4
   },
   {
    "id": "uk-fsa-alerts-zvwywj",
-   "seconds": 127,
+   "seconds": 140,
    "ok": true,
    "title": "美國 Flowers Foods 回收未標示牛奶過敏原的 Nature’s Own® 珩亞麵包",
-   "promptTokens": 540,
-   "outputTokens": 697,
-   "promptPerSecond": 36,
-   "outputPerSecond": 6.3
+   "promptTokens": 456,
+   "outputTokens": 837,
+   "promptPerSecond": 79,
+   "outputPerSecond": 6.2
   },
   {
-   "id": "us-fda-food-recalls-q3ge9c",
-   "seconds": 175,
+   "id": "us-fda-food-recalls-ln9h82",
+   "seconds": 129,
    "ok": true,
-   "title": "NUWATI HERBALS Toxaway 茶因可能含沙門氏菌召回美國多州",
-   "promptTokens": 866,
-   "outputTokens": 850,
-   "promptPerSecond": 36,
-   "outputPerSecond": 5.7
+   "title": "美國Post公司召回含禁用真菌Raw Shrooms兒童膠囊糖果",
+   "promptTokens": 442,
+   "outputTokens": 778,
+   "promptPerSecond": 81,
+   "outputPerSecond": 6.3
   }
  ]
 }
