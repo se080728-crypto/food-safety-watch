@@ -1,42 +1,32 @@
 {
- "runAt": "2026-12-11T04:25:21.959Z",
+ "runAt": "2026-12-11T05:59:22.855Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 3,
+ "pendingBefore": 2,
  "pendingAfter": 0,
- "written": 3,
+ "written": 2,
  "failed": 0,
- "minutes": 4.2,
- "averageSeconds": 84,
+ "minutes": 4,
+ "averageSeconds": 121,
  "items": [
   {
-   "id": "international-food-news-zh-l5gwgy",
-   "seconds": 103,
+   "id": "canada-cfia-recalls-nwxzfb",
+   "seconds": 123,
    "ok": true,
-   "title": "麥當勞生鮮洋蔥引大腸桿菌疫情 芝加哥供應鏈啟動急回收",
-   "promptTokens": 1040,
-   "outputTokens": 907,
-   "promptPerSecond": 62,
-   "outputPerSecond": 10.5
+   "title": "美國乳酪因李斯特菌污染召回，涉華盛頓與俄勒岡地區",
+   "promptTokens": 800,
+   "outputTokens": 911,
+   "promptPerSecond": 40,
+   "outputPerSecond": 8.9
   },
   {
-   "id": "canada-cfia-recalls-18iz3md",
-   "seconds": 85,
+   "id": "food-safety-news-1fjec54",
+   "seconds": 118,
    "ok": true,
-   "title": "美國Post公司召回含禁用真菌Raw Shrooms兒童膠囊糖果",
-   "promptTokens": 519,
-   "outputTokens": 837,
-   "promptPerSecond": 60,
-   "outputPerSecond": 11
-  },
-  {
-   "id": "uk-fsa-alerts-hqyfkh",
-   "seconds": 65,
-   "ok": true,
-   "title": "KIND格蘭諾拉麥片美加市場未標示過敏原遭召回",
-   "promptTokens": 400,
-   "outputTokens": 676,
-   "promptPerSecond": 61,
-   "outputPerSecond": 11.5
+   "title": "美國生菜涉沙門氏菌污染，德國與立陶宛報告病例",
+   "promptTokens": 785,
+   "outputTokens": 815,
+   "promptPerSecond": 38,
+   "outputPerSecond": 8.4
   }
  ]
 }
