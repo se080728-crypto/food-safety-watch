@@ -1,62 +1,42 @@
 {
- "runAt": "2026-12-11T08:29:41.863Z",
+ "runAt": "2026-12-11T10:30:23.599Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 5,
+ "pendingBefore": 3,
  "pendingAfter": 0,
- "written": 5,
+ "written": 3,
  "failed": 0,
- "minutes": 8.5,
- "averageSeconds": 102,
+ "minutes": 9,
+ "averageSeconds": 179,
  "items": [
   {
-   "id": "udn-news-lh3clm",
-   "seconds": 101,
+   "id": "tfda-county-health-news-1fk0ohz",
+   "seconds": 254,
    "ok": true,
-   "title": "餐廳要求顧客收餐盤引發網友爭議",
-   "promptTokens": 791,
-   "outputTokens": 575,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.6
+   "title": "台北市香菜、白蘿蔔等蔬果農藥超標事件",
+   "promptTokens": 1577,
+   "outputTokens": 1058,
+   "promptPerSecond": 34,
+   "outputPerSecond": 5.1
   },
   {
-   "id": "cti-news-sppj7q",
-   "seconds": 115,
+   "id": "setn-news-1nf7j5m",
+   "seconds": 153,
    "ok": true,
-   "title": "牛肉麵湯底與滷味醬汁鈉含量偏高 台灣外食問題",
-   "promptTokens": 449,
-   "outputTokens": 803,
-   "promptPerSecond": 22,
-   "outputPerSecond": 8.6
-  },
-  {
-   "id": "international-food-news-zh-13eefhw",
-   "seconds": 82,
-   "ok": true,
-   "title": "中國餛飩店員工用狗屁股抹布擦檯面，品牌終止合作",
-   "promptTokens": 200,
-   "outputTokens": 664,
-   "promptPerSecond": 22,
-   "outputPerSecond": 9.1
-  },
-  {
-   "id": "international-food-news-zh-1cc56tp",
-   "seconds": 100,
-   "ok": true,
-   "title": "美國進口食品下架不等於召回 食安機制差異說明",
-   "promptTokens": 467,
-   "outputTokens": 655,
-   "promptPerSecond": 21,
-   "outputPerSecond": 8.5
+   "title": "紅燒牛肉麵湯底鈉超標，台灣青壯年男性日攝取量達3900毫克",
+   "promptTokens": 503,
+   "outputTokens": 872,
+   "promptPerSecond": 37,
+   "outputPerSecond": 6.3
   },
   {
    "id": "uk-fsa-alerts-hqyfkh",
-   "seconds": 114,
+   "seconds": 131,
    "ok": true,
    "title": "KIND格蘭諾拉麥片美加市場未標示過敏原遭召回",
-   "promptTokens": 414,
-   "outputTokens": 806,
-   "promptPerSecond": 22,
-   "outputPerSecond": 8.5
+   "promptTokens": 382,
+   "outputTokens": 786,
+   "promptPerSecond": 37,
+   "outputPerSecond": 6.6
   }
  ]
 }
