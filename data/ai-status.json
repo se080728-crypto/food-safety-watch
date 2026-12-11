@@ -1,52 +1,42 @@
 {
- "runAt": "2026-12-11T02:30:01.005Z",
+ "runAt": "2026-12-11T04:25:21.959Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 4,
+ "pendingBefore": 3,
  "pendingAfter": 0,
- "written": 4,
+ "written": 3,
  "failed": 0,
- "minutes": 8.8,
- "averageSeconds": 133,
+ "minutes": 4.2,
+ "averageSeconds": 84,
  "items": [
   {
-   "id": "cti-news-1fwysfp",
-   "seconds": 132,
+   "id": "international-food-news-zh-l5gwgy",
+   "seconds": 103,
    "ok": true,
-   "title": "台灣稽查大桶食用油價格異常與囤貨疑慮",
-   "promptTokens": 870,
-   "outputTokens": 743,
-   "promptPerSecond": 83,
-   "outputPerSecond": 6.1
+   "title": "麥當勞生鮮洋蔥引大腸桿菌疫情 芝加哥供應鏈啟動急回收",
+   "promptTokens": 1040,
+   "outputTokens": 907,
+   "promptPerSecond": 62,
+   "outputPerSecond": 10.5
+  },
+  {
+   "id": "canada-cfia-recalls-18iz3md",
+   "seconds": 85,
+   "ok": true,
+   "title": "美國Post公司召回含禁用真菌Raw Shrooms兒童膠囊糖果",
+   "promptTokens": 519,
+   "outputTokens": 837,
+   "promptPerSecond": 60,
+   "outputPerSecond": 11
   },
   {
    "id": "uk-fsa-alerts-hqyfkh",
-   "seconds": 129,
+   "seconds": 65,
    "ok": true,
-   "title": "KIND格蘭諾拉麥片美國加拿大市場未標示過敏原遭召回",
-   "promptTokens": 423,
-   "outputTokens": 783,
-   "promptPerSecond": 77,
-   "outputPerSecond": 6.4
-  },
-  {
-   "id": "uk-fsa-alerts-zvwywj",
-   "seconds": 140,
-   "ok": true,
-   "title": "美國 Flowers Foods 回收未標示牛奶過敏原的 Nature’s Own® 珩亞麵包",
-   "promptTokens": 456,
-   "outputTokens": 837,
-   "promptPerSecond": 79,
-   "outputPerSecond": 6.2
-  },
-  {
-   "id": "us-fda-food-recalls-ln9h82",
-   "seconds": 129,
-   "ok": true,
-   "title": "美國Post公司召回含禁用真菌Raw Shrooms兒童膠囊糖果",
-   "promptTokens": 442,
-   "outputTokens": 778,
-   "promptPerSecond": 81,
-   "outputPerSecond": 6.3
+   "title": "KIND格蘭諾拉麥片美加市場未標示過敏原遭召回",
+   "promptTokens": 400,
+   "outputTokens": 676,
+   "promptPerSecond": 61,
+   "outputPerSecond": 11.5
   }
  ]
 }
