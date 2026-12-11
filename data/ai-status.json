@@ -1,32 +1,62 @@
 {
- "runAt": "2026-12-11T20:25:04.347Z",
+ "runAt": "2026-12-11T22:28:03.209Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 2,
+ "pendingBefore": 5,
  "pendingAfter": 0,
- "written": 2,
+ "written": 5,
  "failed": 0,
- "minutes": 3.7,
- "averageSeconds": 112,
+ "minutes": 6.9,
+ "averageSeconds": 83,
  "items": [
   {
-   "id": "international-food-news-zh-1djgpqx",
-   "seconds": 103,
+   "id": "tfda-county-health-news-1fk0ohz",
+   "seconds": 125,
    "ok": true,
-   "title": "多國禽肉禽蛋暫停輸港 因禽流感風險",
-   "promptTokens": 511,
-   "outputTokens": 701,
-   "promptPerSecond": 25,
-   "outputPerSecond": 8.4
+   "title": "台北市香菜、白蘿蔔等蔬果農藥超標事件",
+   "promptTokens": 1577,
+   "outputTokens": 1008,
+   "promptPerSecond": 66,
+   "outputPerSecond": 10.1
   },
   {
-   "id": "canada-cfia-recalls-12fz66h",
-   "seconds": 120,
+   "id": "canada-cfia-recalls-11zmx6z",
+   "seconds": 82,
    "ok": true,
    "title": "英國與美國召回COOK牛肉紅酒肉醬未標示過敏原",
-   "promptTokens": 384,
-   "outputTokens": 850,
-   "promptPerSecond": 25,
-   "outputPerSecond": 8.1
+   "promptTokens": 509,
+   "outputTokens": 844,
+   "promptPerSecond": 69,
+   "outputPerSecond": 11.6
+  },
+  {
+   "id": "canada-cfia-recalls-1o1k8k0",
+   "seconds": 76,
+   "ok": true,
+   "title": "美國Sierra Nevada乳酪因大腸桿菌O26:H11污染宣布回收",
+   "promptTokens": 784,
+   "outputTokens": 743,
+   "promptPerSecond": 68,
+   "outputPerSecond": 11.5
+  },
+  {
+   "id": "canada-cfia-recalls-18iz3md",
+   "seconds": 61,
+   "ok": true,
+   "title": "美國Post公司召回含禁用真菌Amanita muscaria兒童膠囊糖果",
+   "promptTokens": 465,
+   "outputTokens": 671,
+   "promptPerSecond": 71,
+   "outputPerSecond": 12.3
+  },
+  {
+   "id": "international-food-news-zh-vrjs4b",
+   "seconds": 70,
+   "ok": true,
+   "title": "中國拒收厄瓜多白蝦 因焦亞硫酸鈉殘留過高",
+   "promptTokens": 441,
+   "outputTokens": 785,
+   "promptPerSecond": 73,
+   "outputPerSecond": 12.3
   }
  ]
 }
