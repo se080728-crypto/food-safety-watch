@@ -1,82 +1,52 @@
 {
- "runAt": "2026-12-12T04:36:25.380Z",
+ "runAt": "2026-12-12T06:29:04.096Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 7,
+ "pendingBefore": 4,
  "pendingAfter": 0,
- "written": 7,
+ "written": 4,
  "failed": 0,
- "minutes": 15.1,
- "averageSeconds": 129,
+ "minutes": 8,
+ "averageSeconds": 120,
  "items": [
   {
-   "id": "international-food-news-zh-og6fr",
-   "seconds": 216,
+   "id": "international-food-news-zh-1yp4lk7",
+   "seconds": 88,
    "ok": true,
-   "title": "美國召回186萬箱李斯特菌污染早餐比司吉產品",
-   "promptTokens": 1554,
-   "outputTokens": 1046,
-   "promptPerSecond": 23,
+   "title": "Costco加拿大召回黑蒜芝士涉李斯特菌污染",
+   "promptTokens": 459,
+   "outputTokens": 575,
+   "promptPerSecond": 84,
    "outputPerSecond": 7
   },
   {
-   "id": "us-fda-food-recalls-v98ivr",
-   "seconds": 155,
-   "ok": true,
-   "title": "NUWATI HERBALS 多種種子及茶因潛藏沙門氏菌污染召回美國",
-   "promptTokens": 858,
-   "outputTokens": 911,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.7
-  },
-  {
    "id": "canada-cfia-recalls-30vxqs",
-   "seconds": 98,
-   "ok": true,
-   "title": "KIND格蘭諾拉麥片未標示穀物過敏原遭美國召回",
-   "promptTokens": 353,
-   "outputTokens": 721,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.7
-  },
-  {
-   "id": "canada-cfia-recalls-4k3x7q",
-   "seconds": 102,
+   "seconds": 107,
    "ok": true,
    "title": "KIND格蘭諾拉麥片未標示花生過敏原遭美國市場召回",
-   "promptTokens": 447,
-   "outputTokens": 703,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.5
+   "promptTokens": 458,
+   "outputTokens": 637,
+   "promptPerSecond": 75,
+   "outputPerSecond": 6.3
   },
   {
-   "id": "canada-cfia-recalls-12fz66h",
-   "seconds": 113,
+   "id": "canada-cfia-recalls-11zmx6z",
+   "seconds": 124,
    "ok": true,
    "title": "英國與美國召回COOK牛肉紅酒肉醬未標示過敏原",
-   "promptTokens": 391,
-   "outputTokens": 815,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.4
+   "promptTokens": 490,
+   "outputTokens": 717,
+   "promptPerSecond": 73,
+   "outputPerSecond": 6.1
   },
   {
-   "id": "msn-taiwan-news-y7ov9r",
-   "seconds": 110,
+   "id": "canada-cfia-recalls-18iz3md",
+   "seconds": 161,
    "ok": true,
-   "title": "涮乃葉與嗑肉石鍋蔬果農藥超標 食藥署公布違規案例",
-   "promptTokens": 389,
-   "outputTokens": 792,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.5
-  },
-  {
-   "id": "us-fda-food-outbreaks-qlcm4s",
-   "seconds": 111,
-   "ok": true,
-   "title": "美國多種進口食品與食源性疾病群聚有關",
-   "promptTokens": 519,
-   "outputTokens": 741,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.3
+   "title": "美國Zenith Foods召回未剖腹乾蝦虎魚產品",
+   "promptTokens": 503,
+   "outputTokens": 918,
+   "promptPerSecond": 73,
+   "outputPerSecond": 6
   }
  ]
 }
