@@ -1,21 +1,61 @@
 {
- "runAt": "2026-12-12T14:23:46.088Z",
+ "runAt": "2026-12-12T16:33:45.884Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 1,
+ "pendingBefore": 5,
  "pendingAfter": 0,
- "written": 1,
+ "written": 5,
  "failed": 0,
- "minutes": 2.5,
+ "minutes": 12.6,
  "averageSeconds": 152,
  "items": [
   {
-   "id": "ebc-news-mt61rb",
-   "seconds": 152,
+   "id": "tvbs-news-1j8wk04",
+   "seconds": 227,
    "ok": true,
-   "title": "台北捷運車廂禁食違規事件：旅客吃麵包、嗑瓜子及嚼口香糖",
-   "promptTokens": 1289,
-   "outputTokens": 956,
-   "promptPerSecond": 38,
+   "title": "台北捷運車廂禁食違規：旅客吃麵包、瓜子及嚼口香糖",
+   "promptTokens": 1771,
+   "outputTokens": 979,
+   "promptPerSecond": 23,
+   "outputPerSecond": 6.5
+  },
+  {
+   "id": "setn-news-6o04jm",
+   "seconds": 182,
+   "ok": true,
+   "title": "桃園清心福全梅子綠茶杯底發現蟑螂屍體 門市停業消毒",
+   "promptTokens": 1646,
+   "outputTokens": 681,
+   "promptPerSecond": 22,
+   "outputPerSecond": 6.4
+  },
+  {
+   "id": "canada-cfia-recalls-30vxqs",
+   "seconds": 97,
+   "ok": true,
+   "title": "KIND格蘭諾拉麥片未標示穀物過敏原遭美國市場召回",
+   "promptTokens": 351,
+   "outputTokens": 684,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.3
+  },
+  {
+   "id": "canada-cfia-recalls-11zmx6z",
+   "seconds": 137,
+   "ok": true,
+   "title": "英國與美國召回COOK牛肉紅酒肉醬未標示過敏原",
+   "promptTokens": 504,
+   "outputTokens": 894,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.8
+  },
+  {
+   "id": "uk-fsa-alerts-hqyfkh",
+   "seconds": 116,
+   "ok": true,
+   "title": "KIND格蘭諾拉麥片未標示花生過敏原遭美國市場召回",
+   "promptTokens": 406,
+   "outputTokens": 798,
+   "promptPerSecond": 24,
    "outputPerSecond": 8.1
   }
  ]
