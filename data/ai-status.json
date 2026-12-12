@@ -1,32 +1,42 @@
 {
- "runAt": "2026-12-12T08:25:52.774Z",
+ "runAt": "2026-12-12T10:27:59.249Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 2,
+ "pendingBefore": 3,
  "pendingAfter": 0,
- "written": 2,
+ "written": 3,
  "failed": 0,
- "minutes": 4.8,
- "averageSeconds": 145,
+ "minutes": 6.8,
+ "averageSeconds": 135,
  "items": [
   {
-   "id": "setn-news-14dvzt",
-   "seconds": 147,
+   "id": "tvbs-news-1vdjbpq",
+   "seconds": 123,
    "ok": true,
-   "title": "台北市營養午餐設2000元就醫補助引質疑，教育局澄清為加速防疫應變",
-   "promptTokens": 729,
-   "outputTokens": 799,
-   "promptPerSecond": 69,
-   "outputPerSecond": 5.9
+   "title": "韓國農心安城湯麵搭配幼筍罐頭鈉超標，台灣引議",
+   "promptTokens": 737,
+   "outputTokens": 795,
+   "promptPerSecond": 25,
+   "outputPerSecond": 8.5
   },
   {
-   "id": "setn-news-5y7htl",
-   "seconds": 142,
+   "id": "us-fda-food-recalls-v98ivr",
+   "seconds": 155,
    "ok": true,
-   "title": "台北市學生營養午餐食用後出現不適症狀，教育局啟動補助與檢驗機制",
-   "promptTokens": 453,
-   "outputTokens": 785,
-   "promptPerSecond": 62,
-   "outputPerSecond": 5.8
+   "title": "NUWATI HERBALS 多種種子及茶因潛藏沙門氏菌污染召回美國",
+   "promptTokens": 852,
+   "outputTokens": 901,
+   "promptPerSecond": 23,
+   "outputPerSecond": 7.6
+  },
+  {
+   "id": "canada-cfia-recalls-18iz3md",
+   "seconds": 128,
+   "ok": true,
+   "title": "加拿大召回美國Zenith Foods未剖腹乾蝦虎魚產品",
+   "promptTokens": 522,
+   "outputTokens": 871,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.2
   }
  ]
 }
