@@ -1,62 +1,22 @@
 {
- "runAt": "2026-12-12T12:33:22.130Z",
+ "runAt": "2026-12-12T14:23:46.088Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 5,
+ "pendingBefore": 1,
  "pendingAfter": 0,
- "written": 5,
+ "written": 1,
  "failed": 0,
- "minutes": 12.2,
- "averageSeconds": 146,
+ "minutes": 2.5,
+ "averageSeconds": 152,
  "items": [
   {
-   "id": "udn-news-63z0xo",
-   "seconds": 163,
+   "id": "ebc-news-mt61rb",
+   "seconds": 152,
    "ok": true,
-   "title": "台北捷運車廂禁食違規事件，含吃麵包與嗑瓜子",
-   "promptTokens": 744,
-   "outputTokens": 850,
-   "promptPerSecond": 61,
-   "outputPerSecond": 5.6
-  },
-  {
-   "id": "international-food-news-zh-1yp4lk7",
-   "seconds": 133,
-   "ok": true,
-   "title": "Costco加拿大召回黑蒜芝士涉李斯特菌污染",
-   "promptTokens": 341,
-   "outputTokens": 747,
-   "promptPerSecond": 61,
-   "outputPerSecond": 5.9
-  },
-  {
-   "id": "canada-cfia-recalls-30vxqs",
-   "seconds": 136,
-   "ok": true,
-   "title": "KIND格蘭諾拉麥片未標示花生過敏原遭美國市場召回",
-   "promptTokens": 448,
-   "outputTokens": 713,
-   "promptPerSecond": 63,
-   "outputPerSecond": 5.6
-  },
-  {
-   "id": "canada-cfia-recalls-18iz3md",
-   "seconds": 164,
-   "ok": true,
-   "title": "加拿大召回美國Zenith Foods未剖腹乾蝦虎魚產品",
-   "promptTokens": 504,
-   "outputTokens": 868,
-   "promptPerSecond": 58,
-   "outputPerSecond": 5.6
-  },
-  {
-   "id": "uk-fsa-alerts-zvwywj",
-   "seconds": 133,
-   "ok": true,
-   "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
-   "promptTokens": 530,
-   "outputTokens": 699,
-   "promptPerSecond": 57,
-   "outputPerSecond": 5.7
+   "title": "台北捷運車廂禁食違規事件：旅客吃麵包、嗑瓜子及嚼口香糖",
+   "promptTokens": 1289,
+   "outputTokens": 956,
+   "promptPerSecond": 38,
+   "outputPerSecond": 8.1
   }
  ]
 }
