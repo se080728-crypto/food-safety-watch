@@ -1,32 +1,42 @@
 {
- "runAt": "2026-12-11T23:39:09.610Z",
+ "runAt": "2026-12-12T00:27:07.672Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 2,
+ "pendingBefore": 3,
  "pendingAfter": 0,
- "written": 2,
+ "written": 3,
  "failed": 0,
- "minutes": 3.7,
- "averageSeconds": 112,
+ "minutes": 6.1,
+ "averageSeconds": 121,
  "items": [
   {
-   "id": "canada-cfia-recalls-ewbjf6",
-   "seconds": 105,
+   "id": "international-food-news-zh-1hotf3c",
+   "seconds": 125,
    "ok": true,
-   "title": "美國Sierra Nevada乳酪因大腸桿菌O26:H11污染宣布回收",
-   "promptTokens": 958,
-   "outputTokens": 715,
-   "promptPerSecond": 40,
-   "outputPerSecond": 8.9
+   "title": "加拿大33款Le Fromage au Village起司因李斯特菌污染被召回",
+   "promptTokens": 648,
+   "outputTokens": 821,
+   "promptPerSecond": 25,
+   "outputPerSecond": 8.4
   },
   {
-   "id": "canada-cfia-recalls-18iz3md",
-   "seconds": 119,
+   "id": "uk-fsa-alerts-1t7bxa0",
+   "seconds": 118,
    "ok": true,
-   "title": "美國Post公司召回含禁用真菌兒童膠囊糖果，加拿大發佈公告",
-   "promptTokens": 527,
-   "outputTokens": 934,
-   "promptPerSecond": 38,
-   "outputPerSecond": 8.9
+   "title": "英國與美國召回COOK牛肉紅酒肉醬未標示過敏原",
+   "promptTokens": 432,
+   "outputTokens": 815,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.2
+  },
+  {
+   "id": "uk-fsa-alerts-hqyfkh",
+   "seconds": 121,
+   "ok": true,
+   "title": "KIND格蘭諾拉麥片美加市場未標示過敏原遭召回",
+   "promptTokens": 395,
+   "outputTokens": 838,
+   "promptPerSecond": 23,
+   "outputPerSecond": 8.1
   }
  ]
 }
