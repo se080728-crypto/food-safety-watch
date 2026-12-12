@@ -1,62 +1,60 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-11T22:24:34.999Z",
+ "generatedAt": "2026-12-12T02:30:03.388Z",
  "sourceUrls": [
   "https://recalls-rappels.canada.ca/en/alert-recall/top-grass-cattle-company-brand-lean-ground-beef-grass-fed-frozen-recalled-due-spoilage",
-  "https://rsams-drupal-nginx/en/alert-recall/top-grass-cattle-company-brand-lean-ground-beef-grass-fed-frozen-recalled-due-spoilage",
-  "https://www.foodsafetynews.com/2026/09/more-than-83-tons-of-meat-recalled-because-of-fake-inspections/"
+  "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-59-2026",
+  "https://www.foodsafetynews.com/2026/08/almost-15-tons-of-imported-beef-recalled-because-of-lack-of-reinspection/"
  ],
  "title": "英國與美國召回COOK牛肉紅酒肉醬未標示過敏原",
- "summary": "COOK牛肉紅酒肉醬因未標示過敏原被英國與美國召回，可能對過敏者造成風險，產品源自阿根廷，已流入美國德克薩斯州與佛羅里達州市場。",
+ "summary": "COOK牛肉紅酒肉醬因未標示過敏原被英國與美國召回，可能對過敏者造成風險。產品源自阿根廷，已流入美國佛羅里達與德克薩斯州市場。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "加拿大食品檢驗局於2026年12月11日公告，英國與美國市場出現COOK牛肉紅酒肉醬產品因未標示過敏原而被召回。該產品為草饲牛肉，由Top Grass Cattle Company品牌生產，以冷冻形式銷售，因存在過敏風險被宣布回收。產品已流入美國佛羅里達與德克薩斯州市場，相關單位已要求不得使用、銷售或供應此產品。事件主因為產品未明示過敏原，可能對過敏者構成健康風險。"
+   "body": "加拿大與英國食品監管機構共同發佈資訊，指出COOK牛肉紅酒肉醬因未標示過敏原，特別是未申報芹菜，被英國與美國召回。該產品為阿根廷生產，由阿根廷企業Corte Argentino USA LLC進口至美國，於2026年5月間生產，使用期限介於2026年9月15日至9月20日之間。問題在美國農業部例行檢查中被發現，屬於進口產品未經重新檢驗所致。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "召回範圍為英國與美國市場銷售的COOK牛肉紅酒肉醬，品牌為Top Grass Cattle Company，產品類型為草饲牛肉，以冷冻形式銷售。產品源自阿根廷，目前確認流入美國德克薩斯州與佛羅里達州。加拿大食品檢驗局指出，此為牛肉產品因食品安全風險宣布回收，且未標示過敏原為主要問題。官方已發布召回通知，要求相關單位立即停止銷售與供應，並通知消費者避免食用。"
+   "body": "召回範圍為29,628磅的生牛肉產品，標示阿根廷廠號「EST. N° OF. 2025」與運輸標記「26644-AA」，產品已流入美國佛羅里達與德克薩斯州市場。美國農業部FSIS已下令停止銷售、使用與分發，並要求相關業者立即撤回產品。英國與美國監管單位均確認此為過敏原資訊缺失問題，並強調消費者應避免食用。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "此事件可能影響企業採購與供餐單位，若公司使用COOK牛肉紅酒肉醬作為餐食原料，將面臨供應鏈中斷風險，且需立即確認所採購品項是否屬召回範圍。員工餐廳若未事先掌握過敏原資訊，可能對過敏者造成安全威脅，職安單位應加強食材標示審查與供應商資格評估，並建立過敏原標示查核流程，以避免類似事件重複發生。"
+   "body": "此事件對企業供餐單位構成潛在風險，特別是對有過敏史的員工或用餐者。若供應商使用該產品，可能違反過敏原標示規範，導致食品安全事故或法律責任。建議所有餐廳與採購部門立即檢視供應清單，確認是否涉及COOK牛肉紅酒肉醬，並加強對進口產品過敏原標示的審核流程。"
   }
  ],
  "facts": {
   "products": [
-   "COOK牛肉紅酒肉醬",
-   "Lean Ground Beef, Grass Fed (frozen)",
-   "Top Grass Cattle Company brand"
+   "COOK牛肉紅酒肉醬"
   ],
   "brands": [
-   "Top Grass Cattle Company",
-   "A&D Foods"
+   "Corte Argentino USA LLC",
+   "Top Grass Cattle Company"
   ],
-  "batchNumbers": [],
+  "batchNumbers": [
+   "26644-AA"
+  ],
   "expiryDates": [],
   "testResults": [],
   "locations": [
-   "英國",
-   "美國",
    "阿根廷",
-   "德克薩斯州"
+   "英國"
   ]
  },
  "actions": [
   {
    "audience": "採購",
-   "title": "比對供應商品項",
-   "detail": "立即比對所有採購的COOK牛肉紅酒肉醬品項，確認是否為Top Grass Cattle Company生產的草饲牛肉，且為冷冻形式，並確認其來源地為阿根廷。"
+   "title": "比對供應商清單",
+   "detail": "請比對所有進口牛肉產品的供應商名單，確認是否來自Corte Argentino USA LLC或其相關品牌，並檢查是否有COOK牛肉紅酒肉醬相關品項。"
   },
   {
    "audience": "職安／員工",
-   "title": "查核過敏原標示",
-   "detail": "要求供應商提供所有產品的過敏原標示清單，並確認是否在產品包裝或說明書中明確標示，以確保供餐安全。"
+   "title": "確認過敏原標示",
+   "detail": "請詢問供應商該產品是否明確標示過敏原，特別是芹菜，並確認該資訊是否符合英國與美國食品安全法規。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "檢視供應品項清單",
-   "detail": "核對現有餐食供應品項，若含COOK牛肉紅酒肉醬，應立即中止使用，並轉為替代品，並通知相關單位更新供應清單。"
+   "title": "暫停使用與核對",
+   "detail": "立即暫停所有含COOK牛肉紅酒肉醬的供餐，並核對現有供應品項是否在召回範圍內，如發現請立即報送相關單位。"
   }
  ]
 }

@@ -1,42 +1,82 @@
 {
- "runAt": "2026-12-12T00:27:07.672Z",
+ "runAt": "2026-12-12T02:35:47.447Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 3,
+ "pendingBefore": 7,
  "pendingAfter": 0,
- "written": 3,
+ "written": 7,
  "failed": 0,
- "minutes": 6.1,
- "averageSeconds": 121,
+ "minutes": 14.6,
+ "averageSeconds": 126,
  "items": [
   {
-   "id": "international-food-news-zh-1hotf3c",
-   "seconds": 125,
+   "id": "international-food-news-zh-1auqm8r",
+   "seconds": 152,
    "ok": true,
    "title": "加拿大33款Le Fromage au Village起司因李斯特菌污染被召回",
-   "promptTokens": 648,
-   "outputTokens": 821,
-   "promptPerSecond": 25,
-   "outputPerSecond": 8.4
+   "promptTokens": 1022,
+   "outputTokens": 818,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.5
   },
   {
-   "id": "uk-fsa-alerts-1t7bxa0",
-   "seconds": 118,
+   "id": "us-fda-food-recalls-v98ivr",
+   "seconds": 163,
    "ok": true,
-   "title": "英國與美國召回COOK牛肉紅酒肉醬未標示過敏原",
-   "promptTokens": 432,
-   "outputTokens": 815,
+   "title": "NUWATI HERBALS Toxaway茶及多種種子因潛藏沙門氏菌污染召回美國",
+   "promptTokens": 849,
+   "outputTokens": 931,
+   "promptPerSecond": 23,
+   "outputPerSecond": 7.3
+  },
+  {
+   "id": "canada-cfia-recalls-30vxqs",
+   "seconds": 97,
+   "ok": true,
+   "title": "KIND格蘭諾拉麥片未標示花生過敏原遭召回，美國市場",
+   "promptTokens": 425,
+   "outputTokens": 644,
    "promptPerSecond": 24,
    "outputPerSecond": 8.2
   },
   {
-   "id": "uk-fsa-alerts-hqyfkh",
-   "seconds": 121,
+   "id": "canada-cfia-recalls-11zmx6z",
+   "seconds": 122,
    "ok": true,
-   "title": "KIND格蘭諾拉麥片美加市場未標示過敏原遭召回",
-   "promptTokens": 395,
-   "outputTokens": 838,
-   "promptPerSecond": 23,
-   "outputPerSecond": 8.1
+   "title": "英國與美國召回COOK牛肉紅酒肉醬未標示過敏原",
+   "promptTokens": 511,
+   "outputTokens": 779,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.8
+  },
+  {
+   "id": "international-food-news-zh-1x8gkoc",
+   "seconds": 98,
+   "ok": true,
+   "title": "香港禁售福島10都縣海產，持續監測輻射",
+   "promptTokens": 458,
+   "outputTokens": 624,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8
+  },
+  {
+   "id": "canada-cfia-recalls-18iz3md",
+   "seconds": 149,
+   "ok": true,
+   "title": "加拿大召回含禁用真菌兒童膠囊糖果，涉Post公司產品",
+   "promptTokens": 537,
+   "outputTokens": 954,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.6
+  },
+  {
+   "id": "us-fda-food-recalls-1iedajr",
+   "seconds": 98,
+   "ok": true,
+   "title": "美國Zenith Foods召回未剖腹乾蝦虎魚產品",
+   "promptTokens": 199,
+   "outputTokens": 751,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.4
   }
  ]
 }
