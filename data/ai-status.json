@@ -1,52 +1,32 @@
 {
- "runAt": "2026-12-12T06:29:04.096Z",
+ "runAt": "2026-12-12T08:25:52.774Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 4,
+ "pendingBefore": 2,
  "pendingAfter": 0,
- "written": 4,
+ "written": 2,
  "failed": 0,
- "minutes": 8,
- "averageSeconds": 120,
+ "minutes": 4.8,
+ "averageSeconds": 145,
  "items": [
   {
-   "id": "international-food-news-zh-1yp4lk7",
-   "seconds": 88,
+   "id": "setn-news-14dvzt",
+   "seconds": 147,
    "ok": true,
-   "title": "Costco加拿大召回黑蒜芝士涉李斯特菌污染",
-   "promptTokens": 459,
-   "outputTokens": 575,
-   "promptPerSecond": 84,
-   "outputPerSecond": 7
+   "title": "台北市營養午餐設2000元就醫補助引質疑，教育局澄清為加速防疫應變",
+   "promptTokens": 729,
+   "outputTokens": 799,
+   "promptPerSecond": 69,
+   "outputPerSecond": 5.9
   },
   {
-   "id": "canada-cfia-recalls-30vxqs",
-   "seconds": 107,
+   "id": "setn-news-5y7htl",
+   "seconds": 142,
    "ok": true,
-   "title": "KIND格蘭諾拉麥片未標示花生過敏原遭美國市場召回",
-   "promptTokens": 458,
-   "outputTokens": 637,
-   "promptPerSecond": 75,
-   "outputPerSecond": 6.3
-  },
-  {
-   "id": "canada-cfia-recalls-11zmx6z",
-   "seconds": 124,
-   "ok": true,
-   "title": "英國與美國召回COOK牛肉紅酒肉醬未標示過敏原",
-   "promptTokens": 490,
-   "outputTokens": 717,
-   "promptPerSecond": 73,
-   "outputPerSecond": 6.1
-  },
-  {
-   "id": "canada-cfia-recalls-18iz3md",
-   "seconds": 161,
-   "ok": true,
-   "title": "美國Zenith Foods召回未剖腹乾蝦虎魚產品",
-   "promptTokens": 503,
-   "outputTokens": 918,
-   "promptPerSecond": 73,
-   "outputPerSecond": 6
+   "title": "台北市學生營養午餐食用後出現不適症狀，教育局啟動補助與檢驗機制",
+   "promptTokens": 453,
+   "outputTokens": 785,
+   "promptPerSecond": 62,
+   "outputPerSecond": 5.8
   }
  ]
 }
