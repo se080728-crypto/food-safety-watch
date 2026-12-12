@@ -1,42 +1,62 @@
 {
- "runAt": "2026-12-12T10:27:59.249Z",
+ "runAt": "2026-12-12T12:33:22.130Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 3,
+ "pendingBefore": 5,
  "pendingAfter": 0,
- "written": 3,
+ "written": 5,
  "failed": 0,
- "minutes": 6.8,
- "averageSeconds": 135,
+ "minutes": 12.2,
+ "averageSeconds": 146,
  "items": [
   {
-   "id": "tvbs-news-1vdjbpq",
-   "seconds": 123,
+   "id": "udn-news-63z0xo",
+   "seconds": 163,
    "ok": true,
-   "title": "韓國農心安城湯麵搭配幼筍罐頭鈉超標，台灣引議",
-   "promptTokens": 737,
-   "outputTokens": 795,
-   "promptPerSecond": 25,
-   "outputPerSecond": 8.5
+   "title": "台北捷運車廂禁食違規事件，含吃麵包與嗑瓜子",
+   "promptTokens": 744,
+   "outputTokens": 850,
+   "promptPerSecond": 61,
+   "outputPerSecond": 5.6
   },
   {
-   "id": "us-fda-food-recalls-v98ivr",
-   "seconds": 155,
+   "id": "international-food-news-zh-1yp4lk7",
+   "seconds": 133,
    "ok": true,
-   "title": "NUWATI HERBALS 多種種子及茶因潛藏沙門氏菌污染召回美國",
-   "promptTokens": 852,
-   "outputTokens": 901,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.6
+   "title": "Costco加拿大召回黑蒜芝士涉李斯特菌污染",
+   "promptTokens": 341,
+   "outputTokens": 747,
+   "promptPerSecond": 61,
+   "outputPerSecond": 5.9
+  },
+  {
+   "id": "canada-cfia-recalls-30vxqs",
+   "seconds": 136,
+   "ok": true,
+   "title": "KIND格蘭諾拉麥片未標示花生過敏原遭美國市場召回",
+   "promptTokens": 448,
+   "outputTokens": 713,
+   "promptPerSecond": 63,
+   "outputPerSecond": 5.6
   },
   {
    "id": "canada-cfia-recalls-18iz3md",
-   "seconds": 128,
+   "seconds": 164,
    "ok": true,
    "title": "加拿大召回美國Zenith Foods未剖腹乾蝦虎魚產品",
-   "promptTokens": 522,
-   "outputTokens": 871,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.2
+   "promptTokens": 504,
+   "outputTokens": 868,
+   "promptPerSecond": 58,
+   "outputPerSecond": 5.6
+  },
+  {
+   "id": "uk-fsa-alerts-zvwywj",
+   "seconds": 133,
+   "ok": true,
+   "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
+   "promptTokens": 530,
+   "outputTokens": 699,
+   "promptPerSecond": 57,
+   "outputPerSecond": 5.7
   }
  ]
 }
