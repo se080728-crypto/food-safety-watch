@@ -1,62 +1,72 @@
 {
- "runAt": "2026-12-13T04:30:51.346Z",
+ "runAt": "2026-12-13T06:34:08.900Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 5,
+ "pendingBefore": 6,
  "pendingAfter": 0,
- "written": 5,
+ "written": 6,
  "failed": 0,
- "minutes": 9.8,
- "averageSeconds": 117,
+ "minutes": 12.7,
+ "averageSeconds": 127,
  "items": [
   {
-   "id": "cti-news-13krm07",
-   "seconds": 120,
+   "id": "yahoo-taiwan-news-sqarti",
+   "seconds": 134,
    "ok": true,
-   "title": "廣東河源生魚片引發肝吸蟲感染 6人確診",
-   "promptTokens": 657,
-   "outputTokens": 733,
-   "promptPerSecond": 25,
-   "outputPerSecond": 7.8
+   "title": "台北市國小營養午餐疑出現鼠蹤引食安疑慮",
+   "promptTokens": 655,
+   "outputTokens": 778,
+   "promptPerSecond": 80,
+   "outputPerSecond": 6.2
   },
   {
-   "id": "udn-news-n5l3fb",
-   "seconds": 111,
-   "ok": true,
-   "title": "台中男子見騎士違規動私刑，以熱湯麵砸頭致傷",
-   "promptTokens": 425,
-   "outputTokens": 753,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.1
-  },
-  {
-   "id": "canada-cfia-recalls-nwxzfb",
-   "seconds": 139,
+   "id": "canada-cfia-recalls-s9097y",
+   "seconds": 150,
    "ok": true,
    "title": "美國乳酪因李斯特菌污染召回，涉華盛頓與俄勒岡地區",
-   "promptTokens": 507,
-   "outputTokens": 927,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.9
+   "promptTokens": 458,
+   "outputTokens": 878,
+   "promptPerSecond": 77,
+   "outputPerSecond": 6.1
+  },
+  {
+   "id": "canada-cfia-recalls-14do578",
+   "seconds": 100,
+   "ok": true,
+   "title": "加拿大召回 La Leyenda 羊奶酪配 Espelette Pepper 因含李斯特菌",
+   "promptTokens": 154,
+   "outputTokens": 676,
+   "promptPerSecond": 77,
+   "outputPerSecond": 6.9
+  },
+  {
+   "id": "yahoo-taiwan-news-n9rko4",
+   "seconds": 104,
+   "ok": true,
+   "title": "男星吃生蛋捲引發胃痛 台灣餐廳警示未熟雞蛋風險",
+   "promptTokens": 293,
+   "outputTokens": 678,
+   "promptPerSecond": 75,
+   "outputPerSecond": 6.8
   },
   {
    "id": "canada-cfia-recalls-30vxqs",
-   "seconds": 105,
+   "seconds": 142,
    "ok": true,
-   "title": "KIND格蘭諾拉麥片未標示穀物過敏原遭美國市場召回",
-   "promptTokens": 341,
-   "outputTokens": 729,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.1
+   "title": "KIND格蘭諾拉麥片美國市場未標示過敏原遭召回",
+   "promptTokens": 458,
+   "outputTokens": 840,
+   "promptPerSecond": 79,
+   "outputPerSecond": 6.2
   },
   {
-   "id": "uk-fsa-alerts-hqyfkh",
-   "seconds": 111,
+   "id": "canada-cfia-recalls-4k3x7q",
+   "seconds": 133,
    "ok": true,
    "title": "KIND格蘭諾拉麥片未標示穀物過敏原遭美國市場召回",
-   "promptTokens": 396,
-   "outputTokens": 747,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.9
+   "promptTokens": 323,
+   "outputTokens": 823,
+   "promptPerSecond": 76,
+   "outputPerSecond": 6.4
   }
  ]
 }
