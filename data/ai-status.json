@@ -1,52 +1,32 @@
 {
- "runAt": "2026-12-13T10:25:48.440Z",
+ "runAt": "2026-12-13T12:25:34.011Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 4,
+ "pendingBefore": 2,
  "pendingAfter": 0,
- "written": 4,
+ "written": 2,
  "failed": 0,
- "minutes": 4.7,
- "averageSeconds": 71,
+ "minutes": 4.1,
+ "averageSeconds": 123,
  "items": [
   {
-   "id": "canada-cfia-recalls-14do578",
-   "seconds": 70,
+   "id": "canada-cfia-recalls-s9097y",
+   "seconds": 140,
    "ok": true,
    "title": "加拿大召回 La Leyenda 羊奶酪配 Espelette Pepper 因檢出李斯特菌",
-   "promptTokens": 792,
-   "outputTokens": 721,
-   "promptPerSecond": 76,
-   "outputPerSecond": 12
+   "promptTokens": 751,
+   "outputTokens": 848,
+   "promptPerSecond": 84,
+   "outputPerSecond": 6.5
   },
   {
-   "id": "yahoo-taiwan-news-qihjis",
-   "seconds": 66,
-   "ok": true,
-   "title": "台中AI稽查輔導253家食品業者全數合格",
-   "promptTokens": 308,
-   "outputTokens": 761,
-   "promptPerSecond": 73,
-   "outputPerSecond": 12.4
-  },
-  {
-   "id": "international-food-news-zh-22s5v9",
-   "seconds": 77,
-   "ok": true,
-   "title": "泰國清邁壽司郎生魚片發現活蛆引食安爭議",
-   "promptTokens": 433,
-   "outputTokens": 845,
-   "promptPerSecond": 71,
-   "outputPerSecond": 11.9
-  },
-  {
-   "id": "canada-cfia-recalls-4k3x7q",
-   "seconds": 69,
+   "id": "canada-cfia-recalls-30vxqs",
+   "seconds": 105,
    "ok": true,
    "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
-   "promptTokens": 487,
-   "outputTokens": 738,
-   "promptPerSecond": 72,
-   "outputPerSecond": 12
+   "promptTokens": 419,
+   "outputTokens": 666,
+   "promptPerSecond": 76,
+   "outputPerSecond": 6.7
   }
  ]
 }
