@@ -1,42 +1,22 @@
 {
- "runAt": "2026-12-13T00:28:44.190Z",
+ "runAt": "2026-12-13T02:23:02.914Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 3,
+ "pendingBefore": 1,
  "pendingAfter": 0,
- "written": 3,
+ "written": 1,
  "failed": 0,
- "minutes": 7.3,
- "averageSeconds": 145,
+ "minutes": 1.8,
+ "averageSeconds": 107,
  "items": [
   {
-   "id": "canada-cfia-recalls-s9097y",
-   "seconds": 171,
+   "id": "setn-news-xgtjw3",
+   "seconds": 107,
    "ok": true,
-   "title": "美國乳酪因李斯特菌污染召回，涉華盛頓與俄勒岡地區",
-   "promptTokens": 728,
-   "outputTokens": 984,
-   "promptPerSecond": 83,
-   "outputPerSecond": 6.1
-  },
-  {
-   "id": "canada-cfia-recalls-30vxqs",
-   "seconds": 125,
-   "ok": true,
-   "title": "KIND格蘭諾拉麥片未標示穀物過敏原遭美國市場召回",
-   "promptTokens": 444,
-   "outputTokens": 749,
-   "promptPerSecond": 80,
-   "outputPerSecond": 6.3
-  },
-  {
-   "id": "canada-cfia-recalls-11zmx6z",
-   "seconds": 140,
-   "ok": true,
-   "title": "英國與美國召回阿根廷來源COOK牛肉紅酒肉醬未標示過敏原",
-   "promptTokens": 504,
-   "outputTokens": 810,
-   "promptPerSecond": 77,
-   "outputPerSecond": 6.1
+   "title": "加工肉與鹹魚被列為確定致癌，台灣餐桌上常見",
+   "promptTokens": 588,
+   "outputTokens": 685,
+   "promptPerSecond": 25,
+   "outputPerSecond": 8.2
   }
  ]
 }
