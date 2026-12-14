@@ -1,82 +1,32 @@
 {
- "runAt": "2026-12-14T10:39:11.114Z",
+ "runAt": "2026-12-14T12:25:14.530Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 7,
+ "pendingBefore": 2,
  "pendingAfter": 0,
- "written": 7,
+ "written": 2,
  "failed": 0,
- "minutes": 17.8,
- "averageSeconds": 153,
+ "minutes": 3.8,
+ "averageSeconds": 115,
  "items": [
   {
-   "id": "tvbs-news-4cb9mx",
-   "seconds": 170,
-   "ok": true,
-   "title": "遠東Café旭蟹鎘超標1.8倍 台北市衛生局下架",
-   "promptTokens": 1333,
-   "outputTokens": 755,
-   "promptPerSecond": 70,
-   "outputPerSecond": 5
-  },
-  {
-   "id": "international-food-news-zh-5v78kh",
-   "seconds": 229,
-   "ok": true,
-   "title": "美國召回186萬箱李斯特菌污染早餐比司吉產品",
-   "promptTokens": 1241,
-   "outputTokens": 975,
-   "promptPerSecond": 66,
-   "outputPerSecond": 4.7
-  },
-  {
    "id": "canada-cfia-recalls-s9097y",
-   "seconds": 116,
+   "seconds": 137,
    "ok": true,
    "title": "加拿大召回 La Leyenda 羊奶酪配 Espelette Pepper 因檢出李斯特菌",
-   "promptTokens": 264,
-   "outputTokens": 698,
-   "promptPerSecond": 70,
-   "outputPerSecond": 6.2
-  },
-  {
-   "id": "uk-fsa-alerts-1gx82jz",
-   "seconds": 197,
-   "ok": true,
-   "title": "加拿大La Leyenda羊乳起司因李斯特菌污染緊急召回",
-   "promptTokens": 727,
-   "outputTokens": 974,
-   "promptPerSecond": 66,
-   "outputPerSecond": 5.3
+   "promptTokens": 732,
+   "outputTokens": 889,
+   "promptPerSecond": 25,
+   "outputPerSecond": 8.2
   },
   {
    "id": "food-safety-news-1dubi4r",
-   "seconds": 105,
+   "seconds": 93,
    "ok": true,
    "title": "美國強化進口罐頭蘑菇與海鮮食品安全管制",
-   "promptTokens": 333,
-   "outputTokens": 634,
-   "promptPerSecond": 71,
-   "outputPerSecond": 6.3
-  },
-  {
-   "id": "international-food-news-zh-34b2rw",
-   "seconds": 147,
-   "ok": true,
-   "title": "美國農業部警告：果醬麵包表面發霉應整份丟棄",
-   "promptTokens": 421,
-   "outputTokens": 833,
-   "promptPerSecond": 71,
-   "outputPerSecond": 5.9
-  },
-  {
-   "id": "international-food-news-zh-g13z2t",
-   "seconds": 107,
-   "ok": true,
-   "title": "越南加強食安監管，提升零售食品品質要求",
-   "promptTokens": 274,
-   "outputTokens": 640,
-   "promptPerSecond": 71,
-   "outputPerSecond": 6.3
+   "promptTokens": 312,
+   "outputTokens": 686,
+   "promptPerSecond": 25,
+   "outputPerSecond": 8.5
   }
  ]
 }
