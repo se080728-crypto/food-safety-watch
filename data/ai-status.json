@@ -1,32 +1,22 @@
 {
- "runAt": "2026-12-13T23:55:43.967Z",
+ "runAt": "2026-12-14T00:23:54.009Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 2,
+ "pendingBefore": 1,
  "pendingAfter": 0,
- "written": 2,
+ "written": 1,
  "failed": 0,
- "minutes": 4.9,
- "averageSeconds": 147,
+ "minutes": 2.8,
+ "averageSeconds": 167,
  "items": [
   {
-   "id": "canada-cfia-recalls-30vxqs",
-   "seconds": 121,
-   "ok": true,
-   "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
-   "promptTokens": 662,
-   "outputTokens": 729,
-   "promptPerSecond": 83,
-   "outputPerSecond": 6.4
-  },
-  {
    "id": "uk-fsa-alerts-1gx82jz",
-   "seconds": 173,
+   "seconds": 167,
    "ok": true,
-   "title": "美國Post召回含禁用真菌兒童膠囊糖果，加拿大La Leyenda起司因李斯特菌污染緊急召回",
-   "promptTokens": 612,
-   "outputTokens": 965,
-   "promptPerSecond": 75,
-   "outputPerSecond": 5.8
+   "title": "美國Post召回含禁用真菌兒童糖果，加拿大La Leyenda羊乳起司因李斯特菌污染緊急召回",
+   "promptTokens": 1046,
+   "outputTokens": 949,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.7
   }
  ]
 }
