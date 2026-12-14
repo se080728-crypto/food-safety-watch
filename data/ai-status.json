@@ -1,22 +1,42 @@
 {
- "runAt": "2026-12-14T00:23:54.009Z",
+ "runAt": "2026-12-14T02:30:15.066Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 1,
+ "pendingBefore": 3,
  "pendingAfter": 0,
- "written": 1,
+ "written": 3,
  "failed": 0,
- "minutes": 2.8,
- "averageSeconds": 167,
+ "minutes": 8.9,
+ "averageSeconds": 178,
  "items": [
   {
-   "id": "uk-fsa-alerts-1gx82jz",
-   "seconds": 167,
+   "id": "tfda-county-health-news-6n1cqi",
+   "seconds": 214,
    "ok": true,
-   "title": "美國Post召回含禁用真菌兒童糖果，加拿大La Leyenda羊乳起司因李斯特菌污染緊急召回",
-   "promptTokens": 1046,
-   "outputTokens": 949,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.7
+   "title": "台北水產品黃魚恩氟喹啉殘留、海膽鎘超標",
+   "promptTokens": 1538,
+   "outputTokens": 844,
+   "promptPerSecond": 34,
+   "outputPerSecond": 5.1
+  },
+  {
+   "id": "tfda-county-health-news-3b64eu",
+   "seconds": 187,
+   "ok": true,
+   "title": "嘉義縣湯圓與火鍋食材抽驗全數合格",
+   "promptTokens": 589,
+   "outputTokens": 983,
+   "promptPerSecond": 34,
+   "outputPerSecond": 5.9
+  },
+  {
+   "id": "setn-news-1gj8ti4",
+   "seconds": 132,
+   "ok": true,
+   "title": "台北文山區74歲老翁酒後騎腳踏車遭攔查",
+   "promptTokens": 477,
+   "outputTokens": 739,
+   "promptPerSecond": 35,
+   "outputPerSecond": 6.3
   }
  ]
 }
