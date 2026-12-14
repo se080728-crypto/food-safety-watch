@@ -1,62 +1,82 @@
 {
- "runAt": "2026-12-14T16:34:51.010Z",
+ "runAt": "2026-12-14T18:31:32.505Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 5,
+ "pendingBefore": 7,
  "pendingAfter": 0,
- "written": 5,
+ "written": 7,
  "failed": 0,
- "minutes": 13.7,
- "averageSeconds": 164,
+ "minutes": 10.3,
+ "averageSeconds": 89,
  "items": [
   {
-   "id": "tvbs-news-4cb9mx",
-   "seconds": 194,
+   "id": "canada-cfia-recalls-14do578",
+   "seconds": 96,
    "ok": true,
-   "title": "遠東Café旭蟹鎘超標1.8倍 台北市衛生局下架",
-   "promptTokens": 1328,
-   "outputTokens": 809,
-   "promptPerSecond": 23,
-   "outputPerSecond": 6
+   "title": "加拿大召回 La Leyenda 羊奶酪配 Espelette Pepper 檢出李斯特菌",
+   "promptTokens": 810,
+   "outputTokens": 861,
+   "promptPerSecond": 63,
+   "outputPerSecond": 10.4
   },
   {
-   "id": "canada-cfia-recalls-s9097y",
-   "seconds": 150,
+   "id": "canada-cfia-recalls-18iz3md",
+   "seconds": 84,
    "ok": true,
-   "title": "加拿大召回 La Leyenda 羊奶酪配 Espelette Pepper 因檢出李斯特菌",
-   "promptTokens": 459,
-   "outputTokens": 832,
-   "promptPerSecond": 23,
-   "outputPerSecond": 6.4
+   "title": "加拿大La Leyenda羊乳起司因李斯特菌污染緊急召回",
+   "promptTokens": 507,
+   "outputTokens": 822,
+   "promptPerSecond": 66,
+   "outputPerSecond": 10.8
   },
   {
-   "id": "setn-news-120z3e4",
-   "seconds": 250,
+   "id": "udn-news-qmngim",
+   "seconds": 128,
    "ok": true,
    "title": "彰化手搖飲半糖實際含糖量偏高達60%至95%",
-   "promptTokens": 1388,
-   "outputTokens": 971,
-   "promptPerSecond": 22,
-   "outputPerSecond": 5.4
+   "promptTokens": 1381,
+   "outputTokens": 980,
+   "promptPerSecond": 61,
+   "outputPerSecond": 9.4
   },
   {
    "id": "food-safety-news-1dubi4r",
-   "seconds": 110,
+   "seconds": 72,
    "ok": true,
-   "title": "美國強化進口罐頭蘑菇與海鮮食品安全管制",
-   "promptTokens": 312,
-   "outputTokens": 641,
-   "promptPerSecond": 24,
-   "outputPerSecond": 6.6
+   "title": "美國強化進口罐頭蘑菇與海鮮食品衛生管制",
+   "promptTokens": 395,
+   "outputTokens": 644,
+   "promptPerSecond": 61,
+   "outputPerSecond": 11
+  },
+  {
+   "id": "food-safety-news-nr5cuk",
+   "seconds": 95,
+   "ok": true,
+   "title": "美國多種進口食品與食源性疾病群聚有關",
+   "promptTokens": 821,
+   "outputTokens": 768,
+   "promptPerSecond": 60,
+   "outputPerSecond": 9.8
   },
   {
    "id": "canada-cfia-recalls-30vxqs",
-   "seconds": 117,
+   "seconds": 73,
    "ok": true,
    "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
-   "promptTokens": 431,
-   "outputTokens": 634,
-   "promptPerSecond": 23,
-   "outputPerSecond": 6.5
+   "promptTokens": 252,
+   "outputTokens": 676,
+   "promptPerSecond": 61,
+   "outputPerSecond": 10.9
+  },
+  {
+   "id": "canada-cfia-recalls-4k3x7q",
+   "seconds": 72,
+   "ok": true,
+   "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
+   "promptTokens": 447,
+   "outputTokens": 678,
+   "promptPerSecond": 64,
+   "outputPerSecond": 10.7
   }
  ]
 }
