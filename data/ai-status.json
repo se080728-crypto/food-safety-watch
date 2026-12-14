@@ -1,52 +1,62 @@
 {
- "runAt": "2026-12-14T14:21:10.906Z",
+ "runAt": "2026-12-14T16:34:51.010Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 4,
+ "pendingBefore": 5,
  "pendingAfter": 0,
- "written": 4,
+ "written": 5,
  "failed": 0,
- "minutes": 8.9,
- "averageSeconds": 134,
+ "minutes": 13.7,
+ "averageSeconds": 164,
  "items": [
   {
+   "id": "tvbs-news-4cb9mx",
+   "seconds": 194,
+   "ok": true,
+   "title": "遠東Café旭蟹鎘超標1.8倍 台北市衛生局下架",
+   "promptTokens": 1328,
+   "outputTokens": 809,
+   "promptPerSecond": 23,
+   "outputPerSecond": 6
+  },
+  {
    "id": "canada-cfia-recalls-s9097y",
-   "seconds": 121,
+   "seconds": 150,
    "ok": true,
    "title": "加拿大召回 La Leyenda 羊奶酪配 Espelette Pepper 因檢出李斯特菌",
-   "promptTokens": 526,
-   "outputTokens": 701,
-   "promptPerSecond": 66,
-   "outputPerSecond": 6.2
+   "promptTokens": 459,
+   "outputTokens": 832,
+   "promptPerSecond": 23,
+   "outputPerSecond": 6.4
+  },
+  {
+   "id": "setn-news-120z3e4",
+   "seconds": 250,
+   "ok": true,
+   "title": "彰化手搖飲半糖實際含糖量偏高達60%至95%",
+   "promptTokens": 1388,
+   "outputTokens": 971,
+   "promptPerSecond": 22,
+   "outputPerSecond": 5.4
   },
   {
    "id": "food-safety-news-1dubi4r",
-   "seconds": 107,
+   "seconds": 110,
    "ok": true,
    "title": "美國強化進口罐頭蘑菇與海鮮食品安全管制",
-   "promptTokens": 333,
-   "outputTokens": 618,
-   "promptPerSecond": 59,
-   "outputPerSecond": 6.1
+   "promptTokens": 312,
+   "outputTokens": 641,
+   "promptPerSecond": 24,
+   "outputPerSecond": 6.6
   },
   {
    "id": "canada-cfia-recalls-30vxqs",
-   "seconds": 162,
+   "seconds": 117,
    "ok": true,
    "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
-   "promptTokens": 492,
-   "outputTokens": 879,
-   "promptPerSecond": 58,
-   "outputPerSecond": 5.7
-  },
-  {
-   "id": "uk-fsa-alerts-hqyfkh",
-   "seconds": 146,
-   "ok": true,
-   "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
-   "promptTokens": 407,
-   "outputTokens": 818,
-   "promptPerSecond": 59,
-   "outputPerSecond": 5.9
+   "promptTokens": 431,
+   "outputTokens": 634,
+   "promptPerSecond": 23,
+   "outputPerSecond": 6.5
   }
  ]
 }
