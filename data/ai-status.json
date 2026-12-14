@@ -1,42 +1,102 @@
 {
- "runAt": "2026-12-14T02:30:15.066Z",
+ "runAt": "2026-12-14T06:41:58.485Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 3,
+ "pendingBefore": 9,
  "pendingAfter": 0,
- "written": 3,
+ "written": 9,
  "failed": 0,
- "minutes": 8.9,
- "averageSeconds": 178,
+ "minutes": 20.7,
+ "averageSeconds": 138,
  "items": [
   {
-   "id": "tfda-county-health-news-6n1cqi",
-   "seconds": 214,
+   "id": "udn-news-1b8h7do",
+   "seconds": 140,
    "ok": true,
-   "title": "台北水產品黃魚恩氟喹啉殘留、海膽鎘超標",
-   "promptTokens": 1538,
-   "outputTokens": 844,
-   "promptPerSecond": 34,
-   "outputPerSecond": 5.1
+   "title": "新竹70多歲老翁吃未全熟荷包蛋致沙門氏菌感染，主動脈支架受侵",
+   "promptTokens": 688,
+   "outputTokens": 752,
+   "promptPerSecond": 31,
+   "outputPerSecond": 6.5
   },
   {
-   "id": "tfda-county-health-news-3b64eu",
-   "seconds": 187,
+   "id": "cti-news-1w1h8fs",
+   "seconds": 139,
    "ok": true,
-   "title": "嘉義縣湯圓與火鍋食材抽驗全數合格",
-   "promptTokens": 589,
-   "outputTokens": 983,
-   "promptPerSecond": 34,
-   "outputPerSecond": 5.9
+   "title": "遠東Café旭蟹鎘超標2倍 台北市衛生局下架",
+   "promptTokens": 385,
+   "outputTokens": 802,
+   "promptPerSecond": 30,
+   "outputPerSecond": 6.4
   },
   {
-   "id": "setn-news-1gj8ti4",
-   "seconds": 132,
+   "id": "udn-news-9auz3y",
+   "seconds": 113,
    "ok": true,
-   "title": "台北文山區74歲老翁酒後騎腳踏車遭攔查",
-   "promptTokens": 477,
-   "outputTokens": 739,
-   "promptPerSecond": 35,
-   "outputPerSecond": 6.3
+   "title": "遠東Garden City餐飲招商強調差異化，避開重複品牌",
+   "promptTokens": 458,
+   "outputTokens": 614,
+   "promptPerSecond": 29,
+   "outputPerSecond": 6.4
+  },
+  {
+   "id": "food-safety-news-tw474n",
+   "seconds": 128,
+   "ok": true,
+   "title": "美國FDA警告Once Upon A Farm兒童零食可能致窒息",
+   "promptTokens": 567,
+   "outputTokens": 666,
+   "promptPerSecond": 28,
+   "outputPerSecond": 6.2
+  },
+  {
+   "id": "food-safety-news-1dubi4r",
+   "seconds": 107,
+   "ok": true,
+   "title": "FDA強化進口罐頭食品蘑菇與海鮮安全管制",
+   "promptTokens": 321,
+   "outputTokens": 626,
+   "promptPerSecond": 30,
+   "outputPerSecond": 6.6
+  },
+  {
+   "id": "cti-news-1r8pkqp",
+   "seconds": 238,
+   "ok": true,
+   "title": "彰化手搖飲料半糖實際含糖量偏高 超過60%至95%",
+   "promptTokens": 1168,
+   "outputTokens": 1044,
+   "promptPerSecond": 28,
+   "outputPerSecond": 5.3
+  },
+  {
+   "id": "food-safety-news-1d5n7wy",
+   "seconds": 93,
+   "ok": true,
+   "title": "比利時查新食品商發現多處違規暫閉門",
+   "promptTokens": 95,
+   "outputTokens": 619,
+   "promptPerSecond": 28,
+   "outputPerSecond": 7
+  },
+  {
+   "id": "canada-cfia-recalls-30vxqs",
+   "seconds": 152,
+   "ok": true,
+   "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
+   "promptTokens": 492,
+   "outputTokens": 842,
+   "promptPerSecond": 30,
+   "outputPerSecond": 6.2
+  },
+  {
+   "id": "uk-fsa-alerts-hqyfkh",
+   "seconds": 134,
+   "ok": true,
+   "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
+   "promptTokens": 407,
+   "outputTokens": 766,
+   "promptPerSecond": 30,
+   "outputPerSecond": 6.4
   }
  ]
 }
