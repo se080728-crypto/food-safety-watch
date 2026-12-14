@@ -105,3 +105,17 @@ test("homemade food shared in a family or village is tracked, not checked", () =
   const shop = rate("自製辣椒醬檢出蘇丹紅 業者販售流向全台", "衛生局要求下架回收。");
   assert.ok(shop.breakdown.exposure.level >= 2);
 });
+
+test("a luxury ingredient at one hotel buffet is tracked, not acted on", () => {
+  const crab = rate("遠東Café旭蟹鎘超標2倍 台北市衛生局下架", "台北市衛生局抽驗發現飯店吃到飽餐廳的旭蟹鎘超標，已命下架。", "國內媒體");
+  assert.equal(crab.risk, "medium");
+  assert.equal(crab.breakdown.exposure.level, 1);
+
+  // A common catering fish named alongside keeps its rating.
+  const fish = rate("台北水產品黃魚恩氟喹啉殘留、海膽鎘超標", "衛生局抽驗水產品。", "國內政府");
+  assert.ok(fish.breakdown.exposure.level >= 2);
+
+  // A luxury item recalled through retail channels still matters.
+  const recall = rate("冷凍干貝驗出諾羅病毒 全台超市下架回收", "", "國內政府");
+  assert.ok(recall.breakdown.exposure.level >= 2);
+});

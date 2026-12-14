@@ -220,3 +220,8 @@ test("traffic, assault, child neglect and life stories are not food safety", () 
   // Kept: a real hygiene finding that mentions a fridge.
   assert.equal(offTopicReason("成淵高中87學生吃完午餐「集體腹瀉」！冰箱髒、地面積水 衛生局揪5缺失", "", "國內媒體"), null);
 });
+
+test("celebrity and cheerleader gossip is not food news", () => {
+  assert.equal(offTopicReason("啦啦隊女神怎麼了？突認吃狗罐頭：味道蠻淡的 愛地下室發霉味", "", "國內媒體"), "娛樂新聞");
+  assert.equal(offTopicReason("網紅爆料知名牛排館吃出蟑螂 衛生局稽查", "", "國內媒體"), null);
+});

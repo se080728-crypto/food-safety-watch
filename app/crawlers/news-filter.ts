@@ -80,6 +80,8 @@ export function offTopicReason(title: string, summary = "", sourceType?: NewsIte
   if (/酒駕|酒後(?:騎|駕|開)|攔查|臨檢|騎士|騎車|[機單]車|自行車|腳踏車|闖紅燈|交通|行車/.test(headline) && !/食物中毒|食安|抽驗|稽查|檢出|超標|下架|召回|[汙污]染|蟑螂|異物|冷鏈|運送|物流|外送員.{0,6}(?:餐點|食物)/.test(headline)) return "非食品事件";
   // 家長不給孩子吃喝、疏忽照顧：兒少保護，不是食品安全。
   if (/不給(?:吃|喝)|餓[死壞昏]|狠[媽爸父母]|獨留.{0,3}[童兒孩]/.test(headline) && !/食物中毒|食安|抽驗|稽查|檢出|衛生局/.test(headline)) return "非食品事件";
+  // 藝人、啦啦隊的娛樂新聞（「愛地下室發霉味」「吃狗罐頭」），不是食品事件。
+  if (/啦啦隊|女神|藝人|明星|女星|男星|偶像|綜藝|演唱會|粉絲|派對/.test(headline) && !concreteIncidentEvidence.test(headline) && !/蟑|鼠|異物|中毒|吃出|黑心|代言/.test(headline)) return "娛樂新聞";
   // 個人生活故事（獨居長輩囤積食物、家庭糾紛），不是食品事件。
   if (/獨居|囤積|情緒失控|怒吼|真相曝光/.test(headline) && !concreteIncidentEvidence.test(headline)) return "生活故事";
   if (/[\u3040-\u30ff]{2,}/.test(headline)) return "非中文內容";

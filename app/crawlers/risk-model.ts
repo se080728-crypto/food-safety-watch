@@ -85,7 +85,7 @@ const distribution = /流向|下游|回收|召回|下架|全台|全國|多縣市
 // 標題寫出「已經流到市面」才算可能在公司供應鏈：只寫團膳業者、供應商出事，屬於同業或間接關聯。
 const distributionInTitle = /流向|下游|回收|召回|下架|全台|全國|多縣市|跨縣市|通路|批發|量販|好市多|全聯|家樂福|超市|超商|nationwide|distributed/i;
 // 單一店家或攤商：與公司供應鏈只有間接關聯。
-const singleVendor = /便當(?!工廠)|店|辦桌|外燴|山莊|民宿|旅館|茶室|羊肉爐|餐館|夜市|攤商|攤販|小吃|名店|老店|餐廳|飯店|婚宴|會館|火鍋|熱炒|燒肉|飲料店|手搖|麵店|早餐店|食堂|共餐|據點|門市|分店|麥當勞|肯德基|SUBWAY|星巴克|壽司郎/;
+const singleVendor = /便當(?!工廠)|店|Caf[eé]|咖啡廳|自助餐廳|吃到飽|[Bb]uffet|酒店|五星|美食街|辦桌|外燴|山莊|民宿|旅館|茶室|羊肉爐|餐館|夜市|攤商|攤販|小吃|名店|老店|餐廳|飯店|婚宴|會館|火鍋|熱炒|燒肉|飲料店|手搖|麵店|早餐店|食堂|共餐|據點|門市|分店|麥當勞|肯德基|SUBWAY|星巴克|壽司郎/;
 // 例行抽驗、稽查結果清單。
 const inspectionList = /抽驗結果|稽查結果|(?:抽驗|抽檢|抽查|稽查|驗).{0,3}[\d一二三四五六七八九十百]+\s*(?:件|項|批)|名單|專案抽驗|專案稽查/;
 // 不是公司餐飲會採購或供應的產品：保健食品、嬰幼兒或特殊營養品、寵物食品等。
@@ -93,6 +93,9 @@ const nonCateringProduct = /益生菌|保健(?:食品|品)|膠囊|錠劑|孕哺|
 const notFoodAtAll = /電子菸|香氛|口罩|爽身粉|化妝品|牙膏|寵物|飼料/;
 // 標題中的具體事件訊號：有這些，才可以參考內文提到的危害。
 const incidentInTitle = /不合格|不符|超標|檢出|驗出|中毒|腹瀉|送醫|下架|回收|召回|[污汙]染|添加|殘留|過期|流向|退換貨|追查|問題油|毒油|致癌油/;
+/** 高價食材：公司團膳不會採購，單一餐廳或店家出包時與公司供應鏈無關。 */
+const luxuryIngredient = /旭蟹|帝王蟹|松葉蟹|毛蟹|龍蝦|鮑魚|海膽|魚子醬|和牛|干貝|生蠔|鵝肝|松露|燕窩|魚翅|海參|烏魚子|黑鮪魚|藍鰭/;
+const wideDistribution = /召回|回收|流向|下游|全台|全國|多縣市|跨縣市|批發|通路|量販|超市|超商|好市多|全聯|家樂福|nationwide|distributed/i;
 const institutional = /團膳|學校午餐|營養午餐|熱食部|員工餐廳|餐盒|便當工廠|中央廚房/;
 const followUp = /恢復|檢方|檢察官|不起訴|簽結|相驗|重新上架|准.{0,8}上架|解除|判\s*\d|判.{0,3}(?:年|月)|理賠|墊付|起訴|判決|判處|宣判|求刑|判刑|定讞|求償|賠償|交保|偵結|上訴|一審|二審|三審|地檢|審判|國賠|聲請|訴願/;
 const investigating = /疑似|疑|調查中|待驗|送驗|釐清|追查|研判/;
@@ -184,6 +187,13 @@ export function inferRiskSignals(input: { title: string; text: string; sourceTyp
     const product = firstMatch(nonCateringProduct, title);
     exposure = notFoodAtAll.test(product) ? 0 : 1;
     exposureReason = `「${product}」不是公司餐飲會採購的品項`;
+  }
+
+  // 只有標題裡的問題食材全是高價品時才降級；同時列出黃魚、雞蛋等常用食材的照舊。
+  const luxuryOnly = luxuryIngredient.test(title) && !cateringCategory.test(title.replace(new RegExp(luxuryIngredient.source, "g"), ""));
+  if (exposure > 1 && luxuryOnly && !wideDistribution.test(title) && !institutional.test(title)) {
+    exposure = 1;
+    exposureReason = `「${firstMatch(luxuryIngredient, title)}」屬高價食材，公司團膳不會採購`;
   }
 
   let status: EventStatus;
