@@ -211,3 +211,12 @@ test("price, inflation and animal-control news are not food safety", () => {
   assert.equal(offTopicReason("上海餛飩店爆噁心畫面！抹布擦完狗屁股又擦料理檯 連鎖品牌急切割", "", "國內媒體"), null);
   assert.notEqual(offTopicReason("食用油漲價風暴1／食用油一日三價有錢未必買得到 全校動員排隊才保住營養午餐", "", "國內媒體"), "物價經濟");
 });
+
+test("traffic, assault, child neglect and life stories are not food safety", () => {
+  assert.equal(offTopicReason("7旬翁「單手扛紙箱」騎腳踏車猛晃！狂飄酒味慘了⋯急喊：幫店家回收", "", "國內媒體"), "非食品事件");
+  assert.equal(offTopicReason("見騎士違規竟動私刑...台中男拿熱湯麵砸頭辯「見義勇為」 法官不埋單", "", "國內媒體"), "非食品事件");
+  assert.equal(offTopicReason("冰箱、櫥櫃全上掛鎖不給吃喝！美狠媽獨留6童在蟑螂屋被捕", "", "國內媒體"), "非食品事件");
+  assert.equal(offTopicReason("77歲獨居老翁冰箱藏滿過期豆腐 情緒失控怒吼女兒背後真相曝光", "", "國內媒體"), "生活故事");
+  // Kept: a real hygiene finding that mentions a fridge.
+  assert.equal(offTopicReason("成淵高中87學生吃完午餐「集體腹瀉」！冰箱髒、地面積水 衛生局揪5缺失", "", "國內媒體"), null);
+});
