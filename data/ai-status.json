@@ -1,32 +1,52 @@
 {
- "runAt": "2026-12-14T20:26:18.831Z",
+ "runAt": "2026-12-14T22:30:25.380Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 2,
+ "pendingBefore": 4,
  "pendingAfter": 0,
- "written": 2,
+ "written": 4,
  "failed": 0,
- "minutes": 4.9,
- "averageSeconds": 148,
+ "minutes": 8.7,
+ "averageSeconds": 131,
  "items": [
   {
-   "id": "uk-fsa-alerts-1gx82jz",
-   "seconds": 185,
+   "id": "canada-cfia-recalls-s9097y",
+   "seconds": 149,
    "ok": true,
-   "title": "加拿大La Leyenda羊乳起司因李斯特菌污染在三省召回",
-   "promptTokens": 1000,
-   "outputTokens": 914,
-   "promptPerSecond": 35,
-   "outputPerSecond": 5.8
+   "title": "加拿大召回 La Leyenda 羊奶酪配 Espelette Pepper 檢出李斯特菌",
+   "promptTokens": 737,
+   "outputTokens": 864,
+   "promptPerSecond": 82,
+   "outputPerSecond": 6.2
   },
   {
    "id": "uk-fsa-alerts-z3bz7t",
-   "seconds": 111,
+   "seconds": 137,
    "ok": true,
    "title": "英國阿斯達召回捲曲歐芹，疑含小金屬片",
-   "promptTokens": 137,
-   "outputTokens": 751,
-   "promptPerSecond": 33,
-   "outputPerSecond": 7
+   "promptTokens": 477,
+   "outputTokens": 821,
+   "promptPerSecond": 81,
+   "outputPerSecond": 6.2
+  },
+  {
+   "id": "food-safety-news-1dubi4r",
+   "seconds": 106,
+   "ok": true,
+   "title": "美國強化進口罐頭蘑菇與海鮮食品衛生管制",
+   "promptTokens": 318,
+   "outputTokens": 682,
+   "promptPerSecond": 78,
+   "outputPerSecond": 6.7
+  },
+  {
+   "id": "canada-cfia-recalls-30vxqs",
+   "seconds": 131,
+   "ok": true,
+   "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
+   "promptTokens": 453,
+   "outputTokens": 785,
+   "promptPerSecond": 77,
+   "outputPerSecond": 6.3
   }
  ]
 }
