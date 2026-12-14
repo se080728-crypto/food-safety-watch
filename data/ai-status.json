@@ -1,102 +1,132 @@
 {
- "runAt": "2026-12-14T06:41:58.485Z",
+ "runAt": "2026-12-14T08:49:42.204Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 9,
+ "pendingBefore": 12,
  "pendingAfter": 0,
- "written": 9,
+ "written": 12,
  "failed": 0,
- "minutes": 20.7,
- "averageSeconds": 138,
+ "minutes": 28.5,
+ "averageSeconds": 143,
  "items": [
   {
-   "id": "udn-news-1b8h7do",
-   "seconds": 140,
+   "id": "tvbs-news-4cb9mx",
+   "seconds": 161,
    "ok": true,
-   "title": "新竹70多歲老翁吃未全熟荷包蛋致沙門氏菌感染，主動脈支架受侵",
-   "promptTokens": 688,
-   "outputTokens": 752,
-   "promptPerSecond": 31,
-   "outputPerSecond": 6.5
+   "title": "遠東Café旭蟹鎘超標1.8倍 台北市衛生局下架",
+   "promptTokens": 1124,
+   "outputTokens": 817,
+   "promptPerSecond": 70,
+   "outputPerSecond": 5.6
   },
   {
-   "id": "cti-news-1w1h8fs",
-   "seconds": 139,
+   "id": "tfda-county-health-news-6n1cqi",
+   "seconds": 227,
    "ok": true,
-   "title": "遠東Café旭蟹鎘超標2倍 台北市衛生局下架",
-   "promptTokens": 385,
-   "outputTokens": 802,
-   "promptPerSecond": 30,
-   "outputPerSecond": 6.4
+   "title": "台北水產品黃魚恩氟喹啉殘留、海膽與旭蟹鎘超標",
+   "promptTokens": 1979,
+   "outputTokens": 857,
+   "promptPerSecond": 58,
+   "outputPerSecond": 4.5
   },
   {
-   "id": "udn-news-9auz3y",
-   "seconds": 113,
+   "id": "tvbs-news-73pbh0",
+   "seconds": 239,
    "ok": true,
-   "title": "遠東Garden City餐飲招商強調差異化，避開重複品牌",
-   "promptTokens": 458,
-   "outputTokens": 614,
-   "promptPerSecond": 29,
-   "outputPerSecond": 6.4
+   "title": "青山天蟬紅茶腸桿菌超標140倍 八曜和茶及大苑子遭查出違規 台灣",
+   "promptTokens": 1442,
+   "outputTokens": 1048,
+   "promptPerSecond": 63,
+   "outputPerSecond": 4.9
   },
   {
-   "id": "food-safety-news-tw474n",
-   "seconds": 128,
+   "id": "ebc-news-15dojbf",
+   "seconds": 105,
    "ok": true,
-   "title": "美國FDA警告Once Upon A Farm兒童零食可能致窒息",
-   "promptTokens": 567,
-   "outputTokens": 666,
-   "promptPerSecond": 28,
+   "title": "遠東咖啡餐廳旭蟹鎘超標，台北市衛生局查處",
+   "promptTokens": 273,
+   "outputTokens": 682,
+   "promptPerSecond": 73,
+   "outputPerSecond": 6.7
+  },
+  {
+   "id": "canada-cfia-recalls-s9097y",
+   "seconds": 149,
+   "ok": true,
+   "title": "加拿大召回 La Leyenda 羊奶酪配 Espelette Pepper 因檢出李斯特菌",
+   "promptTokens": 478,
+   "outputTokens": 877,
+   "promptPerSecond": 76,
    "outputPerSecond": 6.2
+  },
+  {
+   "id": "canada-cfia-recalls-18iz3md",
+   "seconds": 144,
+   "ok": true,
+   "title": "加拿大La Leyenda羊乳起司因李斯特菌污染緊急召回",
+   "promptTokens": 541,
+   "outputTokens": 829,
+   "promptPerSecond": 67,
+   "outputPerSecond": 6.1
+  },
+  {
+   "id": "setn-news-r11l5y",
+   "seconds": 104,
+   "ok": true,
+   "title": "啦啦隊女孩私下喜愛狗罐頭及發霉味，聖誕禮物含加油站用品",
+   "promptTokens": 507,
+   "outputTokens": 618,
+   "promptPerSecond": 72,
+   "outputPerSecond": 6.4
   },
   {
    "id": "food-safety-news-1dubi4r",
-   "seconds": 107,
+   "seconds": 96,
    "ok": true,
-   "title": "FDA強化進口罐頭食品蘑菇與海鮮安全管制",
-   "promptTokens": 321,
-   "outputTokens": 626,
-   "promptPerSecond": 30,
-   "outputPerSecond": 6.6
-  },
-  {
-   "id": "cti-news-1r8pkqp",
-   "seconds": 238,
-   "ok": true,
-   "title": "彰化手搖飲料半糖實際含糖量偏高 超過60%至95%",
-   "promptTokens": 1168,
-   "outputTokens": 1044,
-   "promptPerSecond": 28,
-   "outputPerSecond": 5.3
+   "title": "FDA強化進口罐頭蘑菇與海鮮食品安全管制",
+   "promptTokens": 315,
+   "outputTokens": 619,
+   "promptPerSecond": 76,
+   "outputPerSecond": 6.7
   },
   {
    "id": "food-safety-news-1d5n7wy",
-   "seconds": 93,
+   "seconds": 91,
    "ok": true,
-   "title": "比利時查新食品商發現多處違規暫閉門",
-   "promptTokens": 95,
-   "outputTokens": 619,
-   "promptPerSecond": 28,
-   "outputPerSecond": 7
+   "title": "比利時新設食品商違規被暫閉門",
+   "promptTokens": 204,
+   "outputTokens": 600,
+   "promptPerSecond": 70,
+   "outputPerSecond": 6.8
+  },
+  {
+   "id": "us-fda-food-recalls-v98ivr",
+   "seconds": 155,
+   "ok": true,
+   "title": "NUWATI HERBALS 多款茶與根類產品因潛藏沙門氏菌污染召回美國",
+   "promptTokens": 743,
+   "outputTokens": 827,
+   "promptPerSecond": 67,
+   "outputPerSecond": 5.8
   },
   {
    "id": "canada-cfia-recalls-30vxqs",
-   "seconds": 152,
+   "seconds": 100,
    "ok": true,
    "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
-   "promptTokens": 492,
-   "outputTokens": 842,
-   "promptPerSecond": 30,
-   "outputPerSecond": 6.2
+   "promptTokens": 391,
+   "outputTokens": 616,
+   "promptPerSecond": 71,
+   "outputPerSecond": 6.5
   },
   {
-   "id": "uk-fsa-alerts-hqyfkh",
-   "seconds": 134,
+   "id": "uk-fsa-alerts-zvwywj",
+   "seconds": 141,
    "ok": true,
-   "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
-   "promptTokens": 407,
-   "outputTokens": 766,
-   "promptPerSecond": 30,
-   "outputPerSecond": 6.4
+   "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
+   "promptTokens": 616,
+   "outputTokens": 784,
+   "promptPerSecond": 67,
+   "outputPerSecond": 6
   }
  ]
 }

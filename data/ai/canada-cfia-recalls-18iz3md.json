@@ -1,6 +1,6 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-12T12:31:09.003Z",
+ "generatedAt": "2026-12-14T08:38:15.495Z",
  "sourceUrls": [
   "https://recalls-rappels.canada.ca/en/alert-recall/cold-grind-brand-organic-turmeric-powder-recalled-due-non-permitted-colour",
   "https://recalls-rappels.canada.ca/en/alert-recall/quoriom-brand-probiotics-honey-herb-recalled-due-yeast-and-mold",
@@ -19,6 +19,8 @@
   "https://rsams-drupal-nginx/en/alert-recall/green-giant-brand-cream-style-corn-recalled-due-pieces-plastic",
   "https://rsams-drupal-nginx/en/alert-recall/prana-organic-brand-chia-love-protein-overnight-chia-oats-blueberry-muffin-recalled",
   "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-56-2026",
+  "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-55-2026",
+  "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-53-2026",
   "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-52-2026",
   "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/lidl-us-recalls-gelatelli-coffee-vanilla-gelato-due-possible-health-risk",
   "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/pan-pepin-inc-emite-alerta-por-alergenos-en-el-producto-parabien-al-grano-debido-la-presencia-de",
@@ -35,27 +37,31 @@
   "https://www.foodsafetynews.com/2026/08/the-last-mile-of-a-food-safety-recall-it-is-not-complete-until-consumers-are-protected/",
   "https://www.foodsafetynews.com/2026/08/bread-recalled-after-pallet-nail-found-in-product/"
  ],
- "title": "加拿大召回美國Zenith Foods未剖腹乾蝦虎魚產品",
- "summary": "加拿大食品檢驗局宣布召回美國Zenith Foods生產的乾蝦虎魚產品，因未正確剖腹造成食品安全風險，相關產品已停止銷售與分銷。",
+ "title": "加拿大La Leyenda羊乳起司因李斯特菌污染緊急召回",
+ "summary": "加拿大La Leyenda羊乳起司因檢出李斯特菌污染被緊急召回，可能導致食物中毒風險。相關產品已禁止銷售與供應。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "加拿大食品檢驗局於2026年12月10日宣布，召回美國Zenith Foods生產的乾蝦虎魚產品，原因是產品在製作過程中未正確剖腹，可能引發食品安全風險。此問題導致相關產品被立即停止銷售與分銷，並禁止任何使用、販售或供應行為。官方強調，此事件屬於因加工流程不符合安全標準所引發的召回，且已針對相關批次進行公告。"
+   "body": "加拿大La Leyenda羊乳起司因疑似李斯特菌污染，由加拿大食品檢驗局宣布啟動緊急召回。此事件可能導致消費者出現食物中毒風險，相關產品已全面禁止使用、銷售或供應。同時，美國Post也因兒童糖果含禁用真菌宣布召回，顯示國際間存在多起食品安全風險事件，需高度關注供應鏈中的產品安全問題。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "召回產品為美國Zenith Foods生產的乾蝦虎魚，涉及兩個批次：LOT# 260916-099d（C1及C2）與LOT# 260916-099e（C1及C2），所有批次的有效期均為10月30日2027年。此外，另有一項召回涉及Quoriom+品牌益生菌蜂蜜草本產品，因檢出酵母與霉菌污染，但此與乾蝦虎魚事件無關。官方已要求所有販售與供應單位立即停止使用並退回相關產品。"
+   "body": "受影響產品為La Leyenda羊乳起司，批次編號為LOT# 260916-099d (C1)、(C2) 及 LOT# 260916-099e (C1)、(C2)，有效日期皆為10-30-2027。官方已要求所有相關單位停止使用、銷售或分發該產品，並建議消費者立即停止食用。消費者可透過電話1-613-773-2342或電郵information@inspection.gc.ca提出查詢。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "企業供餐單位若使用或供應該批次乾蝦虎魚產品，將面臨食品安全違規風險，可能導致供餐中斷、消費者投訴或監管調查。建議相關餐廳與採購部門立即核對現有庫存與供應商來源，確認是否涉及召回批次。若確認使用，應立即下架並通知消費者，同時配合官方通報與後續調查。"
+   "body": "企業供餐單位若使用或供應該批次羊乳起司，可能面臨食品安全責任與法律風險。建議立即檢查供應清單，確認是否有受影響批次，並立即停止相關產品的使用。同時，需加強對供應商的驗證與批次追蹤，以避免類似事件重複發生，保障員工與用餐者健康安全。"
   }
  ],
  "facts": {
-  "products": [],
+  "products": [
+   "La Leyenda羊乳起司"
+  ],
   "brands": [
-   "Zenith Foods",
-   "Quoriom+"
+   "La Leyenda",
+   "Nature's Emporium",
+   "Sobeys Inc.",
+   "Post"
   ],
   "batchNumbers": [
    "260916-099d (C1)",
@@ -75,18 +81,18 @@
  "actions": [
   {
    "audience": "採購",
-   "title": "比對供應商提供的乾蝦虎魚批次是否包含2609…",
-   "detail": "確認是否為召回批次， 請向Zenith Foods確認其供應的乾蝦虎魚批次與有效日期，並核對是否在召回範圍內。"
-  },
-  {
-   "audience": "餐廳／團膳",
-   "title": "檢查現有庫存與供應單據",
-   "detail": "確認是否使用或供應召回批次產品， 立即盤點所有乾蝦虎魚產品，並比對批次與有效日期，若發現召回批次，應立即下架並通知消費者。"
+   "title": "比對供應商提供的羊乳起司批次是否包含LOT#…",
+   "detail": "並確認有效日期是否為10-30-2027， 需立即核對所有進貨單據，排除受影響批次。"
   },
   {
    "audience": "職安／員工",
-   "title": "確認員工餐廳供餐內容，並建立召回產品應變流程。",
-   "detail": "建立快速反應機制，一旦發現相關產品，立即停止供應並通報公司食品安全小組。"
+   "title": "確認員工餐廳是否使用該產品",
+   "detail": "並立即停止供應與分發， 若已使用，應立即通知職安單位並進行風險評估。"
+  },
+  {
+   "audience": "餐廳／團膳",
+   "title": "詢問供應商是否已收到加拿大食品檢驗局的召回公告",
+   "detail": "並取得其回覆與產品替代方案， 確保後續供餐安全，並建立批次追蹤機制。"
   }
  ]
 }

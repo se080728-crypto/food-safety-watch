@@ -1,8 +1,9 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-12T12:33:22.129Z",
+ "generatedAt": "2026-12-14T08:49:42.203Z",
  "sourceUrls": [
   "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-56-2026",
+  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/naia-inc-recalls-chocolate-banana-bar-sorbetto-because-undeclared-milk-eggs-and-nuts",
   "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-natures-own-hawaiian-bread-due-undeclared-milk",
   "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/better-bakehouse-snack-company-recalling-certain-lots-donutful-chocolate-dipped-vanilla-cake-donuts",
   "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/frankies-organic-issues-allergy-alert-undeclared-milk-frankies-organic-plant-based-vegan-cheddar",
@@ -19,22 +20,24 @@
  "sections": [
   {
    "heading": "事件經過",
-   "body": "美國 Flowers Foods 公告召回部分 Nature’s Own® 珩亞麵包，原因是產品未標示牛奶過敏原，可能導致對牛奶過敏者出現過敏反應。此事件發生於2026年10月，相關產品已從美國多個州的零售市場撤下，包括阿肯色、路易斯安那、新墨西哥、俄克拉荷馬與德克薩斯。美國食品藥物管理局（FDA）將此公告列為公共服務資訊，並強調不對產品或公司本身進行背書。"
+   "body": "美國 Flowers Foods 公告召回部分 Nature’s Own® 珩亞麵包，原因是產品未標示牛奶過敏原，可能導致對牛奶過敏者產生嚴重或危及生命的過敏反應。該召回針對特定批次的產品，主要涉及美國南部多州市場，包括阿肯色、路易斯安那、新墨西哥、俄克拉荷馬及德克薩斯州。公司已主動從市場撤銷相關產品，並通知消費者注意風險。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "召回範圍為 Nature’s Own® 珩亞麵包，包裝為20盎司與40盎司的袋裝產品，分銷至上述五個州。公司已執行市場撤銷措施，並由美國食品藥物管理局確認此召回已結束。官方明確指出，過敏者若食用該產品，可能引發嚴重或危及生命的過敏反應，因此強調標示過敏原的重要性。"
+   "body": "召回範圍為 Nature’s Own® Hawaiian Bread，包裝為 20 盎司與 40 盎司袋裝，分佈於美國阿肯色、路易斯安那、新墨西哥、俄克拉荷馬及德克薩斯州零售市場。官方已確認產品未標示牛奶為過敏原，且消費者若對牛奶過敏，食用後可能引發嚴重過敏反應。相關產品已從市場撤銷，並由公司主動公告與追蹤。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "此事件提醒企業在採購食品時，必須嚴格審查供應商產品的過敏原標示，特別是對牛奶等常見過敏原。員工餐廳若使用該品牌產品，應立即停止供應並確認所有供應品皆符合過敏原標示規範。職安單位也應評估員工過敏狀況，並建立風險防範機制，避免類似事件引發健康風險。"
+   "body": "此事件提醒企業在供應食材時，必須嚴格確認產品標示是否完整，特別是過敏原資訊。若公司員工餐廳使用該品牌麵包，可能導致過敏者風險，應立即停用並檢視供應商產品清單。同時，職安與採購部門需加強對供應商的過敏原標示稽核，避免類似事件發生。"
   }
  ],
  "facts": {
   "products": [
+   "Nature’s Own® Hawaiian Bread",
    "Nature’s Own® 珩亞麵包"
   ],
   "brands": [
+   "Flowers Foods",
    "Nature’s Own®"
   ],
   "batchNumbers": [],
@@ -45,18 +48,18 @@
  "actions": [
   {
    "audience": "採購",
-   "title": "比對供應商產品標示",
-   "detail": "請立即核對所有 Nature’s Own® 珩亞麵包產品是否標示牛奶過敏原，並確認其分銷區域與批次資訊。"
+   "title": "比對供應商提供的 Nature’s Own®…",
+   "detail": "確認是否標示牛奶過敏原， 請確認所有批次產品是否明確標示牛奶為過敏原，特別是 20oz 與 40oz 袋裝。"
   },
   {
    "audience": "職安／員工",
-   "title": "確認過敏員工需求",
-   "detail": "請詢問員工是否有牛奶過敏史，並評估餐廳供餐中是否可能涉及該產品。"
+   "title": "詢問供應商是否曾有過敏原未申報的歷史紀錄。",
+   "detail": "請向 Flowers Foods 請求其過往產品的過敏原標示完整度與稽核紀錄。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "暫停相關產品供應",
-   "detail": "暫時停止使用該品牌麵包，並確認替代品是否符合過敏原標示要求。"
+   "title": "立即停用並下架所有已知批次的 Nature’…",
+   "detail": "所有供餐單位應暫停使用該品項，並確認是否曾使用過，以避免過敏風險。"
   }
  ]
 }
