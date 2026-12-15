@@ -1,42 +1,22 @@
 {
- "runAt": "2026-12-15T14:27:46.376Z",
+ "runAt": "2026-12-15T16:24:25.851Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 3,
+ "pendingBefore": 1,
  "pendingAfter": 0,
- "written": 3,
+ "written": 1,
  "failed": 0,
- "minutes": 6.6,
- "averageSeconds": 132,
+ "minutes": 3.1,
+ "averageSeconds": 184,
  "items": [
   {
-   "id": "tvbs-news-4cb9mx",
-   "seconds": 171,
+   "id": "ebc-news-354zfh",
+   "seconds": 184,
    "ok": true,
-   "title": "遠東Café旭蟹鎘超標1.8倍 台北市衛生局下架",
-   "promptTokens": 1307,
-   "outputTokens": 763,
-   "promptPerSecond": 23,
-   "outputPerSecond": 6.7
-  },
-  {
-   "id": "canada-cfia-recalls-1hrqxo3",
-   "seconds": 112,
-   "ok": true,
-   "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
-   "promptTokens": 531,
-   "outputTokens": 660,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.3
-  },
-  {
-   "id": "canada-cfia-recalls-30vxqs",
-   "seconds": 112,
-   "ok": true,
-   "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
-   "promptTokens": 457,
-   "outputTokens": 688,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.4
+   "title": "半熟蛋食用風險警示：沙門氏菌感染事件，台灣居家料理案例",
+   "promptTokens": 1338,
+   "outputTokens": 731,
+   "promptPerSecond": 34,
+   "outputPerSecond": 5.1
   }
  ]
 }
