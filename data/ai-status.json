@@ -1,92 +1,112 @@
 {
- "runAt": "2026-12-15T00:35:51.923Z",
+ "runAt": "2026-12-15T02:51:57.656Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 8,
+ "pendingBefore": 10,
  "pendingAfter": 0,
- "written": 8,
+ "written": 10,
  "failed": 0,
- "minutes": 14.6,
- "averageSeconds": 110,
+ "minutes": 30.8,
+ "averageSeconds": 185,
  "items": [
   {
-   "id": "import-jomlin",
-   "seconds": 161,
+   "id": "tfda-county-health-news-3l2klu",
+   "seconds": 211,
    "ok": true,
-   "title": "美國Prime Food Processing乾魚未去內臟引發肉毒桿菌風險",
-   "promptTokens": 1091,
-   "outputTokens": 1071,
-   "promptPerSecond": 39,
-   "outputPerSecond": 8.1
+   "title": "台北市查出瑞美沙拉醬反式脂肪標示不符，違反營養標示規定",
+   "promptTokens": 1069,
+   "outputTokens": 833,
+   "promptPerSecond": 67,
+   "outputPerSecond": 4.4
   },
   {
-   "id": "international-food-news-zh-x361og",
-   "seconds": 100,
+   "id": "tfda-county-health-news-2r3rix",
+   "seconds": 239,
    "ok": true,
-   "title": "印度KRBL香米及DMart米粉農藥超標被召回並起訴",
-   "promptTokens": 526,
-   "outputTokens": 769,
-   "promptPerSecond": 38,
-   "outputPerSecond": 8.9
+   "title": "嘉義縣湯圓與火鍋食材抽驗全數合格",
+   "promptTokens": 983,
+   "outputTokens": 907,
+   "promptPerSecond": 65,
+   "outputPerSecond": 4.2
+  },
+  {
+   "id": "tfda-county-health-news-5906ro",
+   "seconds": 191,
+   "ok": true,
+   "title": "宜蘭湯圓與火鍋配料抽驗全數合格",
+   "promptTokens": 479,
+   "outputTokens": 829,
+   "promptPerSecond": 65,
+   "outputPerSecond": 4.6
+  },
+  {
+   "id": "us-fda-food-recalls-1g6ixfz",
+   "seconds": 176,
+   "ok": true,
+   "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
+   "promptTokens": 589,
+   "outputTokens": 764,
+   "promptPerSecond": 65,
+   "outputPerSecond": 4.6
+  },
+  {
+   "id": "cti-news-k8lzwm",
+   "seconds": 157,
+   "ok": true,
+   "title": "意大利雞肉產品與Campylobacter細菌感染有關",
+   "promptTokens": 663,
+   "outputTokens": 661,
+   "promptPerSecond": 65,
+   "outputPerSecond": 4.5
   },
   {
    "id": "international-food-news-zh-hp5u9t",
-   "seconds": 96,
+   "seconds": 233,
    "ok": true,
-   "title": "美國維吉尼亞生蠔沙門氏菌疫情擴及16州",
-   "promptTokens": 483,
-   "outputTokens": 764,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.2
-  },
-  {
-   "id": "canada-cfia-recalls-1hrqxo3",
-   "seconds": 93,
-   "ok": true,
-   "title": "Betterballen雞肉產品未標示過敏原遭回收，加拿大與美國發出警報",
-   "promptTokens": 321,
-   "outputTokens": 793,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.4
-  },
-  {
-   "id": "international-food-news-zh-1i9rctf",
-   "seconds": 111,
-   "ok": true,
-   "title": "KIND穀麥片未標示花生致過敏 全美召回",
-   "promptTokens": 455,
-   "outputTokens": 893,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9
+   "title": "美國維吉尼亞生蠔引發沙門氏菌疫情擴及16州",
+   "promptTokens": 985,
+   "outputTokens": 916,
+   "promptPerSecond": 65,
+   "outputPerSecond": 4.2
   },
   {
    "id": "food-safety-news-1dubi4r",
-   "seconds": 76,
+   "seconds": 126,
    "ok": true,
    "title": "美國強化進口罐頭蘑菇與海鮮食品衛生管制",
-   "promptTokens": 339,
-   "outputTokens": 626,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.3
+   "promptTokens": 318,
+   "outputTokens": 607,
+   "promptPerSecond": 74,
+   "outputPerSecond": 5
   },
   {
-   "id": "us-fda-food-recalls-v98ivr",
-   "seconds": 145,
+   "id": "food-safety-news-6cytu0",
+   "seconds": 166,
    "ok": true,
-   "title": "NUWATI HERBALS 多款根類與種子產品因潛藏沙門氏菌污染召回美國",
-   "promptTokens": 855,
-   "outputTokens": 951,
-   "promptPerSecond": 37,
-   "outputPerSecond": 7.8
+   "title": "美國召回有機印楝葉粉因沙門氏菌污染",
+   "promptTokens": 311,
+   "outputTokens": 789,
+   "promptPerSecond": 72,
+   "outputPerSecond": 4.9
+  },
+  {
+   "id": "food-safety-news-5lwouk",
+   "seconds": 175,
+   "ok": true,
+   "title": "美國Nuwati Herbals Toxaway茶因沙門氏菌污染被召回",
+   "promptTokens": 226,
+   "outputTokens": 843,
+   "promptPerSecond": 65,
+   "outputPerSecond": 4.9
   },
   {
    "id": "canada-cfia-recalls-30vxqs",
-   "seconds": 94,
+   "seconds": 174,
    "ok": true,
    "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
-   "promptTokens": 353,
-   "outputTokens": 777,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.2
+   "promptTokens": 449,
+   "outputTokens": 790,
+   "promptPerSecond": 70,
+   "outputPerSecond": 4.7
   }
  ]
 }
