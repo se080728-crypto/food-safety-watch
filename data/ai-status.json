@@ -1,82 +1,42 @@
 {
- "runAt": "2026-12-15T18:32:42.342Z",
+ "runAt": "2026-12-15T20:29:07.651Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 7,
+ "pendingBefore": 3,
  "pendingAfter": 0,
- "written": 7,
+ "written": 3,
  "failed": 0,
- "minutes": 11.5,
- "averageSeconds": 99,
+ "minutes": 8,
+ "averageSeconds": 161,
  "items": [
   {
-   "id": "canada-cfia-recalls-s9097y",
-   "seconds": 111,
+   "id": "tfda-county-health-news-6n1cqi",
+   "seconds": 222,
    "ok": true,
-   "title": "加拿大召回 La Leyenda 羊奶酪配 Espelette Pepper 檢出李斯特菌",
-   "promptTokens": 737,
-   "outputTokens": 840,
-   "promptPerSecond": 41,
-   "outputPerSecond": 9.1
-  },
-  {
-   "id": "international-food-news-zh-a2v1fv",
-   "seconds": 72,
-   "ok": true,
-   "title": "加拿大召回President’s Choice無麸質炸雞產品因標籤漏標小麦",
-   "promptTokens": 175,
-   "outputTokens": 663,
-   "promptPerSecond": 38,
-   "outputPerSecond": 9.9
-  },
-  {
-   "id": "us-fda-food-recalls-1g6ixfz",
-   "seconds": 107,
-   "ok": true,
-   "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
-   "promptTokens": 606,
-   "outputTokens": 795,
-   "promptPerSecond": 38,
-   "outputPerSecond": 8.7
-  },
-  {
-   "id": "uk-fsa-alerts-z3bz7t",
-   "seconds": 106,
-   "ok": true,
-   "title": "英國阿斯達召回捲曲歐芹疑含小金屬片",
-   "promptTokens": 468,
-   "outputTokens": 841,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9
+   "title": "遠東Café旭蟹鎘超標1.8倍 台北市衛生局下架",
+   "promptTokens": 1759,
+   "outputTokens": 847,
+   "promptPerSecond": 23,
+   "outputPerSecond": 5.9
   },
   {
    "id": "food-safety-news-1dubi4r",
-   "seconds": 74,
+   "seconds": 103,
    "ok": true,
    "title": "美國強化進口罐頭蘑菇與海鮮食品衛生管制",
-   "promptTokens": 318,
-   "outputTokens": 626,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.5
+   "promptTokens": 339,
+   "outputTokens": 650,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.4
   },
   {
-   "id": "us-fda-food-recalls-v98ivr",
-   "seconds": 136,
+   "id": "uk-fsa-alerts-1gx82jz",
+   "seconds": 158,
    "ok": true,
-   "title": "NUWATI HERBALS 黃色Dock根與洋蔥芽種子及Toxaway茶因潛藏沙門氏菌污染召回美國",
-   "promptTokens": 766,
-   "outputTokens": 973,
-   "promptPerSecond": 38,
-   "outputPerSecond": 8.4
-  },
-  {
-   "id": "canada-cfia-recalls-30vxqs",
-   "seconds": 88,
-   "ok": true,
-   "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
-   "promptTokens": 451,
-   "outputTokens": 700,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.2
+   "title": "英國阿斯達捲曲歐芹疑含小金屬片遭召回",
+   "promptTokens": 736,
+   "outputTokens": 838,
+   "promptPerSecond": 23,
+   "outputPerSecond": 6.6
   }
  ]
 }
