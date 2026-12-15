@@ -1,102 +1,92 @@
 {
- "runAt": "2026-12-15T06:47:40.085Z",
+ "runAt": "2026-12-15T08:37:22.579Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 9,
+ "pendingBefore": 8,
  "pendingAfter": 0,
- "written": 9,
+ "written": 8,
  "failed": 0,
- "minutes": 26.6,
- "averageSeconds": 177,
+ "minutes": 16,
+ "averageSeconds": 120,
  "items": [
   {
-   "id": "tfda-county-health-news-3l2klu",
-   "seconds": 243,
+   "id": "yahoo-taiwan-news-45i0wo",
+   "seconds": 98,
    "ok": true,
-   "title": "台北市查出瑞美沙拉醬反式脂肪標示不符",
-   "promptTokens": 2242,
-   "outputTokens": 843,
-   "promptPerSecond": 59,
-   "outputPerSecond": 4.2
+   "title": "台北校園午餐曝鼠糞污染 新北食品雙北34校供餐遭質疑",
+   "promptTokens": 638,
+   "outputTokens": 776,
+   "promptPerSecond": 41,
+   "outputPerSecond": 9.5
   },
   {
-   "id": "food-safety-news-1s2v57j",
-   "seconds": 122,
-   "ok": true,
-   "title": "美國多種進口食品與食源性疾病群聚有關",
-   "promptTokens": 696,
-   "outputTokens": 620,
-   "promptPerSecond": 65,
-   "outputPerSecond": 5.6
-  },
-  {
-   "id": "food-safety-news-12y5y1g",
-   "seconds": 110,
-   "ok": true,
-   "title": "歐洲魚類食源性疾病群聚感染與鯨魚毒素有關",
-   "promptTokens": 278,
-   "outputTokens": 675,
-   "promptPerSecond": 67,
-   "outputPerSecond": 6.4
-  },
-  {
-   "id": "tfda-county-health-news-2r3rix",
-   "seconds": 216,
-   "ok": true,
-   "title": "嘉義縣湯圓與火鍋食材抽驗全數合格",
-   "promptTokens": 1331,
-   "outputTokens": 900,
-   "promptPerSecond": 61,
-   "outputPerSecond": 4.7
-  },
-  {
-   "id": "tfda-county-health-news-2h45ty",
-   "seconds": 224,
-   "ok": true,
-   "title": "台北市水產品抽驗全數合格，無組織胺超標",
-   "promptTokens": 1266,
-   "outputTokens": 929,
-   "promptPerSecond": 61,
-   "outputPerSecond": 4.7
-  },
-  {
-   "id": "udn-news-k49gck",
-   "seconds": 254,
+   "id": "cti-news-1atf5wi",
+   "seconds": 154,
    "ok": true,
    "title": "中國進口桂花檢出蘇丹紅遭邊境銷毀",
-   "promptTokens": 1757,
-   "outputTokens": 951,
-   "promptPerSecond": 56,
-   "outputPerSecond": 4.3
+   "promptTokens": 1341,
+   "outputTokens": 917,
+   "promptPerSecond": 36,
+   "outputPerSecond": 7.8
+  },
+  {
+   "id": "tfda-county-health-news-3l2klu",
+   "seconds": 157,
+   "ok": true,
+   "title": "台北市查出瑞美沙拉醬反式脂肪標示不符",
+   "promptTokens": 1371,
+   "outputTokens": 866,
+   "promptPerSecond": 36,
+   "outputPerSecond": 7.7
+  },
+  {
+   "id": "tfda-county-health-news-6n1cqi",
+   "seconds": 135,
+   "ok": true,
+   "title": "遠東Café旭蟹鎘超標1.8倍 台北市衛生局下架",
+   "promptTokens": 1031,
+   "outputTokens": 832,
+   "promptPerSecond": 37,
+   "outputPerSecond": 8.3
   },
   {
    "id": "canada-cfia-recalls-1hrqxo3",
-   "seconds": 131,
+   "seconds": 81,
    "ok": true,
    "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
-   "promptTokens": 479,
-   "outputTokens": 725,
-   "promptPerSecond": 68,
-   "outputPerSecond": 5.9
+   "promptTokens": 333,
+   "outputTokens": 693,
+   "promptPerSecond": 38,
+   "outputPerSecond": 9.7
   },
   {
-   "id": "food-safety-news-1dubi4r",
-   "seconds": 109,
+   "id": "canada-cfia-recalls-rsqceh",
+   "seconds": 100,
    "ok": true,
-   "title": "美國強化進口罐頭蘑菇與海鮮食品衛生管制",
-   "promptTokens": 339,
-   "outputTokens": 647,
-   "promptPerSecond": 67,
-   "outputPerSecond": 6.2
+   "title": "KIND與Augason Farms產品美國市場召回：未標示小麥過敏原",
+   "promptTokens": 515,
+   "outputTokens": 782,
+   "promptPerSecond": 39,
+   "outputPerSecond": 9.1
   },
   {
-   "id": "us-fda-food-recalls-v98ivr",
-   "seconds": 187,
+   "id": "canada-cfia-recalls-30vxqs",
+   "seconds": 84,
    "ok": true,
-   "title": "NUWATI HERBALS 多款根類與種子產品因潛藏沙門氏菌污染召回美國",
-   "promptTokens": 858,
-   "outputTokens": 888,
-   "promptPerSecond": 63,
-   "outputPerSecond": 5.1
+   "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
+   "promptTokens": 403,
+   "outputTokens": 689,
+   "promptPerSecond": 39,
+   "outputPerSecond": 9.4
+  },
+  {
+   "id": "taipei-health-food-safety-kj78oo",
+   "seconds": 147,
+   "ok": true,
+   "title": "成淵高中熱食部餐食檢出金黃色葡萄球菌腸毒素B 台北市罰18萬元",
+   "promptTokens": 1011,
+   "outputTokens": 970,
+   "promptPerSecond": 37,
+   "outputPerSecond": 8.2
   }
  ]
 }
