@@ -1,53 +1,62 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-15T00:28:46.559Z",
+ "generatedAt": "2026-12-15T06:42:43.913Z",
  "sourceUrls": [
   "https://recalls-rappels.canada.ca/en/alert-recall/president-s-choice-brand-gluten-free-chicken-strips-gluten-free-chicken-burgers-and",
-  "https://www.foodsafetynews.com/2026/11/usda-issues-warning-about-betterballen-beef-and-chicken-products-because-of-undeclared-allergens/"
+  "https://recalls-rappels.canada.ca/en/alert-recall/paras-brand-wheat-free-flour-recalled-due-undeclared-wheat-0",
+  "https://www.foodsafetynews.com/2026/12/canned-vegetables-some-sold-at-walmart-recalled-because-of-undeclared-wheat/"
  ],
- "title": "Betterballen雞肉產品未標示過敏原遭回收，加拿大與美國發出警報",
- "summary": "加拿大與美國因Betterballen雞肉產品未標示過敏原，如穀物、芝麻及魚類，發出召回警報。產品為未即食的冷凍肉品，生產日期為10月15日至27日，現已停止銷售。",
+ "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
+ "summary": "KIND格蘭諾拉麥片因未標示小麥過敏原被召回，消費者若有穀物過敏或乳糜瀰漫症應避免食用。此事件由加拿大食品檢驗局測試發現，目前無相關健康反應報告。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "加拿大食品檢驗局在檢測中發現，Betterballen品牌的冷凍雞肉產品未標示含有小麥，屬於未申報過敏原，因此宣布召回。美國農業部也針對同品牌產品發出公衛警報，指出其含有芝麻與含鯨魚成分的魚類調味料，同樣未在標籤上申明。雖然目前無消費者出現過敏反應報告，但這些成分對過敏族群構成潛在風險，因此兩國均採取召回措施。"
+   "body": "加拿大食品檢驗局在檢測中發現，KIND格蘭諾拉麥片產品含有未標示的小麥成分，屬於過敏原。此問題引發美國市場召回，消費者若對小麥過敏或患有乳糜瀰漫症，應避免食用。檢驗結果顯示產品標示未正確揭露過敏原資訊，可能對敏感族群造成嚴重或危及生命的過敏反應。目前尚未有確切病例報告與健康影響。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "召回範圍為Betterballen品牌生產的冷凍、非即食（NRTE）肉類產品，生產日期為10月15日、16日及27日，產品含芝麻與含有鯨魚成分的味醂，且未在標籤上標示過敏原。加拿大與美國農業部均確認此為違規，並要求消費者勿食用，特別是對穀物、芝麻或魚類過敏者。由於產品已不再銷售，召回主要為公衛警示，而非實際回收。"
+   "body": "召回範圍涵蓋所有未標示小麥過敏原的KIND格蘭諾拉麥片產品，由加拿大食品檢驗局發出警告。相關產品在美國市場銷售，透過多種通路分銷，包括線上平台與零售店。官方強調，消費者應停止食用，特別是對小麥過敏或有乳糜瀰漫症者。目前未有確診病例，但風險仍存在，所有涉事產品均需從市場撤除。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "企業供餐單位若使用該品牌產品，可能面臨過敏風險，特別是對芝麻、小麥或魚類敏感的員工。此事件強調供應鏈中過敏原標示之重要性，建議所有供餐單位立即審查所採購肉品的標示內容，並確認是否包含未申報過敏原。未來應加強對供應商產品的驗證與標示完整性檢查，以避免類似風險發生。"
+   "body": "企業供餐單位若使用KIND格蘭諾拉麥片作為餐點食材，應立即停止供應並檢視供應商產品標示完整性。員工若有過敏史，需加強風險告知與標示確認。建議供餐部門與供應商即時對接，確認產品是否符合過敏原標示規範，以避免對過敏族群造成潛在危害。"
   }
  ],
  "facts": {
   "products": [
-   "Betterballen雞肉產品"
+   "KIND格蘭諾拉麥片",
+   "Augason Farms Vegetable Medley"
   ],
   "brands": [
-   "Betterballen"
+   "KIND",
+   "Augason Farms",
+   "Blue Chip Group"
   ],
-  "batchNumbers": [],
+  "batchNumbers": [
+   "26286-BC1_13OCT26",
+   "BB 13OCT51"
+  ],
   "expiryDates": [],
   "testResults": [],
-  "locations": []
+  "locations": [
+   "美國"
+  ]
  },
  "actions": [
   {
    "audience": "採購",
    "title": "比對供應商產品標示",
-   "detail": "請立即比對所有Betterballen品牌冷凍肉品的標示，確認是否明確標示芝麻、小麥或含魚類成分的調味料。"
+   "detail": "請比對所有KIND格蘭諾拉麥片與Augason Farms產品的標示，確認是否標示小麥過敏原，特別是批次編號與包裝資訊。"
   },
   {
    "audience": "職安／員工",
-   "title": "審查過敏原風險",
-   "detail": "請與餐廳團隊確認，是否有員工對芝麻、小麥或魚類過敏，並評估供餐中是否涉及相關產品。"
+   "title": "確認過敏員工資訊",
+   "detail": "請與職安單位協調，確認是否有員工對小麥過敏，並建立供餐食材過敏原標示清單。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "暫停使用並核實來源",
-   "detail": "暫停所有來自Betterballen的肉品供應，並要求供應商提供最新批次的標示文件與檢驗報告。"
+   "title": "暫停涉事產品供應",
+   "detail": "立即暫停所有KIND與Augason Farms產品的供應，並與供應商確認產品批次與標示完整性。"
   }
  ]
 }

@@ -1,42 +1,102 @@
 {
- "runAt": "2026-12-15T04:26:04.782Z",
+ "runAt": "2026-12-15T06:47:40.085Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 3,
+ "pendingBefore": 9,
  "pendingAfter": 0,
- "written": 3,
+ "written": 9,
  "failed": 0,
- "minutes": 5,
- "averageSeconds": 99,
+ "minutes": 26.6,
+ "averageSeconds": 177,
  "items": [
   {
    "id": "tfda-county-health-news-3l2klu",
-   "seconds": 115,
+   "seconds": 243,
    "ok": true,
-   "title": "台北市查出瑞美沙拉醬反式脂肪標示不符，違反營養標示規定",
-   "promptTokens": 1864,
-   "outputTokens": 842,
+   "title": "台北市查出瑞美沙拉醬反式脂肪標示不符",
+   "promptTokens": 2242,
+   "outputTokens": 843,
+   "promptPerSecond": 59,
+   "outputPerSecond": 4.2
+  },
+  {
+   "id": "food-safety-news-1s2v57j",
+   "seconds": 122,
+   "ok": true,
+   "title": "美國多種進口食品與食源性疾病群聚有關",
+   "promptTokens": 696,
+   "outputTokens": 620,
    "promptPerSecond": 65,
-   "outputPerSecond": 9.9
+   "outputPerSecond": 5.6
+  },
+  {
+   "id": "food-safety-news-12y5y1g",
+   "seconds": 110,
+   "ok": true,
+   "title": "歐洲魚類食源性疾病群聚感染與鯨魚毒素有關",
+   "promptTokens": 278,
+   "outputTokens": 675,
+   "promptPerSecond": 67,
+   "outputPerSecond": 6.4
   },
   {
    "id": "tfda-county-health-news-2r3rix",
-   "seconds": 115,
+   "seconds": 216,
    "ok": true,
    "title": "嘉義縣湯圓與火鍋食材抽驗全數合格",
-   "promptTokens": 1317,
-   "outputTokens": 936,
-   "promptPerSecond": 64,
-   "outputPerSecond": 10.2
+   "promptTokens": 1331,
+   "outputTokens": 900,
+   "promptPerSecond": 61,
+   "outputPerSecond": 4.7
   },
   {
-   "id": "international-food-news-zh-xb4elw",
-   "seconds": 67,
+   "id": "tfda-county-health-news-2h45ty",
+   "seconds": 224,
+   "ok": true,
+   "title": "台北市水產品抽驗全數合格，無組織胺超標",
+   "promptTokens": 1266,
+   "outputTokens": 929,
+   "promptPerSecond": 61,
+   "outputPerSecond": 4.7
+  },
+  {
+   "id": "udn-news-k49gck",
+   "seconds": 254,
    "ok": true,
    "title": "中國進口桂花檢出蘇丹紅遭邊境銷毀",
-   "promptTokens": 355,
-   "outputTokens": 726,
-   "promptPerSecond": 69,
-   "outputPerSecond": 12
+   "promptTokens": 1757,
+   "outputTokens": 951,
+   "promptPerSecond": 56,
+   "outputPerSecond": 4.3
+  },
+  {
+   "id": "canada-cfia-recalls-1hrqxo3",
+   "seconds": 131,
+   "ok": true,
+   "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
+   "promptTokens": 479,
+   "outputTokens": 725,
+   "promptPerSecond": 68,
+   "outputPerSecond": 5.9
+  },
+  {
+   "id": "food-safety-news-1dubi4r",
+   "seconds": 109,
+   "ok": true,
+   "title": "美國強化進口罐頭蘑菇與海鮮食品衛生管制",
+   "promptTokens": 339,
+   "outputTokens": 647,
+   "promptPerSecond": 67,
+   "outputPerSecond": 6.2
+  },
+  {
+   "id": "us-fda-food-recalls-v98ivr",
+   "seconds": 187,
+   "ok": true,
+   "title": "NUWATI HERBALS 多款根類與種子產品因潛藏沙門氏菌污染召回美國",
+   "promptTokens": 858,
+   "outputTokens": 888,
+   "promptPerSecond": 63,
+   "outputPerSecond": 5.1
   }
  ]
 }
