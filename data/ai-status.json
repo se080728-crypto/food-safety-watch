@@ -1,42 +1,52 @@
 {
- "runAt": "2026-12-15T20:29:07.651Z",
+ "runAt": "2026-12-15T22:32:26.716Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 3,
+ "pendingBefore": 4,
  "pendingAfter": 0,
- "written": 3,
+ "written": 4,
  "failed": 0,
- "minutes": 8,
- "averageSeconds": 161,
+ "minutes": 10.8,
+ "averageSeconds": 162,
  "items": [
   {
    "id": "tfda-county-health-news-6n1cqi",
-   "seconds": 222,
+   "seconds": 247,
    "ok": true,
    "title": "遠東Café旭蟹鎘超標1.8倍 台北市衛生局下架",
-   "promptTokens": 1759,
-   "outputTokens": 847,
-   "promptPerSecond": 23,
+   "promptTokens": 2268,
+   "outputTokens": 894,
+   "promptPerSecond": 65,
+   "outputPerSecond": 4.2
+  },
+  {
+   "id": "us-fda-food-recalls-1g6ixfz",
+   "seconds": 147,
+   "ok": true,
+   "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
+   "promptTokens": 611,
+   "outputTokens": 792,
+   "promptPerSecond": 70,
+   "outputPerSecond": 5.7
+  },
+  {
+   "id": "uk-fsa-alerts-z3bz7t",
+   "seconds": 155,
+   "ok": true,
+   "title": "英國阿斯達捲曲歐芹疑含小金屬片遭召回",
+   "promptTokens": 469,
+   "outputTokens": 880,
+   "promptPerSecond": 77,
    "outputPerSecond": 5.9
   },
   {
    "id": "food-safety-news-1dubi4r",
-   "seconds": 103,
+   "seconds": 99,
    "ok": true,
    "title": "美國強化進口罐頭蘑菇與海鮮食品衛生管制",
-   "promptTokens": 339,
-   "outputTokens": 650,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.4
-  },
-  {
-   "id": "uk-fsa-alerts-1gx82jz",
-   "seconds": 158,
-   "ok": true,
-   "title": "英國阿斯達捲曲歐芹疑含小金屬片遭召回",
-   "promptTokens": 736,
-   "outputTokens": 838,
-   "promptPerSecond": 23,
-   "outputPerSecond": 6.6
+   "promptTokens": 318,
+   "outputTokens": 596,
+   "promptPerSecond": 81,
+   "outputPerSecond": 6.3
   }
  ]
 }
