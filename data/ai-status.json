@@ -1,62 +1,42 @@
 {
- "runAt": "2026-12-15T12:35:09.197Z",
+ "runAt": "2026-12-15T14:27:46.376Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 5,
+ "pendingBefore": 3,
  "pendingAfter": 0,
- "written": 5,
+ "written": 3,
  "failed": 0,
- "minutes": 13.6,
- "averageSeconds": 163,
+ "minutes": 6.6,
+ "averageSeconds": 132,
  "items": [
   {
-   "id": "tfda-county-health-news-6n1cqi",
-   "seconds": 245,
-   "ok": true,
-   "title": "遠東Café旭蟹鎘超標1.8倍 台北市衛生局下架",
-   "promptTokens": 2268,
-   "outputTokens": 823,
-   "promptPerSecond": 35,
-   "outputPerSecond": 4.6
-  },
-  {
-   "id": "udn-news-1pxdcll",
+   "id": "tvbs-news-4cb9mx",
    "seconds": 171,
    "ok": true,
-   "title": "新北校園團膳業者查核食用油來源確保學生餐飲安全",
-   "promptTokens": 1162,
-   "outputTokens": 755,
-   "promptPerSecond": 36,
-   "outputPerSecond": 5.5
+   "title": "遠東Café旭蟹鎘超標1.8倍 台北市衛生局下架",
+   "promptTokens": 1307,
+   "outputTokens": 763,
+   "promptPerSecond": 23,
+   "outputPerSecond": 6.7
   },
   {
    "id": "canada-cfia-recalls-1hrqxo3",
-   "seconds": 102,
+   "seconds": 112,
    "ok": true,
    "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
-   "promptTokens": 333,
-   "outputTokens": 642,
-   "promptPerSecond": 37,
-   "outputPerSecond": 6.9
-  },
-  {
-   "id": "us-fda-food-recalls-v98ivr",
-   "seconds": 182,
-   "ok": true,
-   "title": "NUWATI HERBALS 黃色Dock根與洋蔥芽種子因潛藏沙門氏菌污染召回美國",
-   "promptTokens": 867,
-   "outputTokens": 903,
-   "promptPerSecond": 37,
-   "outputPerSecond": 5.7
+   "promptTokens": 531,
+   "outputTokens": 660,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.3
   },
   {
    "id": "canada-cfia-recalls-30vxqs",
-   "seconds": 115,
+   "seconds": 112,
    "ok": true,
    "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
-   "promptTokens": 419,
-   "outputTokens": 686,
-   "promptPerSecond": 38,
-   "outputPerSecond": 6.7
+   "promptTokens": 457,
+   "outputTokens": 688,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.4
   }
  ]
 }
