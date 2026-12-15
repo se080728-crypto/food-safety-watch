@@ -1,112 +1,42 @@
 {
- "runAt": "2026-12-15T02:51:57.656Z",
+ "runAt": "2026-12-15T04:26:04.782Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 10,
+ "pendingBefore": 3,
  "pendingAfter": 0,
- "written": 10,
+ "written": 3,
  "failed": 0,
- "minutes": 30.8,
- "averageSeconds": 185,
+ "minutes": 5,
+ "averageSeconds": 99,
  "items": [
   {
    "id": "tfda-county-health-news-3l2klu",
-   "seconds": 211,
+   "seconds": 115,
    "ok": true,
    "title": "台北市查出瑞美沙拉醬反式脂肪標示不符，違反營養標示規定",
-   "promptTokens": 1069,
-   "outputTokens": 833,
-   "promptPerSecond": 67,
-   "outputPerSecond": 4.4
+   "promptTokens": 1864,
+   "outputTokens": 842,
+   "promptPerSecond": 65,
+   "outputPerSecond": 9.9
   },
   {
    "id": "tfda-county-health-news-2r3rix",
-   "seconds": 239,
+   "seconds": 115,
    "ok": true,
    "title": "嘉義縣湯圓與火鍋食材抽驗全數合格",
-   "promptTokens": 983,
-   "outputTokens": 907,
-   "promptPerSecond": 65,
-   "outputPerSecond": 4.2
+   "promptTokens": 1317,
+   "outputTokens": 936,
+   "promptPerSecond": 64,
+   "outputPerSecond": 10.2
   },
   {
-   "id": "tfda-county-health-news-5906ro",
-   "seconds": 191,
+   "id": "international-food-news-zh-xb4elw",
+   "seconds": 67,
    "ok": true,
-   "title": "宜蘭湯圓與火鍋配料抽驗全數合格",
-   "promptTokens": 479,
-   "outputTokens": 829,
-   "promptPerSecond": 65,
-   "outputPerSecond": 4.6
-  },
-  {
-   "id": "us-fda-food-recalls-1g6ixfz",
-   "seconds": 176,
-   "ok": true,
-   "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
-   "promptTokens": 589,
-   "outputTokens": 764,
-   "promptPerSecond": 65,
-   "outputPerSecond": 4.6
-  },
-  {
-   "id": "cti-news-k8lzwm",
-   "seconds": 157,
-   "ok": true,
-   "title": "意大利雞肉產品與Campylobacter細菌感染有關",
-   "promptTokens": 663,
-   "outputTokens": 661,
-   "promptPerSecond": 65,
-   "outputPerSecond": 4.5
-  },
-  {
-   "id": "international-food-news-zh-hp5u9t",
-   "seconds": 233,
-   "ok": true,
-   "title": "美國維吉尼亞生蠔引發沙門氏菌疫情擴及16州",
-   "promptTokens": 985,
-   "outputTokens": 916,
-   "promptPerSecond": 65,
-   "outputPerSecond": 4.2
-  },
-  {
-   "id": "food-safety-news-1dubi4r",
-   "seconds": 126,
-   "ok": true,
-   "title": "美國強化進口罐頭蘑菇與海鮮食品衛生管制",
-   "promptTokens": 318,
-   "outputTokens": 607,
-   "promptPerSecond": 74,
-   "outputPerSecond": 5
-  },
-  {
-   "id": "food-safety-news-6cytu0",
-   "seconds": 166,
-   "ok": true,
-   "title": "美國召回有機印楝葉粉因沙門氏菌污染",
-   "promptTokens": 311,
-   "outputTokens": 789,
-   "promptPerSecond": 72,
-   "outputPerSecond": 4.9
-  },
-  {
-   "id": "food-safety-news-5lwouk",
-   "seconds": 175,
-   "ok": true,
-   "title": "美國Nuwati Herbals Toxaway茶因沙門氏菌污染被召回",
-   "promptTokens": 226,
-   "outputTokens": 843,
-   "promptPerSecond": 65,
-   "outputPerSecond": 4.9
-  },
-  {
-   "id": "canada-cfia-recalls-30vxqs",
-   "seconds": 174,
-   "ok": true,
-   "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
-   "promptTokens": 449,
-   "outputTokens": 790,
-   "promptPerSecond": 70,
-   "outputPerSecond": 4.7
+   "title": "中國進口桂花檢出蘇丹紅遭邊境銷毀",
+   "promptTokens": 355,
+   "outputTokens": 726,
+   "promptPerSecond": 69,
+   "outputPerSecond": 12
   }
  ]
 }
