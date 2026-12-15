@@ -1,25 +1,27 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-15T11:35:25.432Z",
+ "generatedAt": "2026-12-15T18:28:58.508Z",
  "sourceUrls": [
   "https://www.foodsafetynews.com/2026/12/fda-steps-up-enforcement-on-imported-cantaloupe-seafood-canned-food-and-more/",
-  "https://www.foodsafetynews.com/2026/11/fda-increases-enforcement-of-import-rules-for-canned-goods-mushrooms-seafood-and-more/",
-  "https://www.foodsafetynews.com/2026/08/fda-steps-up-enforcement-on-imported-seafood-candy-canned-foods/"
+  "https://www.foodsafetynews.com/2026/10/seafood-cantaloupe-honey-and-more-subject-to-enhanced-import-regulations/",
+  "https://www.foodsafetynews.com/2026/08/fda-import-alerts-target-seafood-dates-produce-and-more/",
+  "https://www.foodsafetynews.com/2026/08/fda-steps-up-import-enforcement-on-seafood-tamarind-and-other-products/",
+  "https://www.foodsafetynews.com/2026/07/fda-warns-texas-seafood-importer-about-repeat-haccp-verification-failures/"
  ],
  "title": "美國強化進口罐頭蘑菇與海鮮食品衛生管制",
- "summary": "美國食品藥品管理局強化對進口罐頭蘑菇及海鮮食品的衛生管制，透過進口警示系統加強食品安全監管。相關警示持續更新以應對潛在風險。",
+ "summary": "美國食品藥品管理局強化對進口罐頭蘑菇與海鮮食品的衛生管制，透過進口警報系統監督並更新相關規範。該措施旨在確保外國來源食品符合美國食品安全標準。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "美國食品藥品管理局（FDA）透過進口警示系統，加強對來自海外的罐頭蘑菇與海鮮食品的衛生監管。該系統用於執行美國食品安全規範，並根據新風險持續更新警示內容。近期的修改顯示，FDA正針對這些高風險品項加強審查與管控，以確保進口食品符合安全標準。相關警示資訊已公開，供業界參考與應對。"
+   "body": "美國食品藥品管理局（FDA）近期更新了進口警報系統，針對來自海外的罐頭蘑菇與海鮮食品加強衛生管制。該措施透過進口警報機制，要求進口商遵守美國食品安全規範，並在必要時對特定產品實施限制或檢驗。FDA持續監控並調整警報內容，以因應潛在風險，確保進口食品安全。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "FDA針對進口的罐頭蘑菇與海鮮食品發出警示，要求進口商與貿易商加強品質檢驗與文件審核。這些警示會定期更新，並提供具體的產品類別與風險說明。目前尚未明確指出特定品牌、批號或地區，但管制重點聚焦於來自海外的罐頭類食品。官方透過公開頁面發布警示細節，並建議相關業者主動檢視供應鏈與進口記錄。"
+   "body": "FDA已針對進口罐頭蘑菇與海鮮食品發布修改後的進口警報，作為執行食品安全規範的依據。相關產品來自海外，但具體品牌、批號或地區未明確指出。官方將透過警報系統要求進口商加強品質檢驗，並可能對違規產品實施扣留或禁止進口。目前尚未公布具體違規案例或產品範圍。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "企業若從海外進口罐頭蘑菇或海鮮作為員工餐廳供餐，可能面臨供應中断或需重新評估供應商。相關單位應審視現有食品來源是否受警示影響，並評估替代品的可得性與安全性。此外，職安與採購部門需加強與供應商溝通，確認產品是否符合最新進口警示要求，以降低食品安全風險。"
+   "body": "企業若涉及進口罐頭蘑菇或海鮮食品供應，需特別留意FDA的進口警報更新，以避免使用受管制產品。員工餐廳與採購部門應主動查閱FDA最新公告，確認供應商產品是否在警報範圍內。職安與食品安全單位應評估供應鏈風險，並建立應變機制以確保餐飲供應安全。"
   }
  ],
  "facts": {
@@ -31,25 +33,23 @@
   "batchNumbers": [],
   "expiryDates": [],
   "testResults": [],
-  "locations": [
-   "美國"
-  ]
+  "locations": []
  },
  "actions": [
   {
    "audience": "採購",
-   "title": "比對供應商提供的罐頭蘑菇與海鮮食品是否列入F…",
-   "detail": "請確認所採購的產品類別是否在FDA最新進口警示中被列為管制品項。"
+   "title": "比對供應商產品清單",
+   "detail": "請比對所有進口罐頭蘑菇與海鮮食品的供應商產品名稱與規格，確認是否列於FDA最新進口警報中。"
   },
   {
    "audience": "職安／員工",
-   "title": "詢問供應商是否已知悉FDA對進口罐頭蘑菇與海…",
-   "detail": "確認供應商是否掌握相關警示，並提供相關文件或聲明以作為風險管理依據。"
+   "title": "查閱FDA進口警報公告",
+   "detail": "請主動查閱FDA官網最新進口警報，確認是否有針對特定品項的管制措施。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "評估現有供餐品項是否受警示影響，並規劃替代方案",
-   "detail": "檢視當前供餐中是否使用相關品項，必要時調整菜單以確保食品安全與穩定供應。"
+   "title": "評估供應鏈風險",
+   "detail": "請評估目前使用的進口食品是否可能涉及警報範圍，並與供應商確認產品來源與檢驗紀錄。"
   }
  ]
 }

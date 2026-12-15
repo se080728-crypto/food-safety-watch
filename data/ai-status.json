@@ -1,22 +1,82 @@
 {
- "runAt": "2026-12-15T16:24:25.851Z",
+ "runAt": "2026-12-15T18:32:42.342Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 1,
+ "pendingBefore": 7,
  "pendingAfter": 0,
- "written": 1,
+ "written": 7,
  "failed": 0,
- "minutes": 3.1,
- "averageSeconds": 184,
+ "minutes": 11.5,
+ "averageSeconds": 99,
  "items": [
   {
-   "id": "ebc-news-354zfh",
-   "seconds": 184,
+   "id": "canada-cfia-recalls-s9097y",
+   "seconds": 111,
    "ok": true,
-   "title": "半熟蛋食用風險警示：沙門氏菌感染事件，台灣居家料理案例",
-   "promptTokens": 1338,
-   "outputTokens": 731,
-   "promptPerSecond": 34,
-   "outputPerSecond": 5.1
+   "title": "加拿大召回 La Leyenda 羊奶酪配 Espelette Pepper 檢出李斯特菌",
+   "promptTokens": 737,
+   "outputTokens": 840,
+   "promptPerSecond": 41,
+   "outputPerSecond": 9.1
+  },
+  {
+   "id": "international-food-news-zh-a2v1fv",
+   "seconds": 72,
+   "ok": true,
+   "title": "加拿大召回President’s Choice無麸質炸雞產品因標籤漏標小麦",
+   "promptTokens": 175,
+   "outputTokens": 663,
+   "promptPerSecond": 38,
+   "outputPerSecond": 9.9
+  },
+  {
+   "id": "us-fda-food-recalls-1g6ixfz",
+   "seconds": 107,
+   "ok": true,
+   "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
+   "promptTokens": 606,
+   "outputTokens": 795,
+   "promptPerSecond": 38,
+   "outputPerSecond": 8.7
+  },
+  {
+   "id": "uk-fsa-alerts-z3bz7t",
+   "seconds": 106,
+   "ok": true,
+   "title": "英國阿斯達召回捲曲歐芹疑含小金屬片",
+   "promptTokens": 468,
+   "outputTokens": 841,
+   "promptPerSecond": 39,
+   "outputPerSecond": 9
+  },
+  {
+   "id": "food-safety-news-1dubi4r",
+   "seconds": 74,
+   "ok": true,
+   "title": "美國強化進口罐頭蘑菇與海鮮食品衛生管制",
+   "promptTokens": 318,
+   "outputTokens": 626,
+   "promptPerSecond": 39,
+   "outputPerSecond": 9.5
+  },
+  {
+   "id": "us-fda-food-recalls-v98ivr",
+   "seconds": 136,
+   "ok": true,
+   "title": "NUWATI HERBALS 黃色Dock根與洋蔥芽種子及Toxaway茶因潛藏沙門氏菌污染召回美國",
+   "promptTokens": 766,
+   "outputTokens": 973,
+   "promptPerSecond": 38,
+   "outputPerSecond": 8.4
+  },
+  {
+   "id": "canada-cfia-recalls-30vxqs",
+   "seconds": 88,
+   "ok": true,
+   "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
+   "promptTokens": 451,
+   "outputTokens": 700,
+   "promptPerSecond": 39,
+   "outputPerSecond": 9.2
   }
  ]
 }

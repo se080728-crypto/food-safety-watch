@@ -1,6 +1,6 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-15T10:33:35.492Z",
+ "generatedAt": "2026-12-15T18:27:44.455Z",
  "sourceUrls": [
   "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-57-2026",
   "https://recalls-rappels.canada.ca/en/alert-recall/cold-grind-brand-organic-turmeric-powder-recalled-due-non-permitted-colour",
@@ -21,6 +21,7 @@
   "https://rsams-drupal-nginx/en/alert-recall/prana-organic-brand-chia-love-protein-overnight-chia-oats-blueberry-muffin-recalled",
   "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-56-2026",
   "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-55-2026",
+  "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-53-2026",
   "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-52-2026",
   "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/lidl-us-recalls-gelatelli-coffee-vanilla-gelato-due-possible-health-risk",
   "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/pan-pepin-inc-emite-alerta-por-alergenos-en-el-producto-parabien-al-grano-debido-la-presencia-de",
@@ -37,27 +38,30 @@
   "https://www.foodsafetynews.com/2026/08/the-last-mile-of-a-food-safety-recall-it-is-not-complete-until-consumers-are-protected/",
   "https://www.foodsafetynews.com/2026/08/bread-recalled-after-pallet-nail-found-in-product/"
  ],
- "title": "英國阿斯達召回捲曲歐芹，疑含小金屬片",
- "summary": "英國阿斯達因捲曲歐芹產品疑似含小金屬片，宣布召回。相關產品已禁止使用與銷售，以確保消費者安全。",
+ "title": "英國阿斯達召回捲曲歐芹疑含小金屬片",
+ "summary": "英國阿斯達因捲曲歐芹產品疑似含小金屬片宣布召回，相關產品已禁止銷售與分發。事件涉及消費者安全，公司已執行市場撤銷措施。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "英國阿斯達公司因捲曲歐芹產品被發現可能含有小金屬片，宣布立即召回該品項。此問題涉及食品安全風險，可能導致消費者受傷，因此公司已下令停止使用、銷售與供應該產品。相關資訊由英國食品標準局發布，並提醒所有相關單位不得繼續操作或分發此產品。"
+   "body": "英國阿斯達公司因捲曲歐芹產品被懷疑含有小金屬片，宣布立即召回相關商品，並禁止其銷售與使用。此事件被視為食品安全風險，可能對消費者健康造成潛在威脅。阿斯達已採取市場撤銷措施，並配合相關主管機關進行調查。事件發生於英國，目前尚未明確確認金屬片來源或具體成因，但已確認產品存在安全疑慮。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "召回範圍為英國阿斯達品牌的捲曲歐芹產品，具體批次與有效日期未明確列出，但相關產品已全面禁止使用與銷售。加拿大食品檢驗局亦提及另一產品「Cold Grind 品牌有機姜黃粉」因非允許色素被召回，批次為LOT# 260916-099d（C1）與（C2）、LOT# 260916-099e（C1）與（C2），有效日期皆為10月30日2027年。此外，Quoriom+ 品牌益生菌蜂蜜草本產品因酵母與霉菌問題也被召回，但與歐芹事件無關。"
+   "body": "召回產品為捲曲歐芹，由英國阿斯達發售。加拿大食品檢驗局亦提及另一產品冷磨品牌有機姜黃粉因非允許色素被召回，但此與阿斯達捲曲歐芹無關。加拿大公告中列出具體批號與有效日期，包括LOT# 260916-099d（C1及C2）、LOT# 260916-099e（C1及C2），有效日期皆為10月30日2027年。此外，另一品牌Quoriom+益生菌蜂蜜草本產品因酵母與霉菌問題被召回，與本次事件無關。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "企業供餐單位若使用了相關產品，可能面臨食品安全風險與法律責任。建議立即檢視供應鏈中是否含阿斯達捲曲歐芹或相關品項，並立即停止使用與供應。同時需與供應商確認產品批次與來源，以避免誤用或誤供，確保員工與消費者安全。"
+   "body": "此事件可能影響企業供餐單位，特別是使用阿斯達捲曲歐芹作為食材的餐廳或食堂。若供應鏈中使用該產品，將需立即停用並檢視來源。員工餐廳應暫停相關餐點供應，並確認供應商是否已更新產品資訊。職安與採購部門需立即核對現有庫存與訂單，避免誤用受影響產品，以降低食品安全風險。"
   }
  ],
  "facts": {
-  "products": [],
+  "products": [
+   "捲曲歐芹"
+  ],
   "brands": [
    "Asda",
-   "Cold Grind",
+   "Nature's Emporium",
+   "Sobeys Inc.",
    "Quoriom+"
   ],
   "batchNumbers": [
@@ -77,18 +81,18 @@
  "actions": [
   {
    "audience": "採購",
-   "title": "比對供應商提供的捲曲歐芹產品批次與來源",
-   "detail": "請確認所有進貨單據中是否包含英國阿斯達捲曲歐芹，並核對批次與有效日期，避免使用受召回品項。"
+   "title": "比對供應商提供的捲曲歐芹產品資訊",
+   "detail": "請確認所採購的捲曲歐芹是否來自阿斯達，並比對批次號與有效日期，排除涉及召回批次的產品。"
   },
   {
    "audience": "職安／員工",
-   "title": "立即查核餐廳使用之食材清單",
-   "detail": "請檢查員工餐廳菜單與食材清單，確認是否使用了受召回的捲曲歐芹或相關品項，並立即下架與停止使用。"
+   "title": "立即停用並檢視相關餐點",
+   "detail": "請員工餐廳暫停所有含阿斯達捲曲歐芹的餐點，並確認是否使用受影響批次。"
   },
   {
    "audience": "採購",
-   "title": "聯絡供應商確認產品來源與批次",
-   "detail": "請主動詢問阿斯達供應商，確認該產品是否為召回範圍內，並取得正式回覆與替代品建議。"
+   "title": "向供應商詢問產品來源與批次追溯",
+   "detail": "請要求供應商提供該產品的來源、生產批次與檢驗報告，以確認是否在召回範圍內。"
   }
  ]
 }
