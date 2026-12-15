@@ -115,7 +115,7 @@
   "tags": [],
   "image": "/news/vending-machine-inspection.jpg",
   "imageAlt": "食品保存溫度與衛生稽查的生成示意圖",
-  "fetchedAt": "2026-12-15T19:06:02.138Z"
+  "fetchedAt": "2026-12-15T20:06:06.021Z"
  },
  {
   "id": "international-food-news-zh-bw6jhm",
@@ -173,67 +173,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-15T19:06:02.629Z"
- },
- {
-  "id": "us-fda-food-recalls-68wwge",
-  "title": "KIND 自願召回一種可能含有未申報花生過敏原的格蘭諾拉麥片",
-  "source": "U.S. Food & Drug Administration",
-  "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
-  "sourceType": "國際機構",
-  "publishedAt": "2026-11-30T12:20:00.000Z",
-  "risk": "low",
-  "riskScore": 18,
-  "relevance": 0,
-  "category": "過敏原／標示",
-  "region": "美國",
-  "summary": "KIND 自願召回一種可能含有未申報花生過敏原的格蘭諾拉麥片。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
-  "details": "KIND 自願召回一種可能含有未申報花生過敏原的格蘭諾拉麥片。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
-  "titleIsFallback": false,
-  "eventKey": "event-kc0sqy",
-  "facts": {
-   "products": [],
-   "brands": [],
-   "batchNumbers": [],
-   "expiryDates": [],
-   "testResults": [],
-   "locations": [
-    "國際"
-   ]
-  },
-  "riskBreakdown": {
-   "modelVersion": "gatekeeper-v3",
-   "severity": {
-    "level": 3,
-    "label": "急性健康危害",
-    "reason": "標題提及「Undeclared」"
-   },
-   "exposure": {
-    "level": 0,
-    "label": "未進入國內市場",
-    "reason": "國外事件，未見國內流通資訊"
-   },
-   "status": {
-    "key": "official_confirmed",
-    "label": "官方已確認"
-   },
-   "actionable": [],
-   "adjustments": [],
-   "total": 18,
-   "notes": [
-    "缺少品牌、批號等可比對資訊",
-    "嚴重度與供應鏈關聯由規則判讀"
-   ]
-  },
-  "whyItMatters": "未揭露過敏原可能直接影響特殊飲食員工，需確認進口品與供應商規格。",
-  "suggestedAction": "查核產品標示與供應商過敏原聲明，必要時暫停使用並更新菜單資訊。",
-  "tags": [
-   "recall",
-   "allergen"
-  ],
-  "image": "/news/yam-allergen-recall.jpg",
-  "imageAlt": "食品過敏原檢測的生成示意圖",
-  "fetchedAt": "2026-12-15T19:06:02.217Z"
+  "fetchedAt": "2026-12-15T20:06:06.486Z"
  },
  {
   "id": "tvbs-news-lbugq9",
@@ -829,7 +769,7 @@
   "tags": [],
   "image": "/news/vending-machine-inspection.jpg",
   "imageAlt": "食品保存溫度與衛生稽查的生成示意圖",
-  "fetchedAt": "2026-12-15T19:06:01.944Z"
+  "fetchedAt": "2026-12-15T20:06:05.812Z"
  },
  {
   "id": "yahoo-taiwan-news-jxk4i1",
@@ -1631,7 +1571,7 @@
   ],
   "image": "/news/allergen-label-review.jpg",
   "imageAlt": "食品成分與過敏原標示查核的生成示意圖",
-  "fetchedAt": "2026-12-15T19:06:02.217Z"
+  "fetchedAt": "2026-12-15T20:06:06.107Z"
  },
  {
   "id": "international-food-news-zh-9dic71",
@@ -1754,6 +1694,66 @@
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
   "fetchedAt": "2026-12-11T00:05:59.085Z"
+ },
+ {
+  "id": "us-fda-food-recalls-68wwge",
+  "title": "KIND 自願召回一種可能含有未申報花生過敏原的格蘭諾拉麥片",
+  "source": "U.S. Food & Drug Administration",
+  "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
+  "sourceType": "國際機構",
+  "publishedAt": "2026-11-27T12:20:00.000Z",
+  "risk": "low",
+  "riskScore": 18,
+  "relevance": 0,
+  "category": "過敏原／標示",
+  "region": "美國",
+  "summary": "KIND 自願召回一種可能含有未申報花生過敏原的格蘭諾拉麥片。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
+  "details": "KIND 自願召回一種可能含有未申報花生過敏原的格蘭諾拉麥片。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
+  "titleIsFallback": false,
+  "eventKey": "event-kc0sqy",
+  "facts": {
+   "products": [],
+   "brands": [],
+   "batchNumbers": [],
+   "expiryDates": [],
+   "testResults": [],
+   "locations": [
+    "國際"
+   ]
+  },
+  "riskBreakdown": {
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 3,
+    "label": "急性健康危害",
+    "reason": "標題提及「Undeclared」"
+   },
+   "exposure": {
+    "level": 0,
+    "label": "未進入國內市場",
+    "reason": "國外事件，未見國內流通資訊"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 18,
+   "notes": [
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
+   ]
+  },
+  "whyItMatters": "未揭露過敏原可能直接影響特殊飲食員工，需確認進口品與供應商規格。",
+  "suggestedAction": "查核產品標示與供應商過敏原聲明，必要時暫停使用並更新菜單資訊。",
+  "tags": [
+   "recall",
+   "allergen"
+  ],
+  "image": "/news/yam-allergen-recall.jpg",
+  "imageAlt": "食品過敏原檢測的生成示意圖",
+  "fetchedAt": "2026-12-15T20:06:06.107Z"
  },
  {
   "id": "yahoo-taiwan-news-nwm6sf",
@@ -2002,7 +2002,7 @@
   ],
   "image": "/news/produce-residue-testing.jpg",
   "imageAlt": "生鮮蔬菜農藥殘留採樣的生成示意圖",
-  "fetchedAt": "2026-12-15T19:06:01.944Z"
+  "fetchedAt": "2026-12-15T20:06:05.812Z"
  },
  {
   "id": "cti-news-4gwaah",
@@ -2168,7 +2168,7 @@
   ],
   "image": "/news/yam-allergen-recall.jpg",
   "imageAlt": "食品過敏原檢測的生成示意圖",
-  "fetchedAt": "2026-12-15T19:06:02.257Z"
+  "fetchedAt": "2026-12-15T20:06:06.145Z"
  },
  {
   "id": "setn-news-1damigj",
@@ -2636,7 +2636,7 @@
   ],
   "image": "/news/frozen-blueberries-recall.jpg",
   "imageAlt": "食品回收與採樣檢測的生成示意圖",
-  "fetchedAt": "2026-12-15T19:06:01.944Z"
+  "fetchedAt": "2026-12-15T20:06:05.812Z"
  },
  {
   "id": "cti-news-1b0560x",
@@ -2744,7 +2744,7 @@
   ],
   "image": "/news/allergen-label-review.jpg",
   "imageAlt": "包裝食品標示與回收查核的生成示意圖",
-  "fetchedAt": "2026-12-15T19:06:02.257Z"
+  "fetchedAt": "2026-12-15T20:06:06.145Z"
  },
  {
   "id": "uk-fsa-alerts-v7hb19",
@@ -2804,7 +2804,7 @@
   ],
   "image": "/news/allergen-label-review.jpg",
   "imageAlt": "食品成分與過敏原標示查核的生成示意圖",
-  "fetchedAt": "2026-12-15T19:06:02.257Z"
+  "fetchedAt": "2026-12-15T20:06:06.145Z"
  },
  {
   "id": "ebc-news-3j48b9",
@@ -4062,7 +4062,7 @@
   ],
   "image": "/news/produce-residue-testing.jpg",
   "imageAlt": "生鮮蔬菜農藥殘留採樣的生成示意圖",
-  "fetchedAt": "2026-12-15T19:06:01.944Z"
+  "fetchedAt": "2026-12-15T20:06:05.812Z"
  },
  {
   "id": "udn-news-1l9ewod",
@@ -4199,7 +4199,7 @@
   ],
   "image": "/news/produce-residue-testing.jpg",
   "imageAlt": "生鮮蔬菜農藥殘留採樣的生成示意圖",
-  "fetchedAt": "2026-12-15T19:06:02.082Z"
+  "fetchedAt": "2026-12-15T20:06:05.985Z"
  },
  {
   "id": "import-jomlin",
@@ -4261,7 +4261,7 @@
   ],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-15T19:06:02.217Z"
+  "fetchedAt": "2026-12-15T20:06:06.107Z"
  },
  {
   "id": "international-food-news-zh-194irwk",
@@ -5274,7 +5274,7 @@
   ],
   "image": "/news/produce-residue-testing.jpg",
   "imageAlt": "生鮮蔬菜農藥殘留採樣的生成示意圖",
-  "fetchedAt": "2026-12-15T19:06:01.944Z"
+  "fetchedAt": "2026-12-15T20:06:05.812Z"
  },
  {
   "id": "tfda-county-health-news-bvicsz",
@@ -5333,7 +5333,7 @@
   ],
   "image": "/news/cold-chain-meal-inspection.jpg",
   "imageAlt": "冷鏈即食餐點稽查的生成示意圖",
-  "fetchedAt": "2026-12-15T19:06:01.944Z"
+  "fetchedAt": "2026-12-15T20:06:05.812Z"
  },
  {
   "id": "international-food-news-zh-eb9gp3",
@@ -5528,7 +5528,7 @@
   "tags": [],
   "image": "/news/cold-chain-meal-inspection.jpg",
   "imageAlt": "冷鏈即食餐點稽查的生成示意圖",
-  "fetchedAt": "2026-12-15T19:06:02.082Z"
+  "fetchedAt": "2026-12-15T20:06:05.985Z"
  },
  {
   "id": "taipei-health-food-safety-wuvqa4",
@@ -5595,7 +5595,7 @@
   ],
   "image": "/news/global-food-safety.jpg",
   "imageAlt": "蔬果食品安全實驗室檢測的生成示意圖",
-  "fetchedAt": "2026-12-15T19:06:02.082Z"
+  "fetchedAt": "2026-12-15T20:06:05.985Z"
  },
  {
   "id": "afa-agriculture-news-u2djvb",
@@ -5748,7 +5748,7 @@
   "tags": [],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-15T18:06:13.290Z"
+  "fetchedAt": "2026-12-15T20:06:06.486Z"
  },
  {
   "id": "international-food-news-zh-1s9xoul",
@@ -5867,7 +5867,7 @@
   ],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-15T19:06:02.257Z"
+  "fetchedAt": "2026-12-15T20:06:06.145Z"
  },
  {
   "id": "international-food-news-zh-1e1pig9",
@@ -6140,7 +6140,7 @@
   ],
   "image": "/news/allergen-label-review.jpg",
   "imageAlt": "食品成分與過敏原標示查核的生成示意圖",
-  "fetchedAt": "2026-12-15T19:06:02.217Z"
+  "fetchedAt": "2026-12-15T20:06:06.107Z"
  },
  {
   "id": "yahoo-taiwan-news-ty4fb9",
@@ -6197,7 +6197,7 @@
   ],
   "image": "/news/frozen-blueberries-recall.jpg",
   "imageAlt": "食品回收與採樣檢測的生成示意圖",
-  "fetchedAt": "2026-12-15T19:06:02.584Z"
+  "fetchedAt": "2026-12-15T20:06:06.449Z"
  },
  {
   "id": "import-1otiih9",
@@ -6254,7 +6254,7 @@
   ],
   "image": "/news/frozen-blueberries-recall.jpg",
   "imageAlt": "食品回收與採樣檢測的生成示意圖",
-  "fetchedAt": "2026-12-15T19:06:02.584Z"
+  "fetchedAt": "2026-12-15T20:06:06.449Z"
  },
  {
   "id": "setn-news-1n6ptc5",
@@ -7514,7 +7514,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-15T19:06:02.217Z"
+  "fetchedAt": "2026-12-15T20:06:06.107Z"
  },
  {
   "id": "udn-news-trcphq",
@@ -7785,7 +7785,7 @@
   ],
   "image": "/news/allergen-label-review.jpg",
   "imageAlt": "包裝食品標示與回收查核的生成示意圖",
-  "fetchedAt": "2026-12-15T19:06:02.257Z"
+  "fetchedAt": "2026-12-15T20:06:06.145Z"
  },
  {
   "id": "import-1nm0om5",
@@ -8040,7 +8040,7 @@
   ],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-15T19:06:02.217Z"
+  "fetchedAt": "2026-12-15T20:06:06.107Z"
  },
  {
   "id": "import-1ytrft8",
@@ -8196,7 +8196,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-15T19:06:02.217Z"
+  "fetchedAt": "2026-12-15T20:06:06.107Z"
  },
  {
   "id": "import-gzlyly",
@@ -8262,7 +8262,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-15T19:06:02.217Z"
+  "fetchedAt": "2026-12-15T20:06:06.107Z"
  },
  {
   "id": "taipei-health-food-safety-1pjogib",
@@ -8321,7 +8321,7 @@
   "tags": [],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-15T19:06:02.082Z"
+  "fetchedAt": "2026-12-15T20:06:05.985Z"
  },
  {
   "id": "food-safety-news-1gboq1n",
@@ -8980,8 +8980,8 @@
   "relevance": 67,
   "category": "法規更新",
   "region": "台灣",
-  "summary": "食藥署發布食品法規更新：修正「食品中動物用藥殘留量檢驗方法－Avermectin類抗生素之檢驗」，並自中華民國一百十六年七月一日生效。條文內容、適用對象與生效日期請以原始公告為準。",
-  "details": "食藥署發布食品法規更新：修正「食品中動物用藥殘留量檢驗方法－Avermectin類抗生素之檢驗」，並自中華民國一百十六年七月一日生效。條文內容、適用對象與生效日期請以原始公告為準。",
+  "summary": "主旨：修正「食品中動物用藥殘留量檢驗方法－Avermectin類抗生素之檢驗」，並自中華民國一百十六年七月一日生效。依據：食品安全衛生管理法第三十八條。公告事項：修正「食品中動物用藥殘留量檢驗方法－Avermectin類抗生素之檢驗」。",
+  "details": "主旨：修正「食品中動物用藥殘留量檢驗方法－Avermectin類抗生素之檢驗」，並自中華民國一百十六年七月一日生效。 依據：食品安全衛生管理法第三十八條。 公告事項：修正「食品中動物用藥殘留量檢驗方法－Avermectin類抗生素之檢驗」。",
   "titleIsFallback": false,
   "eventKey": "event-nzoncv",
   "facts": {
@@ -9021,7 +9021,7 @@
   "tags": [],
   "image": "/news/cold-chain-meal-inspection.jpg",
   "imageAlt": "食品供應鏈品質查核的生成示意圖",
-  "fetchedAt": "2026-12-15T19:06:02.036Z"
+  "fetchedAt": "2026-12-15T20:06:05.942Z"
  },
  {
   "id": "tfda-announcements-1bc1kwg",
@@ -9035,8 +9035,8 @@
   "relevance": 67,
   "category": "法規更新",
   "region": "台灣",
-  "summary": "食藥署發布食品法規更新：廢止「食品中動物用藥殘留量檢驗方法－Benzimidazole類多重殘留分析」及「食品中動物用藥殘留量檢驗方法－Triclabendazole及其代謝物之檢驗」，並自即日生效。條文內容、適用對象與生效日期請以原始公告為準。",
-  "details": "食藥署發布食品法規更新：廢止「食品中動物用藥殘留量檢驗方法－Benzimidazole類多重殘留分析」及「食品中動物用藥殘留量檢驗方法－Triclabendazole及其代謝物之檢驗」，並自即日生效。條文內容、適用對象與生效日期請以原始公告為準。",
+  "summary": "主旨：廢止「食品中動物用藥殘留量檢驗方法－Benzimidazole類多重殘留分析」及「食品中動物用藥殘留量檢驗方法－Triclabendazole及其代謝物之檢驗」，並自即日生效。",
+  "details": "依據：中央法規標準法第二十一條第二款。公告事項：廢止「食品中動物用藥殘留量檢驗方法－Benzimidazole類多重殘留分析」及「食品中動物用藥殘留量檢驗方法－Triclabendazole及其代謝物之檢驗」。",
   "titleIsFallback": false,
   "eventKey": "event-19sb0wt",
   "facts": {
@@ -9076,7 +9076,7 @@
   "tags": [],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "食品實驗室檢測的生成示意圖",
-  "fetchedAt": "2026-12-15T19:06:02.036Z"
+  "fetchedAt": "2026-12-15T20:06:05.942Z"
  },
  {
   "id": "us-fda-food-recalls-trid62",
@@ -9137,7 +9137,7 @@
   ],
   "image": "/news/allergen-label-review.jpg",
   "imageAlt": "包裝食品標示與回收查核的生成示意圖",
-  "fetchedAt": "2026-12-15T19:06:02.217Z"
+  "fetchedAt": "2026-12-15T20:06:06.107Z"
  },
  {
   "id": "hong-kong-cfs-food-alerts-1nwp72x",
@@ -9244,7 +9244,7 @@
   "tags": [],
   "image": "/news/global-food-safety.jpg",
   "imageAlt": "國際食品安全監測的生成示意圖",
-  "fetchedAt": "2026-12-15T19:06:02.178Z"
+  "fetchedAt": "2026-12-15T20:06:06.061Z"
  },
  {
   "id": "import-vnske2",
@@ -9356,7 +9356,7 @@
   ],
   "image": "/news/yam-allergen-recall.jpg",
   "imageAlt": "食品過敏原檢測的生成示意圖",
-  "fetchedAt": "2026-12-15T19:06:02.217Z"
+  "fetchedAt": "2026-12-15T20:06:06.107Z"
  },
  {
   "id": "ebc-news-1orqknj",
