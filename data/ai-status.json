@@ -1,92 +1,102 @@
 {
- "runAt": "2026-12-15T08:37:22.579Z",
+ "runAt": "2026-12-15T10:45:42.789Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 8,
+ "pendingBefore": 9,
  "pendingAfter": 0,
- "written": 8,
+ "written": 9,
  "failed": 0,
- "minutes": 16,
- "averageSeconds": 120,
+ "minutes": 24.6,
+ "averageSeconds": 164,
  "items": [
   {
-   "id": "yahoo-taiwan-news-45i0wo",
-   "seconds": 98,
-   "ok": true,
-   "title": "台北校園午餐曝鼠糞污染 新北食品雙北34校供餐遭質疑",
-   "promptTokens": 638,
-   "outputTokens": 776,
-   "promptPerSecond": 41,
-   "outputPerSecond": 9.5
-  },
-  {
-   "id": "cti-news-1atf5wi",
-   "seconds": 154,
-   "ok": true,
-   "title": "中國進口桂花檢出蘇丹紅遭邊境銷毀",
-   "promptTokens": 1341,
-   "outputTokens": 917,
-   "promptPerSecond": 36,
-   "outputPerSecond": 7.8
-  },
-  {
-   "id": "tfda-county-health-news-3l2klu",
-   "seconds": 157,
-   "ok": true,
-   "title": "台北市查出瑞美沙拉醬反式脂肪標示不符",
-   "promptTokens": 1371,
-   "outputTokens": 866,
-   "promptPerSecond": 36,
-   "outputPerSecond": 7.7
-  },
-  {
    "id": "tfda-county-health-news-6n1cqi",
-   "seconds": 135,
+   "seconds": 260,
    "ok": true,
    "title": "遠東Café旭蟹鎘超標1.8倍 台北市衛生局下架",
-   "promptTokens": 1031,
-   "outputTokens": 832,
-   "promptPerSecond": 37,
-   "outputPerSecond": 8.3
+   "promptTokens": 2268,
+   "outputTokens": 850,
+   "promptPerSecond": 28,
+   "outputPerSecond": 4.9
   },
   {
-   "id": "canada-cfia-recalls-1hrqxo3",
-   "seconds": 81,
+   "id": "taipei-health-food-safety-8hfn86",
+   "seconds": 202,
    "ok": true,
-   "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
-   "promptTokens": 333,
-   "outputTokens": 693,
-   "promptPerSecond": 38,
-   "outputPerSecond": 9.7
+   "title": "台北市網購魚製品抽驗全數合格，無組織胺超標",
+   "promptTokens": 1264,
+   "outputTokens": 858,
+   "promptPerSecond": 29,
+   "outputPerSecond": 5.5
   },
   {
-   "id": "canada-cfia-recalls-rsqceh",
-   "seconds": 100,
+   "id": "us-fda-food-recalls-1g6ixfz",
+   "seconds": 135,
    "ok": true,
-   "title": "KIND與Augason Farms產品美國市場召回：未標示小麥過敏原",
-   "promptTokens": 515,
-   "outputTokens": 782,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.1
+   "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
+   "promptTokens": 529,
+   "outputTokens": 752,
+   "promptPerSecond": 30,
+   "outputPerSecond": 6.4
+  },
+  {
+   "id": "uk-fsa-alerts-z3bz7t",
+   "seconds": 153,
+   "ok": true,
+   "title": "英國阿斯達召回捲曲歐芹，疑含小金屬片",
+   "promptTokens": 468,
+   "outputTokens": 875,
+   "promptPerSecond": 30,
+   "outputPerSecond": 6.4
+  },
+  {
+   "id": "food-safety-news-1dubi4r",
+   "seconds": 99,
+   "ok": true,
+   "title": "美國強化進口罐頭蘑菇與海鮮食品衛生管制",
+   "promptTokens": 318,
+   "outputTokens": 599,
+   "promptPerSecond": 30,
+   "outputPerSecond": 6.8
+  },
+  {
+   "id": "us-fda-food-recalls-v98ivr",
+   "seconds": 156,
+   "ok": true,
+   "title": "NUWATI HERBALS 黃色Dock根與洋蔥芽種子因潛藏沙門氏菌污染召回美國",
+   "promptTokens": 718,
+   "outputTokens": 796,
+   "promptPerSecond": 30,
+   "outputPerSecond": 6.1
   },
   {
    "id": "canada-cfia-recalls-30vxqs",
-   "seconds": 84,
+   "seconds": 131,
    "ok": true,
    "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
-   "promptTokens": 403,
-   "outputTokens": 689,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.4
+   "promptTokens": 411,
+   "outputTokens": 771,
+   "promptPerSecond": 30,
+   "outputPerSecond": 6.5
   },
   {
-   "id": "taipei-health-food-safety-kj78oo",
-   "seconds": 147,
+   "id": "us-fda-food-outbreaks-qlcm4s",
+   "seconds": 142,
    "ok": true,
-   "title": "成淵高中熱食部餐食檢出金黃色葡萄球菌腸毒素B 台北市罰18萬元",
-   "promptTokens": 1011,
-   "outputTokens": 970,
-   "promptPerSecond": 37,
-   "outputPerSecond": 8.2
+   "title": "美國多種進口食品與食源性疾病群聚有關",
+   "promptTokens": 516,
+   "outputTokens": 798,
+   "promptPerSecond": 31,
+   "outputPerSecond": 6.4
+  },
+  {
+   "id": "msn-taiwan-news-dfrpal",
+   "seconds": 199,
+   "ok": true,
+   "title": "成淵高中熱食部餐食檢出金黃色葡萄球菌腸毒素B，台北重罰18萬並解約",
+   "promptTokens": 1093,
+   "outputTokens": 903,
+   "promptPerSecond": 29,
+   "outputPerSecond": 5.6
   }
  ]
 }
