@@ -1,11 +1,9 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-16T02:35:59.448Z",
+ "generatedAt": "2026-12-16T06:15:15.306Z",
  "sourceUrls": [
   "https://recalls-rappels.canada.ca/en/alert-recall/paras-brand-wheat-free-flour-recalled-due-undeclared-wheat-0",
   "https://rsams-drupal-nginx/en/alert-recall/paras-brand-wheat-free-flour-recalled-due-undeclared-wheat-0",
-  "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-58-2026",
-  "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-54-2026-update-2",
   "https://recalls-rappels.canada.ca/en/alert-recall/amrit-brand-organic-natural-hing-recalled-due-undeclared-wheat",
   "https://rsams-drupal-nginx/en/alert-recall/amrit-brand-organic-natural-hing-recalled-due-undeclared-wheat",
   "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-55-2026",
@@ -18,19 +16,19 @@
   "https://www.foodsafetynews.com/2026/09/potato-chips-recalled-because-of-undeclared-soy/"
  ],
  "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
- "summary": "KIND格蘭諾拉麥片因未標示小麥過敏原被召回，過敏者應避免食用。問題由加拿大食品檢驗局發現，目前無健康反應報告。",
+ "summary": "KIND格蘭諾拉麥片因未標示含小麥成分被召回，可能引發過敏反應，尤其對乳糜瀰漫性小腸炎患者風險較高。加拿大食品檢驗局確認產品含未申報小麥，並已啟動市場回收。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "加拿大食品檢驗局發現KIND格蘭諾拉麥片未標示小麥過敏原，屬於違規情形。產品實際含有小麥，但標籤上未明確申報，可能對對小麥過敏或乳糜瀰漫症患者造成風險。消費者若屬於相關過敏族群，應避免食用。此問題為國際間共同確認，並由加拿大官方主動發佈召回資訊。"
+   "body": "加拿大食品檢驗局於2026年12月4日確認，KIND格蘭諾拉麥片因含小麥成分卻未在標籤上申報，被發出市場召回。此問題由廠商主動啟動，產品實際含有小麥，但未依規範標示過敏原，可能導致對小麥過敏或乳糜瀰漫性小腸炎患者引發嚴重過敏反應。目前無已知病例報告，但風險仍存在，消費者應避免食用。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "召回範圍為KIND格蘭諾拉麥片在美國市場銷售的產品，問題出在未標示小麥過敏原。加拿大食品檢驗局已宣布回收，並提醒消費者勿食用。目前無任何健康相關的不良反應報告。官方強調，所有相關資訊應以原始公告為準，產品批次與流向仍待進一步確認。"
+   "body": "召回範圍涵蓋所有未標示小麥成分的KIND格蘭諾拉麥片包裝，產品銷售於美國市場。加拿大食品檢驗局已確認此為過敏原未申報事件，並要求市場下架與停止銷售。相關資訊由加拿大食品檢驗局公告，產品流向與具體批號仍以原始公告為準，尚未提供明確批次或生產日期。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "企業供餐單位若使用該產品，應立即停用並檢視供應鏈。員工若有過敏史，需重新評估飲食安排，避免風險。建議相關部門與供應商確認產品標示完整性，並建立過敏原標示稽核機制，以符合食品安全管理要求。"
+   "body": "企業若在員工餐廳或供餐系統中使用此類產品，可能違反過敏原標示規範，增加過敏患者風險。建議立即核查供應商所供應的KIND格蘭諾拉麥片是否屬於召回範圍，並暫停相關品項使用，以確保用餐安全。同時應加強對供應商的過敏原標示稽核，避免類似事件重複發生。"
   }
  ],
  "facts": {
@@ -50,13 +48,18 @@
  "actions": [
   {
    "audience": "採購",
-   "title": "比對供應商產品標示",
-   "detail": "請確認KIND格蘭諾拉麥片是否標示小麥過敏原，並核對產品來源與銷售地區是否為美國市場。"
+   "title": "比對供應商提供的KIND格蘭諾拉麥片是否標示…",
+   "detail": "請確認所有進貨單據與產品標籤，驗證是否標示小麥成分，並與召回公告比對。"
   },
   {
    "audience": "職安／員工",
-   "title": "檢視過敏原標示政策",
-   "detail": "請與職安單位確認員工是否有小麥過敏或乳糜瀰漫症，並評估當前供餐中是否使用該產品。"
+   "title": "檢視餐廳供餐清單中是否包含該產品",
+   "detail": "立即查核員工餐廳每日供餐品項，若含KIND格蘭諾拉麥片，應暫停使用並通知相關部門。"
+  },
+  {
+   "audience": "餐廳／團膳",
+   "title": "詢問供應商產品批次與標示內容",
+   "detail": "要求供應商提供該產品的標籤資訊與批次資料，以確認是否屬於未標示小麥的召回範圍。"
   }
  ]
 }
