@@ -1,92 +1,52 @@
 {
- "runAt": "2026-12-16T12:39:32.497Z",
+ "runAt": "2026-12-16T14:34:39.952Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 8,
+ "pendingBefore": 4,
  "pendingAfter": 0,
- "written": 8,
+ "written": 4,
  "failed": 0,
- "minutes": 18,
- "averageSeconds": 135,
+ "minutes": 13.4,
+ "averageSeconds": 201,
  "items": [
   {
-   "id": "tvbs-news-1ujtkji",
-   "seconds": 152,
+   "id": "setn-news-1v7piga",
+   "seconds": 192,
    "ok": true,
-   "title": "北農百香果木瓜農藥超標 被銷毀2萬公斤蔬果",
-   "promptTokens": 718,
-   "outputTokens": 928,
-   "promptPerSecond": 25,
-   "outputPerSecond": 7.5
+   "title": "台北雞蛋林可黴素超標，來源為台南台美畜牧場官田場",
+   "promptTokens": 1496,
+   "outputTokens": 737,
+   "promptPerSecond": 34,
+   "outputPerSecond": 5
   },
   {
-   "id": "cti-news-1atf5wi",
-   "seconds": 213,
+   "id": "setn-news-o5uesr",
+   "seconds": 245,
    "ok": true,
    "title": "越南鮮榴槤農藥超標遭銷毀，中國桂花檢出蘇丹紅",
-   "promptTokens": 1360,
-   "outputTokens": 976,
-   "promptPerSecond": 22,
-   "outputPerSecond": 6.4
+   "promptTokens": 1341,
+   "outputTokens": 955,
+   "promptPerSecond": 32,
+   "outputPerSecond": 4.7
   },
   {
-   "id": "hong-kong-cfs-food-alerts-1klgwin",
-   "seconds": 110,
-   "ok": true,
-   "title": "香港呼籲勿食海味街預包冷藏珊瑚蚌，無機砷含量超健康標準",
-   "promptTokens": 486,
-   "outputTokens": 676,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.6
-  },
-  {
-   "id": "food-safety-news-1dubi4r",
-   "seconds": 92,
-   "ok": true,
-   "title": "美國強化進口罐頭蘑菇與海鮮食品衛生管制",
-   "promptTokens": 339,
-   "outputTokens": 620,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8
-  },
-  {
-   "id": "canada-cfia-recalls-30vxqs",
-   "seconds": 107,
-   "ok": true,
-   "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
-   "promptTokens": 435,
-   "outputTokens": 678,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.7
-  },
-  {
-   "id": "uk-fsa-alerts-hqyfkh",
-   "seconds": 112,
-   "ok": true,
-   "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
-   "promptTokens": 415,
-   "outputTokens": 727,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.7
-  },
-  {
-   "id": "uk-fsa-alerts-zvwywj",
-   "seconds": 129,
+   "id": "us-fda-food-recalls-1g6ixfz",
+   "seconds": 173,
    "ok": true,
    "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
-   "promptTokens": 534,
-   "outputTokens": 786,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.4
+   "promptTokens": 606,
+   "outputTokens": 883,
+   "promptPerSecond": 34,
+   "outputPerSecond": 5.7
   },
   {
-   "id": "uk-fsa-alerts-1gx82jz",
-   "seconds": 164,
+   "id": "us-fda-food-recalls-v98ivr",
+   "seconds": 193,
    "ok": true,
-   "title": "英國阿斯達捲曲歐芹疑含金屬片遭召回",
-   "promptTokens": 723,
-   "outputTokens": 914,
-   "promptPerSecond": 23,
-   "outputPerSecond": 6.9
+   "title": "美國黃塢根因沙門氏菌污染遭召回，全國銷售",
+   "promptTokens": 811,
+   "outputTokens": 909,
+   "promptPerSecond": 33,
+   "outputPerSecond": 5.4
   }
  ]
 }
