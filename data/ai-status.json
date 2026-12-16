@@ -1,62 +1,92 @@
 {
- "runAt": "2026-12-16T02:35:59.450Z",
+ "runAt": "2026-12-16T04:42:55.897Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 5,
+ "pendingBefore": 8,
  "pendingAfter": 0,
- "written": 5,
+ "written": 8,
  "failed": 0,
- "minutes": 14.4,
- "averageSeconds": 173,
+ "minutes": 21.8,
+ "averageSeconds": 164,
  "items": [
   {
-   "id": "tfda-county-health-news-3b2ywv",
-   "seconds": 274,
+   "id": "cti-news-1eln0pq",
+   "seconds": 146,
    "ok": true,
-   "title": "台北市生鮮蛋品檢出乃卡巴精，來源為外縣市業者",
-   "promptTokens": 2567,
-   "outputTokens": 860,
-   "promptPerSecond": 22,
-   "outputPerSecond": 5.6
-  },
-  {
-   "id": "tfda-county-health-news-6n1cqi",
-   "seconds": 197,
-   "ok": true,
-   "title": "遠東Café旭蟹鎘超標1.8倍 台北市衛生局下架",
-   "promptTokens": 1459,
-   "outputTokens": 834,
-   "promptPerSecond": 23,
-   "outputPerSecond": 6.4
-  },
-  {
-   "id": "tvbs-news-1oc2y4u",
-   "seconds": 188,
-   "ok": true,
-   "title": "台中沙鹿市場菱角事件，冷凍設備溫度不足引爭議",
-   "promptTokens": 1367,
-   "outputTokens": 833,
-   "promptPerSecond": 23,
-   "outputPerSecond": 6.5
-  },
-  {
-   "id": "canada-cfia-recalls-1hrqxo3",
-   "seconds": 113,
-   "ok": true,
-   "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
-   "promptTokens": 541,
-   "outputTokens": 707,
-   "promptPerSecond": 24,
+   "title": "「早安香禾蛋」檢出林可黴素超標 台南台美畜牧場產蛋遭下架",
+   "promptTokens": 764,
+   "outputTokens": 888,
+   "promptPerSecond": 25,
    "outputPerSecond": 7.8
   },
   {
-   "id": "canada-cfia-recalls-30vxqs",
-   "seconds": 93,
+   "id": "tfda-county-health-news-3b2ywv",
+   "seconds": 277,
+   "ok": true,
+   "title": "台北市生鮮蛋品檢出林可黴素，來源為外縣市業者",
+   "promptTokens": 2509,
+   "outputTokens": 832,
+   "promptPerSecond": 21,
+   "outputPerSecond": 5.4
+  },
+  {
+   "id": "ebc-news-qcn7a4",
+   "seconds": 129,
+   "ok": true,
+   "title": "萬華壽司店3客上吐下瀉 被查出員工指甲未修剪與冰箱縫隙不潔",
+   "promptTokens": 718,
+   "outputTokens": 748,
+   "promptPerSecond": 23,
+   "outputPerSecond": 7.7
+  },
+  {
+   "id": "tfda-county-health-news-6n1cqi",
+   "seconds": 256,
+   "ok": true,
+   "title": "遠東Café旭蟹鎘超標1.8倍 台北市衛生局下架",
+   "promptTokens": 1997,
+   "outputTokens": 914,
+   "promptPerSecond": 22,
+   "outputPerSecond": 5.7
+  },
+  {
+   "id": "yahoo-taiwan-news-9872tb",
+   "seconds": 158,
+   "ok": true,
+   "title": "雲林火鍋食材標示不實被查 最高罰400萬",
+   "promptTokens": 550,
+   "outputTokens": 1004,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.5
+  },
+  {
+   "id": "us-fda-food-recalls-1g6ixfz",
+   "seconds": 127,
+   "ok": true,
+   "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
+   "promptTokens": 618,
+   "outputTokens": 762,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.6
+  },
+  {
+   "id": "canada-cfia-recalls-1hrqxo3",
+   "seconds": 104,
    "ok": true,
    "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
-   "promptTokens": 463,
-   "outputTokens": 589,
+   "promptTokens": 479,
+   "outputTokens": 664,
    "promptPerSecond": 24,
    "outputPerSecond": 8
+  },
+  {
+   "id": "uk-fsa-alerts-hqyfkh",
+   "seconds": 114,
+   "ok": true,
+   "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
+   "promptTokens": 403,
+   "outputTokens": 768,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.9
   }
  ]
 }
