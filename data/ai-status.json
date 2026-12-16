@@ -1,52 +1,32 @@
 {
- "runAt": "2026-12-16T17:22:04.297Z",
+ "runAt": "2026-12-16T18:23:56.096Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 4,
+ "pendingBefore": 2,
  "pendingAfter": 0,
- "written": 4,
+ "written": 2,
  "failed": 0,
- "minutes": 5,
- "averageSeconds": 74,
+ "minutes": 2.8,
+ "averageSeconds": 85,
  "items": [
   {
-   "id": "international-food-news-zh-px7iwb",
-   "seconds": 63,
+   "id": "us-fda-food-recalls-1nnssfs",
+   "seconds": 82,
    "ok": true,
-   "title": "香港禁售福島10都縣海產，持續監測輻射",
-   "promptTokens": 726,
-   "outputTokens": 641,
-   "promptPerSecond": 73,
-   "outputPerSecond": 12.1
-  },
-  {
-   "id": "us-fda-food-recalls-1g6ixfz",
-   "seconds": 78,
-   "ok": true,
-   "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
-   "promptTokens": 589,
-   "outputTokens": 816,
-   "promptPerSecond": 68,
-   "outputPerSecond": 11.8
+   "title": "美國召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
+   "promptTokens": 920,
+   "outputTokens": 805,
+   "promptPerSecond": 72,
+   "outputPerSecond": 11.7
   },
   {
    "id": "us-fda-food-recalls-v98ivr",
-   "seconds": 91,
+   "seconds": 88,
    "ok": true,
    "title": "美國黃塢根因沙門氏菌污染遭召回，全國銷售",
    "promptTokens": 811,
-   "outputTokens": 875,
+   "outputTokens": 851,
    "promptPerSecond": 68,
-   "outputPerSecond": 11
-  },
-  {
-   "id": "canada-cfia-recalls-30vxqs",
-   "seconds": 64,
-   "ok": true,
-   "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
-   "promptTokens": 455,
-   "outputTokens": 690,
-   "promptPerSecond": 69,
-   "outputPerSecond": 12
+   "outputPerSecond": 11.2
   }
  ]
 }
