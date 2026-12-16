@@ -1,102 +1,62 @@
 {
- "runAt": "2026-12-16T00:38:31.107Z",
+ "runAt": "2026-12-16T02:35:59.450Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 9,
+ "pendingBefore": 5,
  "pendingAfter": 0,
- "written": 9,
+ "written": 5,
  "failed": 0,
- "minutes": 17.2,
- "averageSeconds": 115,
+ "minutes": 14.4,
+ "averageSeconds": 173,
  "items": [
   {
-   "id": "yahoo-taiwan-news-14yvry4",
-   "seconds": 113,
+   "id": "tfda-county-health-news-3b2ywv",
+   "seconds": 274,
    "ok": true,
-   "title": "雙北35校午餐爆鼠糞　新北食品被指食安管理缺失",
-   "promptTokens": 883,
-   "outputTokens": 796,
-   "promptPerSecond": 40,
-   "outputPerSecond": 8.8
+   "title": "台北市生鮮蛋品檢出乃卡巴精，來源為外縣市業者",
+   "promptTokens": 2567,
+   "outputTokens": 860,
+   "promptPerSecond": 22,
+   "outputPerSecond": 5.6
   },
   {
-   "id": "international-food-news-zh-1dzemsb",
-   "seconds": 177,
+   "id": "tfda-county-health-news-6n1cqi",
+   "seconds": 197,
    "ok": true,
-   "title": "美國召回92噸雞肉維也納香腸，疑含中國來源雞粉",
-   "promptTokens": 911,
-   "outputTokens": 1215,
-   "promptPerSecond": 37,
-   "outputPerSecond": 8
+   "title": "遠東Café旭蟹鎘超標1.8倍 台北市衛生局下架",
+   "promptTokens": 1459,
+   "outputTokens": 834,
+   "promptPerSecond": 23,
+   "outputPerSecond": 6.4
   },
   {
-   "id": "international-food-news-zh-tmuo1v",
-   "seconds": 125,
+   "id": "tvbs-news-1oc2y4u",
+   "seconds": 188,
    "ok": true,
-   "title": "印度KRBL香米農藥超標 被勒令召回特定批次",
-   "promptTokens": 897,
-   "outputTokens": 832,
-   "promptPerSecond": 37,
-   "outputPerSecond": 8.3
-  },
-  {
-   "id": "international-food-news-zh-x256h1",
-   "seconds": 99,
-   "ok": true,
-   "title": "英國 Asda 皺葉巴西里疑含金屬碎片啟動召回",
-   "promptTokens": 345,
-   "outputTokens": 791,
-   "promptPerSecond": 39,
-   "outputPerSecond": 8.8
-  },
-  {
-   "id": "us-fda-food-recalls-1g6ixfz",
-   "seconds": 93,
-   "ok": true,
-   "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
-   "promptTokens": 589,
-   "outputTokens": 659,
-   "promptPerSecond": 38,
-   "outputPerSecond": 8.6
-  },
-  {
-   "id": "uk-fsa-alerts-z3bz7t",
-   "seconds": 119,
-   "ok": true,
-   "title": "英國阿斯達捲曲歐芹疑含小金屬片遭召回",
-   "promptTokens": 470,
-   "outputTokens": 934,
-   "promptPerSecond": 39,
-   "outputPerSecond": 8.8
+   "title": "台中沙鹿市場菱角事件，冷凍設備溫度不足引爭議",
+   "promptTokens": 1367,
+   "outputTokens": 833,
+   "promptPerSecond": 23,
+   "outputPerSecond": 6.5
   },
   {
    "id": "canada-cfia-recalls-1hrqxo3",
-   "seconds": 102,
+   "seconds": 113,
    "ok": true,
    "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
-   "promptTokens": 479,
-   "outputTokens": 789,
-   "promptPerSecond": 38,
-   "outputPerSecond": 8.8
+   "promptTokens": 541,
+   "outputTokens": 707,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.8
   },
   {
-   "id": "food-safety-news-1dubi4r",
-   "seconds": 77,
+   "id": "canada-cfia-recalls-30vxqs",
+   "seconds": 93,
    "ok": true,
-   "title": "美國強化進口罐頭蘑菇與海鮮食品衛生管制",
-   "promptTokens": 339,
-   "outputTokens": 628,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.2
-  },
-  {
-   "id": "uk-fsa-alerts-1gx82jz",
-   "seconds": 128,
-   "ok": true,
-   "title": "英國阿斯達捲曲歐芹疑含金屬片遭召回",
-   "promptTokens": 735,
-   "outputTokens": 872,
-   "promptPerSecond": 37,
-   "outputPerSecond": 8.1
+   "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
+   "promptTokens": 463,
+   "outputTokens": 589,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8
   }
  ]
 }
