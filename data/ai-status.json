@@ -1,32 +1,52 @@
 {
- "runAt": "2026-12-16T20:25:55.080Z",
+ "runAt": "2026-12-16T22:32:57.831Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 2,
+ "pendingBefore": 4,
  "pendingAfter": 0,
- "written": 2,
+ "written": 4,
  "failed": 0,
- "minutes": 4.4,
- "averageSeconds": 132,
+ "minutes": 11.8,
+ "averageSeconds": 177,
  "items": [
   {
-   "id": "uk-fsa-alerts-um8wzc",
-   "seconds": 124,
+   "id": "setn-news-o5uesr",
+   "seconds": 241,
    "ok": true,
-   "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
-   "promptTokens": 727,
-   "outputTokens": 751,
-   "promptPerSecond": 25,
-   "outputPerSecond": 7.9
+   "title": "越南鮮榴槤農藥超標遭銷毀，中國桂花檢出蘇丹紅",
+   "promptTokens": 1584,
+   "outputTokens": 981,
+   "promptPerSecond": 60,
+   "outputPerSecond": 4.6
   },
   {
-   "id": "us-fda-food-recalls-1g6ixfz",
-   "seconds": 139,
+   "id": "uk-fsa-alerts-um8wzc",
+   "seconds": 131,
+   "ok": true,
+   "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
+   "promptTokens": 460,
+   "outputTokens": 714,
+   "promptPerSecond": 68,
+   "outputPerSecond": 5.7
+  },
+  {
+   "id": "canada-cfia-recalls-n8npus",
+   "seconds": 154,
+   "ok": true,
+   "title": "KIND與Augason Farms雞肉意面混合物美國市場召回：未標示蛋過敏原",
+   "promptTokens": 447,
+   "outputTokens": 855,
+   "promptPerSecond": 69,
+   "outputPerSecond": 5.8
+  },
+  {
+   "id": "us-fda-food-recalls-1nnssfs",
+   "seconds": 181,
    "ok": true,
    "title": "美國召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
-   "promptTokens": 598,
-   "outputTokens": 845,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.5
+   "promptTokens": 573,
+   "outputTokens": 939,
+   "promptPerSecond": 63,
+   "outputPerSecond": 5.5
   }
  ]
 }
