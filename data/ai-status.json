@@ -1,82 +1,102 @@
 {
- "runAt": "2026-12-16T06:38:25.926Z",
+ "runAt": "2026-12-16T08:42:07.210Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 7,
+ "pendingBefore": 9,
  "pendingAfter": 0,
- "written": 7,
+ "written": 9,
  "failed": 0,
- "minutes": 16.8,
- "averageSeconds": 144,
+ "minutes": 20.8,
+ "averageSeconds": 139,
  "items": [
   {
-   "id": "tvbs-news-zglpzg",
-   "seconds": 121,
+   "id": "cti-news-5xwfou",
+   "seconds": 110,
    "ok": true,
-   "title": "台北市檢出樂家康早安香禾蛋林可黴素超標",
-   "promptTokens": 715,
-   "outputTokens": 710,
-   "promptPerSecond": 80,
-   "outputPerSecond": 6.3
+   "title": "肯亞河馬肉受炭疽污染 5死23人住院",
+   "promptTokens": 638,
+   "outputTokens": 620,
+   "promptPerSecond": 74,
+   "outputPerSecond": 6.1
   },
   {
-   "id": "cti-news-1atf5wi",
-   "seconds": 241,
+   "id": "udn-news-1wv2ko2",
+   "seconds": 136,
    "ok": true,
-   "title": "中國進口桂花檢出蘇丹紅遭銷毀，越南鮮榴槤農藥超標",
-   "promptTokens": 1838,
-   "outputTokens": 952,
-   "promptPerSecond": 65,
-   "outputPerSecond": 4.5
+   "title": "高雄兩食用油盤商遭橋頭地檢署聯合稽查 未發現違法",
+   "promptTokens": 594,
+   "outputTokens": 715,
+   "promptPerSecond": 61,
+   "outputPerSecond": 5.7
   },
   {
-   "id": "udn-news-xruzx3",
-   "seconds": 130,
+   "id": "ebc-news-qcn7a4",
+   "seconds": 177,
    "ok": true,
-   "title": "台北市蛋品林可黴素超標，來源為台南台美畜牧場",
-   "promptTokens": 424,
-   "outputTokens": 781,
-   "promptPerSecond": 79,
-   "outputPerSecond": 6.3
+   "title": "台北萬華壽司店3客上吐下瀉 員工指甲未修剪與冰箱縫隙不潔",
+   "promptTokens": 938,
+   "outputTokens": 824,
+   "promptPerSecond": 62,
+   "outputPerSecond": 5.1
   },
   {
-   "id": "food-safety-news-1ed0zzw",
-   "seconds": 104,
+   "id": "tvbs-news-oodpcp",
+   "seconds": 113,
    "ok": true,
-   "title": "美國FDA延長黃瓜沙門氏菌檢測至2027年",
-   "promptTokens": 220,
-   "outputTokens": 687,
-   "promptPerSecond": 79,
-   "outputPerSecond": 6.8
+   "title": "花蓮警員酒駕撞機車 酒測值達0.88mg/L",
+   "promptTokens": 331,
+   "outputTokens": 663,
+   "promptPerSecond": 66,
+   "outputPerSecond": 6.2
+  },
+  {
+   "id": "udn-news-wwvh5c",
+   "seconds": 162,
+   "ok": true,
+   "title": "哈爾濱病豬流入學校食堂及加工廠 販售鏈涉多省",
+   "promptTokens": 513,
+   "outputTokens": 868,
+   "promptPerSecond": 67,
+   "outputPerSecond": 5.6
+  },
+  {
+   "id": "international-food-news-zh-bz0hfu",
+   "seconds": 152,
+   "ok": true,
+   "title": "美國萵苣引發環孢子蟲疫情 公衛監控縮減病原追蹤",
+   "promptTokens": 411,
+   "outputTokens": 842,
+   "promptPerSecond": 69,
+   "outputPerSecond": 5.8
   },
   {
    "id": "us-fda-food-recalls-1g6ixfz",
-   "seconds": 138,
+   "seconds": 148,
    "ok": true,
    "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
-   "promptTokens": 603,
-   "outputTokens": 770,
-   "promptPerSecond": 74,
-   "outputPerSecond": 5.9
-  },
-  {
-   "id": "food-safety-news-17xw4gz",
-   "seconds": 138,
-   "ok": true,
-   "title": "美國黃塢根因沙門氏菌污染遭召回，全國銷售",
-   "promptTokens": 328,
-   "outputTokens": 850,
-   "promptPerSecond": 76,
-   "outputPerSecond": 6.4
+   "promptTokens": 589,
+   "outputTokens": 762,
+   "promptPerSecond": 62,
+   "outputPerSecond": 5.5
   },
   {
    "id": "canada-cfia-recalls-1hrqxo3",
-   "seconds": 136,
+   "seconds": 133,
    "ok": true,
    "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
-   "promptTokens": 479,
-   "outputTokens": 807,
-   "promptPerSecond": 81,
-   "outputPerSecond": 6.2
+   "promptTokens": 539,
+   "outputTokens": 702,
+   "promptPerSecond": 63,
+   "outputPerSecond": 5.7
+  },
+  {
+   "id": "canada-cfia-recalls-30vxqs",
+   "seconds": 120,
+   "ok": true,
+   "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
+   "promptTokens": 429,
+   "outputTokens": 660,
+   "promptPerSecond": 67,
+   "outputPerSecond": 5.8
   }
  ]
 }
