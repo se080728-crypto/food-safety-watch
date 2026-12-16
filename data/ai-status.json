@@ -1,82 +1,82 @@
 {
- "runAt": "2026-12-16T06:18:12.286Z",
+ "runAt": "2026-12-16T06:38:25.926Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
  "pendingBefore": 7,
  "pendingAfter": 0,
  "written": 7,
  "failed": 0,
- "minutes": 19.6,
- "averageSeconds": 168,
+ "minutes": 16.8,
+ "averageSeconds": 144,
  "items": [
   {
-   "id": "udn-news-1cvj3gq",
-   "seconds": 205,
+   "id": "tvbs-news-zglpzg",
+   "seconds": 121,
    "ok": true,
-   "title": "台中沙鹿市場菱角事件，冷凍設備溫度不足引爭議",
-   "promptTokens": 1457,
-   "outputTokens": 820,
-   "promptPerSecond": 35,
-   "outputPerSecond": 5.3
-  },
-  {
-   "id": "tfda-county-health-news-17jqszr",
-   "seconds": 202,
-   "ok": true,
-   "title": "宜蘭與花蓮湯圓及火鍋配料抽驗全數合格",
-   "promptTokens": 1057,
-   "outputTokens": 879,
-   "promptPerSecond": 33,
-   "outputPerSecond": 5.4
-  },
-  {
-   "id": "us-fda-food-recalls-1g6ixfz",
-   "seconds": 145,
-   "ok": true,
-   "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
-   "promptTokens": 589,
-   "outputTokens": 778,
-   "promptPerSecond": 34,
-   "outputPerSecond": 6.1
-  },
-  {
-   "id": "canada-cfia-recalls-1hrqxo3",
-   "seconds": 126,
-   "ok": true,
-   "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
-   "promptTokens": 536,
-   "outputTokens": 693,
-   "promptPerSecond": 35,
+   "title": "台北市檢出樂家康早安香禾蛋林可黴素超標",
+   "promptTokens": 715,
+   "outputTokens": 710,
+   "promptPerSecond": 80,
    "outputPerSecond": 6.3
   },
   {
-   "id": "us-fda-food-recalls-v98ivr",
-   "seconds": 196,
+   "id": "cti-news-1atf5wi",
+   "seconds": 241,
    "ok": true,
-   "title": "NUWATI HERBALS 黃色Dock根與洋蔥芽種子及Toxaway茶潛藏沙門氏菌污染召回美國",
-   "promptTokens": 882,
-   "outputTokens": 941,
-   "promptPerSecond": 34,
-   "outputPerSecond": 5.6
+   "title": "中國進口桂花檢出蘇丹紅遭銷毀，越南鮮榴槤農藥超標",
+   "promptTokens": 1838,
+   "outputTokens": 952,
+   "promptPerSecond": 65,
+   "outputPerSecond": 4.5
   },
   {
-   "id": "canada-cfia-recalls-30vxqs",
-   "seconds": 122,
+   "id": "udn-news-xruzx3",
+   "seconds": 130,
    "ok": true,
-   "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
-   "promptTokens": 440,
-   "outputTokens": 703,
-   "promptPerSecond": 36,
+   "title": "台北市蛋品林可黴素超標，來源為台南台美畜牧場",
+   "promptTokens": 424,
+   "outputTokens": 781,
+   "promptPerSecond": 79,
+   "outputPerSecond": 6.3
+  },
+  {
+   "id": "food-safety-news-1ed0zzw",
+   "seconds": 104,
+   "ok": true,
+   "title": "美國FDA延長黃瓜沙門氏菌檢測至2027年",
+   "promptTokens": 220,
+   "outputTokens": 687,
+   "promptPerSecond": 79,
+   "outputPerSecond": 6.8
+  },
+  {
+   "id": "us-fda-food-recalls-1g6ixfz",
+   "seconds": 138,
+   "ok": true,
+   "title": "美國 Flowers Foods 召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
+   "promptTokens": 603,
+   "outputTokens": 770,
+   "promptPerSecond": 74,
+   "outputPerSecond": 5.9
+  },
+  {
+   "id": "food-safety-news-17xw4gz",
+   "seconds": 138,
+   "ok": true,
+   "title": "美國黃塢根因沙門氏菌污染遭召回，全國銷售",
+   "promptTokens": 328,
+   "outputTokens": 850,
+   "promptPerSecond": 76,
    "outputPerSecond": 6.4
   },
   {
-   "id": "import-u1xmol",
-   "seconds": 177,
+   "id": "canada-cfia-recalls-1hrqxo3",
+   "seconds": 136,
    "ok": true,
-   "title": "智利廠商召回多款冷冻有机莓類產品因大腸桿菌污染風險",
-   "promptTokens": 884,
-   "outputTokens": 844,
-   "promptPerSecond": 35,
-   "outputPerSecond": 5.6
+   "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
+   "promptTokens": 479,
+   "outputTokens": 807,
+   "promptPerSecond": 81,
+   "outputPerSecond": 6.2
   }
  ]
 }

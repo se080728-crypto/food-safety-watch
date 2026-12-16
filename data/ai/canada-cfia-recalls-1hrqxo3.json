@@ -1,36 +1,40 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-16T06:09:57.104Z",
+ "generatedAt": "2026-12-16T06:38:25.925Z",
  "sourceUrls": [
   "https://recalls-rappels.canada.ca/en/alert-recall/president-s-choice-brand-gluten-free-chicken-strips-gluten-free-chicken-burgers-and",
-  "https://rsams-drupal-nginx/en/alert-recall/president-s-choice-brand-gluten-free-chicken-strips-gluten-free-chicken-burgers-and",
-  "https://www.foodsafetynews.com/2026/11/usda-issues-warning-about-betterballen-beef-and-chicken-products-because-of-undeclared-allergens/"
+  "https://recalls-rappels.canada.ca/en/alert-recall/paras-brand-wheat-free-flour-recalled-due-undeclared-wheat-0",
+  "https://www.foodsafetynews.com/2026/12/canned-vegetables-some-sold-at-walmart-recalled-because-of-undeclared-wheat/"
  ],
  "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
- "summary": "KIND格蘭諾拉麥片因未標示小麥過敏原被召回，可能引發嚴重過敏反應。加拿大食品檢驗局檢測發現產品含小麥，但未於標籤申報。",
+ "summary": "KIND格蘭諾拉麥片因未標示小麥過敏原被召回，消費者若對小麥過敏或有乳膠相關疾病應避免食用。此事件由加拿大食品檢驗局檢測發現，目前無相關健康反應報告。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "加拿大食品檢驗局在檢測中發現KIND格蘭諾拉麥片含有小麥成分，卻未在產品標籤上申報，觸發召回。此問題涉及過敏原未標示，可能對患有乳糜瀰漫病或小麥過敏者造成嚴重健康風險。目前無消費者出現相關症狀報告，但官方強調不得食用對小麥過敏者或有乳糜瀰漫病者相關產品。"
+   "body": "加拿大食品檢驗局發現KIND格蘭諾拉麥片在美國市場銷售時，未在標籤上標示含有小麥成分，屬於未申報過敏原的違規行為。此問題觸發了產品召回，消費者若對小麥過敏、乳膠過敏或患有乳膠相關疾病，應立即停止食用。目前檢驗結果顯示，產品中確實含有小麥，但未在標籤上明示，可能對敏感族群造成嚴重或致命的過敏反應。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "召回範圍為KIND格蘭諾拉麥片，針對美國市場銷售之產品，因未標示小麥過敏原而被公告回收。事件由加拿大食品檢驗局發現，並通知相關國際市場。目前無報告顯示消費者出現過敏反應，但所有相關產品均應停止銷售與分發。官方未提供具體批號或生產日期，僅確認問題出現在標示不完整的情況下。"
+   "body": "召回範圍涵蓋所有在美國市場銷售且未標示小麥過敏原的KIND格蘭諾拉麥片產品。此召回由加拿大食品檢驗局依據檢測結果啟動，並要求消費者勿食用相關產品。另有一則相關事件涉及Augason Farms蔬菜混合品，因可能含未申報小麥，亦被召回，該產品包裝為金屬罐，標示批號26286-BC1_13OCT26與BB 13OCT51，銷售通路包括Amazon、Walmart及多家零售店。目前無任何健康反應報告。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "企業供餐單位若使用該產品，可能導致過敏患者食用未申報過敏原之食品，引發嚴重健康風險。建議立即停止使用KIND格蘭諾拉麥片，並檢視供應商提供的產品標示與過敏原清單，確保所有供餐品符合過敏原標示規範。同時應加強對員工與餐廳人員的過敏風險教育，避免誤食。"
+   "body": "企業供餐單位若使用KIND格蘭諾拉麥片作為餐點原料，需立即停止供應並重新評估供應商的過敏原標示規範。員工餐廳應檢視所有含穀物的餐點，確認是否符合過敏原標示要求，特別是對小麥過敏者。職安與採購部門應與供應商確認產品標籤完整性，並建立過敏原標示稽核機制，以避免類似事件重演。"
   }
  ],
  "facts": {
   "products": [
-   "KIND格蘭諾拉麥片"
+   "KIND格蘭諾拉麥片",
+   "Augason Farms Vegetable Medley"
   ],
   "brands": [
    "KIND",
-   "Betterballen"
+   "Augason Farms"
   ],
-  "batchNumbers": [],
+  "batchNumbers": [
+   "26286-BC1_13OCT26",
+   "BB 13OCT51"
+  ],
   "expiryDates": [],
   "testResults": [],
   "locations": [
@@ -40,18 +44,18 @@
  "actions": [
   {
    "audience": "採購",
-   "title": "確認供應商是否提供KIND格蘭諾拉麥片的過敏…",
-   "detail": "請比對產品標示是否明確標示小麥過敏原，並確認該產品是否仍在供應清單中。"
+   "title": "比對供應商產品標示",
+   "detail": "請比對所有KIND格蘭諾拉麥片與Augason Farms蔬菜混合品的標籤，確認是否標示小麥過敏原。"
   },
   {
    "audience": "職安／員工",
-   "title": "查核餐廳是否仍使用KIND格蘭諾拉麥片作為供餐品",
-   "detail": "請立即檢視員工餐廳供餐單，確認該產品是否仍在使用，並依過敏原管理規範進行調整。"
+   "title": "確認過敏原標示完整性",
+   "detail": "請詢問供應商，確認所有穀物類產品是否完整標示過敏原，特別是小麥與乳膠。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "建立過敏原標示檢查流程",
-   "detail": "未來所有供餐品應在收到前由供應商提供完整過敏原清單，並由餐廳人員進行雙重確認。"
+   "title": "暫停使用涉事產品",
+   "detail": "立即停止使用KIND與Augason Farms相關產品，並檢視其他含穀物餐點是否符合過敏原標示規範。"
   }
  ]
 }
