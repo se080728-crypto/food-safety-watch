@@ -1,33 +1,35 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-16T08:40:07.139Z",
+ "generatedAt": "2026-12-16T16:26:42.832Z",
  "sourceUrls": [
   "https://recalls-rappels.canada.ca/en/alert-recall/president-s-choice-brand-gluten-free-chicken-strips-gluten-free-chicken-burgers-and",
-  "https://rsams-drupal-nginx/en/alert-recall/president-s-choice-brand-gluten-free-chicken-strips-gluten-free-chicken-burgers-and",
-  "https://www.foodsafetynews.com/2026/11/usda-issues-warning-about-betterballen-beef-and-chicken-products-because-of-undeclared-allergens/"
+  "https://rsams-drupal-nginx/en/alert-recall/president-s-choice-brand-gluten-free-chicken-strips-gluten-free-chicken-burgers-and"
  ],
- "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
- "summary": "KIND格蘭諾拉麥片因未標示小麥過敏原被召回，消費者若有小麥過敏或乳膠敏感應避免食用。此事件由加拿大食品檢驗局檢測發現，目前無健康反應報告。",
+ "title": "KIND與Augason Farms麥片及蔬菜混合物美國市場召回：未標示小麥過敏原",
+ "summary": "KIND格蘭諾拉麥片與Augason Farms蔬菜混合物因未標示小麥成分被召回，可能引發過敏反應。事件由企業主動發起，加拿大食品檢驗局確認。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "加拿大食品檢驗局在檢測中發現，KIND格蘭諾拉麥片未標示小麥過敏原，屬於違反標示規範的食品安全事件。產品因含小麥且未在標籤上明示，對有小麥過敏或乳膠敏感者構成潛在風險。消費者若對小麥過敏或患有乳膠相關疾病，應避免食用。目前無任何已知的健康反應報告，但風險仍須嚴格管控。"
+   "body": "加拿大食品檢驗局發現KIND格蘭諾拉麥片與Augason Farms蔬菜混合物未標示小麥成分，觸發召回。企業主動發起此舉，因產品含小麥但未在標籤上申報，可能對有麩質過敏或乳糜瀰漫性腸病者造成風險。檢驗結果確認問題，但目前無消費者出現相關反應報告。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "召回範圍為KIND格蘭諾拉麥片，針對美國市場銷售之產品，因未標示小麥過敏原而被公告召回。此事件由加拿大食品檢驗局發現，並已發布相關警示。官方未明確指出具體批號或生產日期，產品流向與範圍以原始公告為準。目前尚無進一步處置進度，但所有相關產品應停止銷售與分發。"
+   "body": "召回範圍包含KIND格蘭諾拉麥片與Augason Farms蔬菜混合物，以及總統之選品牌的無麩質雞肉條、雞肉漢堡與雞塊，因未申報小麥成分而遭撤銷。事件由加拿大食品檢驗局確認，並由企業主動發起召回，產品已從美國市場移除。官方未提供具體批次或有效日期資訊。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "企業供餐單位若使用該產品，須立即停用並檢視供應鏈中是否涉入此品項。員工餐廳應評估用餐清單中是否有相關產品，並加強過敏原標示的審核流程。職安人員需確認員工過敏狀況，並建立風險防範機制，避免因標示缺失導致過敏反應。"
+   "body": "供餐單位需立即檢視所採購的KIND與Augason Farms產品是否涉及本次召回範圍，特別是針對有麩質過敏風險的員工。建議暫停使用相關品項，並確認供應商是否已更新標示或提供替代方案。同時，職安與餐廳部門應加強過敏原標示的稽核與透明度。"
   }
  ],
  "facts": {
   "products": [
-   "KIND格蘭諾拉麥片"
+   "KIND格蘭諾拉麥片",
+   "Augason Farms蔬菜混合物"
   ],
   "brands": [
-   "KIND"
+   "KIND",
+   "Augason Farms",
+   "總統之選"
   ],
   "batchNumbers": [],
   "expiryDates": [],
@@ -39,18 +41,18 @@
  "actions": [
   {
    "audience": "採購",
-   "title": "比對供應商提供的產品清單",
-   "detail": "確認是否含KIND格蘭諾拉麥片，並查閱其過敏原標示是否完整， 確認產品是否為KIND品牌，且標示包含小麥過敏原。"
+   "title": "比對採購清單",
+   "detail": "請比對目前採購的KIND與Augason Farms產品，確認是否屬於本次召回範圍，特別是含穀物或標示為「無麩質」的品項。"
   },
   {
    "audience": "職安／員工",
-   "title": "詢問供應商",
-   "detail": "確認該產品是否曾於供餐中使用，並查閱其過敏原聲明內容， 確認該產品是否曾被用於員工餐廳，並確認標示是否符合過敏原透明化要求。"
+   "title": "確認過敏原標示",
+   "detail": "請詢問供應商，確認其產品是否已更新標示，並確認所有「無麩質」產品是否確實不含小麥成分。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "立即停用所有KIND格蘭諾拉麥片",
-   "detail": "並更新供餐清單，避免供應過敏原未標示產品， 全面檢視當前供餐單，移除相關品項，並建立過敏原標示審核流程。"
+   "title": "暫停使用並核對",
+   "detail": "暫停使用所有涉及的產品，並核對供應商提供的標示與檢驗報告，確保符合過敏原管理規範。"
   }
  ]
 }
