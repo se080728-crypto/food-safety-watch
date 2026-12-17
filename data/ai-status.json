@@ -1,41 +1,71 @@
 {
- "runAt": "2026-12-17T04:29:13.386Z",
+ "runAt": "2026-12-17T06:11:58.633Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 3,
+ "pendingBefore": 6,
  "pendingAfter": 0,
- "written": 3,
+ "written": 6,
  "failed": 0,
- "minutes": 7.7,
- "averageSeconds": 154,
+ "minutes": 16.5,
+ "averageSeconds": 165,
  "items": [
   {
-   "id": "tfda-county-health-news-6n1cqi",
-   "seconds": 221,
+   "id": "food-safety-news-lfqhcz",
+   "seconds": 170,
    "ok": true,
-   "title": "台北水產品抽驗發現旭蟹鎘超標，黃魚恩氟喹啉殘留",
-   "promptTokens": 1726,
-   "outputTokens": 943,
-   "promptPerSecond": 75,
-   "outputPerSecond": 4.8
+   "title": "美國生菜涉沙門氏菌污染，德國與立陶宛報告病例",
+   "promptTokens": 898,
+   "outputTokens": 897,
+   "promptPerSecond": 82,
+   "outputPerSecond": 5.6
   },
   {
-   "id": "yahoo-taiwan-news-1h6xkfs",
-   "seconds": 107,
+   "id": "food-safety-news-1c8wfwv",
+   "seconds": 105,
    "ok": true,
-   "title": "高雄鳳山春捲酸味異常投訴引食安關注",
-   "promptTokens": 374,
-   "outputTokens": 666,
-   "promptPerSecond": 78,
-   "outputPerSecond": 6.5
+   "title": "愛爾蘭規劃食品衛生等級評分制度，尚處初期階段",
+   "promptTokens": 533,
+   "outputTokens": 584,
+   "promptPerSecond": 74,
+   "outputPerSecond": 6
+  },
+  {
+   "id": "food-safety-news-17rem2z",
+   "seconds": 172,
+   "ok": true,
+   "title": "智利廠商召回多款冷冻有机莓類產品因大腸桿菌污染風險",
+   "promptTokens": 873,
+   "outputTokens": 846,
+   "promptPerSecond": 74,
+   "outputPerSecond": 5.3
   },
   {
    "id": "hong-kong-cfs-food-alerts-1klgwin",
-   "seconds": 134,
+   "seconds": 196,
    "ok": true,
    "title": "香港呼籲勿食海味街預包冷藏珊瑚蚌，無機砷超健康標準",
-   "promptTokens": 798,
-   "outputTokens": 708,
-   "promptPerSecond": 77,
+   "promptTokens": 1724,
+   "outputTokens": 750,
+   "promptPerSecond": 64,
+   "outputPerSecond": 4.5
+  },
+  {
+   "id": "us-fda-food-recalls-v98ivr",
+   "seconds": 190,
+   "ok": true,
+   "title": "美國黃塢根因沙門氏菌污染遭召回，全國銷售",
+   "promptTokens": 853,
+   "outputTokens": 934,
+   "promptPerSecond": 74,
+   "outputPerSecond": 5.2
+  },
+  {
+   "id": "uk-fsa-alerts-zvwywj",
+   "seconds": 159,
+   "ok": true,
+   "title": "美國召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
+   "promptTokens": 552,
+   "outputTokens": 867,
+   "promptPerSecond": 73,
    "outputPerSecond": 5.8
   }
  ]
