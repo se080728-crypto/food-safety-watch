@@ -1,52 +1,52 @@
 {
- "runAt": "2026-12-17T08:29:48.398Z",
+ "runAt": "2026-12-17T10:31:30.759Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
  "pendingBefore": 4,
  "pendingAfter": 0,
  "written": 4,
  "failed": 0,
- "minutes": 8.7,
- "averageSeconds": 130,
+ "minutes": 10.3,
+ "averageSeconds": 155,
  "items": [
   {
+   "id": "setn-news-6bp2b8",
+   "seconds": 110,
+   "ok": true,
+   "title": "台灣花生糖遭黃麴毒素汙染疑致肝癌 長期食用風險高",
+   "promptTokens": 687,
+   "outputTokens": 670,
+   "promptPerSecond": 25,
+   "outputPerSecond": 8.2
+  },
+  {
    "id": "tfda-county-health-news-6n1cqi",
-   "seconds": 170,
+   "seconds": 258,
    "ok": true,
-   "title": "台北遠東Café旭蟹鎘超標，黃魚檢出恩氟喹啉殘留",
-   "promptTokens": 1744,
-   "outputTokens": 944,
-   "promptPerSecond": 37,
-   "outputPerSecond": 7.8
+   "title": "遠東Café旭蟹鎘超標，黃魚檢出恩氟喹啉殘留",
+   "promptTokens": 1994,
+   "outputTokens": 941,
+   "promptPerSecond": 21,
+   "outputPerSecond": 5.8
   },
   {
-   "id": "udn-news-6lzt7o",
-   "seconds": 98,
+   "id": "udn-news-16sxbpo",
+   "seconds": 112,
    "ok": true,
-   "title": "新竹市衛生局前科長收賄協助廠商規避裁罰",
-   "promptTokens": 478,
-   "outputTokens": 790,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.3
+   "title": "藍海饌新北廠房無人經營負責人失聯",
+   "promptTokens": 483,
+   "outputTokens": 734,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8
   },
   {
-   "id": "tfda-county-health-news-1x4yg0",
-   "seconds": 164,
+   "id": "setn-news-7zw4yz",
+   "seconds": 140,
    "ok": true,
-   "title": "嘉義縣湯圓與火鍋食材抽驗全數合格",
-   "promptTokens": 1160,
-   "outputTokens": 1020,
-   "promptPerSecond": 37,
-   "outputPerSecond": 8.1
-  },
-  {
-   "id": "food-safety-news-1s2v57j",
-   "seconds": 89,
-   "ok": true,
-   "title": "智利廠商召回多款冷冻有机莓類產品因大腸桿菌污染風險",
-   "promptTokens": 714,
-   "outputTokens": 631,
-   "promptPerSecond": 38,
-   "outputPerSecond": 9
+   "title": "迷客夏高雄武廟店販售放置9小時珍珠紅茶拿鐵被查",
+   "promptTokens": 658,
+   "outputTokens": 839,
+   "promptPerSecond": 23,
+   "outputPerSecond": 7.5
   }
  ]
 }
