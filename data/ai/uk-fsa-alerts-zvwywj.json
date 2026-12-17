@@ -1,6 +1,6 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-17T14:30:48.678Z",
+ "generatedAt": "2026-12-17T18:28:19.074Z",
  "sourceUrls": [
   "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-56-2026",
   "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/shanghai-san-niu-food-co-ltd-recalling-sanniu-evergeen-biscuits-due-undeclared-milk-and-sanniu-salt",
@@ -10,52 +10,57 @@
   "https://www.foodsafetynews.com/2026/12/chocolate-bars-recalled-because-of-undeclared-milk-2/",
   "https://www.foodsafetynews.com/2026/10/hawaiian-bread-recalled-because-of-undeclared-milk/"
  ],
- "title": "美國召回含未申報牛奶的Rize of Hope巧克力條",
- "summary": "美國食藥署召回Rize of Hope巧克力條，因含未申報牛奶，可能引發嚴重過敏反應。產品涉及六個批次，銷售於多個美國渠道。",
+ "title": "美國Rize of Hope巧克力條含未申報牛奶被召回",
+ "summary": "美國南加利福尼亞公司Rize of Hope因巧克力條含未申報牛奶，可能引發過敏反應，已啟動召回。同時間，英國特易購亦因牛奶未申報召回多款牛排與吉尼斯派產品。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "美國食藥署宣布召回Rize of Hope巧克力條，原因是產品中含有未申報的牛奶成分，可能導致對牛奶過敏者出現嚴重甚至危及生命的過敏反應。此事件涉及六個批次產品，透過美國多家零售與配送渠道銷售。同時，英國特易購也因產品含未申報牛奶，召回多款牛排與吉尼斯派產品。相關單位強調，所有召回皆因成分標示不完整，違反食品安全規範。"
+   "body": "美國南加利福尼亞公司Rize of Hope因巧克力條產品中含未申報牛奶，可能導致過敏患者出現嚴重甚至致命的過敏反應，已宣布召回多批次產品。該產品透過網站及零售渠道銷售，涉及美國多個州。同時，英國特易購亦因牛排及吉尼斯派產品未申報牛奶，宣布召回相關品項，顯示食品中未申報致敏原問題在國際間普遍存在，可能對過敏族群構成重大風險。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "召回範圍涵蓋美國市場銷售的Rize of Hope巧克力條，共六個批次，銷售途徑包括零售店、郵購及直送服務。美國食藥署與英國食藥局均指出，產品未依規定標示牛奶成分，對過敏族群構成風險。Pladis公司亦同步召回兩款McVities Penguin Bites餅乾，因含未申報牛奶。目前相關產品已從市場撤下，並由官方公告提醒消費者避免食用。"
+   "body": "Rize of Hope的巧克力條產品在美國多州透過零售與網路銷售，已全面下架並停止販售。FDA確認該產品在2025年11月13日至2026年10月13日期間於加州、伊利諾伊、馬薩諸塞與紐約銷售。英國特易購則召回多款含牛奶的牛排與吉尼斯派，但未明確產品批次或地區。兩國官方均強調，過敏者若食用可能引發嚴重或危及生命的反應，並建議消費者立即停止食用並聯繫供應商。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "此事件提醒企業供餐單位需嚴格審核供應商產品成分標示，特別是對過敏原如牛奶的申報完整性。若供應商產品含未申報過敏原，可能導致用餐者過敏反應，影響職場健康與安全。企業應立即檢視現有供餐品項，並與供應商確認所有產品的成分標示是否完整，避免類似事件發生於內部餐飲服務中。"
+   "body": "企業供餐單位若使用上述產品，可能觸發過敏風險，特別是針對牛奶過敏員工或用餐者。建議立即審查供應商清單，確認是否採購或供應相關品項。若涉及員工餐廳或職安管理，應評估現有餐點是否含未申報致敏原，並加強供應商驗證與標示透明度，以符合食品安全與職業健康規範。"
   }
  ],
  "facts": {
   "products": [
-   "Rize of Hope巧克力條"
+   "特易購牛排",
+   "Sanniu Evergreen Biscuits",
+   "Sanniu Salt and Pepper Soda Biscuits"
   ],
   "brands": [
    "Rize of Hope",
-   "McVities"
+   "McVities",
+   "Pladis",
+   "特易購",
+   "Shanghai San Niu Food Co., Ltd."
   ],
   "batchNumbers": [],
   "expiryDates": [],
   "testResults": [],
   "locations": [
-   "美國"
+   "美國南加利福尼亞"
   ]
  },
  "actions": [
   {
    "audience": "採購",
-   "title": "比對供應商產品成分表",
-   "detail": "請比對所有現有供應品項，特別是含乳製品的產品，確認是否標示牛奶成分，並查閱是否曾有類似召回事件。"
+   "title": "比對供應商產品清單",
+   "detail": "請比對Rize of Hope、McVities、Sanniu等品牌產品，確認是否有含牛奶或未申報致敏原的品項，並立即停止採購相關批次。"
   },
   {
    "audience": "職安／員工",
-   "title": "確認過敏原標示完整性",
-   "detail": "請與餐廳管理單位確認所有供餐品項是否明確標示過敏原，如牛奶，並建立過敏風險應變流程。"
+   "title": "確認員工過敏狀況",
+   "detail": "請詢問職安部門與員工餐廳，是否有員工對牛奶過敏，並評估現有供餐品項是否涉及未申報致敏原。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "立即暫停可疑品項",
-   "detail": "暫停所有含牛奶成分但未明示標示的產品，並要求供應商提供完整成分與批次資訊。"
+   "title": "檢視供餐菜單",
+   "detail": "請檢查員工餐廳或團膳供餐中是否使用上述召回品項，並立即調整菜單，確保所有食材標示完整，符合過敏風險管控要求。"
   }
  ]
 }
