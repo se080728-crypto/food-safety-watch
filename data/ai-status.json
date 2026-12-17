@@ -1,42 +1,32 @@
 {
- "runAt": "2026-12-17T14:30:48.679Z",
+ "runAt": "2026-12-17T16:24:04.668Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 3,
+ "pendingBefore": 2,
  "pendingAfter": 0,
- "written": 3,
+ "written": 2,
  "failed": 0,
- "minutes": 9.3,
- "averageSeconds": 186,
+ "minutes": 2.7,
+ "averageSeconds": 82,
  "items": [
   {
-   "id": "ebc-news-1dx1n6b",
-   "seconds": 213,
+   "id": "international-food-news-zh-px7iwb",
+   "seconds": 79,
    "ok": true,
-   "title": "台中帢凸帢遭控油發黑及過期食材",
-   "promptTokens": 1450,
+   "title": "香港禁售福島10都縣海產，持續監測輻射",
+   "promptTokens": 726,
    "outputTokens": 809,
-   "promptPerSecond": 28,
-   "outputPerSecond": 5
+   "promptPerSecond": 72,
+   "outputPerSecond": 11.9
   },
   {
    "id": "us-fda-food-recalls-1nnssfs",
-   "seconds": 188,
-   "ok": true,
-   "title": "美國召回含未申報牛奶的 Nature’s Own® 珉亞麵包與巧克力條",
-   "promptTokens": 637,
-   "outputTokens": 922,
-   "promptPerSecond": 28,
-   "outputPerSecond": 5.6
-  },
-  {
-   "id": "uk-fsa-alerts-zvwywj",
-   "seconds": 157,
+   "seconds": 84,
    "ok": true,
    "title": "美國召回含未申報牛奶的Rize of Hope巧克力條",
-   "promptTokens": 541,
-   "outputTokens": 781,
-   "promptPerSecond": 28,
-   "outputPerSecond": 5.7
+   "promptTokens": 625,
+   "outputTokens": 888,
+   "promptPerSecond": 71,
+   "outputPerSecond": 11.8
   }
  ]
 }
