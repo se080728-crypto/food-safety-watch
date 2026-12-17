@@ -1,52 +1,42 @@
 {
- "runAt": "2026-12-17T13:21:02.614Z",
+ "runAt": "2026-12-17T14:30:48.679Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 4,
+ "pendingBefore": 3,
  "pendingAfter": 0,
- "written": 4,
+ "written": 3,
  "failed": 0,
- "minutes": 10.7,
- "averageSeconds": 161,
+ "minutes": 9.3,
+ "averageSeconds": 186,
  "items": [
   {
-   "id": "udn-news-y2xors",
-   "seconds": 168,
+   "id": "ebc-news-1dx1n6b",
+   "seconds": 213,
    "ok": true,
-   "title": "明道中學用回收塑膠椅堆疊5米高耶誕樹，來自樹德企業",
-   "promptTokens": 1050,
-   "outputTokens": 790,
-   "promptPerSecond": 35,
-   "outputPerSecond": 5.8
-  },
-  {
-   "id": "us-fda-food-recalls-1msj33l",
-   "seconds": 145,
-   "ok": true,
-   "title": "美國召回含未申報牛奶的 Rize of Hope 巧克力條",
-   "promptTokens": 656,
-   "outputTokens": 753,
-   "promptPerSecond": 34,
-   "outputPerSecond": 6
+   "title": "台中帢凸帢遭控油發黑及過期食材",
+   "promptTokens": 1450,
+   "outputTokens": 809,
+   "promptPerSecond": 28,
+   "outputPerSecond": 5
   },
   {
    "id": "us-fda-food-recalls-1nnssfs",
-   "seconds": 151,
+   "seconds": 188,
    "ok": true,
-   "title": "美國召回含未申報牛奶的 Nature’s Own® 珉亞麵包",
-   "promptTokens": 585,
-   "outputTokens": 812,
-   "promptPerSecond": 34,
-   "outputPerSecond": 6.1
+   "title": "美國召回含未申報牛奶的 Nature’s Own® 珉亞麵包與巧克力條",
+   "promptTokens": 637,
+   "outputTokens": 922,
+   "promptPerSecond": 28,
+   "outputPerSecond": 5.6
   },
   {
-   "id": "uk-fsa-alerts-1gx82jz",
-   "seconds": 180,
+   "id": "uk-fsa-alerts-zvwywj",
+   "seconds": 157,
    "ok": true,
-   "title": "英國阿斯達捲曲歐芹疑含金屬片遭召回",
-   "promptTokens": 728,
-   "outputTokens": 914,
-   "promptPerSecond": 35,
-   "outputPerSecond": 5.8
+   "title": "美國召回含未申報牛奶的Rize of Hope巧克力條",
+   "promptTokens": 541,
+   "outputTokens": 781,
+   "promptPerSecond": 28,
+   "outputPerSecond": 5.7
   }
  ]
 }
