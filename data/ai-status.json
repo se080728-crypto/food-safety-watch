@@ -1,32 +1,52 @@
 {
- "runAt": "2026-12-17T06:29:39.158Z",
+ "runAt": "2026-12-17T08:29:48.398Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 2,
+ "pendingBefore": 4,
  "pendingAfter": 0,
- "written": 2,
+ "written": 4,
  "failed": 0,
- "minutes": 8.3,
- "averageSeconds": 250,
+ "minutes": 8.7,
+ "averageSeconds": 130,
  "items": [
   {
    "id": "tfda-county-health-news-6n1cqi",
-   "seconds": 291,
+   "seconds": 170,
    "ok": true,
-   "title": "台北旭蟹鎘超標、黃魚恩氟喹啉殘留，涉遠東Café供應品",
-   "promptTokens": 2259,
-   "outputTokens": 932,
-   "promptPerSecond": 31,
-   "outputPerSecond": 4.3
+   "title": "台北遠東Café旭蟹鎘超標，黃魚檢出恩氟喹啉殘留",
+   "promptTokens": 1744,
+   "outputTokens": 944,
+   "promptPerSecond": 37,
+   "outputPerSecond": 7.8
   },
   {
-   "id": "import-u1xmol",
-   "seconds": 209,
+   "id": "udn-news-6lzt7o",
+   "seconds": 98,
    "ok": true,
-   "title": "智利廠商召回多款冷冻有机莓類產品因大腸桿菌O145污染風險",
-   "promptTokens": 893,
-   "outputTokens": 973,
-   "promptPerSecond": 33,
-   "outputPerSecond": 5.4
+   "title": "新竹市衛生局前科長收賄協助廠商規避裁罰",
+   "promptTokens": 478,
+   "outputTokens": 790,
+   "promptPerSecond": 39,
+   "outputPerSecond": 9.3
+  },
+  {
+   "id": "tfda-county-health-news-1x4yg0",
+   "seconds": 164,
+   "ok": true,
+   "title": "嘉義縣湯圓與火鍋食材抽驗全數合格",
+   "promptTokens": 1160,
+   "outputTokens": 1020,
+   "promptPerSecond": 37,
+   "outputPerSecond": 8.1
+  },
+  {
+   "id": "food-safety-news-1s2v57j",
+   "seconds": 89,
+   "ok": true,
+   "title": "智利廠商召回多款冷冻有机莓類產品因大腸桿菌污染風險",
+   "promptTokens": 714,
+   "outputTokens": 631,
+   "promptPerSecond": 38,
+   "outputPerSecond": 9
   }
  ]
 }
