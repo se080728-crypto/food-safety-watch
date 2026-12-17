@@ -1,22 +1,52 @@
 {
- "runAt": "2026-12-17T00:25:05.480Z",
+ "runAt": "2026-12-17T02:28:53.519Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 1,
+ "pendingBefore": 4,
  "pendingAfter": 0,
- "written": 1,
+ "written": 4,
  "failed": 0,
- "minutes": 3.6,
- "averageSeconds": 217,
+ "minutes": 7.6,
+ "averageSeconds": 114,
  "items": [
   {
-   "id": "taipei-health-food-safety-rffcc6",
-   "seconds": 217,
+   "id": "tfda-county-health-news-6n1cqi",
+   "seconds": 184,
    "ok": true,
-   "title": "台北水產品抽驗發現黃魚恩氟喹啉殘留及海膽鎘超標",
-   "promptTokens": 1628,
-   "outputTokens": 951,
-   "promptPerSecond": 73,
-   "outputPerSecond": 5
+   "title": "台北水產品抽驗發現黃魚恩氟喹啉殘留及旭蟹鎘超標",
+   "promptTokens": 2259,
+   "outputTokens": 868,
+   "promptPerSecond": 36,
+   "outputPerSecond": 7.4
+  },
+  {
+   "id": "international-food-news-zh-1o3focr",
+   "seconds": 83,
+   "ok": true,
+   "title": "美國Rize of Hope巧克力漏標牛奶過敏原 緊急召回3款口味",
+   "promptTokens": 381,
+   "outputTokens": 705,
+   "promptPerSecond": 39,
+   "outputPerSecond": 9.7
+  },
+  {
+   "id": "canada-cfia-recalls-n8npus",
+   "seconds": 83,
+   "ok": true,
+   "title": "KIND與Augason Farms雞肉意面美國市場召回：未標示蛋過敏原",
+   "promptTokens": 450,
+   "outputTokens": 687,
+   "promptPerSecond": 39,
+   "outputPerSecond": 9.6
+  },
+  {
+   "id": "international-food-news-zh-ysxetc",
+   "seconds": 105,
+   "ok": true,
+   "title": "美國發佈雞肉香腸安全警示，涉非法自牙買加進口",
+   "promptTokens": 566,
+   "outputTokens": 837,
+   "promptPerSecond": 38,
+   "outputPerSecond": 9.3
   }
  ]
 }
