@@ -1,52 +1,52 @@
 {
- "runAt": "2026-12-16T22:32:57.831Z",
+ "runAt": "2026-12-17T00:12:56.846Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
  "pendingBefore": 4,
  "pendingAfter": 0,
  "written": 4,
  "failed": 0,
- "minutes": 11.8,
- "averageSeconds": 177,
+ "minutes": 5.1,
+ "averageSeconds": 77,
  "items": [
   {
-   "id": "setn-news-o5uesr",
-   "seconds": 241,
+   "id": "tfda-county-health-news-6n1cqi",
+   "seconds": 106,
    "ok": true,
-   "title": "越南鮮榴槤農藥超標遭銷毀，中國桂花檢出蘇丹紅",
-   "promptTokens": 1584,
-   "outputTokens": 981,
-   "promptPerSecond": 60,
-   "outputPerSecond": 4.6
-  },
-  {
-   "id": "uk-fsa-alerts-um8wzc",
-   "seconds": 131,
-   "ok": true,
-   "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
-   "promptTokens": 460,
-   "outputTokens": 714,
-   "promptPerSecond": 68,
-   "outputPerSecond": 5.7
-  },
-  {
-   "id": "canada-cfia-recalls-n8npus",
-   "seconds": 154,
-   "ok": true,
-   "title": "KIND與Augason Farms雞肉意面混合物美國市場召回：未標示蛋過敏原",
-   "promptTokens": 447,
+   "title": "遠東Café旭蟹鎘超標1.8倍 台北市衛生局下架",
+   "promptTokens": 1746,
    "outputTokens": 855,
-   "promptPerSecond": 69,
-   "outputPerSecond": 5.8
+   "promptPerSecond": 73,
+   "outputPerSecond": 10.7
+  },
+  {
+   "id": "us-fda-food-recalls-1msj33l",
+   "seconds": 51,
+   "ok": true,
+   "title": "美國Rize of Hope巧克力條未標示牛奶過敏原宣布回收",
+   "promptTokens": 198,
+   "outputTokens": 640,
+   "promptPerSecond": 75,
+   "outputPerSecond": 13.2
   },
   {
    "id": "us-fda-food-recalls-1nnssfs",
-   "seconds": 181,
+   "seconds": 93,
    "ok": true,
    "title": "美國召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
-   "promptTokens": 573,
-   "outputTokens": 939,
-   "promptPerSecond": 63,
-   "outputPerSecond": 5.5
+   "promptTokens": 620,
+   "outputTokens": 979,
+   "promptPerSecond": 71,
+   "outputPerSecond": 11.7
+  },
+  {
+   "id": "us-fda-food-recalls-v1ld5o",
+   "seconds": 56,
+   "ok": true,
+   "title": "Flowers Foods 蔬果產品因可能含鋁碎片宣布回收，美國",
+   "promptTokens": 175,
+   "outputTokens": 700,
+   "promptPerSecond": 69,
+   "outputPerSecond": 13.1
   }
  ]
 }
