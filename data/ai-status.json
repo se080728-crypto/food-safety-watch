@@ -1,52 +1,22 @@
 {
- "runAt": "2026-12-17T00:12:56.846Z",
+ "runAt": "2026-12-17T00:25:05.480Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 4,
+ "pendingBefore": 1,
  "pendingAfter": 0,
- "written": 4,
+ "written": 1,
  "failed": 0,
- "minutes": 5.1,
- "averageSeconds": 77,
+ "minutes": 3.6,
+ "averageSeconds": 217,
  "items": [
   {
-   "id": "tfda-county-health-news-6n1cqi",
-   "seconds": 106,
+   "id": "taipei-health-food-safety-rffcc6",
+   "seconds": 217,
    "ok": true,
-   "title": "遠東Café旭蟹鎘超標1.8倍 台北市衛生局下架",
-   "promptTokens": 1746,
-   "outputTokens": 855,
+   "title": "台北水產品抽驗發現黃魚恩氟喹啉殘留及海膽鎘超標",
+   "promptTokens": 1628,
+   "outputTokens": 951,
    "promptPerSecond": 73,
-   "outputPerSecond": 10.7
-  },
-  {
-   "id": "us-fda-food-recalls-1msj33l",
-   "seconds": 51,
-   "ok": true,
-   "title": "美國Rize of Hope巧克力條未標示牛奶過敏原宣布回收",
-   "promptTokens": 198,
-   "outputTokens": 640,
-   "promptPerSecond": 75,
-   "outputPerSecond": 13.2
-  },
-  {
-   "id": "us-fda-food-recalls-1nnssfs",
-   "seconds": 93,
-   "ok": true,
-   "title": "美國召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
-   "promptTokens": 620,
-   "outputTokens": 979,
-   "promptPerSecond": 71,
-   "outputPerSecond": 11.7
-  },
-  {
-   "id": "us-fda-food-recalls-v1ld5o",
-   "seconds": 56,
-   "ok": true,
-   "title": "Flowers Foods 蔬果產品因可能含鋁碎片宣布回收，美國",
-   "promptTokens": 175,
-   "outputTokens": 700,
-   "promptPerSecond": 69,
-   "outputPerSecond": 13.1
+   "outputPerSecond": 5
   }
  ]
 }
