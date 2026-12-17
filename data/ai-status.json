@@ -1,52 +1,82 @@
 {
- "runAt": "2026-12-17T10:31:30.759Z",
+ "runAt": "2026-12-17T12:39:35.243Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 4,
+ "pendingBefore": 7,
  "pendingAfter": 0,
- "written": 4,
+ "written": 7,
  "failed": 0,
- "minutes": 10.3,
- "averageSeconds": 155,
+ "minutes": 17.9,
+ "averageSeconds": 153,
  "items": [
   {
-   "id": "setn-news-6bp2b8",
-   "seconds": 110,
+   "id": "udn-news-qfndcs",
+   "seconds": 126,
    "ok": true,
-   "title": "台灣花生糖遭黃麴毒素汙染疑致肝癌 長期食用風險高",
-   "promptTokens": 687,
-   "outputTokens": 670,
-   "promptPerSecond": 25,
-   "outputPerSecond": 8.2
+   "title": "明道中學以回收塑膠椅堆疊5米高耶誕樹",
+   "promptTokens": 669,
+   "outputTokens": 692,
+   "promptPerSecond": 37,
+   "outputPerSecond": 6.4
   },
   {
-   "id": "tfda-county-health-news-6n1cqi",
-   "seconds": 258,
+   "id": "ebc-news-1dx1n6b",
+   "seconds": 170,
    "ok": true,
-   "title": "遠東Café旭蟹鎘超標，黃魚檢出恩氟喹啉殘留",
-   "promptTokens": 1994,
-   "outputTokens": 941,
-   "promptPerSecond": 21,
-   "outputPerSecond": 5.8
+   "title": "台中泰料帢凸帢遭控油發黑及過期食材 警方稽查",
+   "promptTokens": 949,
+   "outputTokens": 776,
+   "promptPerSecond": 34,
+   "outputPerSecond": 5.5
   },
   {
-   "id": "udn-news-16sxbpo",
-   "seconds": 112,
+   "id": "udn-news-1n267tk",
+   "seconds": 136,
    "ok": true,
-   "title": "藍海饌新北廠房無人經營負責人失聯",
-   "promptTokens": 483,
-   "outputTokens": 734,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8
+   "title": "台北內湖量販店食用油與雞蛋遭聯合稽查",
+   "promptTokens": 417,
+   "outputTokens": 775,
+   "promptPerSecond": 35,
+   "outputPerSecond": 6.3
   },
   {
-   "id": "setn-news-7zw4yz",
-   "seconds": 140,
+   "id": "uk-fsa-alerts-um8wzc",
+   "seconds": 135,
    "ok": true,
-   "title": "迷客夏高雄武廟店販售放置9小時珍珠紅茶拿鐵被查",
-   "promptTokens": 658,
-   "outputTokens": 839,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.5
+   "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
+   "promptTokens": 462,
+   "outputTokens": 755,
+   "promptPerSecond": 35,
+   "outputPerSecond": 6.2
+  },
+  {
+   "id": "us-fda-food-recalls-1nnssfs",
+   "seconds": 167,
+   "ok": true,
+   "title": "美國召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
+   "promptTokens": 583,
+   "outputTokens": 882,
+   "promptPerSecond": 35,
+   "outputPerSecond": 5.9
+  },
+  {
+   "id": "uk-fsa-alerts-z3bz7t",
+   "seconds": 146,
+   "ok": true,
+   "title": "英國阿斯達捲曲歐芹疑含金屬片遭召回",
+   "promptTokens": 468,
+   "outputTokens": 802,
+   "promptPerSecond": 35,
+   "outputPerSecond": 6.1
+  },
+  {
+   "id": "us-fda-food-recalls-v98ivr",
+   "seconds": 192,
+   "ok": true,
+   "title": "美國黃塢根因沙門氏菌污染遭召回，全國銷售",
+   "promptTokens": 710,
+   "outputTokens": 962,
+   "promptPerSecond": 34,
+   "outputPerSecond": 5.6
   }
  ]
 }
