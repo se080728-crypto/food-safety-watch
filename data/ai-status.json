@@ -1,72 +1,32 @@
 {
- "runAt": "2026-12-17T06:11:58.633Z",
+ "runAt": "2026-12-17T06:29:39.158Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 6,
+ "pendingBefore": 2,
  "pendingAfter": 0,
- "written": 6,
+ "written": 2,
  "failed": 0,
- "minutes": 16.5,
- "averageSeconds": 165,
+ "minutes": 8.3,
+ "averageSeconds": 250,
  "items": [
   {
-   "id": "food-safety-news-lfqhcz",
-   "seconds": 170,
+   "id": "tfda-county-health-news-6n1cqi",
+   "seconds": 291,
    "ok": true,
-   "title": "美國生菜涉沙門氏菌污染，德國與立陶宛報告病例",
-   "promptTokens": 898,
-   "outputTokens": 897,
-   "promptPerSecond": 82,
-   "outputPerSecond": 5.6
+   "title": "台北旭蟹鎘超標、黃魚恩氟喹啉殘留，涉遠東Café供應品",
+   "promptTokens": 2259,
+   "outputTokens": 932,
+   "promptPerSecond": 31,
+   "outputPerSecond": 4.3
   },
   {
-   "id": "food-safety-news-1c8wfwv",
-   "seconds": 105,
+   "id": "import-u1xmol",
+   "seconds": 209,
    "ok": true,
-   "title": "愛爾蘭規劃食品衛生等級評分制度，尚處初期階段",
-   "promptTokens": 533,
-   "outputTokens": 584,
-   "promptPerSecond": 74,
-   "outputPerSecond": 6
-  },
-  {
-   "id": "food-safety-news-17rem2z",
-   "seconds": 172,
-   "ok": true,
-   "title": "智利廠商召回多款冷冻有机莓類產品因大腸桿菌污染風險",
-   "promptTokens": 873,
-   "outputTokens": 846,
-   "promptPerSecond": 74,
-   "outputPerSecond": 5.3
-  },
-  {
-   "id": "hong-kong-cfs-food-alerts-1klgwin",
-   "seconds": 196,
-   "ok": true,
-   "title": "香港呼籲勿食海味街預包冷藏珊瑚蚌，無機砷超健康標準",
-   "promptTokens": 1724,
-   "outputTokens": 750,
-   "promptPerSecond": 64,
-   "outputPerSecond": 4.5
-  },
-  {
-   "id": "us-fda-food-recalls-v98ivr",
-   "seconds": 190,
-   "ok": true,
-   "title": "美國黃塢根因沙門氏菌污染遭召回，全國銷售",
-   "promptTokens": 853,
-   "outputTokens": 934,
-   "promptPerSecond": 74,
-   "outputPerSecond": 5.2
-  },
-  {
-   "id": "uk-fsa-alerts-zvwywj",
-   "seconds": 159,
-   "ok": true,
-   "title": "美國召回含未申報牛奶的 Nature’s Own® 珩亞麵包",
-   "promptTokens": 552,
-   "outputTokens": 867,
-   "promptPerSecond": 73,
-   "outputPerSecond": 5.8
+   "title": "智利廠商召回多款冷冻有机莓類產品因大腸桿菌O145污染風險",
+   "promptTokens": 893,
+   "outputTokens": 973,
+   "promptPerSecond": 33,
+   "outputPerSecond": 5.4
   }
  ]
 }
