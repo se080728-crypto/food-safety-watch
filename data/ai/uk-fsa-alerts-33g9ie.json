@@ -1,6 +1,6 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-18T05:35:50.304Z",
+ "generatedAt": "2026-12-18T06:34:08.595Z",
  "sourceUrls": [
   "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-62-2026",
   "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy",
@@ -10,6 +10,7 @@
   "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-53-2026",
   "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/crystal-temptations-issues-allergy-alert-undeclared-milk-chocolatey-eyeballs",
   "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/prince-bakery-inc-issues-allergy-alert-undeclared-milk-and-sesame-prince-bakery-breads",
+  "https://www.foodsafetynews.com/2026/12/breakfast-wraps-recalled-because-of-undeclared-milk/",
   "https://www.foodsafetynews.com/2026/12/chocolate-bars-recalled-because-of-undeclared-milk-2/",
   "https://www.foodsafetynews.com/2026/10/hawaiian-bread-recalled-because-of-undeclared-milk/"
  ],
@@ -18,46 +19,50 @@
  "sections": [
   {
    "heading": "事件經過",
-   "body": "美國食品藥品管理局（FDA）確認，Amy’s Kitchen生產的無麩質早餐豆腐捲被召回，原因是產品中可能含有未申報的牛奶成分。此問題可能導致對牛奶過敏者出現嚴重甚至危及生命的過敏反應。相關產品已分銷至加州、德克薩斯等多個州，且透過多個渠道銷售。FDA強調，此為企業公告內容，並未表態支持或反對該產品或公司。"
+   "body": "美國食品藥品管理局確認，Amy’s Kitchen生產的無麩質豆腐捲被召回，原因是產品中可能含有未申報的牛奶成分，對有牛奶過敏者可能造成嚴重甚至致命的過敏反應。該事件由南加州的South Prime Enterprises以Rize of Hope品牌銷售，產品透過American Cash and Carry分銷，並直接銷售給消費者。相關產品已由公司主動啟動市場撤銷，並向消費者發出警示。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "召回範圍為Amy’s Kitchen的無麩質豆腐捲，產品在美國多州銷售，包括加州與德克薩斯。FDA指出，該產品因未申報牛奶成分，可能對過敏者造成風險，已要求相關企業立即下架並通知消費者。同時，另一個品牌Rize of Hope的巧克力棒也因含未申報牛奶被召回，但此與Amy’s Kitchen產品無關，僅作為資訊補充。"
+   "body": "召回範圍為Amy’s Kitchen無麩質豆腐捲，分銷至美國加州、德克薩斯等地。官方指出，該產品因未申報牛奶成分，對過敏者構成風險，已下令全面下架並停止銷售。相關資訊由美國食品藥品管理局公告，並強調消費者應避免食用，並可透過產品包裝上的批次編號與UPC查詢是否涉及召回。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "企業供餐單位若使用或供應Amy’s Kitchen的無麩質豆腐捲，可能觸發過敏風險，尤其對有牛奶過敏的員工或用餐者。建議立即檢視供應清單，確認該品項是否於供餐中使用。若已供應，應立即停止並通知相關部門，同時加強對食品標示與過敏原管理的審查，以確保員工安全與合規。"
+   "body": "此事件可能影響企業採購部門對Amy’s Kitchen產品的採購決策，特別是涉及無麩質或過敏原標示的供應品。員工餐廳若曾使用該產品，需立即查核供應品目錄與過敏原標示完整性，並評估是否需更嚴格審核供應商的成分申報流程，以確保員工用餐安全。"
   }
  ],
  "facts": {
-  "products": [],
+  "products": [
+   "Amy’s Kitchen無麩質豆腐捲"
+  ],
   "brands": [
    "Amy’s Kitchen",
-   "Rize of Hope"
+   "Rize of Hope",
+   "South Prime Enterprises"
   ],
   "batchNumbers": [],
   "expiryDates": [],
   "testResults": [],
   "locations": [
    "加州",
-   "德克薩斯"
+   "德克薩斯",
+   "American Cash and Carry"
   ]
  },
  "actions": [
   {
    "audience": "採購",
-   "title": "比對供應商清單",
-   "detail": "請立即確認公司採購的Amy’s Kitchen無麩質豆腐捲是否在召回範圍內，並查閱其產品標示是否包含牛奶成分。"
+   "title": "比對供應商產品清單",
+   "detail": "請比對Amy’s Kitchen無麩質豆腐捲與Rize of Hope巧克力條的成分表，確認是否包含未申報牛奶或過敏原。"
   },
   {
    "audience": "職安／員工",
-   "title": "確認過敏原風險",
-   "detail": "請詢問供應商，該產品是否確實含牛奶，並確認是否有有效標示，以評估員工用餐安全。"
+   "title": "檢視現有供餐品項",
+   "detail": "請確認員工餐廳現有供餐品項是否使用上述產品，並評估是否需更嚴格審核過敏原標示。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "暫停使用並公告",
-   "detail": "若該品項已用於員工餐廳，應立即停止供應，並通知相關部門與員工，避免過敏者食用。"
+   "title": "詢問供應商成分資訊",
+   "detail": "請向供應商索取產品批次、成分與過敏原申報文件，以確認是否符合美國FDA召回公告內容。"
   }
  ]
 }
