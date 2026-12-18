@@ -1,42 +1,42 @@
 {
- "runAt": "2026-12-18T22:29:49.715Z",
+ "runAt": "2026-12-18T23:48:30.249Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
  "pendingBefore": 3,
  "pendingAfter": 0,
  "written": 3,
  "failed": 0,
- "minutes": 8.4,
- "averageSeconds": 169,
+ "minutes": 4.3,
+ "averageSeconds": 87,
  "items": [
   {
-   "id": "setn-news-9a44y4",
-   "seconds": 133,
+   "id": "canada-cfia-recalls-1l4muyz",
+   "seconds": 61,
    "ok": true,
-   "title": "台灣壽司郎遭指顧客放回食用過茶碗蒸 引發食安疑慮",
-   "promptTokens": 716,
-   "outputTokens": 721,
-   "promptPerSecond": 31,
-   "outputPerSecond": 6.5
+   "title": "加拿大召回未標示芝麻的食品產品",
+   "promptTokens": 370,
+   "outputTokens": 537,
+   "promptPerSecond": 42,
+   "outputPerSecond": 10.3
   },
   {
-   "id": "hong-kong-cfs-food-alerts-1klgwin",
-   "seconds": 185,
+   "id": "us-fda-food-recalls-1nnssfs",
+   "seconds": 107,
    "ok": true,
-   "title": "海味街預先包裝冷藏珊瑚蚌檢出無機砷超標，香港",
-   "promptTokens": 1193,
-   "outputTokens": 787,
-   "promptPerSecond": 29,
-   "outputPerSecond": 5.5
+   "title": "美國Amy's Kitchen與Rize of Hope乳製品未標示牛奶過敏原召回",
+   "promptTokens": 561,
+   "outputTokens": 828,
+   "promptPerSecond": 38,
+   "outputPerSecond": 9
   },
   {
-   "id": "import-12i0piw",
-   "seconds": 188,
+   "id": "uk-fsa-alerts-z3bz7t",
+   "seconds": 93,
    "ok": true,
-   "title": "乳製品未標示牛奶過敏原遭回收：美國多州零售店及連鎖商超",
-   "promptTokens": 586,
-   "outputTokens": 1012,
-   "promptPerSecond": 30,
-   "outputPerSecond": 6
+   "title": "Asda 皺葉巴西里因含金屬碎片宣布召回",
+   "promptTokens": 483,
+   "outputTokens": 736,
+   "promptPerSecond": 39,
+   "outputPerSecond": 9.2
   }
  ]
 }
