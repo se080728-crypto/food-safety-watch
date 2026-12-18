@@ -1,72 +1,42 @@
 {
- "runAt": "2026-12-18T00:32:16.700Z",
+ "runAt": "2026-12-18T02:28:30.952Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 6,
+ "pendingBefore": 3,
  "pendingAfter": 0,
- "written": 6,
+ "written": 3,
  "failed": 0,
- "minutes": 11,
- "averageSeconds": 110,
+ "minutes": 7.2,
+ "averageSeconds": 144,
  "items": [
   {
-   "id": "uk-fsa-alerts-33g9ie",
-   "seconds": 121,
+   "id": "tfda-county-health-news-16fse7v",
+   "seconds": 171,
    "ok": true,
-   "title": "美國召回含未申報牛奶的Rize of Hope巧克力條",
-   "promptTokens": 793,
-   "outputTokens": 755,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.7
+   "title": "嘉義縣湯圓與火鍋食材抽驗全數合格",
+   "promptTokens": 1729,
+   "outputTokens": 948,
+   "promptPerSecond": 37,
+   "outputPerSecond": 7.7
   },
   {
-   "id": "international-food-news-zh-c7j3e",
-   "seconds": 124,
+   "id": "udn-news-1vi37gb",
+   "seconds": 138,
    "ok": true,
-   "title": "美國 Flowers Foods 召回12州36款麵包 遭發現鋁碎片",
-   "promptTokens": 423,
-   "outputTokens": 913,
-   "promptPerSecond": 23,
-   "outputPerSecond": 8.7
-  },
-  {
-   "id": "international-food-news-zh-11tmorp",
-   "seconds": 77,
-   "ok": true,
-   "title": "美國軟糖含未核准毒蠅傘成分遭全美召回",
-   "promptTokens": 211,
-   "outputTokens": 632,
-   "promptPerSecond": 23,
-   "outputPerSecond": 9.4
-  },
-  {
-   "id": "international-food-news-zh-wk8jia",
-   "seconds": 134,
-   "ok": true,
-   "title": "紐西蘭Tasti點心棒混入金屬絲 新加坡全面下架召回",
-   "promptTokens": 401,
-   "outputTokens": 999,
-   "promptPerSecond": 23,
-   "outputPerSecond": 8.6
-  },
-  {
-   "id": "canada-cfia-recalls-n8npus",
-   "seconds": 82,
-   "ok": true,
-   "title": "加拿大召回Factor雞肉意面未標示蛋過敏原",
-   "promptTokens": 238,
-   "outputTokens": 663,
-   "promptPerSecond": 23,
-   "outputPerSecond": 9.2
+   "title": "桃園中秋食品抽驗328件全合格",
+   "promptTokens": 840,
+   "outputTokens": 954,
+   "promptPerSecond": 37,
+   "outputPerSecond": 8.3
   },
   {
    "id": "us-fda-food-recalls-1nnssfs",
-   "seconds": 121,
+   "seconds": 123,
    "ok": true,
    "title": "美國召回含未申報牛奶的Amy’s Kitchen無麩質早餐豆腐捲",
-   "promptTokens": 581,
-   "outputTokens": 791,
-   "promptPerSecond": 23,
-   "outputPerSecond": 8.4
+   "promptTokens": 640,
+   "outputTokens": 926,
+   "promptPerSecond": 39,
+   "outputPerSecond": 8.7
   }
  ]
 }
