@@ -1,72 +1,82 @@
 {
- "runAt": "2026-12-18T04:30:46.058Z",
+ "runAt": "2026-12-18T05:45:17.442Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 6,
+ "pendingBefore": 7,
  "pendingAfter": 0,
- "written": 6,
+ "written": 7,
  "failed": 0,
- "minutes": 9.6,
- "averageSeconds": 96,
+ "minutes": 17.4,
+ "averageSeconds": 149,
  "items": [
   {
    "id": "tfda-county-health-news-6n1cqi",
-   "seconds": 141,
+   "seconds": 222,
    "ok": true,
-   "title": "遠東Café旭蟹與黃魚檢出鎘及恩氟喹啉殘留",
-   "promptTokens": 2381,
-   "outputTokens": 898,
-   "promptPerSecond": 62,
-   "outputPerSecond": 8.9
+   "title": "遠東Café旭蟹檢出鎘超標，黃魚發現恩氟喹啉殘留",
+   "promptTokens": 1738,
+   "outputTokens": 943,
+   "promptPerSecond": 72,
+   "outputPerSecond": 4.8
   },
   {
-   "id": "canada-cfia-recalls-hyj4x0",
-   "seconds": 69,
+   "id": "food-safety-news-17ai7z4",
+   "seconds": 133,
    "ok": true,
-   "title": "加拿大召回Factor雞肉意面未標示蛋過敏原",
-   "promptTokens": 454,
-   "outputTokens": 696,
-   "promptPerSecond": 67,
-   "outputPerSecond": 11.2
-  },
-  {
-   "id": "tfda-county-health-news-16fse7v",
-   "seconds": 120,
-   "ok": true,
-   "title": "嘉義縣湯圓與火鍋食材抽驗全數合格",
-   "promptTokens": 1458,
-   "outputTokens": 952,
-   "promptPerSecond": 65,
-   "outputPerSecond": 9.9
-  },
-  {
-   "id": "food-safety-news-1m5ji89",
-   "seconds": 91,
-   "ok": true,
-   "title": "美國召回有机苹果酱因霉菌超标",
-   "promptTokens": 549,
-   "outputTokens": 920,
-   "promptPerSecond": 66,
-   "outputPerSecond": 11.1
+   "title": "智利廠商召回多款冷冻有机莓類產品因大腸桿菌污染風險",
+   "promptTokens": 690,
+   "outputTokens": 728,
+   "promptPerSecond": 75,
+   "outputPerSecond": 5.9
   },
   {
    "id": "uk-fsa-alerts-33g9ie",
-   "seconds": 83,
+   "seconds": 121,
    "ok": true,
    "title": "美國召回Amy’s Kitchen無麩質豆腐捲含未申報牛奶",
-   "promptTokens": 587,
-   "outputTokens": 830,
-   "promptPerSecond": 68,
-   "outputPerSecond": 11.2
+   "promptTokens": 542,
+   "outputTokens": 700,
+   "promptPerSecond": 74,
+   "outputPerSecond": 6.2
   },
   {
-   "id": "uk-fsa-alerts-1i6zh8x",
-   "seconds": 71,
+   "id": "canada-cfia-recalls-1hrqxo3",
+   "seconds": 125,
    "ok": true,
-   "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
-   "promptTokens": 384,
-   "outputTokens": 771,
-   "promptPerSecond": 70,
-   "outputPerSecond": 11.8
+   "title": "加拿大召回Factor雞肉意面未標示蛋過敏原及含未申報穀物",
+   "promptTokens": 310,
+   "outputTokens": 798,
+   "promptPerSecond": 80,
+   "outputPerSecond": 6.6
+  },
+  {
+   "id": "canada-cfia-recalls-n8npus",
+   "seconds": 93,
+   "ok": true,
+   "title": "加拿大召回Factor雞肉意面未標示雞蛋過敏原",
+   "promptTokens": 226,
+   "outputTokens": 619,
+   "promptPerSecond": 75,
+   "outputPerSecond": 6.9
+  },
+  {
+   "id": "tfda-county-health-news-3b2ywv",
+   "seconds": 204,
+   "ok": true,
+   "title": "台北雞蛋林可黴素超標，來源為台南台美畜牧場官田場",
+   "promptTokens": 1671,
+   "outputTokens": 823,
+   "promptPerSecond": 66,
+   "outputPerSecond": 4.7
+  },
+  {
+   "id": "us-fda-food-recalls-1nnssfs",
+   "seconds": 145,
+   "ok": true,
+   "title": "美國召回Amy’s Kitchen無麩質豆腐捲含未申報牛奶",
+   "promptTokens": 600,
+   "outputTokens": 819,
+   "promptPerSecond": 77,
+   "outputPerSecond": 6
   }
  ]
 }
