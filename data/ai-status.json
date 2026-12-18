@@ -1,82 +1,92 @@
 {
- "runAt": "2026-12-18T18:34:45.643Z",
+ "runAt": "2026-12-18T20:33:10.869Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 7,
+ "pendingBefore": 8,
  "pendingAfter": 0,
- "written": 7,
+ "written": 8,
  "failed": 0,
- "minutes": 13,
- "averageSeconds": 111,
+ "minutes": 11.8,
+ "averageSeconds": 88,
  "items": [
   {
-   "id": "udn-news-16wsgrn",
-   "seconds": 121,
-   "ok": true,
-   "title": "日月潭電動自行車租賃業者違規問題引發安全稽查",
-   "promptTokens": 748,
-   "outputTokens": 708,
-   "promptPerSecond": 83,
-   "outputPerSecond": 6.3
-  },
-  {
-   "id": "import-1tn1nqm",
-   "seconds": 102,
-   "ok": true,
-   "title": "美國Yusol國際食品召回含未標示牛奶過敏原的壓碎木薯產品",
-   "promptTokens": 258,
-   "outputTokens": 688,
-   "promptPerSecond": 74,
-   "outputPerSecond": 7
-  },
-  {
-   "id": "us-fda-food-recalls-andybs",
-   "seconds": 118,
-   "ok": true,
-   "title": "智利廠商召回含大腸桿菌風險的冰凍藍莓產品",
-   "promptTokens": 230,
-   "outputTokens": 796,
-   "promptPerSecond": 74,
-   "outputPerSecond": 7
-  },
-  {
-   "id": "import-15eartz",
-   "seconds": 128,
-   "ok": true,
-   "title": "ALDI Fusion Asian Kimbap 因未標示魚類過敏原召回",
-   "promptTokens": 221,
-   "outputTokens": 864,
-   "promptPerSecond": 80,
-   "outputPerSecond": 6.9
-  },
-  {
-   "id": "import-n50rhw",
-   "seconds": 108,
-   "ok": true,
-   "title": "韓國企業召回未標示過敏原的生魚片產品",
-   "promptTokens": 180,
-   "outputTokens": 750,
-   "promptPerSecond": 82,
-   "outputPerSecond": 7.1
-  },
-  {
-   "id": "import-14jyce7",
-   "seconds": 117,
-   "ok": true,
-   "title": "美國召回薩爾瓦多與墨西哥風味乳酪因李斯特菌風險",
-   "promptTokens": 259,
-   "outputTokens": 783,
-   "promptPerSecond": 75,
-   "outputPerSecond": 6.9
-  },
-  {
-   "id": "us-fda-food-recalls-1r6mv77",
+   "id": "uk-fsa-alerts-zspa5t",
    "seconds": 83,
    "ok": true,
-   "title": "美國加州公司召回第一街深色巧克力葡萄乾",
-   "promptTokens": 102,
-   "outputTokens": 593,
-   "promptPerSecond": 66,
-   "outputPerSecond": 7.3
+   "title": "英國Pladis乳製品未標示牛奶過敏原遭回收",
+   "promptTokens": 405,
+   "outputTokens": 653,
+   "promptPerSecond": 41,
+   "outputPerSecond": 9
+  },
+  {
+   "id": "international-food-news-zh-1x4atv2",
+   "seconds": 138,
+   "ok": true,
+   "title": "甄沾記椰子味雪糕大腸菌群超標1.4倍 香港食安中心呼籲停售",
+   "promptTokens": 1029,
+   "outputTokens": 840,
+   "promptPerSecond": 37,
+   "outputPerSecond": 7.7
+  },
+  {
+   "id": "uk-fsa-alerts-33g9ie",
+   "seconds": 76,
+   "ok": true,
+   "title": "英國Krispy Kreme乳製品未標示牛奶過敏原宣布回收",
+   "promptTokens": 125,
+   "outputTokens": 643,
+   "promptPerSecond": 38,
+   "outputPerSecond": 8.8
+  },
+  {
+   "id": "international-food-news-zh-1ti9opp",
+   "seconds": 81,
+   "ok": true,
+   "title": "香港節慶期間腸胃炎警示：醫療機構提醒飲食安全",
+   "promptTokens": 183,
+   "outputTokens": 663,
+   "promptPerSecond": 38,
+   "outputPerSecond": 8.7
+  },
+  {
+   "id": "us-fda-food-recalls-1nnssfs",
+   "seconds": 89,
+   "ok": true,
+   "title": "Amy's Kitchen無麩質豆腐炒卷因含未申報牛奶召回",
+   "promptTokens": 247,
+   "outputTokens": 741,
+   "promptPerSecond": 38,
+   "outputPerSecond": 9
+  },
+  {
+   "id": "international-food-news-zh-x256h1",
+   "seconds": 98,
+   "ok": true,
+   "title": "英國 Asda 皺葉巴西里疑含金屬碎片啟動召回",
+   "promptTokens": 363,
+   "outputTokens": 801,
+   "promptPerSecond": 39,
+   "outputPerSecond": 9.1
+  },
+  {
+   "id": "us-fda-food-recalls-1g6ixfz",
+   "seconds": 69,
+   "ok": true,
+   "title": "美國Rize of Hope巧克力棒召回，含未申報牛奶",
+   "promptTokens": 195,
+   "outputTokens": 615,
+   "promptPerSecond": 38,
+   "outputPerSecond": 9.6
+  },
+  {
+   "id": "uk-fsa-alerts-z3bz7t",
+   "seconds": 73,
+   "ok": true,
+   "title": "英國阿斯達召回捲曲歐芹，疑含小金屬片",
+   "promptTokens": 134,
+   "outputTokens": 662,
+   "promptPerSecond": 37,
+   "outputPerSecond": 9.6
   }
  ]
 }
