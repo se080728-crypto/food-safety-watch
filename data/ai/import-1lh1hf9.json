@@ -1,34 +1,29 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-02T22:28:41.733Z",
+ "generatedAt": "2026-12-18T13:33:27.858Z",
  "sourceUrls": [
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/family-farmstead-dairy-announces-recall-raw-mild-cheddar-cheese-due-potential-e-coli-o157h7",
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/family-farmstead-dairy-announces-recall-raw-mild-cheddar-cheese-due-potential-e-coli-o26h11-and",
-  "https://www.foodsafetynews.com/2026/11/fda-reports-one-outbreak-has-ended-investigations-into-others-continue/",
-  "https://www.foodsafetynews.com/2026/10/raw-milk-cheese-recalled-after-testing-finds-e-coli/",
-  "https://www.foodsafetynews.com/2026/09/new-e-coli-outbreak-linked-to-raw-milk-cheese/"
+  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/family-farmstead-dairy-announces-recall-raw-mild-cheddar-cheese-due-potential-e-coli-o157h7"
  ],
- "title": "美國Family Farmstead乳酪因大腸桿菌污染召回",
- "summary": "美國Family Farmstead Dairy召回特定批次切達奶酪，疑含E. coli O26:H11與O45:H2，可能引發血便及腎臟損傷，尤其影響幼童與長者。",
+ "title": "美國Family Farmstead Dairy召回含大腸桿菌O26:H11與O45:H2乳酪",
+ "summary": "美國Family Farmstead Dairy因乳酪可能含致病性大腸桿菌O26:H11與O45:H2，宣布召回，產品分銷至紐約、賓州等地，可能透過下游供應商擴散至其他州。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "美國威斯特摩爾的Family Farmstead Dairy公司宣布召回特定批次的切達奶酪，因可能受到大腸桿菌O26:H11與O45:H2污染。這種菌株可導致血便與腸道症狀，嚴重時可能引發稱為溶血性尿毒症綜合症（HUS）的腎臟衰竭，尤其對幼童與長者風險較高。公司於2026年10月15日發布召回公告，並更新了污染菌型與分銷範圍資訊。"
+   "body": "美國Family Farmstead Dairy公司於2026年10月15日宣布召回特定批次的切達奶酪，原因是產品可能受到大腸桿菌O26:H11與O45:H2污染。這種大腸桿菌可導致腹瀉，常伴有血便，部分患者可能發展為嚴重的腎臟損傷，稱為溶血性尿毒症綜合症（HUS），尤其高風險群為幼童與長者，可能導致腎臟衰竭甚至死亡。FDA已將此資訊公開，並強調不對產品或公司進行背書。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "召回產品為特定批次的切達奶酪，分銷至紐約、賓州、新澤西、康涅狄格、馬里蘭、維吉尼亞及馬薩諸塞等州的零售商。雖未明確列出批次或有效日期，但FDA指出產品可能透過下游分銷商擴散至其他州。另據報導，另一品牌Sierra Nevada Graziers的生乳切達奶酪亦曾因相同菌株引發疫情，經檢測確認為污染源，相關產品已從市場撤下，但此資訊與Family Farmstead產品無直接關聯。"
+   "body": "召回範圍為Family Farmstead Dairy於威斯特摩爾（Worcester, NY）生產的特定批次切達奶酪，涉及紐約、賓州、新澤西、康涅狄格、馬里蘭、維吉尼亞及馬薩諸塞等州的零售商。產品可能透過下游分銷商擴散至其他州，但未明確列出具體批次或分銷路徑。美國食品藥物管理局（FDA）已發布安全警示，並更新了先前公告中的細節，包括污染菌型與分銷模式。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "此事件提醒企業供餐單位需嚴謹審核供應商產品資訊，特別是乳製品的來源與檢測紀錄。若公司員工餐廳使用來自美國的切達奶酪，應立即核查是否涉及召回批次，並暫停使用相關品項。職安與採購部門應同步建立風險應變機制，加強對外來食品的污染風險評估，並與供應商確認產品批次與檢驗報告。"
+   "body": "此事件可能影響企業採購部門對乳酪類產品的來源審查，特別是來自美國的切達奶酪。若企業員工餐廳使用該品牌產品，需立即確認所採購批次是否在召回範圍內，並評估相關風險。職安人員應加強對員工，尤其是兒童與長者，的飲食安全教育，並建立快速反應機制以應對類似事件。"
   }
  ],
  "facts": {
   "products": [],
   "brands": [
-   "Family Farmstead Dairy",
-   "Sierra Nevada Graziers"
+   "Family Farmstead Dairy"
   ],
   "batchNumbers": [],
   "expiryDates": [],
@@ -39,17 +34,17 @@
   {
    "audience": "採購",
    "title": "比對供應商提供的切達奶酪批次資訊",
-   "detail": "請比對所有來自美國的切達奶酪品項，確認是否為Family Farmstead Dairy生產，並詢問批次與檢驗報告內容"
+   "detail": "確認是否為Family Farmstead Dairy產品，並查閱是否有召回公告或批次編號， 請比對產品名稱、生產商、批次編號與FDA公告內容。"
   },
   {
    "audience": "職安／員工",
-   "title": "確認供餐中乳酪品項的來源與檢驗紀錄",
-   "detail": "請核實員工餐廳所使用的乳酪是否為召回範圍內，並要求供應商提供最近一次的微生物檢測報告"
+   "title": "詢問供應商是否曾提供過Family Farm…",
+   "detail": "並確認其分銷地區與批次範圍， 特別關注是否涉及紐約、賓州、新澤西等州的分銷路徑。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "暫停使用未明確標示批次的乳酪品項",
-   "detail": "若品項未提供批次或檢驗資料，應暫停使用，並改用其他安全替代品以降低風險"
+   "title": "立即檢查現有供餐單中是否有該品牌切達奶酪",
+   "detail": "並暫停使用，待確認安全後再恢復， 若使用，應立即下架並通知相關部門。"
   }
  ]
 }
