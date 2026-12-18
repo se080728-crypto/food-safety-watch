@@ -3,7 +3,7 @@ import test from "node:test";
 import { isFoodRegulationUpdate, isPublishableFoodSafetyNews, offTopicReason } from "../app/crawlers/news-filter.ts";
 import { clusterEventKeys } from "../app/crawlers/event-clustering.ts";
 import { extractStructuredFacts } from "../app/crawlers/event-intelligence.ts";
-import { ensureTraditionalChineseTitle, isConsentBoilerplate, localizeTitle } from "../app/crawlers/content-utils.ts";
+import { canonicalSourceUrl, ensureTraditionalChineseTitle, isConsentBoilerplate, localizeTitle } from "../app/crawlers/content-utils.ts";
 
 const media = "國內媒體";
 
@@ -224,4 +224,28 @@ test("traffic, assault, child neglect and life stories are not food safety", () 
 test("celebrity and cheerleader gossip is not food news", () => {
   assert.equal(offTopicReason("啦啦隊女神怎麼了？突認吃狗罐頭：味道蠻淡的 愛地下室發霉味", "", "國內媒體"), "娛樂新聞");
   assert.equal(offTopicReason("網紅爆料知名牛排館吃出蟑螂 衛生局稽查", "", "國內媒體"), null);
+});
+
+test("keeps different notices from the same agency apart (CFIA recalls of 2026-12)", () => {
+  const cfia = (title, publishedAt, slug, eventKey) => ({
+    title, publishedAt, id: slug, eventKey, sourceType: "國際機構", source: "Canadian Food Inspection Agency",
+    sourceUrl: `https://recalls-rappels.canada.ca/en/alert-recall/${slug}`,
+  });
+  const keys = clusterEventKeys([
+    // Same derived key (雞肉＋過敏原＋國際) as a November Food Safety News story about another recall.
+    cfia("Dal & Chal 品牌黃油咖哩雞因未申報花生和芥末而被召回", "2026-12-18T12:00:00Z", "dal-chal", "event-1dh119a"),
+    { title: "雞肉產品因未標示過敏原宣布回收", publishedAt: "2026-11-07T12:00:00Z", id: "fsn", eventKey: "event-1dh119a", sourceType: "國際媒體", source: "Food Safety News", sourceUrl: "https://www.foodsafetynews.com/2026/11/betterballen" },
+    cfia("總統之選品牌無麩質雞肉條、無麩質雞肉漢堡和無麩質雞塊因未申報小麥而被召回", "2026-12-17T12:00:00Z", "presidents-choice", "event-133enup"),
+    cfia("Factor品牌卡普雷塞雞肉通心粉配香蒜奶油和菠菜因未申報雞蛋而被召回", "2026-12-16T12:00:00Z", "factor", "event-e5f3qf"),
+  ]);
+  assert.notEqual(keys[0], keys[1]);
+  assert.equal(new Set([keys[0], keys[2], keys[3]]).size, 3);
+});
+
+test("uses the public address of Canadian recalls", () => {
+  assert.equal(
+    canonicalSourceUrl("https://rsams-drupal-nginx/en/alert-recall/factor-brand"),
+    "https://recalls-rappels.canada.ca/en/alert-recall/factor-brand",
+  );
+  assert.equal(canonicalSourceUrl("https://www.fda.gov/a"), "https://www.fda.gov/a");
 });

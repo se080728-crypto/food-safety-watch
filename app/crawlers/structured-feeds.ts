@@ -1,6 +1,7 @@
 import type { NewsItem } from "../data";
 import {
   buildArticleDetails,
+  canonicalSourceUrl,
   chooseNewsImage,
   fetchArticleExcerpt,
   localizeTitle,
@@ -436,7 +437,7 @@ export async function crawlStructuredFeed(config: FeedConfig): Promise<NewsItem[
 
   const enrichedEntries = await Promise.all(matchedEntries.map(async (entry) => {
     // Some pages (e.g. the European Commission) link to articles with relative paths.
-    const sourceUrl = absoluteUrl(entry.link, config.url).replace(/^http:/, "https:");
+    const sourceUrl = canonicalSourceUrl(absoluteUrl(entry.link, config.url).replace(/^http:/, "https:"));
     const description = await fetchArticleExcerpt(sourceUrl, entry.description);
     return { entry, sourceUrl, description };
   }));

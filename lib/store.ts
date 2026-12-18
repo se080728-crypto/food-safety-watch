@@ -20,7 +20,7 @@ import {
   type MonitorSummary,
   type NewsItem,
 } from "../app/data";
-import { ensureTraditionalChineseTitle, isConsentBoilerplate, summarizeNewsText } from "../app/crawlers/content-utils";
+import { canonicalSourceUrl, ensureTraditionalChineseTitle, isConsentBoilerplate, summarizeNewsText } from "../app/crawlers/content-utils";
 import { clusterEventKeys, sharedDistinctiveBigrams, titleBigrams, titleSimilarity } from "../app/crawlers/event-clustering";
 import { deriveEventKey, extractStructuredFacts } from "../app/crawlers/event-intelligence";
 import { assessRisk, rateRisk } from "../app/crawlers/risk-model";
@@ -67,7 +67,15 @@ export function readReports(): StoredReport[] {
   const directory = join(dataDir(), "reports");
   let files: string[] = [];
   try { files = readdirSync(directory).filter((file) => /^\d{4}-\d{2}\.json$/.test(file)).sort(); } catch { files = []; }
-  reportCache = files.flatMap((file) => readJson<StoredReport[]>(join(directory, file), []));
+  // The same article stored under two addresses (see canonicalSourceUrl) is one report: keep the
+  // copy first stored under the public address, so its id and AI report stay the same.
+  const byUrl = new Map<string, StoredReport>();
+  for (const report of files.flatMap((file) => readJson<StoredReport[]>(join(directory, file), []))) {
+    const sourceUrl = canonicalSourceUrl(report.sourceUrl);
+    const kept = byUrl.get(sourceUrl);
+    if (!kept || (kept.sourceUrl !== sourceUrl && report.sourceUrl === sourceUrl)) byUrl.set(sourceUrl, report);
+  }
+  reportCache = [...byUrl.entries()].map(([sourceUrl, report]) => (report.sourceUrl === sourceUrl ? report : { ...report, sourceUrl }));
   return reportCache;
 }
 
@@ -87,6 +95,7 @@ export function writeReports(reports: StoredReport[]) {
   }
   for (const stale of existing) writeJson(join(directory, stale), []);
   reportCache = reports;
+  reportsBeforeAiCache = null;
   visibleCache = null;
 }
 
@@ -214,16 +223,39 @@ function applyAiReports(items: NewsItem[]) {
     .filter((item) => item.ai?.isFoodSafetyEvent !== false);
 }
 
-/** All publishable reports from the last five years, newest first. */
-export function listReports(days = ARCHIVE_DAYS, now = new Date()): NewsItem[] {
-  if (!visibleCache) {
+/**
+ * An AI report covers the reports it was written from. When those now belong to different events
+ * (they were once grouped together by mistake), the report mixes several incidents and its title
+ * names only one of them: drop it, so each event gets a report of its own.
+ */
+function dropMixedAiReports(items: NewsItem[]) {
+  const events = new Map<AiReport, Set<string>>();
+  for (const item of items) {
+    if (item.ai && item.eventKey) events.set(item.ai, (events.get(item.ai) ?? new Set()).add(item.eventKey));
+  }
+  return items.map((item) => (item.ai && (events.get(item.ai)?.size ?? 0) > 1 ? { ...item, ai: undefined } : item));
+}
+
+/** Publishable reports grouped into events, with their rule-based titles and the AI report each may use. */
+let reportsBeforeAiCache: NewsItem[] | null = null;
+
+function reportsBeforeAi(now: Date) {
+  if (!reportsBeforeAiCache) {
     const cutoff = now.getTime() - ARCHIVE_DAYS * DAY_MS;
     const recent = readReports()
       .filter((report) => Date.parse(report.publishedAt) >= cutoff)
       .map(normalizeReport);
     const aiByUrl = readAiReports();
     const withReports = recent.map((item) => (aiByUrl.has(item.sourceUrl) ? { ...item, ai: aiByUrl.get(item.sourceUrl) } : item));
-    visibleCache = applyAiReports(visibleNews(withReports)).sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+    reportsBeforeAiCache = dropMixedAiReports(visibleNews(withReports));
+  }
+  return reportsBeforeAiCache;
+}
+
+/** All publishable reports from the last five years, newest first. */
+export function listReports(days = ARCHIVE_DAYS, now = new Date()): NewsItem[] {
+  if (!visibleCache) {
+    visibleCache = applyAiReports(reportsBeforeAi(now)).sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
   }
   const cutoff = now.getTime() - days * DAY_MS;
   return visibleCache.filter((item) => Date.parse(item.publishedAt) >= cutoff);
@@ -380,7 +412,8 @@ export function taipeiDateKey(iso: string) {
  */
 export function eventsNeedingAi(now = new Date()): NewsItem[][] {
   const byKey = new Map<string, NewsItem[]>();
-  for (const report of listReports(ARCHIVE_DAYS, now)) {
+  // The model reads the rule-based titles: another event's AI title must never become its input.
+  for (const report of reportsBeforeAi(now)) {
     const key = report.eventKey ?? report.id;
     byKey.set(key, [...(byKey.get(key) ?? []), report]);
   }
@@ -390,7 +423,8 @@ export function eventsNeedingAi(now = new Date()): NewsItem[][] {
     const ai = group.find((item) => item.ai)?.ai;
     if (!ai) return true;
     const fresh = now.getTime() - Date.parse(group[0].publishedAt) < 7 * DAY_MS;
-    return fresh && group.some((item) => !ai.sourceUrls.includes(item.sourceUrl));
+    const covered = new Set(ai.sourceUrls.map(canonicalSourceUrl));
+    return fresh && group.some((item) => !covered.has(item.sourceUrl));
   }).map((group) => [...group].sort((a, b) => official(b) - official(a) || b.riskScore - a.riskScore));
   const recentCutoff = now.getTime() - 30 * DAY_MS;
   return pending.sort((a, b) => {
@@ -417,7 +451,7 @@ export function readAiReports(): Map<string, AiReport> {
   for (const file of files) {
     const ai = readJson<AiReport | null>(join(aiDir(), file), null);
     if (!ai) continue;
-    for (const url of ai.sourceUrls) {
+    for (const url of new Set(ai.sourceUrls.map(canonicalSourceUrl))) {
       const current = aiCache.get(url);
       if (!current || ai.generatedAt > current.generatedAt) aiCache.set(url, ai);
     }
@@ -430,6 +464,7 @@ export function saveAiReport(ai: AiReport, representativeId: string) {
   mkdirSync(aiDir(), { recursive: true });
   writeJson(join(aiDir(), `${representativeId.replace(/[^\w.-]/g, "_")}.json`), ai);
   aiCache = null;
+  reportsBeforeAiCache = null;
   visibleCache = null;
 }
 

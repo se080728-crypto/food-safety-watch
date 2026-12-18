@@ -2,6 +2,15 @@ type LocalizedEntry = { title: string; summary: string };
 
 const USER_AGENT = "FoodSafetyWatch/1.0 (+https://food-safety-watch-tw.se080728.chatgpt.site)";
 
+/**
+ * The public address of a source article. The Canadian recall feed sometimes links to its
+ * internal server (rsams-drupal-nginx) instead of recalls-rappels.canada.ca, which stored the
+ * same recall twice and gave readers a link that does not open.
+ */
+export function canonicalSourceUrl(url: string) {
+  return url.replace(/^https?:\/\/rsams-drupal-nginx\//i, "https://recalls-rappels.canada.ca/");
+}
+
 function decodeEntities(value: string) {
   const entities: Record<string, string> = {
     amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", ensp: " ", emsp: " ", mu: "μ", micro: "µ",

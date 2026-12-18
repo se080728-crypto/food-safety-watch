@@ -51,7 +51,12 @@ export function sharedDistinctiveBigrams(a: Set<string>, b: Set<string>, maxFreq
   return count;
 }
 
-type ClusterInput = { title: string; publishedAt: string; eventKey?: string; sourceUrl: string; id: string; category?: string };
+type ClusterInput = { title: string; publishedAt: string; eventKey?: string; sourceUrl: string; id: string; category?: string; source?: string; sourceType?: string };
+
+// Two different notices from the same agency (e.g. two CFIA recalls) are two incidents unless
+// their headlines are nearly the same (an updated notice). Machine-translated recall titles share
+// a template (「…因未申報牛奶而被召回」), so the usual threshold would merge unrelated recalls.
+const SAME_AGENCY_SIMILARITY = 0.7;
 
 /**
  * Assigns each report an event key. Reports already sharing an event key stay
@@ -64,12 +69,28 @@ export function clusterEventKeys(items: ClusterInput[]): string[] {
     time: new Date(item.publishedAt).getTime() || 0,
     // Regulations with similar names (e.g. several GHP rules) are different rules: never merge them by title.
     bigrams: item.category === "法規更新" ? new Set<string>() : titleBigrams(item.title),
-    key: item.eventKey || item.sourceUrl || item.id,
+    // An agency notice is its own incident. Its stored event key is derived from products, hazard
+    // and country only (e.g. 雞肉＋過敏原＋國際), which months of unrelated recalls share.
+    key: item.sourceType === "國際機構" ? item.sourceUrl : item.eventKey || item.sourceUrl || item.id,
+    notice: item.sourceType === "國際機構" ? `${item.source ?? ""}\n${item.sourceUrl}` : "",
   })).sort((a, b) => a.time - b.time);
 
   const parent = order.map((_, position) => position);
   const minTime = order.map((entry) => entry.time);
   const maxTime = order.map((entry) => entry.time);
+  // Agency notices in each cluster, by agency.
+  const notices = order.map((entry) => {
+    const byAgency = new Map<string, Set<string>>();
+    if (entry.notice) {
+      const [agency, url] = entry.notice.split("\n");
+      byAgency.set(agency, new Set([url]));
+    }
+    return byAgency;
+  });
+  const holdsOtherNotice = (rootA: number, rootB: number) => [...notices[rootB]].some(([agency, urls]) => {
+    const other = notices[rootA].get(agency);
+    return Boolean(other && [...urls].some((url) => !other.has(url)));
+  });
   const find = (position: number): number => {
     while (parent[position] !== position) {
       parent[position] = parent[parent[position]];
@@ -83,6 +104,7 @@ export function clusterEventKeys(items: ClusterInput[]): string[] {
     const low = Math.min(minTime[rootA], minTime[rootB]);
     const high = Math.max(maxTime[rootA], maxTime[rootB]);
     if (enforceSpan && high - low > MAX_EVENT_SPAN_MS) return;
+    for (const [agency, urls] of notices[rootB]) notices[rootA].set(agency, new Set([...(notices[rootA].get(agency) ?? []), ...urls]));
     parent[rootB] = rootA;
     minTime[rootA] = low;
     maxTime[rootA] = high;
@@ -99,7 +121,10 @@ export function clusterEventKeys(items: ClusterInput[]): string[] {
     if (order[a].bigrams.size < 3) continue;
     for (let b = a + 1; b < order.length && order[b].time - order[a].time <= PAIR_WINDOW_MS; b += 1) {
       if (order[b].bigrams.size < 3 || find(a) === find(b)) continue;
-      if (titleSimilarity(order[a].bigrams, order[b].bigrams, MIN_SHARED_WEIGHT) >= TITLE_SIMILARITY_THRESHOLD) union(a, b, true);
+      const similarity = titleSimilarity(order[a].bigrams, order[b].bigrams, MIN_SHARED_WEIGHT);
+      if (similarity < TITLE_SIMILARITY_THRESHOLD) continue;
+      if (similarity < SAME_AGENCY_SIMILARITY && holdsOtherNotice(find(a), find(b))) continue;
+      union(a, b, true);
     }
   }
 
