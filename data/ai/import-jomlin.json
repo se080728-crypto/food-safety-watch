@@ -1,54 +1,53 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-15T00:23:57.407Z",
+ "generatedAt": "2026-12-18T12:58:10.693Z",
  "sourceUrls": [
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/prime-food-processing-llc-issues-safety-warning-regarding-uneviscerated-dried-herring-fish-0",
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/prime-food-processing-llc-issues-safety-warning-regarding-two-uneviscerated-dried-fish-products",
-  "https://www.foodsafetynews.com/2026/12/zenith-foods-recalls-taranka-with-caviar-because-of-botulism-risk/",
-  "https://www.foodsafetynews.com/2026/09/catfish-skin-products-recalled-because-of-ineligible-import-status/"
+  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/prime-food-processing-llc-issues-safety-warning-regarding-uneviscerated-dried-herring-fish-0"
  ],
- "title": "美國Prime Food Processing乾魚未去內臟引發肉毒桿菌風險",
- "summary": "美國Prime Food Processing公司因乾魚未去內臟，導致肉毒桿菌風險，已主動召回多批次產品，涉及鯨魚、鰕虎魚及鯨鯊等乾魚品項，銷售範圍涵蓋多個州。",
+ "title": "美國召回乾製鯨魚因未徹底去內臟",
+ "summary": "美國Prime Food Processing公司主動召回乾製鯨魚，因未充分去除內臟，可能導致肉毒桿菌污染，引發中毒風險。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "美國Prime Food Processing LLC因乾魚產品未充分去除內臟，被發現違反紐約州農業與市場規範。根據美國食品藥品管理局（FDA）公告，未去內臟的魚類可能讓肉毒桿菌孢子濃縮，增加中毒風險。該公司先後主動召回多批次乾魚產品，包括乾鯨魚與乾鰕虎魚，原因為加工過程中未達標去內臟。相關風險與過去多起肉毒桿菌中毒爆發有關，症狀包括眩暈、視力模糊、吞嚥困難，嚴重時可能導致呼吸困難與肌肉無力。"
+   "body": "美國食品藥物管理局（FDA）披露，Prime Food Processing LLC公司因乾製鯨魚未徹底去除內臟，主動宣布召回。根據紐約州農業與市場規範，未去內臟的魚類可能讓肉毒桿菌孢子濃縮，增加中毒風險。肉毒桿菌中毒已知與鯨魚內臟有關，可能引發頭暈、視力模糊、說話或吞嚥困難等症狀，嚴重時會導致呼吸困難與肌力衰弱。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "Prime Food Processing公司共召回225件乾鯨魚及200件乾鰕虎魚，分屬不同品項編號，銷售點涵蓋美國加州至華盛頓州的亞洲雜貨店。另Zenith Foods公司亦因產品未去內臟，召回其「BAKREU乾鯨鯊配魚子醬」與「BAKREU乾鰕虎魚」，其中乾鯨鯊產品於2026年6月2日生產，包裝為1.13磅與250克透明塑料袋，50克包裝則為乾鰕虎魚。召回由紐約州農業與市場部門稽查與實驗室檢測發現，公司未提供足夠辨識資訊，導致消費者難以追蹤。"
+   "body": "召回範圍為225個貨櫃的乾製鯨魚產品，由Prime Food Processing LLC生產，因未符合紐約州對魚類去內臟的規範而被撤銷市場銷售。FDA已將此資訊公開，並強調此為公司自願行動，不代表其產品或公司獲官方認可。消費者若出現中毒症狀，應立即尋求醫療協助。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "此事件提醒企業採購與職安單位需嚴謹審查供應商產品的加工流程，特別是涉及生鮮魚類的去內臟步驟是否符合食品安全標準。若企業員工餐廳使用上述乾魚品項，應立即停止使用並檢視供應鏈，避免因產品缺陷引發職業性食物中毒。同時，相關單位應加強對供應商的稽核，並建立產品追溯機制，以降低潛在風險。"
+   "body": "此事件提醒企業供餐單位需嚴謹審查供應商的產品處理流程，特別是水產品的去內臟與保存程序。若公司使用類似產品作為餐點原料，應立即檢視供應鏈與來源文件，並評估是否涉及風險。員工餐廳與職安單位應加強對食物中毒症狀的宣導與應變準備。"
   }
  ],
  "facts": {
   "products": [],
   "brands": [
-   "Prime Food Processing LLC",
-   "Zenith Foods LLC"
+   "Prime Food Processing LLC"
   ],
   "batchNumbers": [],
   "expiryDates": [],
   "testResults": [],
-  "locations": []
+  "locations": [
+   "Brooklyn, NY",
+   "New York State"
+  ]
  },
  "actions": [
   {
    "audience": "採購",
-   "title": "比對供應商品項",
-   "detail": "請比對所有來自美國Prime Food Processing與Zenith Foods的乾魚產品，確認其品項名稱、包裝與加工流程是否符合去內臟標準。"
+   "title": "比對供應商產品說明書",
+   "detail": "確認所有水產品是否明確記載已徹底去內臟，並要求提供處理流程文件。"
   },
   {
    "audience": "職安／員工",
-   "title": "確認供餐食材來源",
-   "detail": "請詢問供應商是否曾提供乾鯨魚、乾鰕虎魚等品項，並確認其加工過程是否包含完整去內臟步驟，以排除風險。"
+   "title": "確認餐點原料來源",
+   "detail": "詢問供應商是否曾提供過未去內臟的水產品，並核對近期供應品項。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "暫停使用相關產品",
-   "detail": "立即停止使用所有未經驗證的乾魚品項，並暫停所有來自上述兩家公司的供應，待確認安全後再恢復。"
+   "title": "檢視當前菜單",
+   "detail": "檢查是否有使用乾製鯨魚或類似水產品，並立即停用可疑品項。"
   }
  ]
 }
