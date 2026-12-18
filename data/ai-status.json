@@ -1,52 +1,282 @@
 {
- "runAt": "2026-12-18T06:34:08.596Z",
+ "runAt": "2026-12-18T09:07:18.789Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 4,
- "pendingAfter": 0,
- "written": 4,
+ "pendingBefore": 182,
+ "pendingAfter": 155,
+ "written": 27,
  "failed": 0,
- "minutes": 12.3,
- "averageSeconds": 185,
+ "minutes": 46,
+ "averageSeconds": 102,
  "items": [
   {
-   "id": "taipei-health-food-safety-1nz8mtl",
-   "seconds": 254,
+   "id": "udn-news-1vi37gb",
+   "seconds": 148,
    "ok": true,
-   "title": "台北水產品抽驗發現黃魚恩氟喹啉殘留及旭蟹鎘超標",
-   "promptTokens": 2259,
-   "outputTokens": 991,
-   "promptPerSecond": 68,
-   "outputPerSecond": 4.5
+   "title": "高雄冬至枸杞農藥殘留超標2件，涉外縣市貨源",
+   "promptTokens": 1162,
+   "outputTokens": 872,
+   "promptPerSecond": 30,
+   "outputPerSecond": 8
   },
   {
-   "id": "tfda-county-health-news-3b2ywv",
-   "seconds": 238,
+   "id": "tfda-county-health-news-16fse7v",
+   "seconds": 196,
    "ok": true,
-   "title": "台北雞蛋林可黴素超標，來源為台南台美畜牧場官田場",
-   "promptTokens": 2496,
-   "outputTokens": 787,
-   "promptPerSecond": 60,
-   "outputPerSecond": 4.1
+   "title": "高雄湯圓及枸杞農藥超標 4件不合格食品已下架",
+   "promptTokens": 1687,
+   "outputTokens": 941,
+   "promptPerSecond": 34,
+   "outputPerSecond": 6.5
+  },
+  {
+   "id": "food-safety-news-ca82nx",
+   "seconds": 95,
+   "ok": true,
+   "title": "Zenith Foods 召回含魚子醬的 Taranka 肉毒桿菌風險",
+   "promptTokens": 264,
+   "outputTokens": 724,
+   "promptPerSecond": 30,
+   "outputPerSecond": 8.4
+  },
+  {
+   "id": "tvbs-news-4cb9mx",
+   "seconds": 158,
+   "ok": true,
+   "title": "台北遠東香格里拉吃到飽旭蟹鎘超標1.8倍被下架",
+   "promptTokens": 1156,
+   "outputTokens": 780,
+   "promptPerSecond": 27,
+   "outputPerSecond": 6.9
+  },
+  {
+   "id": "international-food-news-zh-c6ztvx",
+   "seconds": 162,
+   "ok": true,
+   "title": "加拿大召回疑染李斯特菌羊乳起司 覆蓋三省",
+   "promptTokens": 971,
+   "outputTokens": 925,
+   "promptPerSecond": 28,
+   "outputPerSecond": 7.3
+  },
+  {
+   "id": "canada-cfia-recalls-s9097y",
+   "seconds": 72,
+   "ok": true,
+   "title": "加拿大乳酪產品因李斯特菌污染宣布回收",
+   "promptTokens": 104,
+   "outputTokens": 661,
+   "promptPerSecond": 32,
+   "outputPerSecond": 9.6
+  },
+  {
+   "id": "canada-cfia-recalls-nwxzfb",
+   "seconds": 96,
+   "ok": true,
+   "title": "加拿大召回乳酪產品因李斯特菌污染風險",
+   "promptTokens": 137,
+   "outputTokens": 797,
+   "promptPerSecond": 37,
+   "outputPerSecond": 8.6
+  },
+  {
+   "id": "canada-cfia-recalls-1d8x6am",
+   "seconds": 139,
+   "ok": true,
+   "title": "加拿大召回乳酪產品因李斯特菌污染風險",
+   "promptTokens": 138,
+   "outputTokens": 1091,
+   "promptPerSecond": 28,
+   "outputPerSecond": 8.2
+  },
+  {
+   "id": "food-safety-news-169se6s",
+   "seconds": 100,
+   "ok": true,
+   "title": "墨西哥Novacab蛋糕因李斯特菌污染召回",
+   "promptTokens": 194,
+   "outputTokens": 765,
+   "promptPerSecond": 29,
+   "outputPerSecond": 8.2
+  },
+  {
+   "id": "us-fda-food-recalls-jsy7vs",
+   "seconds": 120,
+   "ok": true,
+   "title": "美國Grand Strand Sandwich公司召回受李斯特菌污染的午餐盒產品",
+   "promptTokens": 366,
+   "outputTokens": 863,
+   "promptPerSecond": 29,
+   "outputPerSecond": 8
+  },
+  {
+   "id": "canada-cfia-recalls-hyj4x0",
+   "seconds": 79,
+   "ok": true,
+   "title": "Dal & Chal 黃油咖哩雞因未申報花生與芥末被召回（加拿大）",
+   "promptTokens": 112,
+   "outputTokens": 695,
+   "promptPerSecond": 33,
+   "outputPerSecond": 9.2
   },
   {
    "id": "food-safety-news-1bjurln",
-   "seconds": 124,
+   "seconds": 100,
    "ok": true,
-   "title": "智利廠商召回多款冷冻有机莓類產品因大腸桿菌污染風險",
-   "promptTokens": 859,
-   "outputTokens": 621,
-   "promptPerSecond": 73,
-   "outputPerSecond": 5.5
+   "title": "農產品產業推食品安全遠征計畫，聚焦預防而非反應",
+   "promptTokens": 293,
+   "outputTokens": 824,
+   "promptPerSecond": 39,
+   "outputPerSecond": 8.9
+  },
+  {
+   "id": "food-safety-news-17ai7z4",
+   "seconds": 64,
+   "ok": true,
+   "title": "芬蘭2025年食安疫情減少但病患人數上升",
+   "promptTokens": 102,
+   "outputTokens": 577,
+   "promptPerSecond": 36,
+   "outputPerSecond": 9.5
+  },
+  {
+   "id": "food-safety-news-1yxtdsj",
+   "seconds": 84,
+   "ok": true,
+   "title": "美國召回含未申報亞硫酸鹽杏仁產品",
+   "promptTokens": 141,
+   "outputTokens": 737,
+   "promptPerSecond": 36,
+   "outputPerSecond": 9.2
+  },
+  {
+   "id": "food-safety-news-1fi9lal",
+   "seconds": 123,
+   "ok": true,
+   "title": "Amy's Kitchen與Rize of Hope產品因未申報牛奶被召回",
+   "promptTokens": 524,
+   "outputTokens": 892,
+   "promptPerSecond": 37,
+   "outputPerSecond": 8.2
+  },
+  {
+   "id": "food-safety-news-1m5ji89",
+   "seconds": 78,
+   "ok": true,
+   "title": "美國33種Walmart Great Value麵包因鋁碎片召回",
+   "promptTokens": 151,
+   "outputTokens": 673,
+   "promptPerSecond": 34,
+   "outputPerSecond": 9.1
   },
   {
    "id": "uk-fsa-alerts-33g9ie",
-   "seconds": 122,
+   "seconds": 91,
    "ok": true,
-   "title": "美國召回Amy’s Kitchen無麩質豆腐捲含未申報牛奶",
-   "promptTokens": 543,
-   "outputTokens": 694,
-   "promptPerSecond": 74,
-   "outputPerSecond": 6.1
+   "title": "英國Krispy Kreme因未申報牛奶召回餅乾與甜甜圈",
+   "promptTokens": 145,
+   "outputTokens": 793,
+   "promptPerSecond": 36,
+   "outputPerSecond": 9.1
+  },
+  {
+   "id": "uk-fsa-alerts-1i6zh8x",
+   "seconds": 74,
+   "ok": true,
+   "title": "英國TK Maxx未申報亞硫酸鹽召回Madam Hong軟乾木瓜",
+   "promptTokens": 127,
+   "outputTokens": 620,
+   "promptPerSecond": 31,
+   "outputPerSecond": 8.8
+  },
+  {
+   "id": "canada-cfia-recalls-1hrqxo3",
+   "seconds": 81,
+   "ok": true,
+   "title": "加拿大總統之選無麩質雞肉產品因未標示小麥被召回",
+   "promptTokens": 175,
+   "outputTokens": 666,
+   "promptPerSecond": 33,
+   "outputPerSecond": 8.8
+  },
+  {
+   "id": "food-safety-news-lfqhcz",
+   "seconds": 94,
+   "ok": true,
+   "title": "美國FDA調查3起食安疫情：沙門氏菌與李斯特菌",
+   "promptTokens": 229,
+   "outputTokens": 745,
+   "promptPerSecond": 37,
+   "outputPerSecond": 8.5
+  },
+  {
+   "id": "food-safety-news-1c8wfwv",
+   "seconds": 70,
+   "ok": true,
+   "title": "世衛警告美洲地區食源性疾病防治進展不均",
+   "promptTokens": 109,
+   "outputTokens": 587,
+   "promptPerSecond": 31,
+   "outputPerSecond": 8.8
+  },
+  {
+   "id": "food-safety-news-1wn88c9",
+   "seconds": 90,
+   "ok": true,
+   "title": "美國維吉尼亞牡蠣Salmonella疫情結束",
+   "promptTokens": 146,
+   "outputTokens": 745,
+   "promptPerSecond": 33,
+   "outputPerSecond": 8.7
+  },
+  {
+   "id": "us-fda-food-recalls-1msj33l",
+   "seconds": 92,
+   "ok": true,
+   "title": "美國Rize of Hope巧克力棒召回：未標示牛奶、小麥、大豆",
+   "promptTokens": 209,
+   "outputTokens": 738,
+   "promptPerSecond": 35,
+   "outputPerSecond": 8.6
+  },
+  {
+   "id": "uk-fsa-alerts-um8wzc",
+   "seconds": 77,
+   "ok": true,
+   "title": "英國Theakston召回Old Peculier 5.6%啤酒，未申報小麥成分",
+   "promptTokens": 150,
+   "outputTokens": 626,
+   "promptPerSecond": 31,
+   "outputPerSecond": 8.7
+  },
+  {
+   "id": "canada-cfia-recalls-n8npus",
+   "seconds": 84,
+   "ok": true,
+   "title": "Factor品牌卡普雷塞雞肉通心粉因未申報雞蛋被召回（加拿大）",
+   "promptTokens": 94,
+   "outputTokens": 674,
+   "promptPerSecond": 28,
+   "outputPerSecond": 8.4
+  },
+  {
+   "id": "food-safety-news-17rem2z",
+   "seconds": 115,
+   "ok": true,
+   "title": "美國麻州大學餐廳romaine生菜疑似引發大腸桿菌感染",
+   "promptTokens": 322,
+   "outputTokens": 837,
+   "promptPerSecond": 31,
+   "outputPerSecond": 8
+  },
+  {
+   "id": "food-safety-news-1nx6j81",
+   "seconds": 79,
+   "ok": true,
+   "title": "紐西蘭2025年Salmonella食源性疾病上升",
+   "promptTokens": 87,
+   "outputTokens": 660,
+   "promptPerSecond": 30,
+   "outputPerSecond": 8.6
   }
  ]
 }
