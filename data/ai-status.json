@@ -1,22 +1,72 @@
 {
- "runAt": "2026-12-17T23:40:53.795Z",
+ "runAt": "2026-12-18T00:32:16.700Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 1,
+ "pendingBefore": 6,
  "pendingAfter": 0,
- "written": 1,
+ "written": 6,
  "failed": 0,
- "minutes": 1.3,
- "averageSeconds": 76,
+ "minutes": 11,
+ "averageSeconds": 110,
  "items": [
   {
-   "id": "canada-cfia-recalls-hyj4x0",
-   "seconds": 76,
+   "id": "uk-fsa-alerts-33g9ie",
+   "seconds": 121,
    "ok": true,
-   "title": "加拿大召回雞肉意面未標示花生與蛋過敏原",
-   "promptTokens": 763,
-   "outputTokens": 776,
-   "promptPerSecond": 74,
-   "outputPerSecond": 11.9
+   "title": "美國召回含未申報牛奶的Rize of Hope巧克力條",
+   "promptTokens": 793,
+   "outputTokens": 755,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.7
+  },
+  {
+   "id": "international-food-news-zh-c7j3e",
+   "seconds": 124,
+   "ok": true,
+   "title": "美國 Flowers Foods 召回12州36款麵包 遭發現鋁碎片",
+   "promptTokens": 423,
+   "outputTokens": 913,
+   "promptPerSecond": 23,
+   "outputPerSecond": 8.7
+  },
+  {
+   "id": "international-food-news-zh-11tmorp",
+   "seconds": 77,
+   "ok": true,
+   "title": "美國軟糖含未核准毒蠅傘成分遭全美召回",
+   "promptTokens": 211,
+   "outputTokens": 632,
+   "promptPerSecond": 23,
+   "outputPerSecond": 9.4
+  },
+  {
+   "id": "international-food-news-zh-wk8jia",
+   "seconds": 134,
+   "ok": true,
+   "title": "紐西蘭Tasti點心棒混入金屬絲 新加坡全面下架召回",
+   "promptTokens": 401,
+   "outputTokens": 999,
+   "promptPerSecond": 23,
+   "outputPerSecond": 8.6
+  },
+  {
+   "id": "canada-cfia-recalls-n8npus",
+   "seconds": 82,
+   "ok": true,
+   "title": "加拿大召回Factor雞肉意面未標示蛋過敏原",
+   "promptTokens": 238,
+   "outputTokens": 663,
+   "promptPerSecond": 23,
+   "outputPerSecond": 9.2
+  },
+  {
+   "id": "us-fda-food-recalls-1nnssfs",
+   "seconds": 121,
+   "ok": true,
+   "title": "美國召回含未申報牛奶的Amy’s Kitchen無麩質早餐豆腐捲",
+   "promptTokens": 581,
+   "outputTokens": 791,
+   "promptPerSecond": 23,
+   "outputPerSecond": 8.4
   }
  ]
 }
