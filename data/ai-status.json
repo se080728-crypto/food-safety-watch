@@ -1,282 +1,82 @@
 {
- "runAt": "2026-12-18T17:06:26.336Z",
+ "runAt": "2026-12-18T18:34:45.643Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 33,
- "pendingAfter": 6,
- "written": 27,
+ "pendingBefore": 7,
+ "pendingAfter": 0,
+ "written": 7,
  "failed": 0,
- "minutes": 45.2,
- "averageSeconds": 100,
+ "minutes": 13,
+ "averageSeconds": 111,
  "items": [
   {
-   "id": "import-1wmej4j",
-   "seconds": 95,
+   "id": "udn-news-16wsgrn",
+   "seconds": 121,
    "ok": true,
-   "title": "美國Everything Sprouts公司召回部分苜蓿芽因沙門氏菌污染風險",
-   "promptTokens": 422,
-   "outputTokens": 679,
-   "promptPerSecond": 25,
-   "outputPerSecond": 8.7
+   "title": "日月潭電動自行車租賃業者違規問題引發安全稽查",
+   "promptTokens": 748,
+   "outputTokens": 708,
+   "promptPerSecond": 83,
+   "outputPerSecond": 6.3
   },
   {
-   "id": "import-5lvu4c",
-   "seconds": 99,
-   "ok": true,
-   "title": "Prince Bakery 巧克力眼球產品含未申報牛奶與芝麻致過敏警報",
-   "promptTokens": 181,
-   "outputTokens": 759,
-   "promptPerSecond": 22,
-   "outputPerSecond": 8.3
-  },
-  {
-   "id": "import-1td6cum",
-   "seconds": 100,
-   "ok": true,
-   "title": "美國召回哈普頓Grocer公司乳糖穀物鬆餅因沙門氏菌污染風險",
-   "promptTokens": 238,
-   "outputTokens": 738,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.2
-  },
-  {
-   "id": "us-fda-food-recalls-vjjq4k",
-   "seconds": 82,
-   "ok": true,
-   "title": "美國召回Grand Central Bakery土豆發酵麵包，疑含金屬碎片",
-   "promptTokens": 148,
-   "outputTokens": 648,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.6
-  },
-  {
-   "id": "import-qqooyt",
-   "seconds": 81,
-   "ok": true,
-   "title": "美國召回Grand Central Bakery土豆發酵麵包，疑含金屬碎片",
-   "promptTokens": 1,
-   "outputTokens": 683,
-   "promptPerSecond": 11,
-   "outputPerSecond": 8.4
-  },
-  {
-   "id": "us-fda-food-recalls-ekwd6o",
-   "seconds": 93,
-   "ok": true,
-   "title": "Hardie's Fresh Foods 回收墨西哥辣椒 涉潛Salmonella污染",
-   "promptTokens": 231,
-   "outputTokens": 695,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.4
-  },
-  {
-   "id": "import-hkjy4b",
-   "seconds": 89,
-   "ok": true,
-   "title": "美國召回海岸柑橘分銷公司鮮紅辣椒產品",
-   "promptTokens": 127,
-   "outputTokens": 707,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.5
-  },
-  {
-   "id": "import-10b4zkg",
-   "seconds": 92,
-   "ok": true,
-   "title": "美國沙拉醬廠召回辣檸檬 avocado 餐飲調味品因沙門氏菌風險",
-   "promptTokens": 244,
-   "outputTokens": 674,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.2
-  },
-  {
-   "id": "import-1citbdy",
-   "seconds": 109,
-   "ok": true,
-   "title": "Lidl US 回收沙門氏菌污染風險的 Vitasia 阿南風味炒料",
-   "promptTokens": 198,
-   "outputTokens": 798,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.9
-  },
-  {
-   "id": "us-fda-food-recalls-15qgp1w",
-   "seconds": 85,
-   "ok": true,
-   "title": "美國召回 Frankie's Organic 菜式奶酪片含未標示牛奶過敏原",
-   "promptTokens": 157,
-   "outputTokens": 659,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.4
-  },
-  {
-   "id": "import-rrfrfp",
-   "seconds": 101,
-   "ok": true,
-   "title": "美國Taylor Fresh Foods召回含辣椒的成品因沙門氏菌風險",
-   "promptTokens": 217,
-   "outputTokens": 755,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.2
-  },
-  {
-   "id": "import-146wbfn",
-   "seconds": 94,
-   "ok": true,
-   "title": "美國NatureBest蔬果因沙門氏菌污染召回",
-   "promptTokens": 250,
-   "outputTokens": 668,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8
-  },
-  {
-   "id": "import-71ly1g",
-   "seconds": 92,
-   "ok": true,
-   "title": "美國Food To Live品牌綠色粉劑因沙門氏菌污染召回",
-   "promptTokens": 236,
-   "outputTokens": 667,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.1
-  },
-  {
-   "id": "us-fda-food-recalls-2ez6e",
-   "seconds": 88,
-   "ok": true,
-   "title": "美國夏威夷Sun Noodle公司召回含未標示魚類過敏原的日式麵條",
-   "promptTokens": 173,
-   "outputTokens": 652,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.1
-  },
-  {
-   "id": "import-vmntsz",
-   "seconds": 126,
-   "ok": true,
-   "title": "加拿大Coaticook乳酪因李斯特菌污染召回",
-   "promptTokens": 587,
-   "outputTokens": 754,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.4
-  },
-  {
-   "id": "us-fda-food-recalls-18d8dtt",
-   "seconds": 110,
-   "ok": true,
-   "title": "美國Boticelli Foods召回含沙門氏菌風險的Bettergoods堅果醬",
-   "promptTokens": 291,
-   "outputTokens": 797,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.1
-  },
-  {
-   "id": "import-1fbkghx",
-   "seconds": 99,
-   "ok": true,
-   "title": "美國金星配送公司因嚴重鼠患宣布停業並回收食品產品",
-   "promptTokens": 423,
-   "outputTokens": 646,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8
-  },
-  {
-   "id": "import-1gc3wf0",
-   "seconds": 94,
-   "ok": true,
-   "title": "美國Lidl乳製品未標示牛奶過敏原宣布回收",
-   "promptTokens": 210,
-   "outputTokens": 695,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.2
-  },
-  {
-   "id": "import-13nbnec",
-   "seconds": 143,
-   "ok": true,
-   "title": "Publix 回收綠色智慧進口冷冻藍莓因大腸桿菌污染風險",
-   "promptTokens": 464,
-   "outputTokens": 935,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.6
-  },
-  {
-   "id": "import-lhaj9v",
-   "seconds": 79,
-   "ok": true,
-   "title": "Ukrop's Homestyle Foods 美國召回六款產品 因可能含異物",
-   "promptTokens": 121,
-   "outputTokens": 621,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.5
-  },
-  {
-   "id": "us-fda-food-recalls-jlywsz",
-   "seconds": 88,
-   "ok": true,
-   "title": "美國召回 Rooted in Rare 品牌 Aquafaba 粉因未標示蛋類過敏原",
-   "promptTokens": 201,
-   "outputTokens": 636,
-   "promptPerSecond": 22,
-   "outputPerSecond": 8.1
-  },
-  {
-   "id": "import-19tr4ne",
-   "seconds": 99,
-   "ok": true,
-   "title": "墨西哥格蘭賽恩塔雷酒類被警告含雜質，涉及特定批次",
-   "promptTokens": 466,
-   "outputTokens": 619,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.8
-  },
-  {
-   "id": "import-1mfbh0",
-   "seconds": 104,
-   "ok": true,
-   "title": "美國Zen Principle® Moringa膠囊因沙門氏菌污染宣布回收",
-   "promptTokens": 260,
-   "outputTokens": 761,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.2
-  },
-  {
-   "id": "import-1qt51h6",
-   "seconds": 110,
+   "id": "import-1tn1nqm",
+   "seconds": 102,
    "ok": true,
    "title": "美國Yusol國際食品召回含未標示牛奶過敏原的壓碎木薯產品",
-   "promptTokens": 283,
-   "outputTokens": 769,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.9
-  },
-  {
-   "id": "import-10h2p8j",
-   "seconds": 185,
-   "ok": true,
-   "title": "美國沙門氏菌污染事件涉及墨西哥生辣椒及美國苜蓿芽產品",
-   "promptTokens": 771,
-   "outputTokens": 1061,
-   "promptPerSecond": 23,
+   "promptTokens": 258,
+   "outputTokens": 688,
+   "promptPerSecond": 74,
    "outputPerSecond": 7
   },
   {
-   "id": "import-101cvem",
-   "seconds": 89,
+   "id": "us-fda-food-recalls-andybs",
+   "seconds": 118,
    "ok": true,
-   "title": "歐盟推動動物與食品中抗藥性菌監測",
-   "promptTokens": 154,
-   "outputTokens": 669,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.2
+   "title": "智利廠商召回含大腸桿菌風險的冰凍藍莓產品",
+   "promptTokens": 230,
+   "outputTokens": 796,
+   "promptPerSecond": 74,
+   "outputPerSecond": 7
   },
   {
-   "id": "eu-food-safety-news-1n07spk",
-   "seconds": 86,
+   "id": "import-15eartz",
+   "seconds": 128,
    "ok": true,
-   "title": "歐盟發布農食鏈詐欺警示，強調風險評估與資訊共享",
-   "promptTokens": 194,
-   "outputTokens": 639,
-   "promptPerSecond": 23,
-   "outputPerSecond": 8.3
+   "title": "ALDI Fusion Asian Kimbap 因未標示魚類過敏原召回",
+   "promptTokens": 221,
+   "outputTokens": 864,
+   "promptPerSecond": 80,
+   "outputPerSecond": 6.9
+  },
+  {
+   "id": "import-n50rhw",
+   "seconds": 108,
+   "ok": true,
+   "title": "韓國企業召回未標示過敏原的生魚片產品",
+   "promptTokens": 180,
+   "outputTokens": 750,
+   "promptPerSecond": 82,
+   "outputPerSecond": 7.1
+  },
+  {
+   "id": "import-14jyce7",
+   "seconds": 117,
+   "ok": true,
+   "title": "美國召回薩爾瓦多與墨西哥風味乳酪因李斯特菌風險",
+   "promptTokens": 259,
+   "outputTokens": 783,
+   "promptPerSecond": 75,
+   "outputPerSecond": 6.9
+  },
+  {
+   "id": "us-fda-food-recalls-1r6mv77",
+   "seconds": 83,
+   "ok": true,
+   "title": "美國加州公司召回第一街深色巧克力葡萄乾",
+   "promptTokens": 102,
+   "outputTokens": 593,
+   "promptPerSecond": 66,
+   "outputPerSecond": 7.3
   }
  ]
 }
