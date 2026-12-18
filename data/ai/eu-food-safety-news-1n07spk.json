@@ -1,34 +1,23 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-06T06:47:03.830Z",
+ "generatedAt": "2026-12-18T17:06:26.335Z",
  "sourceUrls": [
-  "https://food.ec.europa.eu/safety/acn/ffn-monthly_en#reports-2026",
-  "https://www.foodsafetynews.com/2026/11/more-than-a-dozen-hospitalized-after-medical-center-luncheon/",
-  "https://www.foodsafetynews.com/2026/11/shedding-light-on-food-safety-why-ending-secret-ingredient-approvals-matters/",
-  "https://www.foodsafetynews.com/2026/10/botulism-risk-prompts-warning-in-czech-republic/",
-  "https://www.foodsafetynews.com/2026/10/number-of-incidents-reported-to-global-food-safety-network-has-increased-sharply/",
-  "https://www.foodsafetynews.com/2026/08/project-to-focus-on-ai-and-food-safety-behavior/",
-  "https://www.foodsafetynews.com/2026/08/calls-to-suspend-school-meals-plan-as-illnesses-continue/",
-  "https://www.foodsafetynews.com/2026/08/data-shows-cost-of-illness-claims-linked-to-travel-abroad/",
-  "https://www.foodsafetynews.com/2026/08/fda-warns-three-california-importers-about-foreign-supplier-verification-program-failures/",
-  "https://www.foodsafetynews.com/2026/08/seven-importers-warned-about-foreign-supplier-verification-program-violations/",
-  "https://www.foodsafetynews.com/2026/07/fda-warns-three-importers-about-food-safety-failures/",
-  "https://www.foodsafetynews.com/2026/07/counterfeit-tequila-prompts-mexican-health-alert/"
+  "https://food.ec.europa.eu/safety/acn/ffn-monthly_en#reports-2026"
  ],
- "title": "佛羅里達醫療中心員工聚餐食物中毒15人住院",
- "summary": "佛羅里達州一醫療中心員工聚餐後出現食物中毒，15人住院，病因尚未明確。事件已升級為一級群體傷害，警方表示來源仍不清楚。",
+ "title": "歐盟發布農食鏈詐欺警示，強調風險評估與資訊共享",
+ "summary": "歐盟要求成員國加強農食鏈詐欺風險管控，並公開每月詐欺疑慮報告，以提升食品安全防護。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "佛羅里達州達爾爾醫療中心於11月舉辦員工節日午餐，用餐後出現多例食物中毒病例，共15人被送入醫院。當地消防部門接獲多起報案後，將事件升級為一級群體傷害。現場調查顯示，涉事餐點為外聘餐飲服務提供，且未供應給病人。當局強調，目前尚未確認中毒原因與具體食品來源，警方表示病因仍處於調查階段。"
+   "body": "歐盟委員會指出，為應對農食鏈中的詐欺與誤導行為，成員國需實施基於風險的管控措施。根據一般食品法規，相關業者應進行充分的風險評估，以預防食品上市時的潛在危害。歐盟強調，各國主管機關與業者應及時掌握來自「警報與合作網絡」的通用資訊，特別是關於詐欺疑慮的內容，並透過專屬的「RASFF 窗口」系統進行風險通知與協作。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "事件中涉事食品為醫療中心員工聚餐所食用之餐點，具體品項、品牌與批次未公開。美國當地部門已啟動調查，但未發布進一步的產品召回或安全警告。官方未明確指出任何特定食品成分或添加物與中毒間的關聯，亦未對供應商採取處罰或封鎖措施。目前處置進度僅限於事件應變與調查階段。"
+   "body": "目前尚未明確指出任何具體食品品項、品牌或批次涉及詐欺疑慮。官方僅公布每月農食鏈詐欺疑慮的統計與警示資訊，並透過公開報告方式提供給各成員國與業者參考。相關處置仍由各國主管機關依實際情況評估與執行，未見具體產品下架或調查行動。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "此事件凸顯企業供餐在食品安全管理上的潛在風險，特別是當餐飲服務外包時，缺乏透明的供應鏈追溯與品質監控。員工聚餐若涉及外送餐點，應加強對供應商的審查與風險評估。未來企業需建立更嚴謹的餐點來源稽核機制，並在活動前與供應商確認食品成分與潛在風險，以降低群體健康風險。"
+   "body": "企業在供應鏈管理上應加強對風險的敏感度，主動進行供應商風險評估與資訊追蹤。雖無直接產品受影響的報導，但此舉凸顯食品供應鏈中潛在詐欺風險，建議供餐單位提升對來源資訊的審核，並建立對外資訊來源的監控機制，以確保供應安全與透明度。"
   }
  ],
  "facts": {
@@ -42,18 +31,18 @@
  "actions": [
   {
    "audience": "採購",
-   "title": "比對供應商提供的餐飲品項與成分表",
-   "detail": "確認是否含常見GRAS添加物或未公開成分， 請要求供應商提供所有餐點的完整成分清單，特別是新式添加物或非標示成分。"
+   "title": "比對供應商來源資訊",
+   "detail": "請確認所有供應商是否參與歐盟警報與合作網絡，並檢視其是否曾被列為詐欺風險對象。"
   },
   {
    "audience": "職安／員工",
-   "title": "詢問員工餐廳是否曾使用過外聘餐飲服務",
-   "detail": "並記錄相關活動與餐點內容， 建立活動餐點紀錄，以追蹤過去是否有類似聚餐事件或異常症狀報告。"
+   "title": "確認供餐品項風險評估",
+   "detail": "請詢問餐廳管理單位，是否已取得最新農食鏈詐欺警示報告，並評估相關供應品項的風險。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "確認所有供應商是否已建立食品安全風險評估與應…",
-   "detail": "要求供應商提供其食品安全管理文件，包括成分審核、批次追蹤與異常報告機制。"
+   "title": "建立資訊追蹤機制",
+   "detail": "建議建立定期查閱歐盟RASFF系統的流程，以掌握最新風險警示與供應鏈動態。"
   }
  ]
 }

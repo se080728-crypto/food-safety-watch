@@ -1,0 +1,53 @@
+{
+ "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+ "generatedAt": "2026-12-18T16:38:20.385Z",
+ "sourceUrls": [
+  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/taylor-fresh-foods-recalls-products-made-jalapeno-peppers-because-possible-health-risk"
+ ],
+ "title": "美國Taylor Fresh Foods召回含辣椒的成品因沙門氏菌風險",
+ "summary": "美國Taylor Fresh Foods因潛在沙門氏菌污染，召回含新鮮辣椒的加工食品。產品可能對免疫力低下者造成嚴重健康風險。",
+ "sections": [
+  {
+   "heading": "事件經過",
+   "body": "美國食品藥物管理局（FDA）於2026年8月9日公告，Coast Citrus Distributors因新鮮辣椒可能受沙門氏菌污染，主動啟動產品回收程序。隨後，Taylor Fresh Foods確認其加工成品中含此辣椒的產品亦需召回。沙門氏菌可導致發燒、腹瀉（可能帶血）、噁心、嘔吐及腹痛，嚴重時可能進血流引發動脈感染、心內膜炎或關節炎，尤其對幼童、長者及免疫力較弱者威脅較大。"
+  },
+  {
+   "heading": "產品範圍與官方處置",
+   "body": "召回範圍為Taylor Fresh Foods所生產、含新鮮jalapeños的加工成品，具體品項與批次未明確列出。FDA僅確認此為因上游供應商Coast Citrus Distributors的辣椒污染風險所引發的回應。目前無提及具體批次、生產日期或有效期限，也未說明是否已進行消費者通報或市場撤銷作業細節。官方僅強調此為安全警示，並未評價產品或公司。"
+  },
+  {
+   "heading": "對企業供餐的影響",
+   "body": "若公司供餐系統使用了相關產品，可能面臨食品安全風險，特別是針對高風險族群如長輩或兒童。員工餐廳若未及時更新供應清單，可能導致誤用受污染原料。此事件提醒企業需加強供應鏈風險管理，並建立對上游供應商的污染風險追蹤機制，以避免類似事件影響員工健康與公司聲譽。"
+  }
+ ],
+ "facts": {
+  "products": [],
+  "brands": [
+   "Coast Citrus Distributors",
+   "Taylor Fresh Foods"
+  ],
+  "batchNumbers": [],
+  "expiryDates": [],
+  "testResults": [],
+  "locations": [
+   "Salinas, Calif."
+  ]
+ },
+ "actions": [
+  {
+   "audience": "採購",
+   "title": "比對供應商產品清單",
+   "detail": "請立即確認所有含jalapeños的加工品是否來自Taylor Fresh Foods，並比對其產品名稱與成分表，以判斷是否在召回範圍內。"
+  },
+  {
+   "audience": "職安／員工",
+   "title": "確認供餐品項與來源",
+   "detail": "請與餐廳主管確認當前供餐中是否使用含辣椒的加工食品，並查閱原料來源與批次資訊，以排除潛在風險。"
+  },
+  {
+   "audience": "餐廳／團膳",
+   "title": "建立供應商風險追蹤機制",
+   "detail": "建議建立供應商產品安全公告的即時通知機制，並定期審查供應鏈中高風險食材的來源與污染風險。"
+  }
+ ]
+}
