@@ -1,42 +1,72 @@
 {
- "runAt": "2026-12-18T02:28:30.952Z",
+ "runAt": "2026-12-18T04:30:46.058Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 3,
+ "pendingBefore": 6,
  "pendingAfter": 0,
- "written": 3,
+ "written": 6,
  "failed": 0,
- "minutes": 7.2,
- "averageSeconds": 144,
+ "minutes": 9.6,
+ "averageSeconds": 96,
  "items": [
   {
+   "id": "tfda-county-health-news-6n1cqi",
+   "seconds": 141,
+   "ok": true,
+   "title": "遠東Café旭蟹與黃魚檢出鎘及恩氟喹啉殘留",
+   "promptTokens": 2381,
+   "outputTokens": 898,
+   "promptPerSecond": 62,
+   "outputPerSecond": 8.9
+  },
+  {
+   "id": "canada-cfia-recalls-hyj4x0",
+   "seconds": 69,
+   "ok": true,
+   "title": "加拿大召回Factor雞肉意面未標示蛋過敏原",
+   "promptTokens": 454,
+   "outputTokens": 696,
+   "promptPerSecond": 67,
+   "outputPerSecond": 11.2
+  },
+  {
    "id": "tfda-county-health-news-16fse7v",
-   "seconds": 171,
+   "seconds": 120,
    "ok": true,
    "title": "嘉義縣湯圓與火鍋食材抽驗全數合格",
-   "promptTokens": 1729,
-   "outputTokens": 948,
-   "promptPerSecond": 37,
-   "outputPerSecond": 7.7
+   "promptTokens": 1458,
+   "outputTokens": 952,
+   "promptPerSecond": 65,
+   "outputPerSecond": 9.9
   },
   {
-   "id": "udn-news-1vi37gb",
-   "seconds": 138,
+   "id": "food-safety-news-1m5ji89",
+   "seconds": 91,
    "ok": true,
-   "title": "桃園中秋食品抽驗328件全合格",
-   "promptTokens": 840,
-   "outputTokens": 954,
-   "promptPerSecond": 37,
-   "outputPerSecond": 8.3
+   "title": "美國召回有机苹果酱因霉菌超标",
+   "promptTokens": 549,
+   "outputTokens": 920,
+   "promptPerSecond": 66,
+   "outputPerSecond": 11.1
   },
   {
-   "id": "us-fda-food-recalls-1nnssfs",
-   "seconds": 123,
+   "id": "uk-fsa-alerts-33g9ie",
+   "seconds": 83,
    "ok": true,
-   "title": "美國召回含未申報牛奶的Amy’s Kitchen無麩質早餐豆腐捲",
-   "promptTokens": 640,
-   "outputTokens": 926,
-   "promptPerSecond": 39,
-   "outputPerSecond": 8.7
+   "title": "美國召回Amy’s Kitchen無麩質豆腐捲含未申報牛奶",
+   "promptTokens": 587,
+   "outputTokens": 830,
+   "promptPerSecond": 68,
+   "outputPerSecond": 11.2
+  },
+  {
+   "id": "uk-fsa-alerts-1i6zh8x",
+   "seconds": 71,
+   "ok": true,
+   "title": "KIND格蘭諾拉麥片美國市場召回：未標示小麥過敏原",
+   "promptTokens": 384,
+   "outputTokens": 771,
+   "promptPerSecond": 70,
+   "outputPerSecond": 11.8
   }
  ]
 }
