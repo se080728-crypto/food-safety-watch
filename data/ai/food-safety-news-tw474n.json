@@ -1,60 +1,43 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-14T06:29:55.171Z",
+ "generatedAt": "2026-12-18T10:33:18.724Z",
  "sourceUrls": [
-  "https://www.foodsafetynews.com/2026/12/food-crime-unit-investigations-at-record-level/",
-  "https://www.foodsafetynews.com/2026/12/food-technologists-want-finer-point-on-proposed-definition-of-ultra-processed-foods/",
-  "https://www.foodsafetynews.com/2026/11/opson-results-reveal-horse-meat-honey-and-olive-oil-fraud/",
-  "https://www.foodsafetynews.com/2026/10/reports-of-infants-choking-result-in-fda-warning-about-once-upon-a-time-snacks/",
-  "https://www.foodsafetynews.com/2026/09/fss-gives-update-on-efforts-to-reduce-foodborne-illness/",
-  "https://www.foodsafetynews.com/2026/07/lead-warning-after-infant-formula-testing-results/",
-  "https://www.foodsafetynews.com/2026/07/fsa-warns-of-growing-complexity-as-incidents-pass-2-000/"
+  "https://www.foodsafetynews.com/2026/12/food-crime-unit-investigations-at-record-level/"
  ],
- "title": "美國FDA警告Once Upon A Farm兒童零食可能致窒息",
- "summary": "美國FDA警告Once Upon A Farm兒童零食存在窒息風險，相關產品已遭下架。此事件引發對兒童食品安全的關注與監管行動。",
+ "title": "英國食品犯罪單位查獲10公噸違規動物性產品",
+ "summary": "英國食品犯罪部門今年調查最繁忙，聚焦肉類進口，當年查扣10公噸違規動物性產品，總價值超50萬英鎊。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "美國食品與藥物管理局（FDA）近期發出警告，指出Once Upon A Farm品牌兒童零食可能存在致窒息風險。該警告主要針對產品的物理結構設計，可能在兒童食用時因碎屑或形狀問題導致阻塞氣道。此問題已引起食品業界與監管單位的高度重視，並被視為兒童食品安全的重要案例。目前尚未有確切的醫療案例報告，但風險已由官方正式提出，並建議消費者謹慎處理相關產品。"
+   "body": "英國食品犯罪部門（NFCU）今年調查活動達歷史高峰，特別針對違規動物性產品進口進行查緝。該部門在2024年6月啟動專案，期間共查扣10公噸違規動物性產品，使全年總扣押量達51.2公噸，估計價值超過50萬英鎊。此舉反映肉類進口成為重點監管領域，顯示走私與非法進口風險持續存在。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "FDA已針對Once Upon A Farm品牌的兒童零食發出警告，建議消費者停止使用並退回相關產品。該品牌產品主要銷售於美國市場，涉及多種兒童零食類型，但來源未提及具體品項、批次或有效日期。歐盟與美國合作的反食品偽造行動（Operation Opson XV）雖曾處理大量偽造食品，但未明確涵蓋此類兒童零食。目前官方尚未公布進一步的產品回收或召回措施，僅以警告方式提醒。"
+   "body": "調查針對違規進口的動物性產品（POAO）展開，具體品項未明確指出，但涵蓋肉類相關產品。相關違法產品已被食品標準局（FSA）協助從食物鏈中移除，並由官方進行處置。目前尚未公開具體品牌、批號或有效日期資訊，產品來源與進口路徑也未說明。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "此事件對企業採購與員工餐廳的供應決策造成直接影響，尤其在選擇兒童食品時需更謹慎審查供應商與產品資訊。職安與食品安全人員應重新評估現有供餐清單中是否包含該品牌或類似風險產品，並加強對食品物理特性與安全風險的審查。企業需與供應商確認產品設計、成分與安全標準，以降低潛在的職業安全與健康風險。"
+   "body": "企業供餐單位需提高對進口肉品的審查警覺，特別是來自未受控供應鏈的動物性產品。雖未明確指出影響範圍，但違規進口事件可能引發供應商資格審查、原料追蹤困難，以及食品安全風險升級。建議相關部門加強與供應商的稽核與資訊對接，以降低潛在風險。"
   }
  ],
  "facts": {
-  "products": [
-   "Once Upon A Farm兒童零食"
-  ],
-  "brands": [
-   "Once Upon A Farm"
-  ],
+  "products": [],
+  "brands": [],
   "batchNumbers": [],
   "expiryDates": [],
   "testResults": [],
-  "locations": [
-   "美國"
-  ]
+  "locations": []
  },
  "actions": [
   {
    "audience": "採購",
-   "title": "比對供應商產品清單",
-   "detail": "請比對所有現有供餐供應商的產品清單，確認是否包含Once Upon A Farm兒童零食類產品。"
+   "title": "確認所有進口肉品來源是否經官方核准",
+   "detail": "特別是來自非註冊供應商的產品， 需比對供應商是否具備FSA認可的進口資格，並要求提供進口文件與檢驗證明。"
   },
   {
    "audience": "職安／員工",
-   "title": "詢問供應商安全資訊",
-   "detail": "請向相關供應商詢問該產品的設計特徵、是否具備窒息風險，以及是否有官方安全聲明或測試報告。"
-  },
-  {
-   "audience": "餐廳／團膳",
-   "title": "暫停使用並評估替代方案",
-   "detail": "立即暫停所有含該品牌兒童零食的供餐計畫，並評估可替代的、符合安全標準的產品。"
+   "title": "要求餐廳部門加強進口肉品的標示與說明",
+   "detail": "確保員工與用餐者了解風險， 應確認供餐單中是否標示原料來源，並建立內部溝通機制以提升透明度。"
   }
  ]
 }

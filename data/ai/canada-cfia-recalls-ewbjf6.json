@@ -1,58 +1,52 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-11T23:37:10.982Z",
+ "generatedAt": "2026-12-18T10:37:17.061Z",
  "sourceUrls": [
-  "https://recalls-rappels.canada.ca/en/alert-recall/coalho-cheese-cut-no-skewers-and-dadinho-coalho-cheese-recalled-due-staphylococcus",
-  "https://rsams-drupal-nginx/en/alert-recall/coalho-cheese-cut-no-skewers-and-dadinho-coalho-cheese-recalled-due-staphylococcus",
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/aldi-recalls-priano-protein-carbonara-tortelloni-and-priano-protein-herb-cheese-tortelloni-because",
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/sierra-nevada-cheese-company-recalls-graziers-raw-milk-cheese-because-possible-health-risk",
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/made-fresh-salads-inc-recalls-ready-eat-deli-style-salads-and-cream-cheese-because-possible-health"
+  "https://recalls-rappels.canada.ca/en/alert-recall/coalho-cheese-cut-no-skewers-and-dadinho-coalho-cheese-recalled-due-staphylococcus"
  ],
- "title": "美國Sierra Nevada乳酪因大腸桿菌O26:H11污染宣布回收",
- "summary": "美國Sierra Nevada乳酪公司因產品可能含有致病性大腸桿菌O26:H11，宣布回收Graziers Raw Milk Cheese產品。該菌株可能引發嚴重腸道感染，高風險群體包括幼童、長者及免疫低下者。",
+ "title": "加拿大召回乳酪產品因檢出金黃色葡萄球菌",
+ "summary": "加拿大食品檢驗局宣布召回乳酪產品，因檢出金黃色葡萄球菌，存在食品安全風險。涉事產品由FD Wow Food Inc.生產，已下令停止銷售與供應。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "美國Sierra Nevada乳酪公司因其Graziers Raw Milk Cheese產品被發現可能含有致病性大腸桿菌O26:H11，宣布全面回收該產品。此菌株屬致病性大腸桿菌，可能導致嚴重腸道感染，對幼童、長者及免疫系統較弱者風險特別高。事件由加拿大食品檢驗局於2026年12月11日公告，指出產品因食品安全風險被召回，並強調消費者應避免食用相關產品。"
+   "body": "加拿大食品檢驗局於2026年12月11日宣布，FD Wow Food Inc.生產的三種乳酪產品因檢出金黃色葡萄球菌（Staphylococcus aureus）而被召回。該菌種可能導致食物中毒，對消費者健康構成風險。相關產品包括切片煤酪（Cut Coalho Cheese）、無鉤煤酪（Cut Coalho Cheese, No Skewers）及Dadinho煤酪，所有批次均被要求立即停止使用、銷售、供應或分發。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "召回範圍為美國Sierra Nevada公司生產的Graziers Raw Milk Cheese全部產品。官方未提供具體批號或有效日期，僅說明產品因潛在大腸桿菌污染而被回收。加拿大食品檢驗局與美國食品藥物管理局均確認此為食品安全風險事件，並建議相關地區的供應鏈與餐廳應立即查核產品來源與流向。目前處置以官方公告為準，未提及進一步檢驗數據或具體分佈區域。"
+   "body": "官方明確指出，所有涉及的乳酪產品均來自FD Wow Food Inc.，且因食品安全風險，已下令全面回收。受影響的產品類型為煤酪系列，包含切片與無鉤形式，以及Dadinho產品。相關企業需立即執行召回，並通知所有銷售與供應渠道，確保消費者無法接觸到這些產品。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "企業採購與職安單位需立即審查現有供應鏈中是否含該乳酪產品，特別是員工餐廳所使用的食材。若涉及供餐，應暫停使用並通知相關單位，以避免員工，尤其是高風險群體，因食用受污染產品而產生健康風險。建議加強與供應商的對接，確認產品來源與批次資訊，並建立緊急應變機制以因應類似事件。"
+   "body": "此事件可能影響企業員工餐廳的供餐安全，若相關乳酪被用於餐點，將構成潛在食品安全風險。供餐單位需立即核查所採購產品的來源與品項，並暫停使用涉事產品。同時，職安與採購部門應加強對供應商的審查，確保未來採購產品符合安全標準，避免類似事件重演。"
   }
  ],
  "facts": {
   "products": [
-   "Graziers Raw Milk Cheese"
+   "Dadinho Coalho Cheese"
   ],
   "brands": [
-   "Sierra Nevada"
+   "FD Wow Food Inc."
   ],
   "batchNumbers": [],
   "expiryDates": [],
   "testResults": [],
-  "locations": [
-   "美國"
-  ]
+  "locations": []
  },
  "actions": [
   {
    "audience": "採購",
-   "title": "比對供應商產品清單",
-   "detail": "請比對所有乳酪供應商的產品目錄，確認是否有Graziers Raw Milk Cheese項目，並詢問是否曾進貨或現存庫存。"
+   "title": "比對採購單中是否有上述乳酪品項",
+   "detail": "請立即核對所有採購單，確認是否採購了Cut Coalho Cheese、Cut Coalho Cheese, No Skewers或Dadinho Coalho Cheese等涉事產品。"
   },
   {
    "audience": "職安／員工",
-   "title": "確認供餐食材來源",
-   "detail": "請詢問餐廳供應商，當前供應的乳酪是否為Sierra Nevada的Graziers Raw Milk Cheese，並確認是否已停用或替代。"
+   "title": "詢問供應商是否曾提供相關產品",
+   "detail": "請向供應商確認其產品清單，並確認是否曾提供上述乳酪產品，以及其生產與分發紀錄。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "暫停使用並標示風險",
-   "detail": "立即停止使用該乳酪產品，並在供餐單中註明風險，特別提醒高風險族群避免食用。"
+   "title": "暫停使用並標示涉事品項",
+   "detail": "所有員工餐廳應立即停止使用涉事乳酪，並在餐點中標示該品項，避免誤食。"
   }
  ]
 }

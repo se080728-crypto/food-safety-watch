@@ -1,26 +1,23 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-08T06:39:28.555Z",
+ "generatedAt": "2026-12-18T10:54:05.515Z",
  "sourceUrls": [
-  "https://www.foodsafetynews.com/2026/12/more-patients-identified-in-outbreak-traced-to-oysters/",
-  "https://www.foodsafetynews.com/2026/11/oysters-from-virginia-river-continue-to-test-positive-for-salmonella/",
-  "https://www.foodsafetynews.com/2026/10/virginia-reporting-more-patients-than-cdc-in-outbreak-traced-to-oysters/",
-  "https://www.foodsafetynews.com/2026/10/oysters-clams-linked-to-salmonella-outbreak-river-closed-to-harvesting/"
+  "https://www.foodsafetynews.com/2026/12/more-patients-identified-in-outbreak-traced-to-oysters/"
  ],
- "title": "美國維吉尼亞州沙門氏菌污染牡蠣宣布回收",
- "summary": "美國維吉尼亞州Little Wicomico河產的牡蠣因檢出沙門氏菌污染，被多州餐廳與零售商回收。截至12月7日，共確認37例患者，其中9例為新增病例。",
+ "title": "維吉尼亞牡蠣Salmonella疫情擴散至16州",
+ "summary": "美國維吉尼亞州一家牡蠣公司生產的牡蠣被確認引發Salmonella感染，產品已擴散至16個州，官方已發出召回。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "美國維吉尼亞州Little Wicomico河沿岸的Little Wicomico Oyster Company公司，其牡蠣多次檢出沙門氏菌，包括Salmonella Telelkebir、Newport、Hartford及Braenderup等菌株。自2026年5月起，相關病例逐漸增加，至10月已出現多輪檢測陽性，其中三輪檢測中，三至八個樣本皆呈陽性，且涉及兩至四個租賃區。河域因此關閉，且需連續三輪檢測為陰性才可重新開放。"
+   "body": "美國維吉尼亞州的Little Wicomico Oyster Company公司生產的牡蠣，被確認與Salmonella感染病例有關。截至12月7日，共確認37名患者，其中9人為新確診個案。疾病控制中心指出，這些牡蠣來自Little Wicomico河或其下游流域，且已分銷至16個州，可能還擴及其他地區。當地農業部門在10月即發現與Salmonella Telelkebir病例相關的食用風險，並與牡蠣來源連結。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "受影響的牡蠣來自Little Wicomico河或其下游區域，由Little Wicomico Oyster Company（VA-1421-SP）於9月18日至10月8日間捕獲，並運送至16個州及華盛頓特區。美國疾控中心（CDC）與維吉尼亞州衛生部門確認，共55人感染，分布於19個州，其中5人住院。相關產品已全面召回，且檢測顯示部分樣本含多種沙門氏菌型別，包括Telelkebir、Newport、Hartford與Thompson。"
+   "body": "受影響的產品為來自Little Wicomico河或其下游流域的牡蠣，由維吉尼亞州的Little Wicomico Oyster Company（批號VA-1421-SP）生產。這些產品已分銷至加州、科羅拉多、康涅狄格、華盛頓特區、德拉瓦、佛羅里達、喬治亞、伊利諾伊、馬里蘭、密蘇里、北卡羅來納、新澤西、內華達、紐約、賓夕法尼亞、德克薩斯及維吉尼亞等16個州，並已由相關部門發出正式召回。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "公司供應的餐廳若曾採購此批次牡蠣，可能面臨食安風險與消費者投訴。由於產品被召回且產地關閉，相關供應鏈將中斷，需立即確認供應商來源與批次資訊，並檢視供餐單中是否涉及此類海產。此外，員工餐廳應評估替代品，並加強對食材來源的風險管理與追溯能力。"
+   "body": "若企業採購或供應此類海產，可能面臨員工健康風險與食品安全責任。相關餐廳與供應商需立即檢查供應清單，確認是否涉及該批牡蠣。若確有涉及，應立即中止使用並通知消費者與職安單位，以避免群體感染事件擴大，並配合官方進行溯源與追蹤。"
   }
  ],
  "facts": {
@@ -35,26 +32,23 @@
   ],
   "expiryDates": [],
   "testResults": [],
-  "locations": [
-   "維吉尼亞州",
-   "維吉尼亞州"
-  ]
+  "locations": []
  },
  "actions": [
   {
    "audience": "採購",
-   "title": "比對供應商來源",
-   "detail": "請比對所有海產供應商是否來自Little Wicomico Oyster Company，並確認其產品是否來自Little Wicomico河或其租賃區，特別是9月18日至10月8日間的批次。"
+   "title": "比對供應商清單",
+   "detail": "請比對所有海產供應商，確認是否有來自Little Wicomico Oyster Company（批號VA-1421-SP）的牡蠣供應。"
   },
   {
    "audience": "職安／員工",
-   "title": "查閱供餐單與食材紀錄",
-   "detail": "請檢視員工餐廳供餐單，確認是否有使用該品牌或產地的牡蠣，並確認是否涉及已召回批次。"
+   "title": "查閱近期餐食紀錄",
+   "detail": "請詢問餐廳部門，確認近期是否使用過該批號或產地的牡蠣作為餐點食材。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "確認替代品與備案",
-   "detail": "請與供應商確認是否有替代海產品，並建立應變備案，以避免未來類似事件造成供餐中斷。"
+   "title": "立即停用並通知",
+   "detail": "若發現相關產品，應立即中止使用，並通知職安單位與消費者，並配合官方追蹤。"
   }
  ]
 }

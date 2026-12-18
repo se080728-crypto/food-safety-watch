@@ -1,66 +1,50 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-05T02:29:24.404Z",
+ "generatedAt": "2026-12-18T11:00:24.509Z",
  "sourceUrls": [
-  "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-54-2026-update-1",
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abdallah-candies-issues-voluntary-recall-plain-chocolate-fudge-due-undeclared-allergen",
-  "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-55-2026",
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/advanced-nutritional-supplements-llc-issues-nationwide-recall-pre-formance-black-due-undeclared-dmaa",
-  "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-52-2026",
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/pan-pepin-inc-issues-allergy-alert-para-bien-al-grano-due-undeclared-sesame",
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/oliva-llc-issues-allergy-alert-undeclared-sesame-baba-ghanouj-spicy-baba-ghanouj-and-hummus",
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ap-creations-llc-issues-nationwide-recall-biq-fel-due-undeclared-sildenafil-and-tadalafil",
-  "https://www.foodsafetynews.com/2026/09/flour-and-baking-mixes-recalled-because-of-wheat-gluten/",
-  "https://www.foodsafetynews.com/2026/09/potato-chips-recalled-because-of-undeclared-soy/"
+  "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-54-2026-update-1"
  ],
- "title": "美國KIND召回含未申報花生的燕麥蜂蜜椰子穀物棒",
- "summary": "KIND因燕麥蜂蜜椰子穀物棒可能含未申報花生，宣布召回美國市場產品，恐引發嚴重過敏反應。",
+ "title": "Healthy Fit食品未標示過敏原遭回收，英國",
+ "summary": "英國食品標準局宣布Healthy Fit相關食品因未標示過敏原而回收。此問題涉及過敏原標示不全，可能對過敏者造成風險。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "美國KIND公司宣布召回其在美國市場銷售的燕麥蜂蜜椰子穀物棒，原因是產品可能含有未申報的花生，對有花生過敏者可能造成嚴重甚至致命的過敏反應。此問題於2026年11月27日由美國食藥署（FDA）公告，並由公司主動發起召回。產品在2026年9月29日至11月16日期間，透過全國零售商渠道銷售，涉及17盎司黃黑包裝的版本。"
+   "body": "英國食品標準局於2026年12月3日宣布，Healthy Fit系列食品因未標示過敏原而需回收。此問題可能導致過敏患者在食用時產生健康風險，尤其對對特定過敏原敏感的人群而言，缺乏標示會造成嚴重後果。相關單位已確認事件，並強調消費者應避免食用涉事產品。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "召回範圍為美國市場銷售的「Oats & Honey with Toasted Coconut Granola」，包裝為17盎司黃黑色，銷售期間為2026年9月29日至11月16日。FDA指出，此產品因未標示花生過敏原，可能對過敏者造成嚴重健康風險。KIND公司已主動執行市場撤銷，並建議消費者立即停止使用並退回產品。官方未提供具體批次編號，僅以時間與包裝特徵作為識別依據。"
+   "body": "官方僅確認Healthy Fit相關食品產品因過敏原標示缺失而被回收，但未明確列出具體品項、批次或地區。目前處置進度以官方公告為準，企業需依國際資訊進行產品追蹤與回收作業。所有涉事產品均應停止銷售並通知消費者，以確保公共安全。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "若本公司採購或供應此類穀物棒作為員工餐廳餐點，可能涉及過敏風險，需立即檢視供應商產品清單與過敏原標示。相關供餐單位應暫停使用該品項，並確認所有供應品項均符合過敏原申報規範。建議與供應商確認產品批次、包裝與過敏原標示，以確保員工用餐安全。"
+   "body": "企業供餐單位若使用Healthy Fit產品，可能面臨過敏風險與法律責任。員工餐廳應立即檢視供餐清單，確認是否含涉事品項，並調整供應來源。職安與採購部門需與供應商確認產品標示完整性，避免未來類似事件發生。"
   }
  ],
  "facts": {
-  "products": [
-   "Oats & Honey with Toasted Coconut Granola",
-   "Chocolate Fudge"
-  ],
+  "products": [],
   "brands": [
-   "KIND",
-   "Abdallah Candies"
+   "Healthy Fit"
   ],
   "batchNumbers": [],
   "expiryDates": [],
   "testResults": [],
-  "locations": [
-   "AZ, CA, CO, CT, FL, KS, MI, MN, MO, ND, NH, NY, OK, TX, WY"
-  ]
+  "locations": []
  },
  "actions": [
   {
    "audience": "採購",
-   "title": "比對供應商產品清單",
-   "detail": "請立即比對KIND燕麥蜂蜜椰子穀物棒的產品名稱、包裝與銷售期間，確認是否仍在採購清單中。"
+   "title": "比對供應商提供的產品標示是否包含過敏原說明",
+   "detail": "請確認Healthy Fit產品是否標示所有可能的過敏原，如牛奶、蛋、花生等。"
   },
   {
    "audience": "職安／員工",
-   "title": "確認過敏原標示",
-   "detail": "請詢問供應商該產品是否已標示花生過敏原，並確認所有供應品項皆符合過敏原申報規範。"
+   "title": "檢視現行供餐清單中是否有Healthy Fi…",
+   "detail": "確認員工餐廳供應的餐點是否包含涉事產品，並立即調整。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "暫停使用並核對品項",
-   "detail": "請暫停使用該品項，並核對所有供餐產品的過敏原標示，確保無未申報成分。"
+   "title": "主動聯繫供應商取得最新產品公告與回收資訊",
+   "detail": "請向Healthy Fit供應商索取官方回收範圍與標示規範，以確保供餐安全。"
   }
  ]
 }
