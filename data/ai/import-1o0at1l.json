@@ -1,0 +1,66 @@
+{
+ "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+ "generatedAt": "2026-12-18T14:34:46.114Z",
+ "sourceUrls": [
+  "https://www.foodsafetynews.com/2026/09/new-e-coli-outbreak-linked-to-raw-milk-cheese/",
+  "https://www.foodsafetynews.com/2026/10/raw-milk-cheese-recalled-after-testing-finds-e-coli/",
+  "https://www.foodsafetynews.com/2026/11/fda-reports-one-outbreak-has-ended-investigations-into-others-continue/"
+ ],
+ "title": "美國乳酪產品因大腸桿菌污染宣布回收",
+ "summary": "美國多州出現大腸桿菌感染事件，與Sierra Nevada Graziers生乳乳酪相關，多數患者曾食用該產品。FDA與CDC調查後確認產品受污染，已啟動召回。",
+ "sections": [
+  {
+   "heading": "事件經過",
+   "body": "美國食品與藥物管理局（FDA）與疾病控制與預防中心（CDC）調查發現，多起大腸桿菌O26:H11感染事件與Sierra Nevada Graziers生產的生乳乳酪有關。截至9月25日，共確認13名患者，其中8人需住院，3人出現腎臟衰竭症狀，年齡介於1至58歲，多數為5歲以下兒童。患者分布於加州、科羅拉多州、喬治亞州等九個州，症狀出現時間從7月7日至8月26日。九名受訪患者皆表示在生病前食用了該乳酪產品。"
+  },
+  {
+   "heading": "產品範圍與官方處置",
+   "body": "調查確認，Sierra Nevada Graziers生產的生乳製成的「raw medium cheddar cheese」產品被檢出含有與疫情相關的大腸桿菌。加州與密歇根州公衛部門分別從消費者家中取樣，檢測結果皆為陽性，且與疫情株相符或為不同變異株。此產品已納入該公司的召回範圍，不再販售。另一家Family Farmstead Dairy位於紐約州的生乳切達乳酪也因可能含有E. coli O157:H7而召回，產品分銷至紐約與新澤西州的零售商，包裝為透明塑料，標示有綠、紅、白三色。目前尚無相關病患或過敏反應報告。"
+  },
+  {
+   "heading": "對企業供餐的影響",
+   "body": "企業供餐單位若曾採購或供應該類生乳乳酪，需立即停止使用並檢視供應鏈。員工餐廳應全面檢查食材清單，避免使用來源不明或標示為「生乳製成」的乳酪產品。職安與食品安全人員應加強對食品來源的審核，並建立對生乳產品的風險警示機制，以防止類似事件重演。"
+  }
+ ],
+ "facts": {
+  "products": [
+   "Sierra Nevada Graziers grass-fed raw milk cheese",
+   "Sierra Nevada Graziers raw medium cheddar cheese"
+  ],
+  "brands": [
+   "Sierra Nevada Graziers",
+   "Family Farmstead Dairy"
+  ],
+  "batchNumbers": [],
+  "expiryDates": [],
+  "testResults": [],
+  "locations": [
+   "California",
+   "Colorado",
+   "Georgia",
+   "Kentucky",
+   "Michigan",
+   "Nevada",
+   "Oregon",
+   "Tennessee",
+   "Utah"
+  ]
+ },
+ "actions": [
+  {
+   "audience": "採購",
+   "title": "比對供應商提供的乳酪品項",
+   "detail": "確認是否含Sierra Nevada Graziers或Family Farmstead Dairy的生乳製品 重點查核產品標示與來源，避免採購受污染產品。"
+  },
+  {
+   "audience": "餐廳／團膳",
+   "title": "立即檢查現有食材清單，排除上述乳酪產品的使用",
+   "detail": "確認所有供餐食材中無相關生乳乳酪，並更新供應清單。"
+  },
+  {
+   "audience": "職安／員工",
+   "title": "詢問供應商是否已知相關召回資訊",
+   "detail": "並取得最新產品安全聲明 要求供應商提供產品檢驗報告與風險評估文件，以確保供餐安全。"
+  }
+ ]
+}

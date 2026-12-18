@@ -1,53 +1,57 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-03T08:39:06.253Z",
+ "generatedAt": "2026-12-18T14:30:12.179Z",
  "sourceUrls": [
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/saint-francis-apizza-llc-issues-voluntary-recall-its-frozen-pizzas-missing-sub-ingredients-label-soy",
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/whole-foods-market-issues-allergy-alert-undeclared-egg-cabricharme-cheese",
-  "https://www.foodsafetynews.com/2026/09/whole-foods-recalls-cheese-because-of-undeclared-eggs/"
+  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/saint-francis-apizza-llc-issues-voluntary-recall-its-frozen-pizzas-missing-sub-ingredients-label-soy"
  ],
- "title": "美國乳酪產品未標示過敏原遭召回，涉及Whole Foods與Saint Francis Apizza",
- "summary": "美國兩家企業因乳酪產品未標示過敏原宣布召回，涉及蛋白質與大豆過敏原，影響多州零售店與冷冻披薩產品。",
+ "title": "美國聖方濟披薩公司召回未標示大豆過敏原的冷凍披薩",
+ "summary": "美國聖方濟披薩公司因冷凍披薩未標示大豆過敏原，宣布 voluntarily 召回多款產品，涉及四種口味，銷售地區為俄亥俄州辛辛那提。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "美國聖方濟披薩公司（Saint Francis Apizza LLC）宣布 voluntarily 回收其多款冷冻披薩，原因是產品未標示大豆過敏原，可能對過敏者造成風險。同時間，Whole Foods Market 在德克薩斯州的門店也召回一款名為Fromagerie Coop de Mean Cabricharme的乳酪，因其中含蛋白質「蛋白質lysozyme」，且未在標籤上聲明，可能引發嚴重過敏反應。兩起事件皆由美國食品藥品管理局（FDA）公開公告，強調產品未經官方認可，僅作為資訊提供。"
+   "body": "美國聖方濟披薩公司（Saint Francis Apizza LLC）主動宣布召回其部分冷凍披薩產品，原因是產品標籤未標示大豆過敏原，違反了食品標示規範。該問題涉及四種口味：Pepperoni、Plain Cheese、Supreme 及 Mushroom and Onion。公司於2026年10月1日發布此公告，作為對消費者安全的負責舉措，並強調此為內部發現的標示錯誤，非產品品質或安全問題。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "Saint Francis Apizza LLC 回收的產品包括「Pepperoni」、「Plain Cheese」、「Supreme」及「Mushroom and Onion」等口味的冷冻披薩，銷售點涵蓋美國俄亥俄州辛辛那提地區。Whole Foods Market 回收的Fromagerie Coop de Mean Cabricharme乳酪，銷售於全美18家門店，分佈於亞利桑那、加州、康涅狄格、馬薩諸塞、新澤西、紐約及羅德島等州，產品以磅重形式出售，並以門店秤標籤標示。兩案皆由企業主動提出召回，並由FDA公告提醒消費者注意。"
+   "body": "召回範圍涵蓋所有在俄亥俄州辛辛那提地區銷售的冷凍披薩，包括Pepperoni、Plain Cheese、Supreme與Mushroom and Onion四種口味。該公司已主動下架並停止銷售相關產品，並透過FDA平台公開公告此事件，以確保消費者能獲取正確資訊。目前尚無官方確認產品存在實際健康風險，但因過敏原未標示，可能對過敏患者構成潛在風險。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "此兩起事件突顯供應鏈中過敏原標示不完整可能對員工餐廳與職安單位造成重大風險，尤其在提供乳酪或含蛋產品時，若未明確標示，可能引發過敏患者急性反應。企業應立即審查供應商產品標籤，確認所有過敏原是否完整列明，並加強對供餐食材的風險評估與稽核，以符合職業安全與食品安全法規要求。"
+   "body": "此事件可能影響企業採購部門對供應商的審核標準，特別是對過敏原標示的嚴謹性要求。員工餐廳若曾採購或供應該品牌產品，需立即檢視供應品項與標示完整性，並評估是否需暫停使用或調整供餐內容。職安單位亦應檢查相關過敏風險，並加強對員工過敏狀況的宣導與管理。"
   }
  ],
  "facts": {
-  "products": [],
+  "products": [
+   "Pepperoni",
+   "Plain Cheese",
+   "Supreme",
+   "Mushroom and Onion"
+  ],
   "brands": [
-   "Saint Francis Apizza LLC",
-   "Fromagerie Coop de Mean Cabricharme"
+   "Saint Francis Apizza LLC"
   ],
   "batchNumbers": [],
   "expiryDates": [],
   "testResults": [],
-  "locations": []
+  "locations": [
+   "Cincinnati, Ohio"
+  ]
  },
  "actions": [
   {
    "audience": "採購",
-   "title": "立即比對供應商產品標籤",
-   "detail": "確認所有過敏原（如大豆、蛋）是否完整標示，特別針對乳酪與披薩類產品， 需核對聖方濟披薩與Fromagerie Coop產品是否標示過敏原，並建立過敏原清單稽核機制。"
+   "title": "比對供應商產品標示",
+   "detail": "請確認所有冷凍披薩類產品是否標示所有潛在過敏原，特別是大豆、乳製品等，並核對是否與聖方濟披薩公司召回品項相符。"
   },
   {
    "audience": "職安／員工",
-   "title": "詢問供應商是否曾有類似未標示過敏原的產品",
-   "detail": "並確認現行供餐食材是否符合過敏原標示規範， 針對員工餐廳供應的乳酪與披薩，要求供應商提供完整標示文件，並進行風險評估。"
+   "title": "檢視過敏風險與供餐內容",
+   "detail": "請檢查當前供餐中是否有該品牌產品，並評估是否需調整供餐組合，以避免過敏風險。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "暫停使用所有未明確標示過敏原的乳酪與披薩產品",
-   "detail": "並建立臨時替代品清單， 在確認安全前，不得供應相關產品，並確保所有餐點標示清楚過敏原資訊。"
+   "title": "詢問供應商來源與批次",
+   "detail": "請向供應商確認產品是否屬於召回範圍，並索取產品標示與銷售地區資訊以作風險評估。"
   }
  ]
 }
