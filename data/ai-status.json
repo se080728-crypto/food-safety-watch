@@ -1,42 +1,62 @@
 {
- "runAt": "2026-12-19T00:25:34.594Z",
+ "runAt": "2026-12-19T02:33:00.725Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 3,
+ "pendingBefore": 5,
  "pendingAfter": 0,
- "written": 3,
+ "written": 5,
  "failed": 0,
- "minutes": 4.4,
- "averageSeconds": 87,
+ "minutes": 11.6,
+ "averageSeconds": 139,
  "items": [
   {
-   "id": "setn-news-1c3kjuy",
-   "seconds": 109,
+   "id": "yahoo-taiwan-news-fhp4l9",
+   "seconds": 159,
    "ok": true,
-   "title": "中聯油脂三度獲准復工，台中衛生局強調不等於立即上市",
-   "promptTokens": 735,
-   "outputTokens": 862,
-   "promptPerSecond": 40,
-   "outputPerSecond": 9.5
+   "title": "中聯油脂三度復工遭衛生局核准，苯駢芘超標事件後產出油品轉作非食用用途",
+   "promptTokens": 1144,
+   "outputTokens": 854,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.7
   },
   {
-   "id": "international-food-news-zh-x256h1",
-   "seconds": 83,
+   "id": "setn-news-o5uesr",
+   "seconds": 208,
    "ok": true,
-   "title": "英國 Asda 皺葉巴西里疑含金屬碎片啟動召回",
-   "promptTokens": 363,
-   "outputTokens": 717,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.7
+   "title": "越南鮮榴槤農藥超標2批被退運 日本草莓亦檢出禁藥",
+   "promptTokens": 1339,
+   "outputTokens": 1024,
+   "promptPerSecond": 23,
+   "outputPerSecond": 6.9
   },
   {
-   "id": "uk-fsa-alerts-z3bz7t",
-   "seconds": 69,
+   "id": "us-fda-food-recalls-16sq30c",
+   "seconds": 88,
    "ok": true,
-   "title": "英國阿斯達召回捲曲歐芹，疑含小金屬片",
-   "promptTokens": 148,
-   "outputTokens": 664,
-   "promptPerSecond": 38,
-   "outputPerSecond": 10.3
+   "title": "美國GoMacro公司回收含櫻桃核宏量棒，恐致窒息",
+   "promptTokens": 215,
+   "outputTokens": 684,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.6
+  },
+  {
+   "id": "uk-fsa-alerts-33g9ie",
+   "seconds": 95,
+   "ok": true,
+   "title": "英國Krispy Kreme因未申報牛奶召回餅乾與甜甜圈",
+   "promptTokens": 145,
+   "outputTokens": 783,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.8
+  },
+  {
+   "id": "us-fda-food-recalls-1nnssfs",
+   "seconds": 144,
+   "ok": true,
+   "title": "美國Amy's Kitchen與Rize of Hope乳製品因未標示牛奶過敏原回收",
+   "promptTokens": 561,
+   "outputTokens": 956,
+   "promptPerSecond": 23,
+   "outputPerSecond": 8
   }
  ]
 }

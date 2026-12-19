@@ -1,30 +1,31 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-18T23:46:57.353Z",
+ "generatedAt": "2026-12-19T02:33:00.725Z",
  "sourceUrls": [
   "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
   "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk",
-  "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-56-2026-update-1",
-  "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-62-2026"
+  "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-56-2026-update-1"
  ],
- "title": "美國Amy's Kitchen與Rize of Hope乳製品未標示牛奶過敏原召回",
- "summary": "美國兩家企業因產品未標示牛奶過敏原，宣布召回相關乳製品，可能引發嚴重過敏反應。涉事產品包括無麸質早餐豆腐捲與巧克力棒，銷售範圍涵蓋多個州。",
+ "title": "美國Amy's Kitchen與Rize of Hope乳製品因未標示牛奶過敏原回收",
+ "summary": "美國兩家企業因產品未標示牛奶過敏原，宣布召回相關乳製品，可能對過敏者造成嚴重反應。事件涉及多州銷售，且產品已直接銷售至消費者。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "美國FDA確認，Amy's Kitchen公司因其無麸質早餐豆腐捲產品可能含有未申報的牛奶成分，自2026年10月21日至12月14日間，產品已分銷至美國多個州。同時，South Prime Enterprises以Rize of Hope品牌銷售的巧克力棒也因未標示牛奶過敏原被召回，這些產品經由American Cash and Carry渠道及官網直接銷售給消費者。所有涉事產品均存在嚴重過敏風險，可能導致過敏者出現嚴重甚至危及生命的反應。"
+   "body": "美國食品藥品管理局（FDA）指出，Amy's Kitchen公司因其無乳過敏原標示的無麩質早餐豆腐捲包，宣布召回341件產品，批號為30I1626J，期間為2026年10月21日至12月14日。此外，南加州企業South Prime Enterprises以Rize of Hope品牌銷售的巧克力棒也因含未標示牛奶被召回，所有六批次產品均經由American Cash and Carry銷售，並直接透過網站銷售給消費者。兩起事件皆強調，對有乳製品過敏者可能引發嚴重甚至危及生命的過敏反應。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "Amy's Kitchen召回的產品為Gluten Free Breakfast Tofu Scramble Wraps，批次編號30I1626J，銷售區域涵蓋亞利桑那、加利福尼亞、馬里蘭、新澤西等14個州。Rize of Hope巧克力棒則涉及六個批次，透過線上銷售與零售點分銷。英國Pladis公司亦宣布召回乳製品，但未標示具體產品名稱或批次資訊。所有召回均因未申報牛奶過敏原，相關企業已主動通知消費者並下架產品。"
+   "body": "Amy's Kitchen召回的產品為Gluten Free Breakfast Tofu Scramble Wraps，批號30I1626J，銷售區域涵蓋美國多個州，包括亞利桑那、加州、馬里蘭、紐澤西、維吉尼亞等。Rize of Hope巧克力棒則涉及六個批次，銷售通路為American Cash and Carry及Rize of Hope官網。兩案皆由FDA公告，並強調消費者若對乳製品過敏應避免食用。Pladis公司於英國亦宣布類似召回，但具體產品與細節未明確說明。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "若企業員工餐廳或採購部門使用上述產品，可能對有牛奶過敏的員工構成健康風險。相關供應商若未明確標示過敏原，將違反食品安全規範。企業需立即檢視供應清單，確認是否涉及召回品項，並加強對供應商過敏原標示的審核，以確保供餐安全與員工健康。"
+   "body": "此類事件對企業採購與員工餐廳構成重大風險，尤其在供餐食材中若含未標示過敏原，可能引發過敏者嚴重反應，甚至法律責任。企業應立即檢視現有供應商產品標示完整性，並加強對過敏原標示的稽核。職安與餐廳單位需評估供餐品項是否涉及乳製品，並建立過敏原風險評估流程，以確保員工安全與合規。"
   }
  ],
  "facts": {
-  "products": [],
+  "products": [
+   "Pladis 乳製品"
+  ],
   "brands": [
    "Rize of Hope",
    "Pladis"
@@ -53,18 +54,18 @@
  "actions": [
   {
    "audience": "採購",
-   "title": "比對供應商品項",
-   "detail": "立即比對所有進貨清單，確認是否有Amy's Kitchen或Rize of Hope的相關產品，特別是含乳製品的加工品。"
+   "title": "比對供應商產品標示是否明確標註乳製品過敏原",
+   "detail": "特別針對Amy's Kitchen與Rize of Hope類似品項， 確認所有進口或本地供應品項是否符合過敏原標示規範，尤其檢視豆腐捲包與巧克力等高風險產品。"
   },
   {
    "audience": "職安／員工",
-   "title": "確認過敏原標示",
-   "detail": "詢問供應商是否所有產品皆明確標示牛奶過敏原，並要求提供過敏原聲明文件。"
+   "title": "詢問供應商是否所有乳製品均標示牛奶過敏原",
+   "detail": "並建立過敏原風險清單， 要求供應商提供完整過敏原成分表，並與現有供餐品項對照，排除潛在風險。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "檢視供餐清單",
-   "detail": "檢查當前供餐品項是否包含召回產品，若涉及應立即停用並更換替代品。"
+   "title": "暫停使用所有未標示牛奶過敏原的乳製品",
+   "detail": "並立即進行供餐品項風險評估， 檢視當前供餐品項是否涉及未標示過敏原，必要時調整供餐內容，確保符合食品安全與員工健康需求。"
   }
  ]
 }
