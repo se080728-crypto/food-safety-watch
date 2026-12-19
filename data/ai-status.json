@@ -1,42 +1,42 @@
 {
- "runAt": "2026-12-18T23:48:30.249Z",
+ "runAt": "2026-12-19T00:25:34.594Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
  "pendingBefore": 3,
  "pendingAfter": 0,
  "written": 3,
  "failed": 0,
- "minutes": 4.3,
+ "minutes": 4.4,
  "averageSeconds": 87,
  "items": [
   {
-   "id": "canada-cfia-recalls-1l4muyz",
-   "seconds": 61,
+   "id": "setn-news-1c3kjuy",
+   "seconds": 109,
    "ok": true,
-   "title": "加拿大召回未標示芝麻的食品產品",
-   "promptTokens": 370,
-   "outputTokens": 537,
-   "promptPerSecond": 42,
-   "outputPerSecond": 10.3
+   "title": "中聯油脂三度獲准復工，台中衛生局強調不等於立即上市",
+   "promptTokens": 735,
+   "outputTokens": 862,
+   "promptPerSecond": 40,
+   "outputPerSecond": 9.5
   },
   {
-   "id": "us-fda-food-recalls-1nnssfs",
-   "seconds": 107,
+   "id": "international-food-news-zh-x256h1",
+   "seconds": 83,
    "ok": true,
-   "title": "美國Amy's Kitchen與Rize of Hope乳製品未標示牛奶過敏原召回",
-   "promptTokens": 561,
-   "outputTokens": 828,
-   "promptPerSecond": 38,
-   "outputPerSecond": 9
+   "title": "英國 Asda 皺葉巴西里疑含金屬碎片啟動召回",
+   "promptTokens": 363,
+   "outputTokens": 717,
+   "promptPerSecond": 39,
+   "outputPerSecond": 9.7
   },
   {
    "id": "uk-fsa-alerts-z3bz7t",
-   "seconds": 93,
+   "seconds": 69,
    "ok": true,
-   "title": "Asda 皺葉巴西里因含金屬碎片宣布召回",
-   "promptTokens": 483,
-   "outputTokens": 736,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.2
+   "title": "英國阿斯達召回捲曲歐芹，疑含小金屬片",
+   "promptTokens": 148,
+   "outputTokens": 664,
+   "promptPerSecond": 38,
+   "outputPerSecond": 10.3
   }
  ]
 }
