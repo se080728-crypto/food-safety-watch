@@ -1,62 +1,52 @@
 {
- "runAt": "2026-12-19T02:33:00.725Z",
+ "runAt": "2026-12-19T04:28:10.847Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 5,
+ "pendingBefore": 4,
  "pendingAfter": 0,
- "written": 5,
+ "written": 4,
  "failed": 0,
- "minutes": 11.6,
- "averageSeconds": 139,
+ "minutes": 7,
+ "averageSeconds": 106,
  "items": [
   {
-   "id": "yahoo-taiwan-news-fhp4l9",
-   "seconds": 159,
+   "id": "udn-news-33u3h9",
+   "seconds": 124,
    "ok": true,
-   "title": "中聯油脂三度復工遭衛生局核准，苯駢芘超標事件後產出油品轉作非食用用途",
-   "promptTokens": 1144,
-   "outputTokens": 854,
-   "promptPerSecond": 24,
+   "title": "南投鳥嘴潭上游餐飲業油脂汙染風險警示",
+   "promptTokens": 656,
+   "outputTokens": 753,
+   "promptPerSecond": 25,
    "outputPerSecond": 7.7
   },
   {
-   "id": "setn-news-o5uesr",
-   "seconds": 208,
+   "id": "canada-cfia-recalls-x8x1z3",
+   "seconds": 128,
    "ok": true,
-   "title": "越南鮮榴槤農藥超標2批被退運 日本草莓亦檢出禁藥",
-   "promptTokens": 1339,
-   "outputTokens": 1024,
-   "promptPerSecond": 23,
-   "outputPerSecond": 6.9
-  },
-  {
-   "id": "us-fda-food-recalls-16sq30c",
-   "seconds": 88,
-   "ok": true,
-   "title": "美國GoMacro公司回收含櫻桃核宏量棒，恐致窒息",
-   "promptTokens": 215,
-   "outputTokens": 684,
+   "title": "美國乳製品未標示牛奶過敏原遭回收",
+   "promptTokens": 524,
+   "outputTokens": 825,
    "promptPerSecond": 24,
-   "outputPerSecond": 8.6
+   "outputPerSecond": 7.8
   },
   {
-   "id": "uk-fsa-alerts-33g9ie",
-   "seconds": 95,
+   "id": "canada-cfia-recalls-19r8tyg",
+   "seconds": 58,
    "ok": true,
-   "title": "英國Krispy Kreme因未申報牛奶召回餅乾與甜甜圈",
-   "promptTokens": 145,
-   "outputTokens": 783,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.8
-  },
-  {
-   "id": "us-fda-food-recalls-1nnssfs",
-   "seconds": 144,
-   "ok": true,
-   "title": "美國Amy's Kitchen與Rize of Hope乳製品因未標示牛奶過敏原回收",
-   "promptTokens": 561,
-   "outputTokens": 956,
+   "title": "加拿大召回含未標示花生的食品產品",
+   "promptTokens": 77,
+   "outputTokens": 485,
    "promptPerSecond": 23,
-   "outputPerSecond": 8
+   "outputPerSecond": 8.9
+  },
+  {
+   "id": "uk-fsa-alerts-z3bz7t",
+   "seconds": 112,
+   "ok": true,
+   "title": "Asda 皺葉巴西里因含金屬碎片宣布召回",
+   "promptTokens": 483,
+   "outputTokens": 721,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.9
   }
  ]
 }
