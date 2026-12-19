@@ -1,52 +1,52 @@
 {
- "runAt": "2026-12-19T16:29:13.503Z",
+ "runAt": "2026-12-19T17:14:20.442Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
  "pendingBefore": 4,
  "pendingAfter": 0,
  "written": 4,
  "failed": 0,
- "minutes": 7.5,
- "averageSeconds": 113,
+ "minutes": 5.7,
+ "averageSeconds": 86,
  "items": [
   {
-   "id": "setn-news-1r8sknr",
-   "seconds": 133,
+   "id": "food-safety-news-15r7cem",
+   "seconds": 86,
    "ok": true,
-   "title": "日本高劑量B群補充錠維生素B6超標致神經損傷 台灣民眾使用風險",
-   "promptTokens": 721,
-   "outputTokens": 789,
-   "promptPerSecond": 83,
-   "outputPerSecond": 6.3
-  },
-  {
-   "id": "uk-fsa-alerts-zspa5t",
-   "seconds": 90,
-   "ok": true,
-   "title": "Pladis 英國召回多種零食產品 因未申報牛奶",
-   "promptTokens": 128,
-   "outputTokens": 631,
-   "promptPerSecond": 79,
-   "outputPerSecond": 7.2
+   "title": "美國FDA揭露墨西哥Taylor Farms讓達菜場地違規，引發多項召回",
+   "promptTokens": 603,
+   "outputTokens": 655,
+   "promptPerSecond": 41,
+   "outputPerSecond": 9.2
   },
   {
    "id": "canada-cfia-recalls-x8x1z3",
-   "seconds": 143,
+   "seconds": 85,
    "ok": true,
-   "title": "美國乳製品未標示牛奶過敏原遭召回，涉Amy's Kitchen與Rize of Hope產品",
-   "promptTokens": 524,
-   "outputTokens": 835,
-   "promptPerSecond": 78,
-   "outputPerSecond": 6.2
+   "title": "加拿大Estado Végétal與英國Krispy Kreme因未申報牛奶召回番茄乾與羅勒、餅乾及甜甜圈",
+   "promptTokens": 260,
+   "outputTokens": 726,
+   "promptPerSecond": 38,
+   "outputPerSecond": 9.3
   },
   {
-   "id": "uk-fsa-alerts-33g9ie",
-   "seconds": 87,
+   "id": "us-fda-food-recalls-1nnssfs",
+   "seconds": 98,
    "ok": true,
-   "title": "英國Krispy Kreme因未申報牛奶召回餅乾與甜甜圈",
-   "promptTokens": 131,
-   "outputTokens": 608,
-   "promptPerSecond": 69,
-   "outputPerSecond": 7.2
+   "title": "Amy's Kitchen 回收含未申報牛奶無麩質豆腐炒卷",
+   "promptTokens": 247,
+   "outputTokens": 828,
+   "promptPerSecond": 39,
+   "outputPerSecond": 9.1
+  },
+  {
+   "id": "us-fda-food-recalls-1g6ixfz",
+   "seconds": 73,
+   "ok": true,
+   "title": "美國Rize of Hope巧克力棒召回，含未申報牛奶",
+   "promptTokens": 173,
+   "outputTokens": 640,
+   "promptPerSecond": 38,
+   "outputPerSecond": 9.4
   }
  ]
 }
