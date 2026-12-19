@@ -1,62 +1,42 @@
 {
- "runAt": "2026-12-19T08:33:53.457Z",
+ "runAt": "2026-12-19T12:19:27.808Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 5,
+ "pendingBefore": 3,
  "pendingAfter": 0,
- "written": 5,
+ "written": 3,
  "failed": 0,
- "minutes": 12.6,
- "averageSeconds": 152,
+ "minutes": 5.8,
+ "averageSeconds": 116,
  "items": [
   {
-   "id": "international-food-news-zh-1lbpafs",
-   "seconds": 135,
+   "id": "setn-news-1u3fjxj",
+   "seconds": 147,
    "ok": true,
-   "title": "哈爾濱瀕死病豬非法屠宰銷售事件",
-   "promptTokens": 782,
-   "outputTokens": 777,
-   "promptPerSecond": 30,
-   "outputPerSecond": 7.2
+   "title": "高雄劉家豆漿批發店油條掉地再炸引食安爭議",
+   "promptTokens": 942,
+   "outputTokens": 758,
+   "promptPerSecond": 39,
+   "outputPerSecond": 6.2
   },
   {
-   "id": "international-food-news-zh-g16bic",
-   "seconds": 220,
+   "id": "international-food-news-zh-x256h1",
+   "seconds": 120,
    "ok": true,
-   "title": "生理食鹽水無菌瑕疵致美國FDA一級召回近17.5萬組醫療套組",
-   "promptTokens": 1651,
-   "outputTokens": 883,
-   "promptPerSecond": 27,
-   "outputPerSecond": 5.7
-  },
-  {
-   "id": "international-food-news-zh-buvctw",
-   "seconds": 128,
-   "ok": true,
-   "title": "十尾鮮南京萬谷慧店遭批帶狗進餐區 永久關店",
-   "promptTokens": 528,
-   "outputTokens": 791,
-   "promptPerSecond": 29,
-   "outputPerSecond": 7.2
-  },
-  {
-   "id": "international-food-news-zh-1x4atv2",
-   "seconds": 159,
-   "ok": true,
-   "title": "甄沾記椰子味雪糕大腸菌群超標 香港食安中心籲停售",
-   "promptTokens": 955,
-   "outputTokens": 822,
-   "promptPerSecond": 29,
-   "outputPerSecond": 6.7
+   "title": "英國 Asda 皺葉巴西里疑含金屬碎片啟動召回",
+   "promptTokens": 363,
+   "outputTokens": 740,
+   "promptPerSecond": 39,
+   "outputPerSecond": 6.8
   },
   {
    "id": "uk-fsa-alerts-z3bz7t",
-   "seconds": 116,
+   "seconds": 82,
    "ok": true,
-   "title": "Asda 皺葉巴西里因含金屬碎片宣布召回",
-   "promptTokens": 483,
-   "outputTokens": 740,
-   "promptPerSecond": 29,
-   "outputPerSecond": 7.4
+   "title": "英國阿斯達召回捲曲歐芹，疑含小金屬片",
+   "promptTokens": 148,
+   "outputTokens": 583,
+   "promptPerSecond": 38,
+   "outputPerSecond": 7.5
   }
  ]
 }
