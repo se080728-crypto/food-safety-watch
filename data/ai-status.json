@@ -1,102 +1,42 @@
 {
- "runAt": "2026-12-19T05:32:48.847Z",
+ "runAt": "2026-12-19T06:28:00.732Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 9,
+ "pendingBefore": 3,
  "pendingAfter": 0,
- "written": 9,
+ "written": 3,
  "failed": 0,
- "minutes": 15.9,
- "averageSeconds": 106,
+ "minutes": 6.5,
+ "averageSeconds": 129,
  "items": [
   {
-   "id": "uk-fsa-alerts-zspa5t",
-   "seconds": 85,
+   "id": "tvbs-news-1a7lcwt",
+   "seconds": 126,
    "ok": true,
-   "title": "Pladis 英國召回多種零食因未申報牛奶",
-   "promptTokens": 399,
-   "outputTokens": 586,
-   "promptPerSecond": 87,
-   "outputPerSecond": 7.3
+   "title": "生食淡水魚感染中華肝吸蟲 馬偕醫院提醒台灣民眾",
+   "promptTokens": 636,
+   "outputTokens": 773,
+   "promptPerSecond": 85,
+   "outputPerSecond": 6.5
   },
   {
-   "id": "international-food-news-zh-1idpq2s",
-   "seconds": 132,
+   "id": "international-food-news-zh-39oy6f",
+   "seconds": 117,
    "ok": true,
-   "title": "美國海淘蔬菜罐頭因外包裝漏標過敏原遭召回",
-   "promptTokens": 437,
-   "outputTokens": 802,
-   "promptPerSecond": 80,
-   "outputPerSecond": 6.3
+   "title": "Huons生理食鹽水無菌瑕疵引美國一級召回",
+   "promptTokens": 486,
+   "outputTokens": 705,
+   "promptPerSecond": 76,
+   "outputPerSecond": 6.4
   },
   {
    "id": "canada-cfia-recalls-x8x1z3",
-   "seconds": 82,
+   "seconds": 145,
    "ok": true,
-   "title": "加拿大乳製品未標示牛奶過敏原遭回收",
-   "promptTokens": 97,
-   "outputTokens": 581,
-   "promptPerSecond": 65,
-   "outputPerSecond": 7.2
-  },
-  {
-   "id": "international-food-news-zh-1x4atv2",
-   "seconds": 152,
-   "ok": true,
-   "title": "甄沾記椰子味雪糕大腸菌群超標 香港食安中心籲停售",
-   "promptTokens": 955,
-   "outputTokens": 760,
-   "promptPerSecond": 73,
-   "outputPerSecond": 5.5
-  },
-  {
-   "id": "uk-fsa-alerts-33g9ie",
-   "seconds": 99,
-   "ok": true,
-   "title": "英國Krispy Kreme因未申報牛奶召回餅乾與甜甜圈",
-   "promptTokens": 131,
-   "outputTokens": 693,
-   "promptPerSecond": 67,
-   "outputPerSecond": 7.1
-  },
-  {
-   "id": "us-fda-food-recalls-1nnssfs",
-   "seconds": 108,
-   "ok": true,
-   "title": "Amy's Kitchen 无麸质豆腐炒卷含未申报牛奶 回收",
-   "promptTokens": 247,
-   "outputTokens": 732,
-   "promptPerSecond": 79,
-   "outputPerSecond": 7
-  },
-  {
-   "id": "international-food-news-zh-x256h1",
-   "seconds": 124,
-   "ok": true,
-   "title": "英國 Asda 皺葉巴西里疑含金屬碎片啟動召回",
-   "promptTokens": 363,
-   "outputTokens": 787,
-   "promptPerSecond": 78,
-   "outputPerSecond": 6.6
-  },
-  {
-   "id": "us-fda-food-recalls-1g6ixfz",
-   "seconds": 86,
-   "ok": true,
-   "title": "美國Rize of Hope巧克力棒召回，含未申報牛奶",
-   "promptTokens": 195,
-   "outputTokens": 589,
-   "promptPerSecond": 73,
-   "outputPerSecond": 7.1
-  },
-  {
-   "id": "uk-fsa-alerts-z3bz7t",
-   "seconds": 88,
-   "ok": true,
-   "title": "英國阿斯達召回捲曲歐芹，疑含小金屬片",
-   "promptTokens": 134,
-   "outputTokens": 614,
-   "promptPerSecond": 68,
-   "outputPerSecond": 7.1
+   "title": "加拿大與美國乳製品因未標示牛奶過敏原遭回收",
+   "promptTokens": 524,
+   "outputTokens": 847,
+   "promptPerSecond": 76,
+   "outputPerSecond": 6.1
   }
  ]
 }
