@@ -1,22 +1,62 @@
 {
- "runAt": "2026-12-19T21:24:33.433Z",
+ "runAt": "2026-12-19T22:25:46.404Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 1,
+ "pendingBefore": 5,
  "pendingAfter": 0,
- "written": 1,
+ "written": 5,
  "failed": 0,
- "minutes": 2.4,
- "averageSeconds": 142,
+ "minutes": 4.6,
+ "averageSeconds": 55,
  "items": [
   {
-   "id": "uk-fsa-alerts-z3bz7t",
-   "seconds": 142,
+   "id": "uk-fsa-alerts-zspa5t",
+   "seconds": 48,
    "ok": true,
-   "title": "Asda 皺葉巴西里因含金屬碎片宣布召回",
-   "promptTokens": 754,
-   "outputTokens": 783,
-   "promptPerSecond": 38,
-   "outputPerSecond": 6.4
+   "title": "Pladis 英國召回多種零食產品 因未申報牛奶",
+   "promptTokens": 399,
+   "outputTokens": 603,
+   "promptPerSecond": 81,
+   "outputPerSecond": 13.9
+  },
+  {
+   "id": "canada-cfia-recalls-x8x1z3",
+   "seconds": 67,
+   "ok": true,
+   "title": "美國乳製品未標示牛奶過敏原遭回收，涉及Amy's Kitchen與Rize of Hope產品",
+   "promptTokens": 524,
+   "outputTokens": 764,
+   "promptPerSecond": 75,
+   "outputPerSecond": 12.8
+  },
+  {
+   "id": "uk-fsa-alerts-33g9ie",
+   "seconds": 46,
+   "ok": true,
+   "title": "英國Krispy Kreme因未申報牛奶召回餅乾與甜甜圈",
+   "promptTokens": 131,
+   "outputTokens": 617,
+   "promptPerSecond": 71,
+   "outputPerSecond": 13.9
+  },
+  {
+   "id": "international-food-news-zh-x256h1",
+   "seconds": 67,
+   "ok": true,
+   "title": "英國 Asda 皺葉巴西里疑含金屬碎片啟動召回",
+   "promptTokens": 363,
+   "outputTokens": 807,
+   "promptPerSecond": 75,
+   "outputPerSecond": 13.1
+  },
+  {
+   "id": "uk-fsa-alerts-z3bz7t",
+   "seconds": 49,
+   "ok": true,
+   "title": "英國阿斯達召回捲曲歐芹，疑含小金屬片",
+   "promptTokens": 134,
+   "outputTokens": 650,
+   "promptPerSecond": 72,
+   "outputPerSecond": 13.7
   }
  ]
 }
