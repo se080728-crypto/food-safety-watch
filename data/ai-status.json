@@ -1,62 +1,32 @@
 {
- "runAt": "2026-12-20T22:26:49.093Z",
+ "runAt": "2026-12-20T23:39:09.981Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 5,
+ "pendingBefore": 2,
  "pendingAfter": 0,
- "written": 5,
+ "written": 2,
  "failed": 0,
- "minutes": 5.6,
- "averageSeconds": 68,
+ "minutes": 2.6,
+ "averageSeconds": 77,
  "items": [
   {
-   "id": "international-food-news-zh-1n92tqi",
-   "seconds": 63,
-   "ok": true,
-   "title": "香港聚餐期間腸胃炎風險警示：醫生提醒食物未煮熟或存放過久致中毒",
-   "promptTokens": 684,
-   "outputTokens": 668,
-   "promptPerSecond": 68,
-   "outputPerSecond": 12.7
-  },
-  {
    "id": "canada-cfia-recalls-x8x1z3",
-   "seconds": 66,
-   "ok": true,
-   "title": "加拿大乳製品未標示牛奶過敏原宣布回收",
-   "promptTokens": 420,
-   "outputTokens": 733,
-   "promptPerSecond": 76,
-   "outputPerSecond": 12.6
-  },
-  {
-   "id": "uk-fsa-alerts-33g9ie",
-   "seconds": 50,
-   "ok": true,
-   "title": "英國Krispy Kreme因未申報牛奶召回餅乾與甜甜圈",
-   "promptTokens": 145,
-   "outputTokens": 641,
-   "promptPerSecond": 73,
-   "outputPerSecond": 13.5
-  },
-  {
-   "id": "hong-kong-cfs-food-alerts-1nxsja",
    "seconds": 87,
    "ok": true,
-   "title": "甄沾記椰子味雪糕大腸菌群超標 香港食安中心呼籲停售停食",
-   "promptTokens": 1046,
-   "outputTokens": 787,
-   "promptPerSecond": 71,
-   "outputPerSecond": 11.2
+   "title": "美國乳製品未標示牛奶過敏原遭回收",
+   "promptTokens": 795,
+   "outputTokens": 896,
+   "promptPerSecond": 74,
+   "outputPerSecond": 11.8
   },
   {
-   "id": "us-fda-food-recalls-1nnssfs",
-   "seconds": 73,
+   "id": "uk-fsa-alerts-z3bz7t",
+   "seconds": 67,
    "ok": true,
-   "title": "Amy's Kitchen無麩質豆腐炒卷因含未申報牛奶召回",
-   "promptTokens": 247,
-   "outputTokens": 886,
-   "promptPerSecond": 75,
-   "outputPerSecond": 12.8
+   "title": "Asda 皺葉巴西里因混入金屬碎片啟動召回",
+   "promptTokens": 483,
+   "outputTokens": 712,
+   "promptPerSecond": 70,
+   "outputPerSecond": 11.9
   }
  ]
 }
