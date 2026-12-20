@@ -1,22 +1,42 @@
 {
- "runAt": "2026-12-20T10:22:39.520Z",
+ "runAt": "2026-12-20T12:26:26.036Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 1,
+ "pendingBefore": 3,
  "pendingAfter": 0,
- "written": 1,
+ "written": 3,
  "failed": 0,
- "minutes": 1.4,
- "averageSeconds": 85,
+ "minutes": 5.3,
+ "averageSeconds": 105,
  "items": [
   {
-   "id": "cti-news-fyabuh",
-   "seconds": 85,
+   "id": "uk-fsa-alerts-zspa5t",
+   "seconds": 84,
    "ok": true,
-   "title": "台灣優格姐姐因食用過期科學麵掛急診",
-   "promptTokens": 650,
-   "outputTokens": 647,
-   "promptPerSecond": 40,
-   "outputPerSecond": 9.5
+   "title": "Pladis 英國召回多種零食因未申報牛奶",
+   "promptTokens": 399,
+   "outputTokens": 617,
+   "promptPerSecond": 24,
+   "outputPerSecond": 9.1
+  },
+  {
+   "id": "canada-cfia-recalls-x8x1z3",
+   "seconds": 105,
+   "ok": true,
+   "title": "加拿大Estado Végétal與英國Krispy Kreme因未申報牛奶召回番茄乾與羅勒、餅乾及甜甜圈",
+   "promptTokens": 260,
+   "outputTokens": 792,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.5
+  },
+  {
+   "id": "us-fda-food-recalls-1nnssfs",
+   "seconds": 126,
+   "ok": true,
+   "title": "美國Amy’s Kitchen與Rize of Hope乳製品因未標示牛奶過敏原回收",
+   "promptTokens": 426,
+   "outputTokens": 884,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.2
   }
  ]
 }

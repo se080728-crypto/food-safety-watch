@@ -1,50 +1,68 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-19T17:13:07.365Z",
+ "generatedAt": "2026-12-20T12:26:26.035Z",
  "sourceUrls": [
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk"
+  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
+  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk"
  ],
- "title": "Amy's Kitchen 回收含未申報牛奶無麩質豆腐炒卷",
- "summary": "美國食品藥物管理局宣布Amy's Kitchen召回一批含未申報牛奶的無麩質早餐豆腐炒卷，可能對乳製品過敏者造成嚴重反應。",
+ "title": "美國Amy’s Kitchen與Rize of Hope乳製品因未標示牛奶過敏原回收",
+ "summary": "美國兩家企業因產品未標示牛奶過敏原，宣布回收相關批次乳製品，可能引發嚴重過敏反應。消費者若對牛奶過敏，應避免食用並立即停止使用。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "美國食品藥物管理局（FDA）宣布，Amy's Kitchen公司因產品可能含有未申報的牛奶，召回一批無麩質早餐豆腐炒卷。該產品批次編號為30I1626J，生產時間範圍為2026年10月21日至12月14日。FDA指出，對乳製品過敏者若食用此產品，可能引發嚴重不良反應。此事件為公司主動公告，FDA僅提供資訊並未表態支持或反對該產品。"
+   "body": "美國食品藥物管理局（FDA）指出，Amy’s Kitchen公司因其無奶過敏原標示的無麩質早餐豆腐捲餅（Gluten Free Breakfast Tofu Scramble Wraps）被召回，批次編號為30I1626J，可能含有未申報的牛奶成分。同樣地，南加州的Rize of Hope品牌巧克力棒也因未標示牛奶成分，被召回，相關批次已透過美國Cash and Carry通路及官網直接銷售給消費者。FDA強調，對牛奶過敏者若食用此類產品，可能引發嚴重甚至危及生命的過敏反應。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "召回範圍為341個批次的Amy's Kitchen品牌無麩質早餐豆腐炒卷（Gluten Free Breakfast Tofu Scramble Wraps），批次編號為30I1626J。產品在2026年10月21日至12月14日期間，可能分發至美國多個州，包括亞利桑那、加利福尼亞、德拉瓦、華盛頓特區、夏威夷、馬里蘭、新澤西、內華達、北卡羅來納、賓夕法尼亞、猶他、維吉尼亞及西維吉尼亞。FDA已將此資訊公開，並建議相關消費者停止食用並聯繫公司獲取進一步處理方式。"
+   "body": "Amy’s Kitchen召回的產品為341件批次編號30I1626J的無麩質早餐豆腐捲餅，銷售期間為2026年10月21日至12月14日，分銷至美國多州，包括加州、德克薩斯、華盛頓、維吉尼亞等地。Rize of Hope則召回六個批次的巧克力棒，所有批次均經由美國Cash and Carry通路及官網直接銷售。兩家公司已主動通知消費者並啟動回收程序，FDA亦將此資訊公開以提醒高風險族群。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "若企業採購此產品作為員工餐或供餐用途，可能涉及風險，特別是對乳製品過敏的員工。建議相關單位立即核對供應商提供的產品批次與資訊，並確認是否在召回範圍內。若確有使用，應立即停止供應並通知受餐員工，以避免過敏反應風險，同時建議加強供應鏈產品資訊審核與過敏原標示的稽核。"
+   "body": "此事件提醒企業供餐單位需嚴謹審核供應商產品標示，特別是過敏原資訊是否完整。若公司員工或用餐者有牛奶過敏史，則應避免使用相關產品，並建立過敏原清單查核機制。同時，供餐單位應加強與供應商溝通，確保所有食材均符合過敏原標示規範，以降低潛在健康風險與法律責任。"
   }
  ],
  "facts": {
   "products": [],
-  "brands": [],
+  "brands": [
+   "Amy’s Kitchen",
+   "Rize of Hope"
+  ],
   "batchNumbers": [
    "30I1626J"
   ],
   "expiryDates": [],
   "testResults": [],
-  "locations": []
+  "locations": [
+   "Arizona",
+   "California",
+   "Delaware",
+   "District of Columbia",
+   "Hawaii",
+   "Maryland",
+   "New Jersey",
+   "Nevada",
+   "North Carolina",
+   "Pennsylvania",
+   "Utah",
+   "Virginia",
+   "West Virginia"
+  ]
  },
  "actions": [
   {
    "audience": "採購",
-   "title": "比對供應商提供的批次編號與產品資訊",
-   "detail": "請比對所有Amy's Kitchen無麩質豆腐炒卷的批次編號是否為30I1626J，並確認該批號是否在召回期間內。"
+   "title": "立即比對供應商產品標示",
+   "detail": "請比對所有進口乳製品與植物基產品的過敏原標示，特別是牛奶是否明確標示，並確認批次與產地是否與召回資訊相符。"
   },
   {
    "audience": "職安／員工",
-   "title": "確認員工過敏狀況與供餐內容",
-   "detail": "請詢問員工是否有乳製品過敏，並檢查供餐中是否使用該產品。"
+   "title": "確認員工過敏狀況",
+   "detail": "請詢問員工是否有牛奶過敏史，並建立過敏原清單，以避免在供餐中使用相關產品。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "立即停止使用並檢視供餐清單",
-   "detail": "若已使用該產品，應立即中止供應，並檢視其他供餐品項是否涉及相同風險。"
+   "title": "要求供應商提供完整過敏原聲明",
+   "detail": "在未來採購中，要求供應商提供每批次產品的過敏原完整聲明，並確認是否包含牛奶成分。"
   }
  ]
 }
