@@ -1,82 +1,32 @@
 {
- "runAt": "2026-12-20T04:31:14.445Z",
+ "runAt": "2026-12-20T06:23:17.382Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 7,
+ "pendingBefore": 2,
  "pendingAfter": 0,
- "written": 7,
+ "written": 2,
  "failed": 0,
- "minutes": 10.1,
- "averageSeconds": 87,
+ "minutes": 2.1,
+ "averageSeconds": 63,
  "items": [
   {
-   "id": "setn-news-1hpgvqj",
-   "seconds": 74,
+   "id": "tvbs-news-1h327rj",
+   "seconds": 62,
    "ok": true,
-   "title": "過期科學麵引發腹痛 台灣優格姐姐送醫",
-   "promptTokens": 568,
-   "outputTokens": 796,
-   "promptPerSecond": 72,
-   "outputPerSecond": 12.2
+   "title": "過期科學麵引發腹痛吐瀉 優格姐姐自述食用後急診",
+   "promptTokens": 672,
+   "outputTokens": 683,
+   "promptPerSecond": 78,
+   "outputPerSecond": 12.9
   },
   {
-   "id": "tvbs-news-zglpzg",
-   "seconds": 67,
+   "id": "uk-fsa-alerts-z3bz7t",
+   "seconds": 64,
    "ok": true,
-   "title": "台北市檢出早安香禾蛋林可黴素超標，樂家康已下架",
-   "promptTokens": 444,
+   "title": "Asda 皺葉巴西里因混入金屬碎片宣布召回",
+   "promptTokens": 483,
    "outputTokens": 726,
-   "promptPerSecond": 71,
-   "outputPerSecond": 12.3
-  },
-  {
-   "id": "tvbs-news-isgd8t",
-   "seconds": 56,
-   "ok": true,
-   "title": "台灣耳道發霉現象引發耳黴菌病關注",
-   "promptTokens": 449,
-   "outputTokens": 622,
-   "promptPerSecond": 72,
-   "outputPerSecond": 12.5
-  },
-  {
-   "id": "tfda-county-health-news-16fse7v",
-   "seconds": 124,
-   "ok": true,
-   "title": "高雄湯圓及枸杞農藥超標 4件不合格食品已下架",
-   "promptTokens": 1687,
-   "outputTokens": 942,
-   "promptPerSecond": 66,
-   "outputPerSecond": 9.8
-  },
-  {
-   "id": "tvbs-news-1wrk33c",
-   "seconds": 99,
-   "ok": true,
-   "title": "台北市抽驗雞蛋林可黴素超標，源於台南台美畜牧場官田場",
-   "promptTokens": 1275,
-   "outputTokens": 821,
-   "promptPerSecond": 66,
-   "outputPerSecond": 10.5
-  },
-  {
-   "id": "tvbs-news-4cb9mx",
-   "seconds": 93,
-   "ok": true,
-   "title": "台北遠東香格里拉吃到飽旭蟹鎘超標1.8倍被下架",
-   "promptTokens": 1141,
-   "outputTokens": 808,
-   "promptPerSecond": 69,
-   "outputPerSecond": 10.6
-  },
-  {
-   "id": "international-food-news-zh-1x4atv2",
-   "seconds": 94,
-   "ok": true,
-   "title": "甄沾記椰子味雪糕大腸菌群超標 香港食安中心籲停售",
-   "promptTokens": 955,
-   "outputTokens": 845,
-   "promptPerSecond": 69,
-   "outputPerSecond": 10.8
+   "promptPerSecond": 73,
+   "outputPerSecond": 12.7
   }
  ]
 }
