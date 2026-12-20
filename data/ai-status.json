@@ -1,21 +1,71 @@
 {
- "runAt": "2026-12-20T14:24:03.670Z",
+ "runAt": "2026-12-20T16:32:58.583Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 1,
+ "pendingBefore": 6,
  "pendingAfter": 0,
- "written": 1,
+ "written": 6,
  "failed": 0,
- "minutes": 2.3,
- "averageSeconds": 140,
+ "minutes": 11.7,
+ "averageSeconds": 117,
  "items": [
   {
-   "id": "canada-cfia-recalls-x8x1z3",
-   "seconds": 140,
+   "id": "us-fda-food-recalls-95v770",
+   "seconds": 100,
    "ok": true,
-   "title": "美國乳製品未標示牛奶過敏原遭召回，涉及Amy's Kitchen與Rize of Hope產品",
-   "promptTokens": 795,
-   "outputTokens": 844,
-   "promptPerSecond": 85,
+   "title": "美國organicgirl召回16oz嬰兒春 mix因李斯特菌污染風險",
+   "promptTokens": 518,
+   "outputTokens": 689,
+   "promptPerSecond": 25,
+   "outputPerSecond": 8.7
+  },
+  {
+   "id": "canada-cfia-recalls-x8x1z3",
+   "seconds": 112,
+   "ok": true,
+   "title": "加拿大與英國乳製品因未標示牛奶過敏原遭回收",
+   "promptTokens": 372,
+   "outputTokens": 788,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.2
+  },
+  {
+   "id": "us-fda-food-recalls-1glgvpu",
+   "seconds": 76,
+   "ok": true,
+   "title": "Raley’s Peach and Pear Fruit Cocktail 因鉛含量偏高召回",
+   "promptTokens": 157,
+   "outputTokens": 619,
+   "promptPerSecond": 24,
+   "outputPerSecond": 9
+  },
+  {
+   "id": "us-fda-food-recalls-1nnssfs",
+   "seconds": 103,
+   "ok": true,
+   "title": "Amy's Kitchen無麩質豆腐炒卷因含未申報牛奶召回",
+   "promptTokens": 230,
+   "outputTokens": 788,
+   "promptPerSecond": 23,
+   "outputPerSecond": 8.5
+  },
+  {
+   "id": "us-fda-food-recalls-1g6ixfz",
+   "seconds": 95,
+   "ok": true,
+   "title": "美國Rize of Hope巧克力棒召回，含未申報牛奶",
+   "promptTokens": 173,
+   "outputTokens": 741,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.5
+  },
+  {
+   "id": "tfda-county-health-news-6n1cqi",
+   "seconds": 217,
+   "ok": true,
+   "title": "台北市水產品抽驗發現旭蟹鎘超標，五星飯店下架",
+   "promptTokens": 1529,
+   "outputTokens": 906,
+   "promptPerSecond": 22,
    "outputPerSecond": 6.4
   }
  ]
