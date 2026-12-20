@@ -1,72 +1,82 @@
 {
- "runAt": "2026-12-20T02:42:12.563Z",
+ "runAt": "2026-12-20T04:31:14.445Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 6,
+ "pendingBefore": 7,
  "pendingAfter": 0,
- "written": 6,
+ "written": 7,
  "failed": 0,
- "minutes": 20.8,
- "averageSeconds": 208,
+ "minutes": 10.1,
+ "averageSeconds": 87,
  "items": [
   {
-   "id": "setn-news-6oyfbu",
-   "seconds": 160,
+   "id": "setn-news-1hpgvqj",
+   "seconds": 74,
    "ok": true,
-   "title": "高雄冬至枸杞、豇豆、山藥農藥超標 4件不合格",
-   "promptTokens": 1156,
-   "outputTokens": 800,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.2
+   "title": "過期科學麵引發腹痛 台灣優格姐姐送醫",
+   "promptTokens": 568,
+   "outputTokens": 796,
+   "promptPerSecond": 72,
+   "outputPerSecond": 12.2
   },
   {
-   "id": "ebc-news-13hg3lt",
-   "seconds": 173,
+   "id": "tvbs-news-zglpzg",
+   "seconds": 67,
    "ok": true,
-   "title": "涮乃葉與嗑肉石鍋蔬菜農藥超標，台灣北區火鍋店遭查",
-   "promptTokens": 1208,
-   "outputTokens": 813,
-   "promptPerSecond": 23,
-   "outputPerSecond": 6.8
+   "title": "台北市檢出早安香禾蛋林可黴素超標，樂家康已下架",
+   "promptTokens": 444,
+   "outputTokens": 726,
+   "promptPerSecond": 71,
+   "outputPerSecond": 12.3
+  },
+  {
+   "id": "tvbs-news-isgd8t",
+   "seconds": 56,
+   "ok": true,
+   "title": "台灣耳道發霉現象引發耳黴菌病關注",
+   "promptTokens": 449,
+   "outputTokens": 622,
+   "promptPerSecond": 72,
+   "outputPerSecond": 12.5
   },
   {
    "id": "tfda-county-health-news-16fse7v",
-   "seconds": 200,
+   "seconds": 124,
    "ok": true,
-   "title": "高雄湯圓與枸杞農藥超標 4件不合格食品已下架",
-   "promptTokens": 1505,
-   "outputTokens": 844,
-   "promptPerSecond": 22,
-   "outputPerSecond": 6.5
+   "title": "高雄湯圓及枸杞農藥超標 4件不合格食品已下架",
+   "promptTokens": 1687,
+   "outputTokens": 942,
+   "promptPerSecond": 66,
+   "outputPerSecond": 9.8
   },
   {
-   "id": "tfda-county-health-news-3b2ywv",
-   "seconds": 227,
+   "id": "tvbs-news-1wrk33c",
+   "seconds": 99,
    "ok": true,
-   "title": "台北市抽驗發現早安香禾蛋林可黴素超標，已下架追查來源",
-   "promptTokens": 1710,
-   "outputTokens": 929,
-   "promptPerSecond": 22,
-   "outputPerSecond": 6.3
+   "title": "台北市抽驗雞蛋林可黴素超標，源於台南台美畜牧場官田場",
+   "promptTokens": 1275,
+   "outputTokens": 821,
+   "promptPerSecond": 66,
+   "outputPerSecond": 10.5
   },
   {
-   "id": "tfda-county-health-news-6n1cqi",
-   "seconds": 210,
+   "id": "tvbs-news-4cb9mx",
+   "seconds": 93,
    "ok": true,
-   "title": "台北市水產品抽驗發現旭蟹鎘超標，違規產品已下架",
-   "promptTokens": 1513,
-   "outputTokens": 899,
-   "promptPerSecond": 22,
-   "outputPerSecond": 6.4
+   "title": "台北遠東香格里拉吃到飽旭蟹鎘超標1.8倍被下架",
+   "promptTokens": 1141,
+   "outputTokens": 808,
+   "promptPerSecond": 69,
+   "outputPerSecond": 10.6
   },
   {
-   "id": "import-8a2z8p",
-   "seconds": 280,
+   "id": "international-food-news-zh-1x4atv2",
+   "seconds": 94,
    "ok": true,
-   "title": "臺北市生鮮蛋品檢出動物用藥殘留，涉及林可黴素與乃卡巴精",
-   "promptTokens": 2293,
-   "outputTokens": 939,
-   "promptPerSecond": 21,
-   "outputPerSecond": 5.6
+   "title": "甄沾記椰子味雪糕大腸菌群超標 香港食安中心籲停售",
+   "promptTokens": 955,
+   "outputTokens": 845,
+   "promptPerSecond": 69,
+   "outputPerSecond": 10.8
   }
  ]
 }
