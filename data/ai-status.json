@@ -1,52 +1,62 @@
 {
- "runAt": "2026-12-20T20:13:11.510Z",
+ "runAt": "2026-12-20T22:26:49.093Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 4,
+ "pendingBefore": 5,
  "pendingAfter": 0,
- "written": 4,
+ "written": 5,
  "failed": 0,
- "minutes": 5.9,
- "averageSeconds": 89,
+ "minutes": 5.6,
+ "averageSeconds": 68,
  "items": [
   {
-   "id": "uk-fsa-alerts-zspa5t",
-   "seconds": 79,
+   "id": "international-food-news-zh-1n92tqi",
+   "seconds": 63,
    "ok": true,
-   "title": "Pladis 英國召回多種零食產品 因未申報牛奶",
-   "promptTokens": 399,
-   "outputTokens": 687,
-   "promptPerSecond": 41,
-   "outputPerSecond": 9.9
+   "title": "香港聚餐期間腸胃炎風險警示：醫生提醒食物未煮熟或存放過久致中毒",
+   "promptTokens": 684,
+   "outputTokens": 668,
+   "promptPerSecond": 68,
+   "outputPerSecond": 12.7
   },
   {
    "id": "canada-cfia-recalls-x8x1z3",
-   "seconds": 106,
+   "seconds": 66,
    "ok": true,
-   "title": "美國乳製品未標示牛奶過敏原遭回收，涉及Amy's Kitchen與Rize of Hope產品",
-   "promptTokens": 524,
-   "outputTokens": 837,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.1
+   "title": "加拿大乳製品未標示牛奶過敏原宣布回收",
+   "promptTokens": 420,
+   "outputTokens": 733,
+   "promptPerSecond": 76,
+   "outputPerSecond": 12.6
   },
   {
-   "id": "international-food-news-zh-x256h1",
-   "seconds": 97,
+   "id": "uk-fsa-alerts-33g9ie",
+   "seconds": 50,
    "ok": true,
-   "title": "英國 Asda 皺葉巴西里疑含金屬碎片啟動召回",
-   "promptTokens": 363,
-   "outputTokens": 813,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.3
+   "title": "英國Krispy Kreme因未申報牛奶召回餅乾與甜甜圈",
+   "promptTokens": 145,
+   "outputTokens": 641,
+   "promptPerSecond": 73,
+   "outputPerSecond": 13.5
   },
   {
-   "id": "uk-fsa-alerts-z3bz7t",
-   "seconds": 72,
+   "id": "hong-kong-cfs-food-alerts-1nxsja",
+   "seconds": 87,
    "ok": true,
-   "title": "英國阿斯達召回捲曲歐芹，疑含小金屬片",
-   "promptTokens": 134,
-   "outputTokens": 673,
-   "promptPerSecond": 37,
-   "outputPerSecond": 9.8
+   "title": "甄沾記椰子味雪糕大腸菌群超標 香港食安中心呼籲停售停食",
+   "promptTokens": 1046,
+   "outputTokens": 787,
+   "promptPerSecond": 71,
+   "outputPerSecond": 11.2
+  },
+  {
+   "id": "us-fda-food-recalls-1nnssfs",
+   "seconds": 73,
+   "ok": true,
+   "title": "Amy's Kitchen無麩質豆腐炒卷因含未申報牛奶召回",
+   "promptTokens": 247,
+   "outputTokens": 886,
+   "promptPerSecond": 75,
+   "outputPerSecond": 12.8
   }
  ]
 }

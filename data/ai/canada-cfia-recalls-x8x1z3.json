@@ -1,69 +1,57 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-20T20:10:21.599Z",
+ "generatedAt": "2026-12-20T22:23:19.950Z",
  "sourceUrls": [
   "https://recalls-rappels.canada.ca/en/alert-recall/etat-vegetal-brand-our-arancinis-dried-tomatoes-and-basil-recalled-due-undeclared-milk",
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
   "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk",
-  "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-62-2026"
+  "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-56-2026-update-1"
  ],
- "title": "美國乳製品未標示牛奶過敏原遭回收，涉及Amy's Kitchen與Rize of Hope產品",
- "summary": "美國兩家企業因乳製品未標示牛奶過敏原宣布召回，涉及即食豆腐捲與巧克力棒，可能引發嚴重過敏反應。",
+ "title": "加拿大乳製品未標示牛奶過敏原宣布回收",
+ "summary": "加拿大食品檢驗局宣布召回一批乳製品，因未標示牛奶過敏原，可能引發過敏反應。相關產品為含乾番茄與羅勒的Arancinis，消費者應避免食用。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "美國食品藥品管理局（FDA）確認，Amy's Kitchen公司因其無標示牛奶成分的無麩質早餐豆腐捲產品，宣布召回。該產品批次為30I1626J，生產時間從2026年10月21日至12月14日，可能在多個州銷售。另一家企業South Prime Enterprises以Rize of Hope品牌銷售的巧克力棒也因含未標示牛奶被召回，所有六個批次均透過Rize of Hope官網及American Cash and Carry銷售。消費者若對牛奶過敏，食用後可能引發嚴重甚至危及生命的過敏反應。"
+   "body": "加拿大食品檢驗局宣布召回一批名為Arancinis（乾番茄與羅勒）的乳製品，原因是產品中可能含有牛奶，卻未在標籤上明示。此類成分對牛奶過敏者可能造成嚴重或危及生命的過敏反應。檢驗單位強調，所有對牛奶過敏或敏感的人士應避免食用該產品，以確保自身安全。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "FDA已公告兩起召回事件，其中Amy's Kitchen的Gluten Free Breakfast Tofu Scramble Wraps批次30I1626J，銷售範圍涵蓋美國多個州，包括加州、德克薩斯、華盛頓等地。Rize of Hope巧克力棒則涉及六個批次，全部透過官網與零售點銷售。官方強調，所有對牛奶過敏者應避免食用，並建議消費者立即停止消費並聯繫供應商或零售商查詢產品資訊。"
+   "body": "此次召回範圍為加拿大市場上銷售的Arancinis產品，其主要成分為乾番茄與羅勒，且被發現含有未申報的牛奶成分。官方已下令市場撤銷並停止銷售，消費者應立即停止食用。此外，美國食品藥品管理局亦同步公告，南普拉企業（South Prime Enterprises）旗下Rize of Hope巧克力條因未標示牛奶成分而召回，產品已透過美國Cash and Carry及官網銷售，涉及六個批次。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "此事件提醒企業供餐單位需嚴格審核供應商產品標示，特別是過敏原資訊是否完整。若企業餐廳或職安單位使用上述產品，可能導致過敏員工暴露風險，需立即停用並檢視供應清單。同時，應加強對員工過敏狀況的掌握，並建立產品標示查核流程，以確保供餐安全與符合法規要求。"
+   "body": "企業在供餐管理上需加強對食品標示的審核，特別是對過敏原的標示完整性。若供應商提供含乳製品的加工品，應確認其過敏原聲明是否完整，避免對過敏員工造成風險。相關單位應即時查核供應商產品資訊，並建立過敏原標示稽核流程，以符合食品安全與職業安全法規要求。"
   }
  ],
  "facts": {
-  "products": [],
+  "products": [
+   "Arancinis – Dried Tomatoes and Basil",
+   "Rize of Hope chocolate bar"
+  ],
   "brands": [
-   "Rize of Hope"
+   "Arancinis",
+   "Rize of Hope",
+   "Pladis"
   ],
-  "batchNumbers": [
-   "30I1626J"
-  ],
+  "batchNumbers": [],
   "expiryDates": [],
   "testResults": [],
-  "locations": [
-   "Arizona",
-   "California",
-   "Delaware",
-   "District of Columbia",
-   "Hawaii",
-   "Maryland",
-   "New Jersey",
-   "Nevada",
-   "North Carolina",
-   "Pennsylvania",
-   "Utah",
-   "Virginia",
-   "West Virginia"
-  ]
+  "locations": []
  },
  "actions": [
   {
    "audience": "採購",
    "title": "比對供應商產品標示",
-   "detail": "立即比對Amy's Kitchen與Rize of Hope產品的過敏原標示，確認是否標示牛奶成分，並停止採購相關批次。"
+   "detail": "請比對所有進口乳製品與加工品，確認是否標示牛奶過敏原，特別是含乾番茄、羅勒或巧克力類產品。"
   },
   {
    "audience": "職安／員工",
-   "title": "確認員工過敏狀況",
-   "detail": "詢問職安單位與員工，是否有對牛奶過敏者，並確認供餐中是否使用上述產品。"
+   "title": "確認過敏原標示完整性",
+   "detail": "請詢問供應商，所有供應品是否明確標示牛奶、乳製品等過敏原，並建立過敏原清單供員工參考。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "檢視供餐清單",
-   "detail": "檢查當前供餐品項，確認是否包含召回產品，並立即更換為標示完整、安全的替代品。"
+   "title": "稽核供餐產品標示",
+   "detail": "立即檢查現有供餐品項，確認是否涉及未標示牛奶的產品，並暫停銷售或供應相關品項。"
   }
  ]
 }
