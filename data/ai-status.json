@@ -1,22 +1,72 @@
 {
- "runAt": "2026-12-20T00:24:26.128Z",
+ "runAt": "2026-12-20T02:42:12.563Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 1,
+ "pendingBefore": 6,
  "pendingAfter": 0,
- "written": 1,
+ "written": 6,
  "failed": 0,
- "minutes": 2.6,
- "averageSeconds": 156,
+ "minutes": 20.8,
+ "averageSeconds": 208,
  "items": [
   {
-   "id": "canada-cfia-recalls-x8x1z3",
-   "seconds": 156,
+   "id": "setn-news-6oyfbu",
+   "seconds": 160,
    "ok": true,
-   "title": "加拿大及美國乳製品未標示牛奶過敏原遭回收",
-   "promptTokens": 795,
-   "outputTokens": 893,
-   "promptPerSecond": 82,
-   "outputPerSecond": 6.1
+   "title": "高雄冬至枸杞、豇豆、山藥農藥超標 4件不合格",
+   "promptTokens": 1156,
+   "outputTokens": 800,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.2
+  },
+  {
+   "id": "ebc-news-13hg3lt",
+   "seconds": 173,
+   "ok": true,
+   "title": "涮乃葉與嗑肉石鍋蔬菜農藥超標，台灣北區火鍋店遭查",
+   "promptTokens": 1208,
+   "outputTokens": 813,
+   "promptPerSecond": 23,
+   "outputPerSecond": 6.8
+  },
+  {
+   "id": "tfda-county-health-news-16fse7v",
+   "seconds": 200,
+   "ok": true,
+   "title": "高雄湯圓與枸杞農藥超標 4件不合格食品已下架",
+   "promptTokens": 1505,
+   "outputTokens": 844,
+   "promptPerSecond": 22,
+   "outputPerSecond": 6.5
+  },
+  {
+   "id": "tfda-county-health-news-3b2ywv",
+   "seconds": 227,
+   "ok": true,
+   "title": "台北市抽驗發現早安香禾蛋林可黴素超標，已下架追查來源",
+   "promptTokens": 1710,
+   "outputTokens": 929,
+   "promptPerSecond": 22,
+   "outputPerSecond": 6.3
+  },
+  {
+   "id": "tfda-county-health-news-6n1cqi",
+   "seconds": 210,
+   "ok": true,
+   "title": "台北市水產品抽驗發現旭蟹鎘超標，違規產品已下架",
+   "promptTokens": 1513,
+   "outputTokens": 899,
+   "promptPerSecond": 22,
+   "outputPerSecond": 6.4
+  },
+  {
+   "id": "import-8a2z8p",
+   "seconds": 280,
+   "ok": true,
+   "title": "臺北市生鮮蛋品檢出動物用藥殘留，涉及林可黴素與乃卡巴精",
+   "promptTokens": 2293,
+   "outputTokens": 939,
+   "promptPerSecond": 21,
+   "outputPerSecond": 5.6
   }
  ]
 }
