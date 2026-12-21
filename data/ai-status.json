@@ -1,32 +1,42 @@
 {
- "runAt": "2026-12-20T23:39:09.981Z",
+ "runAt": "2026-12-21T00:26:01.028Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 2,
+ "pendingBefore": 3,
  "pendingAfter": 0,
- "written": 2,
+ "written": 3,
  "failed": 0,
- "minutes": 2.6,
- "averageSeconds": 77,
+ "minutes": 4.8,
+ "averageSeconds": 96,
  "items": [
   {
-   "id": "canada-cfia-recalls-x8x1z3",
-   "seconds": 87,
+   "id": "international-food-news-zh-saquwe",
+   "seconds": 132,
    "ok": true,
-   "title": "美國乳製品未標示牛奶過敏原遭回收",
-   "promptTokens": 795,
-   "outputTokens": 896,
-   "promptPerSecond": 74,
-   "outputPerSecond": 11.8
+   "title": "美國organicgirl生菜檢出李斯特菌 六州產品緊急召回",
+   "promptTokens": 1178,
+   "outputTokens": 864,
+   "promptPerSecond": 39,
+   "outputPerSecond": 8.5
+  },
+  {
+   "id": "international-food-news-zh-x256h1",
+   "seconds": 94,
+   "ok": true,
+   "title": "英國 Asda 皺葉巴西里疑含金屬碎片啟動召回",
+   "promptTokens": 363,
+   "outputTokens": 803,
+   "promptPerSecond": 39,
+   "outputPerSecond": 9.5
   },
   {
    "id": "uk-fsa-alerts-z3bz7t",
-   "seconds": 67,
+   "seconds": 63,
    "ok": true,
-   "title": "Asda 皺葉巴西里因混入金屬碎片啟動召回",
-   "promptTokens": 483,
-   "outputTokens": 712,
-   "promptPerSecond": 70,
-   "outputPerSecond": 11.9
+   "title": "英國阿斯達召回捲曲歐芹，疑含小金屬片",
+   "promptTokens": 148,
+   "outputTokens": 598,
+   "promptPerSecond": 37,
+   "outputPerSecond": 10.1
   }
  ]
 }
