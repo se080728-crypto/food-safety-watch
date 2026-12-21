@@ -1,52 +1,62 @@
 {
- "runAt": "2026-12-21T08:32:36.323Z",
+ "runAt": "2026-12-21T10:30:19.843Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 4,
+ "pendingBefore": 5,
  "pendingAfter": 0,
- "written": 4,
+ "written": 5,
  "failed": 0,
- "minutes": 11.2,
- "averageSeconds": 168,
+ "minutes": 8.4,
+ "averageSeconds": 101,
  "items": [
   {
-   "id": "msn-taiwan-news-1dqfo35",
-   "seconds": 115,
+   "id": "yahoo-taiwan-news-1t550zj",
+   "seconds": 129,
    "ok": true,
-   "title": "新北食品廠房疑現鼠蹤仍照常送餐 台北仁愛國小家長組自辦便當",
-   "promptTokens": 696,
-   "outputTokens": 720,
-   "promptPerSecond": 25,
-   "outputPerSecond": 8.3
+   "title": "台北市湯圓抽驗20件均合格，提醒熱量與食用安全",
+   "promptTokens": 706,
+   "outputTokens": 752,
+   "promptPerSecond": 66,
+   "outputPerSecond": 6.3
   },
   {
-   "id": "yahoo-taiwan-news-1mi9671",
-   "seconds": 167,
+   "id": "food-safety-news-t05d4l",
+   "seconds": 86,
    "ok": true,
-   "title": "日本2230萬台冰箱製冰機零件雙酚A超標，日立、夏普等6品牌受影響",
-   "promptTokens": 780,
-   "outputTokens": 993,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.4
+   "title": "美國豆芽加工廠發現活青蛙，有食品安全違規史",
+   "promptTokens": 130,
+   "outputTokens": 588,
+   "promptPerSecond": 66,
+   "outputPerSecond": 7
   },
   {
-   "id": "tfda-county-health-news-16zrllt",
-   "seconds": 258,
+   "id": "food-safety-news-4mg573",
+   "seconds": 95,
    "ok": true,
-   "title": "台中湯圓及配料抽驗全數合格，無違規添加物",
-   "promptTokens": 1829,
-   "outputTokens": 1008,
-   "promptPerSecond": 22,
-   "outputPerSecond": 6
+   "title": "GoMacro 格蘭諾拉麥片棒因含櫻桃核召回",
+   "promptTokens": 157,
+   "outputTokens": 640,
+   "promptPerSecond": 78,
+   "outputPerSecond": 6.9
   },
   {
-   "id": "tfda-county-health-news-6d4wji",
-   "seconds": 130,
+   "id": "uk-fsa-alerts-zspa5t",
+   "seconds": 84,
    "ok": true,
-   "title": "台東火鍋食材與湯圓抽驗40件均合格，無食品安全問題",
-   "promptTokens": 528,
-   "outputTokens": 828,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.8
+   "title": "Pladis 英國召回多種零食因未申報牛奶",
+   "promptTokens": 128,
+   "outputTokens": 598,
+   "promptPerSecond": 77,
+   "outputPerSecond": 7.2
+  },
+  {
+   "id": "canada-cfia-recalls-x8x1z3",
+   "seconds": 109,
+   "ok": true,
+   "title": "加拿大Estado Végétal與英國Krispy Kreme產品因未申報牛奶被召回",
+   "promptTokens": 260,
+   "outputTokens": 717,
+   "promptPerSecond": 75,
+   "outputPerSecond": 6.8
   }
  ]
 }
