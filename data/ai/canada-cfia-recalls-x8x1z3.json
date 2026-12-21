@@ -1,30 +1,33 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-21T12:25:57.205Z",
+ "generatedAt": "2026-12-21T14:30:20.028Z",
  "sourceUrls": [
-  "https://recalls-rappels.canada.ca/en/alert-recall/etat-vegetal-brand-our-arancinis-dried-tomatoes-and-basil-recalled-due-undeclared-milk"
+  "https://recalls-rappels.canada.ca/en/alert-recall/etat-vegetal-brand-our-arancinis-dried-tomatoes-and-basil-recalled-due-undeclared-milk",
+  "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-56-2026-update-1"
  ],
- "title": "加拿大乳製品未標示牛奶過敏原遭回收",
- "summary": "加拿大食品檢驗局宣布回收一批乳製品，因未標示牛奶過敏原，可能對牛奶過敏者造成風險。",
+ "title": "加拿大Estado Végétal番茄乾羅勒因未申報牛奶被召回",
+ "summary": "加拿大食品檢驗局宣布，Estado Végétal品牌番茄乾和羅勒產品因未標示牛奶成分而遭召回，可能引發乳製品過敏反應。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "加拿大食品檢驗局於2026年12月18日宣布回收一批乳製品，原因是產品中可能含有牛奶成分，卻未在標籤上明示。相關產品為Arancinis，配料包含乾番茄與羅勒，消費者若對牛奶過敏或敏感，應避免食用。此問題被視為嚴重的標示違規，可能引發過敏反應，因此官方強調不得消費相關產品。"
+   "body": "加拿大食品檢驗局於2026年12月18日宣布，Estado Végétal品牌出品的「Our Arancinis – Dried Tomatoes and Basil」因未在標籤上申報牛奶成分，被列為召回產品。相關產品可能含有牛奶，對乳製品過敏者可能引發嚴重健康風險。官方強調，消費者應避免食用此類產品，特別是對牛奶過敏或敏感的人群。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "涉事產品為加拿大市場銷售的Arancinis（乾番茄與羅勒）系列，因未標示牛奶過敏原而被召回。官方已通知消費者停止食用，並要求相關銷售渠道下架產品。目前尚未公布具體批次或生產日期，也未提供其他品牌或批號資訊。所有相關產品均需被移除，以確保過敏者安全。"
+   "body": "召回範圍為Estado Végétal品牌的「Our Arancinis – Dried Tomatoes and Basil」產品，因未依法申報牛奶成分而被撤銷市場銷售。加拿大食品檢驗局已通知相關販售渠道下架並停止銷售。英國食品標準局亦確認Pladis公司因相同問題召回多種零食，但未提供具體品項名稱，事件原因皆為未申報牛奶。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "此事件對企業供餐造成潛在風險，特別是針對有牛奶過敏員工的餐廳或食堂，若使用該產品可能引發健康危機。企業應立即審查供應鏈中是否涉及此類產品，並加強對標示規範的稽核。同時需與供應商確認所有產品是否符合過敏原標示要求，以避免類似事件重演。"
+   "body": "企業採購與職安單位需重新審視供應商產品標示完整性，特別是對過敏原的申報是否完整。若公司餐廳使用該類產品，應立即停止供應並檢視供應商的原料控制流程，以避免過敏風險。員工餐廳需加強過敏原標示的確認與告知，確保供餐安全。"
   }
  ],
  "facts": {
   "products": [
-   "Arancinis – Dried Tomatoes and Basil"
+   "Our Arancinis – Dried Tomatoes and Basil"
   ],
-  "brands": [],
+  "brands": [
+   "Pladis"
+  ],
   "batchNumbers": [],
   "expiryDates": [],
   "testResults": [],
@@ -33,18 +36,18 @@
  "actions": [
   {
    "audience": "採購",
-   "title": "比對供應商產品清單",
-   "detail": "確認是否含Arancinis – Dried Tomatoes and Basil 請檢查所有進口乳製品或加工食品，特別是來自加拿大的產品，是否含有未標示牛奶過敏原的成分。"
+   "title": "比對供應商產品標示",
+   "detail": "請確認所有進口零食產品是否明確標示牛奶等過敏原，特別是來自加拿大與英國的供應商。"
   },
   {
    "audience": "職安／員工",
-   "title": "確認過敏員工的飲食需求",
-   "detail": "請與職安單位協調，確認是否有員工對牛奶過敏，並建立飲食標示與風險評估機制。"
+   "title": "查閱供應商過敏原聲明",
+   "detail": "請要求供應商提供產品成分與過敏原聲明，並核對是否符合當地法規要求。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "詢問供應商標示規範",
-   "detail": "請向供應商明確詢問其所有產品是否符合過敏原標示法規，特別是是否在配料中隱藏牛奶成分。"
+   "title": "暫停使用涉事品項",
+   "detail": "立即停止使用Estado Végétal的Our Arancinis產品，並檢視其他可能含牛奶的零食是否符合過敏原管理標準。"
   }
  ]
 }

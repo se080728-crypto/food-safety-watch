@@ -1,52 +1,62 @@
 {
- "runAt": "2026-12-21T12:29:01.172Z",
+ "runAt": "2026-12-21T14:32:15.969Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 4,
+ "pendingBefore": 5,
  "pendingAfter": 0,
- "written": 4,
+ "written": 5,
  "failed": 0,
- "minutes": 7.7,
- "averageSeconds": 116,
+ "minutes": 10.8,
+ "averageSeconds": 130,
  "items": [
   {
-   "id": "udn-news-1n5p1ry",
-   "seconds": 203,
+   "id": "tfda-county-health-news-6d4wji",
+   "seconds": 210,
    "ok": true,
-   "title": "日本2230萬台冰箱製冰零件雙酚A超標 被列回收對象",
-   "promptTokens": 1374,
-   "outputTokens": 1003,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7
+   "title": "台東抽驗火鍋食材及冬至湯圓60件 防腐劑全合格",
+   "promptTokens": 1517,
+   "outputTokens": 871,
+   "promptPerSecond": 29,
+   "outputPerSecond": 5.6
+  },
+  {
+   "id": "food-safety-news-4mg573",
+   "seconds": 106,
+   "ok": true,
+   "title": "GoMacro 格蘭諾拉麥片棒因含櫻桃核召回美國",
+   "promptTokens": 170,
+   "outputTokens": 709,
+   "promptPerSecond": 31,
+   "outputPerSecond": 7.1
+  },
+  {
+   "id": "us-fda-food-recalls-95v770",
+   "seconds": 120,
+   "ok": true,
+   "title": "Organicgirl 16盎司嬰兒春季混合飲料因李斯特菌污染召回",
+   "promptTokens": 367,
+   "outputTokens": 727,
+   "promptPerSecond": 31,
+   "outputPerSecond": 6.7
   },
   {
    "id": "canada-cfia-recalls-x8x1z3",
-   "seconds": 76,
+   "seconds": 99,
    "ok": true,
-   "title": "加拿大乳製品未標示牛奶過敏原遭回收",
-   "promptTokens": 97,
-   "outputTokens": 631,
-   "promptPerSecond": 23,
-   "outputPerSecond": 8.8
+   "title": "加拿大Estado Végétal番茄乾羅勒因未申報牛奶被召回",
+   "promptTokens": 243,
+   "outputTokens": 639,
+   "promptPerSecond": 30,
+   "outputPerSecond": 7.1
   },
   {
    "id": "us-fda-food-recalls-16sq30c",
-   "seconds": 103,
+   "seconds": 116,
    "ok": true,
-   "title": "美國GoMacro格蘭諾拉麥片棒因含櫻桃核召回",
-   "promptTokens": 386,
-   "outputTokens": 714,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.2
-  },
-  {
-   "id": "uk-fsa-alerts-33g9ie",
-   "seconds": 81,
-   "ok": true,
-   "title": "英國Krispy Kreme因未申報牛奶召回餅乾與甜甜圈",
-   "promptTokens": 145,
-   "outputTokens": 646,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.6
+   "title": "GoMacro 櫻桃+漿果 MacroBar 召回，因恐有櫻桃核致窒息風險",
+   "promptTokens": 239,
+   "outputTokens": 745,
+   "promptPerSecond": 31,
+   "outputPerSecond": 6.9
   }
  ]
 }
