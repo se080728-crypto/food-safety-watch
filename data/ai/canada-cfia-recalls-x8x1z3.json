@@ -1,30 +1,36 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-21T05:47:34.930Z",
+ "generatedAt": "2026-12-21T06:28:16.881Z",
  "sourceUrls": [
   "https://recalls-rappels.canada.ca/en/alert-recall/etat-vegetal-brand-our-arancinis-dried-tomatoes-and-basil-recalled-due-undeclared-milk",
-  "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-56-2026-update-1"
+  "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-56-2026-update-1",
+  "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-62-2026"
  ],
- "title": "英國Pladis乳製品未標示牛奶過敏原遭回收",
- "summary": "英國Pladis乳製品因未標示牛奶過敏原被召回，可能引發過敏反應。相關產品已從市場下架並停止銷售。",
+ "title": "加拿大與英國乳製品因未標示牛奶過敏原遭回收",
+ "summary": "多國乳製品因未標示牛奶過敏原被召回，可能引發過敏反應。相關產品已由官方宣布回收，供餐單位應審查供應品項與標示完整性。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "英國食品標準局確認，Pladis生產的乳製品因未在標籤上標示牛奶過敏原，被宣布召回。該問題可能導致過敏患者食用後引發嚴重反應。相關產品在市場上流通期間，未依規定揭露潛在風險，違反過敏原標示規範。消費者被明確警告，若對牛奶過敏或敏感，應避免食用涉事產品。"
+   "body": "加拿大食品檢驗局宣布，部分乳製品「Arancinis – Dried Tomatoes and Basil」因未標示牛奶過敏原而遭回收，消費者若對牛奶過敏應避免食用。英國食品標準局亦確認，Pladis 及 Krispy Kreme 的乳製品因相同問題被召回，皆因產品標示中未明確列出牛奶成分，可能對過敏者造成風險。事件顯示，多個國際品牌在過敏原標示上存在疏漏，導致潛在健康危害。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "召回範圍為Pladis生產的乳製品，具體品項與批次資訊需以官方公告為準。英國食品標準局已下令停止銷售並撤回相關產品，並要求供應商進行內部檢視與標示流程修正。目前尚未提供明確的產品名稱或批次編號，相關細節仍待進一步確認。"
+   "body": "加拿大方面涉及的產品為「Arancinis – Dried Tomatoes and Basil」，但未提供具體批次或地區資訊。英國則確認 Pladis 與 Krispy Kreme 的乳製品遭召回，但未明確列出產品名稱、批號或銷售區域。官方已要求消費者勿食用相關產品，並建議相關供應商進行內部檢視與標示修正，處置進度以原始公告為準。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "企業供餐單位若使用該類產品，可能面臨過敏風險，需立即停止相關供應並檢視供應商清單。員工餐廳應重新評估供餐品項，確保所有食品標示完整，特別是過敏原資訊。職安人員應加強過敏風險評估，並建議建立供應商標示審核機制，以避免類似事件重演。"
+   "body": "企業供餐單位若使用上述品牌產品，可能面臨過敏風險，尤其在員工餐廳或職安管理中，需立即檢視供應清單。若產品未標示牛奶過敏原，將違反食品安全與過敏管理規範，可能引發職員健康事件或法律責任。建議所有供餐部門暫停使用相關品牌，並主動向供應商確認產品標示完整性與成分清單。"
   }
  ],
  "facts": {
-  "products": [],
+  "products": [
+   "Arancinis – Dried Tomatoes and Basil",
+   "Pladis 乳製品",
+   "Krispy Kreme 乳製品"
+  ],
   "brands": [
-   "Pladis"
+   "Pladis",
+   "Krispy Kreme"
   ],
   "batchNumbers": [],
   "expiryDates": [],
@@ -35,17 +41,17 @@
   {
    "audience": "採購",
    "title": "比對供應商產品標示",
-   "detail": "請立即比對Pladis乳製品的標示內容，確認是否標示牛奶過敏原，並停止採購未標示相關資訊的產品。"
+   "detail": "請比對 Pladis 與 Krispy Kreme 產品是否標示牛奶過敏原，確認是否在供應清單中。"
   },
   {
    "audience": "職安／員工",
    "title": "確認過敏風險",
-   "detail": "請詢問員工是否有牛奶過敏史，並確認供餐品項是否符合過敏原標示要求。"
+   "detail": "請向員工餐廳詢問是否有使用上述產品，並評估是否需更新過敏原警示標示。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "審查供餐品目錄",
-   "detail": "請檢視目前供餐品項，確認所有乳製品是否符合過敏原標示規範，並更新相關清單。"
+   "title": "暫停使用相關品項",
+   "detail": "立即暫停所有來自加拿大與英國的上述乳製品，並確認替代品是否符合過敏原標示規範。"
   }
  ]
 }

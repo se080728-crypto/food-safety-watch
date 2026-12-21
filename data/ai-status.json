@@ -1,72 +1,42 @@
 {
- "runAt": "2026-12-21T05:53:30.377Z",
+ "runAt": "2026-12-21T06:28:16.882Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 6,
+ "pendingBefore": 3,
  "pendingAfter": 0,
- "written": 6,
+ "written": 3,
  "failed": 0,
- "minutes": 9.5,
- "averageSeconds": 95,
+ "minutes": 6.7,
+ "averageSeconds": 134,
  "items": [
   {
    "id": "yahoo-taiwan-news-xxfy7n",
-   "seconds": 125,
+   "seconds": 156,
    "ok": true,
-   "title": "中聯油脂沙拉油苯並芘超標事件後獲准復工",
-   "promptTokens": 675,
-   "outputTokens": 789,
-   "promptPerSecond": 25,
-   "outputPerSecond": 8.1
+   "title": "中聯油脂大豆沙拉油苯駢芘超標停工近半年獲准復工",
+   "promptTokens": 994,
+   "outputTokens": 788,
+   "promptPerSecond": 75,
+   "outputPerSecond": 5.5
+  },
+  {
+   "id": "yahoo-taiwan-news-134xh15",
+   "seconds": 124,
+   "ok": true,
+   "title": "日本2230萬台冰箱製冰零件雙酚A超標，日立Panasonic夏普涉內",
+   "promptTokens": 353,
+   "outputTokens": 748,
+   "promptPerSecond": 74,
+   "outputPerSecond": 6.3
   },
   {
    "id": "canada-cfia-recalls-x8x1z3",
-   "seconds": 87,
+   "seconds": 121,
    "ok": true,
-   "title": "英國Pladis乳製品未標示牛奶過敏原遭回收",
-   "promptTokens": 232,
-   "outputTokens": 651,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.5
-  },
-  {
-   "id": "us-fda-food-recalls-16sq30c",
-   "seconds": 91,
-   "ok": true,
-   "title": "美國GoMacro公司召回含櫻桃核宏量棒，恐致窒息風險",
-   "promptTokens": 215,
-   "outputTokens": 689,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.4
-  },
-  {
-   "id": "uk-fsa-alerts-33g9ie",
-   "seconds": 80,
-   "ok": true,
-   "title": "英國Krispy Kreme因未申報牛奶召回餅乾與甜甜圈",
-   "promptTokens": 145,
-   "outputTokens": 643,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.8
-  },
-  {
-   "id": "us-fda-food-recalls-1nnssfs",
-   "seconds": 109,
-   "ok": true,
-   "title": "Amy's Kitchen無麩質豆腐炒卷含未申報牛奶，美國召回",
-   "promptTokens": 247,
-   "outputTokens": 809,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.2
-  },
-  {
-   "id": "us-fda-food-recalls-1g6ixfz",
-   "seconds": 76,
-   "ok": true,
-   "title": "美國Rize of Hope巧克力棒召回，含未申報牛奶",
-   "promptTokens": 173,
-   "outputTokens": 596,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.7
+   "title": "加拿大與英國乳製品因未標示牛奶過敏原遭回收",
+   "promptTokens": 372,
+   "outputTokens": 740,
+   "promptPerSecond": 78,
+   "outputPerSecond": 6.3
   }
  ]
 }
