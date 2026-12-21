@@ -1,92 +1,72 @@
 {
- "runAt": "2026-12-21T04:35:15.516Z",
+ "runAt": "2026-12-21T05:53:30.377Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 8,
+ "pendingBefore": 6,
  "pendingAfter": 0,
- "written": 8,
+ "written": 6,
  "failed": 0,
- "minutes": 14,
- "averageSeconds": 105,
+ "minutes": 9.5,
+ "averageSeconds": 95,
  "items": [
   {
-   "id": "food-safety-news-11ix23s",
-   "seconds": 74,
+   "id": "yahoo-taiwan-news-xxfy7n",
+   "seconds": 125,
    "ok": true,
-   "title": "Organicgirl袋裝沙拉因李斯特菌污染在美國召回",
-   "promptTokens": 373,
-   "outputTokens": 664,
-   "promptPerSecond": 41,
-   "outputPerSecond": 10.3
-  },
-  {
-   "id": "tfda-county-health-news-16zrllt",
-   "seconds": 136,
-   "ok": true,
-   "title": "台中湯圓及配料抽驗全合格，檢驗防腐劑與色素等項目",
-   "promptTokens": 721,
-   "outputTokens": 991,
-   "promptPerSecond": 38,
-   "outputPerSecond": 8.6
-  },
-  {
-   "id": "international-food-news-zh-1n92tqi",
-   "seconds": 141,
-   "ok": true,
-   "title": "香港聚餐期間食物中毒風險警示：生熟食混放與諾羅病毒高發",
-   "promptTokens": 1162,
-   "outputTokens": 873,
-   "promptPerSecond": 37,
+   "title": "中聯油脂沙拉油苯並芘超標事件後獲准復工",
+   "promptTokens": 675,
+   "outputTokens": 789,
+   "promptPerSecond": 25,
    "outputPerSecond": 8.1
-  },
-  {
-   "id": "uk-fsa-alerts-zspa5t",
-   "seconds": 60,
-   "ok": true,
-   "title": "Pladis 英國召回多種零食產品 因未申報牛奶",
-   "promptTokens": 128,
-   "outputTokens": 566,
-   "promptPerSecond": 40,
-   "outputPerSecond": 10
   },
   {
    "id": "canada-cfia-recalls-x8x1z3",
-   "seconds": 107,
+   "seconds": 87,
    "ok": true,
-   "title": "加拿大Estado Végétal與英國Krispy Kreme因未申報牛奶召回番茄乾和羅勒、餅乾及甜甜圈",
-   "promptTokens": 260,
-   "outputTokens": 926,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.3
+   "title": "英國Pladis乳製品未標示牛奶過敏原遭回收",
+   "promptTokens": 232,
+   "outputTokens": 651,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.5
   },
   {
    "id": "us-fda-food-recalls-16sq30c",
-   "seconds": 84,
+   "seconds": 91,
    "ok": true,
-   "title": "美國GoMacro公司召回含櫻桃核麥片棒致窒息風險",
-   "promptTokens": 386,
-   "outputTokens": 684,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.3
+   "title": "美國GoMacro公司召回含櫻桃核宏量棒，恐致窒息風險",
+   "promptTokens": 215,
+   "outputTokens": 689,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.4
   },
   {
-   "id": "hong-kong-cfs-food-alerts-1nxsja",
-   "seconds": 126,
+   "id": "uk-fsa-alerts-33g9ie",
+   "seconds": 80,
    "ok": true,
-   "title": "香港甄沾記椰子雪糕大腸菌群超標，涉事產品已下架",
-   "promptTokens": 1119,
-   "outputTokens": 756,
-   "promptPerSecond": 37,
-   "outputPerSecond": 8.1
+   "title": "英國Krispy Kreme因未申報牛奶召回餅乾與甜甜圈",
+   "promptTokens": 145,
+   "outputTokens": 643,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.8
   },
   {
    "id": "us-fda-food-recalls-1nnssfs",
-   "seconds": 112,
+   "seconds": 109,
    "ok": true,
-   "title": "美國Amy's Kitchen與Rize of Hope乳製品因未標示牛奶過敏原回收",
-   "promptTokens": 426,
-   "outputTokens": 915,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.1
+   "title": "Amy's Kitchen無麩質豆腐炒卷含未申報牛奶，美國召回",
+   "promptTokens": 247,
+   "outputTokens": 809,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.2
+  },
+  {
+   "id": "us-fda-food-recalls-1g6ixfz",
+   "seconds": 76,
+   "ok": true,
+   "title": "美國Rize of Hope巧克力棒召回，含未申報牛奶",
+   "promptTokens": 173,
+   "outputTokens": 596,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.7
   }
  ]
 }
