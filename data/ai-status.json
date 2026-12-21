@@ -1,52 +1,22 @@
 {
- "runAt": "2026-12-21T15:33:45.382Z",
+ "runAt": "2026-12-21T16:23:07.468Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 4,
+ "pendingBefore": 1,
  "pendingAfter": 0,
- "written": 4,
+ "written": 1,
  "failed": 0,
- "minutes": 5.2,
- "averageSeconds": 78,
+ "minutes": 1.7,
+ "averageSeconds": 102,
  "items": [
   {
-   "id": "us-fda-food-recalls-95v770",
-   "seconds": 87,
-   "ok": true,
-   "title": "美國organicgirl召回16oz嬰兒春混菜因李斯特菌污染風險",
-   "promptTokens": 518,
-   "outputTokens": 700,
-   "promptPerSecond": 41,
-   "outputPerSecond": 9.4
-  },
-  {
-   "id": "uk-fsa-alerts-zspa5t",
-   "seconds": 63,
-   "ok": true,
-   "title": "Pladis 英國召回多種零食因未申報牛奶",
-   "promptTokens": 128,
-   "outputTokens": 595,
-   "promptPerSecond": 40,
-   "outputPerSecond": 10
-  },
-  {
    "id": "canada-cfia-recalls-x8x1z3",
-   "seconds": 82,
+   "seconds": 102,
    "ok": true,
-   "title": "加拿大Estado Végétal與英國Krispy Kreme因未申報牛奶召回番茄乾與羅勒、餅乾及甜甜圈",
-   "promptTokens": 260,
-   "outputTokens": 701,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.4
-  },
-  {
-   "id": "us-fda-food-recalls-wmeogc",
-   "seconds": 79,
-   "ok": true,
-   "title": "美國召回 8 盎司有機印楝葉粉，疑含沙門氏菌",
-   "promptTokens": 249,
-   "outputTokens": 682,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.4
+   "title": "加拿大與英國乳製品因未標示牛奶過敏原遭回收",
+   "promptTokens": 643,
+   "outputTokens": 778,
+   "promptPerSecond": 40,
+   "outputPerSecond": 9
   }
  ]
 }
