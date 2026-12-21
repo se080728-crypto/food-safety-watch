@@ -1,52 +1,52 @@
 {
- "runAt": "2026-12-21T20:31:43.309Z",
+ "runAt": "2026-12-21T22:32:25.663Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
  "pendingBefore": 4,
  "pendingAfter": 0,
  "written": 4,
  "failed": 0,
- "minutes": 9.7,
- "averageSeconds": 146,
+ "minutes": 10.7,
+ "averageSeconds": 160,
  "items": [
   {
-   "id": "international-food-news-zh-1n92tqi",
-   "seconds": 213,
-   "ok": true,
-   "title": "香港聚餐期間食物中毒風險警示：生熟食混放與諾羅病毒",
-   "promptTokens": 1999,
-   "outputTokens": 839,
-   "promptPerSecond": 66,
-   "outputPerSecond": 4.6
-  },
-  {
-   "id": "uk-fsa-alerts-zspa5t",
-   "seconds": 85,
-   "ok": true,
-   "title": "Pladis 英國召回多種零食因未申報牛奶",
-   "promptTokens": 128,
-   "outputTokens": 593,
-   "promptPerSecond": 79,
-   "outputPerSecond": 7.1
-  },
-  {
    "id": "canada-cfia-recalls-x8x1z3",
-   "seconds": 102,
+   "seconds": 120,
    "ok": true,
-   "title": "加拿大Estado Végétal與英國Krispy Kreme因未申報牛奶召回番茄乾與羅勒、餅乾及甜甜圈",
-   "promptTokens": 260,
-   "outputTokens": 664,
-   "promptPerSecond": 75,
-   "outputPerSecond": 6.7
+   "title": "加拿大與英國乳製品因未標示牛奶過敏原遭回收",
+   "promptTokens": 643,
+   "outputTokens": 727,
+   "promptPerSecond": 81,
+   "outputPerSecond": 6.5
+  },
+  {
+   "id": "us-fda-food-recalls-16sq30c",
+   "seconds": 115,
+   "ok": true,
+   "title": "美國GoMacro公司召回含櫻桃核宏量棒，風險為窒息或牙齒傷害",
+   "promptTokens": 215,
+   "outputTokens": 759,
+   "promptPerSecond": 78,
+   "outputPerSecond": 6.8
   },
   {
    "id": "hong-kong-cfs-food-alerts-1nxsja",
-   "seconds": 182,
+   "seconds": 179,
    "ok": true,
-   "title": "甄沾記椰子雪糕大腸菌群超標，香港食安中心發出警告",
+   "title": "香港甄沾記椰子雪糕大腸菌群超標，食安中心呼籲停售",
    "promptTokens": 1119,
-   "outputTokens": 854,
-   "promptPerSecond": 72,
+   "outputTokens": 840,
+   "promptPerSecond": 71,
    "outputPerSecond": 5.2
+  },
+  {
+   "id": "tfda-county-health-news-3b2ywv",
+   "seconds": 227,
+   "ok": true,
+   "title": "台北市抽驗發現早安香禾蛋林可黴素超標，已下架追查來源",
+   "promptTokens": 1710,
+   "outputTokens": 908,
+   "promptPerSecond": 65,
+   "outputPerSecond": 4.5
   }
  ]
 }
