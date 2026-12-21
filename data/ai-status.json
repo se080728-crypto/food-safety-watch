@@ -1,62 +1,52 @@
 {
- "runAt": "2026-12-21T10:30:19.843Z",
+ "runAt": "2026-12-21T12:29:01.172Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 5,
+ "pendingBefore": 4,
  "pendingAfter": 0,
- "written": 5,
+ "written": 4,
  "failed": 0,
- "minutes": 8.4,
- "averageSeconds": 101,
+ "minutes": 7.7,
+ "averageSeconds": 116,
  "items": [
   {
-   "id": "yahoo-taiwan-news-1t550zj",
-   "seconds": 129,
+   "id": "udn-news-1n5p1ry",
+   "seconds": 203,
    "ok": true,
-   "title": "台北市湯圓抽驗20件均合格，提醒熱量與食用安全",
-   "promptTokens": 706,
-   "outputTokens": 752,
-   "promptPerSecond": 66,
-   "outputPerSecond": 6.3
-  },
-  {
-   "id": "food-safety-news-t05d4l",
-   "seconds": 86,
-   "ok": true,
-   "title": "美國豆芽加工廠發現活青蛙，有食品安全違規史",
-   "promptTokens": 130,
-   "outputTokens": 588,
-   "promptPerSecond": 66,
+   "title": "日本2230萬台冰箱製冰零件雙酚A超標 被列回收對象",
+   "promptTokens": 1374,
+   "outputTokens": 1003,
+   "promptPerSecond": 23,
    "outputPerSecond": 7
   },
   {
-   "id": "food-safety-news-4mg573",
-   "seconds": 95,
-   "ok": true,
-   "title": "GoMacro 格蘭諾拉麥片棒因含櫻桃核召回",
-   "promptTokens": 157,
-   "outputTokens": 640,
-   "promptPerSecond": 78,
-   "outputPerSecond": 6.9
-  },
-  {
-   "id": "uk-fsa-alerts-zspa5t",
-   "seconds": 84,
-   "ok": true,
-   "title": "Pladis 英國召回多種零食因未申報牛奶",
-   "promptTokens": 128,
-   "outputTokens": 598,
-   "promptPerSecond": 77,
-   "outputPerSecond": 7.2
-  },
-  {
    "id": "canada-cfia-recalls-x8x1z3",
-   "seconds": 109,
+   "seconds": 76,
    "ok": true,
-   "title": "加拿大Estado Végétal與英國Krispy Kreme產品因未申報牛奶被召回",
-   "promptTokens": 260,
-   "outputTokens": 717,
-   "promptPerSecond": 75,
-   "outputPerSecond": 6.8
+   "title": "加拿大乳製品未標示牛奶過敏原遭回收",
+   "promptTokens": 97,
+   "outputTokens": 631,
+   "promptPerSecond": 23,
+   "outputPerSecond": 8.8
+  },
+  {
+   "id": "us-fda-food-recalls-16sq30c",
+   "seconds": 103,
+   "ok": true,
+   "title": "美國GoMacro格蘭諾拉麥片棒因含櫻桃核召回",
+   "promptTokens": 386,
+   "outputTokens": 714,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.2
+  },
+  {
+   "id": "uk-fsa-alerts-33g9ie",
+   "seconds": 81,
+   "ok": true,
+   "title": "英國Krispy Kreme因未申報牛奶召回餅乾與甜甜圈",
+   "promptTokens": 145,
+   "outputTokens": 646,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.6
   }
  ]
 }
