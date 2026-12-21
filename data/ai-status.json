@@ -1,42 +1,52 @@
 {
- "runAt": "2026-12-21T06:28:16.882Z",
+ "runAt": "2026-12-21T08:32:36.323Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 3,
+ "pendingBefore": 4,
  "pendingAfter": 0,
- "written": 3,
+ "written": 4,
  "failed": 0,
- "minutes": 6.7,
- "averageSeconds": 134,
+ "minutes": 11.2,
+ "averageSeconds": 168,
  "items": [
   {
-   "id": "yahoo-taiwan-news-xxfy7n",
-   "seconds": 156,
+   "id": "msn-taiwan-news-1dqfo35",
+   "seconds": 115,
    "ok": true,
-   "title": "中聯油脂大豆沙拉油苯駢芘超標停工近半年獲准復工",
-   "promptTokens": 994,
-   "outputTokens": 788,
-   "promptPerSecond": 75,
-   "outputPerSecond": 5.5
+   "title": "新北食品廠房疑現鼠蹤仍照常送餐 台北仁愛國小家長組自辦便當",
+   "promptTokens": 696,
+   "outputTokens": 720,
+   "promptPerSecond": 25,
+   "outputPerSecond": 8.3
   },
   {
-   "id": "yahoo-taiwan-news-134xh15",
-   "seconds": 124,
+   "id": "yahoo-taiwan-news-1mi9671",
+   "seconds": 167,
    "ok": true,
-   "title": "日本2230萬台冰箱製冰零件雙酚A超標，日立Panasonic夏普涉內",
-   "promptTokens": 353,
-   "outputTokens": 748,
-   "promptPerSecond": 74,
-   "outputPerSecond": 6.3
+   "title": "日本2230萬台冰箱製冰機零件雙酚A超標，日立、夏普等6品牌受影響",
+   "promptTokens": 780,
+   "outputTokens": 993,
+   "promptPerSecond": 23,
+   "outputPerSecond": 7.4
   },
   {
-   "id": "canada-cfia-recalls-x8x1z3",
-   "seconds": 121,
+   "id": "tfda-county-health-news-16zrllt",
+   "seconds": 258,
    "ok": true,
-   "title": "加拿大與英國乳製品因未標示牛奶過敏原遭回收",
-   "promptTokens": 372,
-   "outputTokens": 740,
-   "promptPerSecond": 78,
-   "outputPerSecond": 6.3
+   "title": "台中湯圓及配料抽驗全數合格，無違規添加物",
+   "promptTokens": 1829,
+   "outputTokens": 1008,
+   "promptPerSecond": 22,
+   "outputPerSecond": 6
+  },
+  {
+   "id": "tfda-county-health-news-6d4wji",
+   "seconds": 130,
+   "ok": true,
+   "title": "台東火鍋食材與湯圓抽驗40件均合格，無食品安全問題",
+   "promptTokens": 528,
+   "outputTokens": 828,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.8
   }
  ]
 }
