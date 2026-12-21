@@ -1,62 +1,52 @@
 {
- "runAt": "2026-12-21T14:32:15.969Z",
+ "runAt": "2026-12-21T15:33:45.382Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 5,
+ "pendingBefore": 4,
  "pendingAfter": 0,
- "written": 5,
+ "written": 4,
  "failed": 0,
- "minutes": 10.8,
- "averageSeconds": 130,
+ "minutes": 5.2,
+ "averageSeconds": 78,
  "items": [
   {
-   "id": "tfda-county-health-news-6d4wji",
-   "seconds": 210,
-   "ok": true,
-   "title": "台東抽驗火鍋食材及冬至湯圓60件 防腐劑全合格",
-   "promptTokens": 1517,
-   "outputTokens": 871,
-   "promptPerSecond": 29,
-   "outputPerSecond": 5.6
-  },
-  {
-   "id": "food-safety-news-4mg573",
-   "seconds": 106,
-   "ok": true,
-   "title": "GoMacro 格蘭諾拉麥片棒因含櫻桃核召回美國",
-   "promptTokens": 170,
-   "outputTokens": 709,
-   "promptPerSecond": 31,
-   "outputPerSecond": 7.1
-  },
-  {
    "id": "us-fda-food-recalls-95v770",
-   "seconds": 120,
+   "seconds": 87,
    "ok": true,
-   "title": "Organicgirl 16盎司嬰兒春季混合飲料因李斯特菌污染召回",
-   "promptTokens": 367,
-   "outputTokens": 727,
-   "promptPerSecond": 31,
-   "outputPerSecond": 6.7
+   "title": "美國organicgirl召回16oz嬰兒春混菜因李斯特菌污染風險",
+   "promptTokens": 518,
+   "outputTokens": 700,
+   "promptPerSecond": 41,
+   "outputPerSecond": 9.4
+  },
+  {
+   "id": "uk-fsa-alerts-zspa5t",
+   "seconds": 63,
+   "ok": true,
+   "title": "Pladis 英國召回多種零食因未申報牛奶",
+   "promptTokens": 128,
+   "outputTokens": 595,
+   "promptPerSecond": 40,
+   "outputPerSecond": 10
   },
   {
    "id": "canada-cfia-recalls-x8x1z3",
-   "seconds": 99,
+   "seconds": 82,
    "ok": true,
-   "title": "加拿大Estado Végétal番茄乾羅勒因未申報牛奶被召回",
-   "promptTokens": 243,
-   "outputTokens": 639,
-   "promptPerSecond": 30,
-   "outputPerSecond": 7.1
+   "title": "加拿大Estado Végétal與英國Krispy Kreme因未申報牛奶召回番茄乾與羅勒、餅乾及甜甜圈",
+   "promptTokens": 260,
+   "outputTokens": 701,
+   "promptPerSecond": 39,
+   "outputPerSecond": 9.4
   },
   {
-   "id": "us-fda-food-recalls-16sq30c",
-   "seconds": 116,
+   "id": "us-fda-food-recalls-wmeogc",
+   "seconds": 79,
    "ok": true,
-   "title": "GoMacro 櫻桃+漿果 MacroBar 召回，因恐有櫻桃核致窒息風險",
-   "promptTokens": 239,
-   "outputTokens": 745,
-   "promptPerSecond": 31,
-   "outputPerSecond": 6.9
+   "title": "美國召回 8 盎司有機印楝葉粉，疑含沙門氏菌",
+   "promptTokens": 249,
+   "outputTokens": 682,
+   "promptPerSecond": 39,
+   "outputPerSecond": 9.4
   }
  ]
 }
