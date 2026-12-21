@@ -1,73 +1,57 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-20T23:38:03.049Z",
+ "generatedAt": "2026-12-21T02:26:04.623Z",
  "sourceUrls": [
   "https://recalls-rappels.canada.ca/en/alert-recall/etat-vegetal-brand-our-arancinis-dried-tomatoes-and-basil-recalled-due-undeclared-milk",
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk",
   "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-56-2026-update-1",
   "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-62-2026"
  ],
- "title": "美國乳製品未標示牛奶過敏原遭回收",
- "summary": "美國多家企業因產品未標示牛奶過敏原宣布召回，涉及多款即食食品與巧克力條，消費者若對牛奶過敏需避免食用。",
+ "title": "加拿大與英國乳製品因未標示牛奶過敏原遭回收",
+ "summary": "多國乳製品因未標示牛奶過敏原被召回，可能引發過敏反應，消費者應避免食用。事件涉及加拿大及英國市場，產品由Pladis與Krispy Kreme等品牌發出。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "美國食品藥品管理局（FDA）確認多起乳製品因未標示牛奶過敏原而被召回。其中，Amy's Kitchen公司召回了341件無麸質早餐豆腐捲包，批號為30I1626J，可能含有未申報的牛奶。另一家南加州企業South Prime Enterprises（以Rize of Hope品牌銷售）則召回六批次巧克力條，因產品中含未標示的牛奶。這些產品可能已分銷至美國多個州，包括加州、德克薩斯、弗吉尼亞等地，消費者若對牛奶過敏，食用後可能引發嚴重過敏反應。"
+   "body": "加拿大食品檢驗局宣布，部分乳製品「Arancinis – Dried Tomatoes and Basil」因未標示牛奶過敏原而被召回，消費者若對牛奶過敏應避免食用。英國食品標準局亦確認，Pladis與Krispy Kreme的乳製品因相同問題被召回，可能導致過敏者食用後產生健康風險。相關公告強調，產品未在標籤上明確標示牛奶成分，違反過敏原標示規定，可能對敏感族群造成危害。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "FDA已公告Amy's Kitchen品牌的無麸質早餐豆腐捲包（批號30I1626J）及Rize of Hope品牌的六批次巧克力條遭召回，皆因未標示牛奶成分。這些產品在2026年10月21日至12月14日期間，透過美國多家零售點及直銷網站銷售。官方強調，對牛奶過敏者應避免食用，並建議消費者立即停止消費並聯繫供應商退換。所有涉及批次均被從市場撤除，相關資訊已公開於FDA官網。"
+   "body": "加拿大召回的產品為「Arancinis – Dried Tomatoes and Basil」，具體批次與銷售地區未明確說明。英國方面，Pladis與Krispy Kreme的乳製品被列為召回範圍，但未提供詳細產品名稱、批號或銷售區域。官方已要求消費者停止食用並退回產品，並強調所有相關資訊應以原始公告為準。目前尚未有進一步的調查結果或檢測數據公開。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "此事件提醒企業供餐單位需嚴格審核供應商產品標示，特別是過敏原標示是否完整。若企業餐廳使用上述產品，可能導致過敏患者食用風險，進而觸發職安或法律責任。建議立即檢視當前供應清單，確認是否有類似產品，並與供應商確認所有批次的過敏原標示是否齊全，以確保員工與用餐者安全。"
+   "body": "此事件可能影響企業供餐單位的食材選擇與風險管控，特別是針對過敏患者群體的餐飲供應。採購部門需重新審視供應商的過敏原標示規範，並確認所有乳製品是否符合標示要求。職安與員工餐廳應評估現有供餐品項，檢視是否有涉入相關產品，並建立過敏原標示的內部稽核機制，以避免類似事件重演。"
   }
  ],
  "facts": {
   "products": [
-   "Arancinis – Dried Tomatoes and Basil"
+   "Arancinis – Dried Tomatoes and Basil",
+   "Pladis 乳製品",
+   "Krispy Kreme 乳製品"
   ],
   "brands": [
-   "Rize of Hope",
-   "South Prime Enterprises"
+   "Pladis",
+   "Krispy Kreme"
   ],
-  "batchNumbers": [
-   "30I1626J"
-  ],
+  "batchNumbers": [],
   "expiryDates": [],
   "testResults": [],
-  "locations": [
-   "Arizona",
-   "California",
-   "Delaware",
-   "District of Columbia",
-   "Hawaii",
-   "Maryland",
-   "New Jersey",
-   "Nevada",
-   "North Carolina",
-   "Pennsylvania",
-   "Utah",
-   "Virginia",
-   "West Virginia"
-  ]
+  "locations": []
  },
  "actions": [
   {
    "audience": "採購",
    "title": "比對供應商產品清單",
-   "detail": "請比對所有即食食品與零食類產品，特別是含植物性蛋白或豆腐類產品，確認是否含有未標示牛奶成分。"
+   "detail": "請比對所有乳製品供應商的產品名稱與成分表，特別是含「Arancinis – Dried Tomatoes and Basil」或類似品項，確認是否標示牛奶過敏原。"
   },
   {
    "audience": "職安／員工",
-   "title": "詢問供應商過敏原標示",
-   "detail": "請向供應商確認所有產品的過敏原標示是否完整，特別是「牛奶」是否明確列出，並要求提供相關檢測報告或聲明。"
+   "title": "確認現有供餐品項",
+   "detail": "請審查當前員工餐廳供餐的乳製品品項，確認是否涉及召回產品，並立即通知相關部門停止供應。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "立即檢視當前供應品項",
-   "detail": "請檢查現行供餐清單中是否有Amy's Kitchen或Rize of Hope等品牌產品，若有，應立即停用並更換為標示完整之替代品。"
+   "title": "詢問供應商過敏原標示政策",
+   "detail": "請向Pladis與Krispy Kreme等供應商確認其產品是否在所有乳製品中明確標示牛奶過敏原，並索取相關標示文件或聲明。"
   }
  ]
 }

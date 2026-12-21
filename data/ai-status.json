@@ -1,42 +1,52 @@
 {
- "runAt": "2026-12-21T00:26:01.028Z",
+ "runAt": "2026-12-21T02:29:21.290Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 3,
+ "pendingBefore": 4,
  "pendingAfter": 0,
- "written": 3,
+ "written": 4,
  "failed": 0,
- "minutes": 4.8,
- "averageSeconds": 96,
+ "minutes": 8.1,
+ "averageSeconds": 122,
  "items": [
   {
-   "id": "international-food-news-zh-saquwe",
-   "seconds": 132,
+   "id": "udn-news-zuxyq",
+   "seconds": 157,
    "ok": true,
-   "title": "美國organicgirl生菜檢出李斯特菌 六州產品緊急召回",
-   "promptTokens": 1178,
-   "outputTokens": 864,
-   "promptPerSecond": 39,
-   "outputPerSecond": 8.5
+   "title": "新北畜牧場違規私運廚餘餵雞遭重罰100萬",
+   "promptTokens": 803,
+   "outputTokens": 846,
+   "promptPerSecond": 38,
+   "outputPerSecond": 6.2
   },
   {
-   "id": "international-food-news-zh-x256h1",
-   "seconds": 94,
+   "id": "canada-cfia-recalls-x8x1z3",
+   "seconds": 134,
    "ok": true,
-   "title": "英國 Asda 皺葉巴西里疑含金屬碎片啟動召回",
-   "promptTokens": 363,
-   "outputTokens": 803,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.5
-  },
-  {
-   "id": "uk-fsa-alerts-z3bz7t",
-   "seconds": 63,
-   "ok": true,
-   "title": "英國阿斯達召回捲曲歐芹，疑含小金屬片",
-   "promptTokens": 148,
-   "outputTokens": 598,
+   "title": "加拿大與英國乳製品因未標示牛奶過敏原遭回收",
+   "promptTokens": 372,
+   "outputTokens": 805,
    "promptPerSecond": 37,
-   "outputPerSecond": 10.1
+   "outputPerSecond": 6.5
+  },
+  {
+   "id": "us-fda-food-recalls-1nnssfs",
+   "seconds": 112,
+   "ok": true,
+   "title": "Amy's Kitchen無麩質豆腐炒卷因含未申報牛奶召回",
+   "promptTokens": 247,
+   "outputTokens": 726,
+   "promptPerSecond": 37,
+   "outputPerSecond": 6.9
+  },
+  {
+   "id": "us-fda-food-recalls-1g6ixfz",
+   "seconds": 84,
+   "ok": true,
+   "title": "美國Rize of Hope巧克力棒召回，含未申報牛奶",
+   "promptTokens": 173,
+   "outputTokens": 570,
+   "promptPerSecond": 36,
+   "outputPerSecond": 7.2
   }
  ]
 }
