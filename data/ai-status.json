@@ -1,102 +1,92 @@
 {
- "runAt": "2026-12-22T10:45:13.770Z",
+ "runAt": "2026-12-22T12:39:59.394Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 9,
+ "pendingBefore": 8,
  "pendingAfter": 0,
- "written": 9,
+ "written": 8,
  "failed": 0,
- "minutes": 23.8,
- "averageSeconds": 159,
+ "minutes": 18.9,
+ "averageSeconds": 142,
  "items": [
   {
    "id": "yahoo-taiwan-news-fhp4l9",
-   "seconds": 235,
+   "seconds": 204,
    "ok": true,
-   "title": "中聯油脂三度獲准復工，苯芘超標事件後產油轉作非食用用途",
-   "promptTokens": 1699,
-   "outputTokens": 942,
-   "promptPerSecond": 29,
-   "outputPerSecond": 5.4
+   "title": "中聯油脂苯駢芘超標後獲准復工 產品轉作非食用用途",
+   "promptTokens": 1690,
+   "outputTokens": 798,
+   "promptPerSecond": 64,
+   "outputPerSecond": 4.5
   },
   {
-   "id": "tfda-county-health-news-635auj",
-   "seconds": 229,
+   "id": "tvbs-news-zglpzg",
+   "seconds": 127,
    "ok": true,
-   "title": "台中連鎖超市芥蘭芽與九層塔農藥超標被查出",
-   "promptTokens": 1466,
-   "outputTokens": 921,
-   "promptPerSecond": 29,
-   "outputPerSecond": 5.3
+   "title": "台北市檢出樂家康早安香禾蛋林可黴素超標",
+   "promptTokens": 444,
+   "outputTokens": 689,
+   "promptPerSecond": 72,
+   "outputPerSecond": 5.8
   },
   {
-   "id": "udn-news-11x1p4m",
-   "seconds": 193,
+   "id": "tvbs-news-1wrk33c",
+   "seconds": 214,
    "ok": true,
-   "title": "高雄正義市場春捲攤沙門氏菌中毒 208人受害",
-   "promptTokens": 1140,
-   "outputTokens": 858,
-   "promptPerSecond": 29,
-   "outputPerSecond": 5.6
+   "title": "台北市抽驗雞蛋發現林可黴素超標，源自台南台美畜牧場官田場",
+   "promptTokens": 1253,
+   "outputTokens": 882,
+   "promptPerSecond": 61,
+   "outputPerSecond": 4.6
   },
   {
-   "id": "food-safety-news-11ix23s",
-   "seconds": 104,
+   "id": "food-safety-news-4mg573",
+   "seconds": 117,
    "ok": true,
-   "title": "Organicgirl袋裝沙拉因李斯特菌污染在美國召回",
-   "promptTokens": 102,
-   "outputTokens": 712,
-   "promptPerSecond": 30,
-   "outputPerSecond": 7.1
+   "title": "GoMacro 格蘭諾拉麥片棒因含櫻桃核召回",
+   "promptTokens": 170,
+   "outputTokens": 711,
+   "promptPerSecond": 71,
+   "outputPerSecond": 6.2
   },
   {
    "id": "us-fda-food-recalls-95v770",
-   "seconds": 105,
+   "seconds": 116,
    "ok": true,
-   "title": "美國organicgirl召回16oz嬰兒春混菜因李斯特菌污染風險",
-   "promptTokens": 247,
-   "outputTokens": 663,
-   "promptPerSecond": 30,
-   "outputPerSecond": 6.9
+   "title": "Organicgirl 16盎司嬰兒春季混合飲料因李斯特菌污染召回",
+   "promptTokens": 367,
+   "outputTokens": 656,
+   "promptPerSecond": 65,
+   "outputPerSecond": 5.9
   },
   {
-   "id": "tfda-county-health-news-16fse7v",
-   "seconds": 230,
+   "id": "uk-fsa-alerts-zspa5t",
+   "seconds": 101,
    "ok": true,
-   "title": "高雄湯圓及枸杞農藥超標 4件不合格食品已下架",
-   "promptTokens": 1505,
-   "outputTokens": 898,
-   "promptPerSecond": 28,
-   "outputPerSecond": 5.2
-  },
-  {
-   "id": "tfda-announcements-uqkgnh",
-   "seconds": 83,
-   "ok": true,
-   "title": "食藥署修正食品污染物衛生標準",
-   "promptTokens": 153,
-   "outputTokens": 542,
-   "promptPerSecond": 30,
-   "outputPerSecond": 7.1
+   "title": "Pladis 英國召回多種零食因未申報牛奶",
+   "promptTokens": 128,
+   "outputTokens": 636,
+   "promptPerSecond": 67,
+   "outputPerSecond": 6.4
   },
   {
    "id": "canada-cfia-recalls-x8x1z3",
-   "seconds": 129,
+   "seconds": 133,
    "ok": true,
-   "title": "加拿大與英國乳製品因未標示牛奶過敏原遭回收",
-   "promptTokens": 372,
-   "outputTokens": 758,
-   "promptPerSecond": 30,
-   "outputPerSecond": 6.5
+   "title": "加拿大Estado Végétal與英國Krispy Kreme產品因未申報牛奶被召回",
+   "promptTokens": 260,
+   "outputTokens": 773,
+   "promptPerSecond": 64,
+   "outputPerSecond": 6
   },
   {
    "id": "us-fda-food-recalls-16sq30c",
    "seconds": 121,
    "ok": true,
-   "title": "美國GoMacro公司召回含櫻桃核麥片棒致窒息風險",
-   "promptTokens": 386,
-   "outputTokens": 706,
-   "promptPerSecond": 31,
-   "outputPerSecond": 6.5
+   "title": "GoMacro 櫻桃+莓果宏量棒因含櫻桃核召回美國市場",
+   "promptTokens": 239,
+   "outputTokens": 723,
+   "promptPerSecond": 75,
+   "outputPerSecond": 6.2
   }
  ]
 }
