@@ -1,42 +1,32 @@
 {
- "runAt": "2026-12-22T21:33:22.220Z",
+ "runAt": "2026-12-22T22:28:56.329Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 3,
+ "pendingBefore": 2,
  "pendingAfter": 0,
- "written": 3,
+ "written": 2,
  "failed": 0,
- "minutes": 3.3,
- "averageSeconds": 65,
+ "minutes": 7.7,
+ "averageSeconds": 230,
  "items": [
   {
-   "id": "uk-fsa-alerts-j24q9k",
-   "seconds": 63,
+   "id": "yahoo-taiwan-news-fhp4l9",
+   "seconds": 233,
    "ok": true,
-   "title": "英國調查食源性疾病群聚感染事件",
-   "promptTokens": 440,
-   "outputTokens": 533,
-   "promptPerSecond": 41,
-   "outputPerSecond": 10.1
+   "title": "中聯油脂苯駢芘超標後獲准復工 非立即上市",
+   "promptTokens": 1690,
+   "outputTokens": 937,
+   "promptPerSecond": 37,
+   "outputPerSecond": 5
   },
   {
-   "id": "canada-cfia-recalls-x8x1z3",
-   "seconds": 70,
+   "id": "udn-news-he2q6p",
+   "seconds": 226,
    "ok": true,
-   "title": "英國Pladis乳製品未標示牛奶過敏原遭回收",
-   "promptTokens": 232,
-   "outputTokens": 617,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.7
-  },
-  {
-   "id": "uk-fsa-alerts-33g9ie",
-   "seconds": 62,
-   "ok": true,
-   "title": "英國Krispy Kreme因未申報牛奶召回餅乾與甜甜圈",
-   "promptTokens": 132,
-   "outputTokens": 600,
-   "promptPerSecond": 38,
-   "outputPerSecond": 10.2
+   "title": "高雄正義市場春捲攤清明節致208人中毒 消基會提團體訴訟索賠780萬",
+   "promptTokens": 1565,
+   "outputTokens": 879,
+   "promptPerSecond": 34,
+   "outputPerSecond": 4.9
   }
  ]
 }
