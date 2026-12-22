@@ -1,52 +1,42 @@
 {
- "runAt": "2026-12-22T00:31:51.085Z",
+ "runAt": "2026-12-22T02:30:33.107Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 4,
+ "pendingBefore": 3,
  "pendingAfter": 0,
- "written": 4,
+ "written": 3,
  "failed": 0,
- "minutes": 10,
- "averageSeconds": 151,
+ "minutes": 9.4,
+ "averageSeconds": 188,
  "items": [
   {
-   "id": "tvbs-news-zglpzg",
-   "seconds": 127,
+   "id": "yahoo-taiwan-news-r2u2ay",
+   "seconds": 210,
    "ok": true,
-   "title": "台北市檢出樂家康早安香禾蛋林可黴素超標",
-   "promptTokens": 715,
-   "outputTokens": 716,
-   "promptPerSecond": 73,
-   "outputPerSecond": 6.1
+   "title": "日本日立、夏普等6品牌冰箱製冰機零件雙酚A超標涉2230萬台",
+   "promptTokens": 1435,
+   "outputTokens": 1002,
+   "promptPerSecond": 23,
+   "outputPerSecond": 6.8
   },
   {
-   "id": "tfda-county-health-news-635auj",
-   "seconds": 164,
+   "id": "international-food-news-zh-19ou9y4",
+   "seconds": 135,
    "ok": true,
-   "title": "台中楓康超市及大全聯忠明店芥蘭芽與九層塔農藥超標",
-   "promptTokens": 607,
-   "outputTokens": 875,
-   "promptPerSecond": 68,
-   "outputPerSecond": 5.7
+   "title": "美國 Flowers Foods 面包召回涉金屬異物 12州受影響",
+   "promptTokens": 508,
+   "outputTokens": 876,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.7
   },
   {
-   "id": "setn-news-9orm35",
-   "seconds": 119,
+   "id": "tfda-county-health-news-3b2ywv",
+   "seconds": 220,
    "ok": true,
-   "title": "阿國麻辣麵線宣布停業 暫停營運日期為2027年1月30日",
-   "promptTokens": 375,
-   "outputTokens": 714,
-   "promptPerSecond": 72,
-   "outputPerSecond": 6.3
-  },
-  {
-   "id": "tvbs-news-1wrk33c",
-   "seconds": 193,
-   "ok": true,
-   "title": "台北市抽驗雞蛋發現林可黴素超標，來源為台南台美畜牧場官田場",
-   "promptTokens": 1275,
-   "outputTokens": 843,
-   "promptPerSecond": 65,
-   "outputPerSecond": 4.9
+   "title": "台北市蛋品抽驗發現早安香禾蛋林可黴素超標",
+   "promptTokens": 1710,
+   "outputTokens": 825,
+   "promptPerSecond": 22,
+   "outputPerSecond": 6
   }
  ]
 }
