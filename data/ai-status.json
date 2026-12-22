@@ -1,72 +1,52 @@
 {
- "runAt": "2026-12-22T16:33:14.346Z",
+ "runAt": "2026-12-22T18:27:04.211Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 6,
+ "pendingBefore": 4,
  "pendingAfter": 0,
- "written": 6,
+ "written": 4,
  "failed": 0,
- "minutes": 11.8,
- "averageSeconds": 118,
+ "minutes": 5.8,
+ "averageSeconds": 88,
  "items": [
   {
    "id": "yahoo-taiwan-news-fhp4l9",
-   "seconds": 207,
+   "seconds": 111,
    "ok": true,
-   "title": "中聯油脂獲准復工 產油轉作非食用用途",
+   "title": "中聯油脂苯駢芘超標後獲准復工 產品轉作非食用用途",
    "promptTokens": 1690,
-   "outputTokens": 886,
-   "promptPerSecond": 66,
-   "outputPerSecond": 4.9
+   "outputTokens": 899,
+   "promptPerSecond": 68,
+   "outputPerSecond": 10.6
   },
   {
-   "id": "udn-news-1vvlvkf",
-   "seconds": 116,
+   "id": "udn-news-he2q6p",
+   "seconds": 99,
    "ok": true,
-   "title": "板橋阿國麵線因長期被檢舉停業，將於2027年1月30日暫停營運",
-   "promptTokens": 364,
-   "outputTokens": 699,
+   "title": "高雄正義市場春捲攤販售致208人沙門氏菌中毒 隱匿食材遭重罰",
+   "promptTokens": 1343,
+   "outputTokens": 829,
+   "promptPerSecond": 67,
+   "outputPerSecond": 10.6
+  },
+  {
+   "id": "international-food-news-zh-1lbpafs",
+   "seconds": 74,
+   "ok": true,
+   "title": "哈爾濱瀕死病豬非法屠宰銷售事件",
+   "promptTokens": 741,
+   "outputTokens": 726,
    "promptPerSecond": 70,
-   "outputPerSecond": 6.4
-  },
-  {
-   "id": "uk-fsa-alerts-zspa5t",
-   "seconds": 81,
-   "ok": true,
-   "title": "Pladis乳製品未標示牛奶過敏原遭回收（英國）",
-   "promptTokens": 134,
-   "outputTokens": 551,
-   "promptPerSecond": 65,
-   "outputPerSecond": 7
-  },
-  {
-   "id": "canada-cfia-recalls-x8x1z3",
-   "seconds": 96,
-   "ok": true,
-   "title": "加拿大召回 État Végétal 品牌番茄乾羅勒因未申報牛奶",
-   "promptTokens": 114,
-   "outputTokens": 657,
-   "promptPerSecond": 66,
-   "outputPerSecond": 6.9
+   "outputPerSecond": 11.6
   },
   {
    "id": "us-fda-food-recalls-16sq30c",
-   "seconds": 105,
+   "seconds": 66,
    "ok": true,
-   "title": "美國GoMacro公司回收含櫻桃核宏量棒，風險為窒息或牙傷",
-   "promptTokens": 215,
-   "outputTokens": 679,
-   "promptPerSecond": 74,
-   "outputPerSecond": 6.7
-  },
-  {
-   "id": "uk-fsa-alerts-33g9ie",
-   "seconds": 101,
-   "ok": true,
-   "title": "英國Krispy Kreme乳製品未標示牛奶過敏原宣布回收",
-   "promptTokens": 125,
-   "outputTokens": 673,
-   "promptPerSecond": 66,
-   "outputPerSecond": 6.8
+   "title": "美國GoMacro公司召回含櫻桃核麥片棒與早餐組合包",
+   "promptTokens": 386,
+   "outputTokens": 736,
+   "promptPerSecond": 70,
+   "outputPerSecond": 12.2
   }
  ]
 }
