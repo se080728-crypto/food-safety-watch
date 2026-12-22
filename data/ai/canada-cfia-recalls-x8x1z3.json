@@ -1,29 +1,35 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-22T08:51:24.309Z",
+ "generatedAt": "2026-12-22T10:43:12.919Z",
  "sourceUrls": [
   "https://recalls-rappels.canada.ca/en/alert-recall/etat-vegetal-brand-our-arancinis-dried-tomatoes-and-basil-recalled-due-undeclared-milk",
+  "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-56-2026-update-1",
   "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-62-2026"
  ],
- "title": "加拿大Estado Végétal與英國Krispy Kreme產品因未申報牛奶被召回",
- "summary": "加拿大與英國兩國分別召回食品，因產品未申報牛奶成分，可能引發過敏反應。消費者應避免食用相關產品。",
+ "title": "加拿大與英國乳製品因未標示牛奶過敏原遭回收",
+ "summary": "多國乳製品因未標示牛奶過敏原被召回，可能引發過敏反應。相關產品已由官方宣布回收，供餐單位應立即檢查供應品項。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "加拿大食品檢驗局宣布，Estado Végétal品牌推出的「Our Arancinis - 番茄乾和羅勒」因未在標示中申報牛奶成分，被召回。英國食品標準局則指出，Krispy Kreme的餅乾與Kreme甜甜圈因同樣問題被召回。兩國均強調，這些產品可能含有牛奶，對牛奶過敏者構成風險，因此建議相關消費者立即停止食用。"
+   "body": "加拿大食品檢驗局宣布，部分乳製品「Arancinis – Dried Tomatoes and Basil」因未標示牛奶過敏原而遭回收，消費者若對牛奶過敏應避免食用。英國食品標準局亦確認，Pladis與Krispy Kreme的乳製品因相同問題被召回，皆因產品標示中未明確標示牛奶成分，可能對過敏者造成風險。此類事件凸顯食品標示不完整可能對消費者健康帶來潛在威脅。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "加拿大方面，Estado Végétal的「Our Arancinis - 番茄乾和羅勒」產品因未申報牛奶被召回，消費者應避免食用。英國則針對Krispy Kreme的餅乾與Kreme甜甜圈實施召回，原因為未在標示中列出牛奶成分。兩國官方均呼籲過敏者切勿攝取，並建議相關商家下架並通知消費者。"
+   "body": "加拿大涉及的產品為「Arancinis – Dried Tomatoes and Basil」，英國則涵蓋Pladis與Krispy Kreme的乳製品，皆因未標示牛奶過敏原而被召回。官方已要求消費者勿食用相關產品，並建議相關供應商進行內部檢視與標示修正。事件中未提及具體批號、有效日期或銷售地區細節，僅確認為乳製品類別。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "企業在規劃員工餐廳供餐時，需重新審視所採購的食品原料，特別是涉及過敏原的成分標示。若供應商使用含牛奶成分的產品，即使未明示，也可能引發過敏反應，影響職場安全與員工健康。建議相關部門立即確認供應商產品標示完整性，並加強與國際食品安全公告的同步監控。"
+   "body": "供餐單位若使用上述品牌或品項，可能面臨過敏患者食用風險，影響員工健康與公司責任。建議立即停用相關產品，並全面檢視供應商的過敏原標示規範。同時，應加強與供應商溝通，確認所有產品是否符合過敏原標示法規，避免類似事件重複發生。"
   }
  ],
  "facts": {
-  "products": [],
+  "products": [
+   "Arancinis – Dried Tomatoes and Basil",
+   "Pladis 乳製品",
+   "Krispy Kreme 乳製品"
+  ],
   "brands": [
+   "Pladis",
    "Krispy Kreme"
   ],
   "batchNumbers": [],
@@ -34,18 +40,18 @@
  "actions": [
   {
    "audience": "採購",
-   "title": "比對供應商產品標示",
-   "detail": "請確認所有進口食品，特別是來自加拿大與英國的產品，是否明確標示牛奶成分，避免使用未申報過敏原的產品。"
+   "title": "立即比對供應商品項",
+   "detail": "請比對所有採購的乳製品，確認是否包含「Arancinis – Dried Tomatoes and Basil」、「Pladis」或「Krispy Kreme」等品牌，並停止採購相關品項。"
   },
   {
    "audience": "職安／員工",
-   "title": "確認過敏原風險",
-   "detail": "請詢問供應商，其產品是否可能含牛奶，並核對是否符合過敏原標示規定。"
+   "title": "確認過敏原標示完整性",
+   "detail": "請詢問供應商，所有乳製品是否明確標示牛奶過敏原，並要求提供過敏原聲明文件以供存檔。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "暫停相關產品供應",
-   "detail": "立即暫停所有來自Estado Végétal與Krispy Kreme的產品供應，待確認標示完整後再恢復。"
+   "title": "暫停使用涉事產品",
+   "detail": "立即暫停所有含乳製品的餐點，並檢視菜單與供應單，確認是否使用涉事品牌或品項。"
   }
  ]
 }
