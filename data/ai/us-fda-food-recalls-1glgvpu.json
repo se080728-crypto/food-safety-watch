@@ -1,31 +1,32 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-20T16:26:04.636Z",
+ "generatedAt": "2026-12-22T04:38:42.478Z",
  "sourceUrls": [
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk"
+  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk",
+  "https://www.foodsafetynews.com/2026/12/raleys-recalls-fruit-cocktail-because-of-high-levels-of-lead/"
  ],
- "title": "Raley’s Peach and Pear Fruit Cocktail 因鉛含量偏高召回",
- "summary": "Raley’s宣布召回15盎司桃與梨果汁果昔，因可能含鉛過高。該產品僅涉及特定批次，其他產品不受影響。",
+ "title": "Raley's 菸果飲料因含鉛風險召回美國產品",
+ "summary": "Raley's 因其 Peach and Pear Juice Fruit Cocktail 可能含鉛，宣布召回特定批次產品。該產品長期保質期可能導致消費者誤食，尤其對0至6歲兒童構成健康風險。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "Raley’s公司主動宣布召回其15盎司桃與梨果汁果昔產品，原因是該產品可能含有過高的鉛含量，存在食品安全風險。此舉是基於檢測結果顯示鉛濃度超出安全標準，公司已主動採取行動。召回產品僅限於特定批次，且僅針對此一品項，未涉及其他Raley’s商品。"
+   "body": "Raley's 自願召回一款名為 Peach and Pear Juice Fruit Cocktail 的蔬果飲料，原因是檢測發現產品中鉛含量偏高。此問題由美國加州公共衛生部門抽樣檢測後，經美國食藥署（FDA）確認後提出。產品以15盎司罐裝形式銷售，僅特定批次受影響，其他Raley's產品均未涉及。召回是因消費者可能長期持有此產品，因保質期延至2028年，導致誤食風險。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "召回範圍為Raley’s品牌的「Fruit Cocktail in Peach and Pear Juice from Concentrate」，容量為15盎司，僅針對特定批次。產品外盒標示有批次編號與最佳食用日期。美國食品藥物管理局（FDA）已公告此召回資訊，並提醒消費者與相關單位注意。目前無其他Raley’s產品或批次受到影響，官方亦未提及進一步的檢測或調查結果。"
+   "body": "召回範圍為Raley's生產的Peach and Pear Juice Fruit Cocktail，15盎司罐裝，僅針對特定批次，產品標示有批次編號（lot code）與最佳食用日期。消費者可透過查看罐身標籤確認是否為召回產品。美國食藥署與加州公共衛生部門共同介入調查，並確認該產品存在鉛含量偏高問題，對0至6歲兒童構成潛在健康風險，建議避免食用。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "若企業採購此產品用於員工餐廳或供餐，需立即停止使用並檢視供應鏈中是否涉及該批次。相關單位應確認供應商是否已提供正確批次資訊，並評估是否需通知員工或餐廳人員。此事件提醒企業需加強對進貨品項的批次與安全檢測資訊追蹤，避免風險擴散。"
+   "body": "若公司員工餐廳或採購部門曾採購或供應此款Raley's蔬果飲料，需立即確認所購產品批次與標籤資訊，並暫停使用或供應。相關供應商應提供產品批次與檢測報告，以確保供餐安全。此事件提醒企業需加強對進貨產品的標示與檢測，特別是長期保質期產品，避免誤用於職場飲食中。"
   }
  ],
  "facts": {
   "products": [
-   "Raley’s Fruit Cocktail in Peach and Pear Juice from Concentrate"
+   "Fruit Cocktail in Peach and Pear Juice from Concentrate"
   ],
   "brands": [
-   "Raley’s"
+   "Raley's"
   ],
   "batchNumbers": [],
   "expiryDates": [],
@@ -35,18 +36,18 @@
  "actions": [
   {
    "audience": "採購",
-   "title": "比對進貨單與批次編號",
-   "detail": "請比對近期進貨單中是否有Raley’s Peach and Pear Fruit Cocktail 15oz產品，並確認批次編號與最佳食用日期是否與召回資訊相符。"
+   "title": "比對進貨單據",
+   "detail": "請比對所有進貨單據中是否出現Raley's Peach and Pear Juice Fruit Cocktail 15oz產品，並確認批次與標籤資訊。"
   },
   {
    "audience": "職安／員工",
-   "title": "確認供應商提供批次資訊",
-   "detail": "請詢問供應商是否已知悉此召回，並確認其是否提供所有進貨批次的完整標示與檢測報告。"
+   "title": "確認供餐清單",
+   "detail": "請檢查員工餐廳供餐清單，確認是否曾使用該產品，並立即停用或替代。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "暫停使用並公告",
-   "detail": "若已使用該產品，應立即停止使用，並通知相關餐廳或供餐單位，避免員工食用。"
+   "title": "向供應商追問檢測報告",
+   "detail": "請要求供應商提供該產品批次的檢測報告，確認是否為召回範圍內，並確認是否已更新供應清單。"
   }
  ]
 }
