@@ -1,62 +1,72 @@
 {
- "runAt": "2026-12-22T16:03:32.748Z",
+ "runAt": "2026-12-22T16:33:14.346Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 5,
+ "pendingBefore": 6,
  "pendingAfter": 0,
- "written": 5,
+ "written": 6,
  "failed": 0,
- "minutes": 8.9,
- "averageSeconds": 107,
+ "minutes": 11.8,
+ "averageSeconds": 118,
  "items": [
   {
    "id": "yahoo-taiwan-news-fhp4l9",
-   "seconds": 108,
+   "seconds": 207,
    "ok": true,
-   "title": "中聯油脂三度獲准復工 沙拉油苯芘超標事件後產品轉作非食用用途",
-   "promptTokens": 1699,
-   "outputTokens": 839,
-   "promptPerSecond": 67,
-   "outputPerSecond": 10.2
+   "title": "中聯油脂獲准復工 產油轉作非食用用途",
+   "promptTokens": 1690,
+   "outputTokens": 886,
+   "promptPerSecond": 66,
+   "outputPerSecond": 4.9
   },
   {
-   "id": "tvbs-news-zglpzg",
-   "seconds": 65,
+   "id": "udn-news-1vvlvkf",
+   "seconds": 116,
    "ok": true,
-   "title": "台北市檢出樂家康早安香禾蛋林可黴素超標",
-   "promptTokens": 444,
-   "outputTokens": 674,
+   "title": "板橋阿國麵線因長期被檢舉停業，將於2027年1月30日暫停營運",
+   "promptTokens": 364,
+   "outputTokens": 699,
    "promptPerSecond": 70,
-   "outputPerSecond": 11.8
+   "outputPerSecond": 6.4
   },
   {
-   "id": "tfda-county-health-news-635auj",
-   "seconds": 113,
+   "id": "uk-fsa-alerts-zspa5t",
+   "seconds": 81,
    "ok": true,
-   "title": "台中連鎖通路揪出2件農藥超標蔬菜 芥蘭芽與九層塔",
-   "promptTokens": 1446,
-   "outputTokens": 875,
-   "promptPerSecond": 64,
-   "outputPerSecond": 9.9
+   "title": "Pladis乳製品未標示牛奶過敏原遭回收（英國）",
+   "promptTokens": 134,
+   "outputTokens": 551,
+   "promptPerSecond": 65,
+   "outputPerSecond": 7
   },
   {
-   "id": "setn-news-1foh52f",
-   "seconds": 147,
+   "id": "canada-cfia-recalls-x8x1z3",
+   "seconds": 96,
    "ok": true,
-   "title": "日本鮮草莓農藥殘留超標176公斤遭退運，宮武讃岐烏龍麵進口撈網溶出試驗超標",
-   "promptTokens": 1685,
-   "outputTokens": 1079,
-   "promptPerSecond": 61,
-   "outputPerSecond": 9.1
+   "title": "加拿大召回 État Végétal 品牌番茄乾羅勒因未申報牛奶",
+   "promptTokens": 114,
+   "outputTokens": 657,
+   "promptPerSecond": 66,
+   "outputPerSecond": 6.9
   },
   {
-   "id": "tvbs-news-1wrk33c",
-   "seconds": 103,
+   "id": "us-fda-food-recalls-16sq30c",
+   "seconds": 105,
    "ok": true,
-   "title": "台北市抽驗雞蛋發現林可黴素超標，源於台南台美畜牧場",
-   "promptTokens": 1275,
-   "outputTokens": 784,
-   "promptPerSecond": 64,
-   "outputPerSecond": 9.6
+   "title": "美國GoMacro公司回收含櫻桃核宏量棒，風險為窒息或牙傷",
+   "promptTokens": 215,
+   "outputTokens": 679,
+   "promptPerSecond": 74,
+   "outputPerSecond": 6.7
+  },
+  {
+   "id": "uk-fsa-alerts-33g9ie",
+   "seconds": 101,
+   "ok": true,
+   "title": "英國Krispy Kreme乳製品未標示牛奶過敏原宣布回收",
+   "promptTokens": 125,
+   "outputTokens": 673,
+   "promptPerSecond": 66,
+   "outputPerSecond": 6.8
   }
  ]
 }

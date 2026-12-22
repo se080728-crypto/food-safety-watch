@@ -1,36 +1,31 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-22T14:30:59.963Z",
+ "generatedAt": "2026-12-22T16:29:48.305Z",
  "sourceUrls": [
-  "https://recalls-rappels.canada.ca/en/alert-recall/etat-vegetal-brand-our-arancinis-dried-tomatoes-and-basil-recalled-due-undeclared-milk",
-  "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-56-2026-update-1",
-  "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-62-2026"
+  "https://recalls-rappels.canada.ca/en/alert-recall/etat-vegetal-brand-our-arancinis-dried-tomatoes-and-basil-recalled-due-undeclared-milk"
  ],
- "title": "加拿大與英國乳製品因未標示牛奶過敏原遭回收",
- "summary": "多國乳製品因未標示牛奶過敏原被召回，可能引發過敏反應。相關產品已由官方宣布回收，供餐單位應審查供應品項。",
+ "title": "加拿大召回 État Végétal 品牌番茄乾羅勒因未申報牛奶",
+ "summary": "加拿大食品檢驗局召回 État Végétal 品牌番茄乾和羅勒產品，因未在標籤申報牛奶成分，可能引發乳製品過敏反應。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "加拿大食品檢驗局宣布，部分乳製品「Arancinis – Dried Tomatoes and Basil」因未在標籤上標示牛奶過敏原，已啟動回收程序。英國食品標準局亦確認，Pladis與Krispy Kreme的乳製品因相同問題被召回，消費者應避免食用，特別是對牛奶過敏者。事件顯示部分產品在生產或標示流程中，未能正確識別或標註過敏原，可能導致過敏患者食用後產生健康風險。"
+   "body": "加拿大食品檢驗局宣布召回 État Végétal 品牌的「Our Arancinis – Dried Tomatoes and Basil」產品，原因是產品可能含有牛奶成分，但未在標籤上申報。此問題涉及過敏風險，消費者若對牛奶過敏或敏感，應避免食用。相關產品已從市場撤下，以防止過敏者誤食。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "加拿大方面涉及的產品為「Arancinis – Dried Tomatoes and Basil」，未明確列出具體批次或地區。英國則針對Pladis與Krispy Kreme的乳製品發出召回，但未提供具體產品名稱、批次或銷售地區。官方均強調，所有相關產品應停止銷售與消費，並建議消費者若曾購入應立即停止食用。目前處置以召回與警示為主，尚未公布進一步調查結果。"
+   "body": "召回範圍為 État Végétal 品牌的「Our Arancinis – Dried Tomatoes and Basil」產品，因未依法申報牛奶成分而被正式召回。加拿大食品檢驗局已要求相關販售渠道停止銷售並通知消費者，並強調過敏者應避免食用。目前尚無具體批次或有效日期資訊。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "企業供餐單位需立即檢視供應商提供的乳製品清單，特別是含可能過敏原的加工品。若使用上述品牌或類似產品，應暫停使用並確認標示是否符合過敏原標示規範。員工餐廳及職安單位應加強過敏原風險評估，並建立供應品項的過敏原標示核對機制，以避免過敏個案發生，保障員工健康與安全。"
+   "body": "企業供餐單位若使用此產品，可能觸發過敏風險，尤其在員工中存在牛奶過敏者的情況下，將影響食品安全與健康風險管控。建議立即檢視供應清單，確認是否含此品項，並暫停相關供應，以確保用餐安全與符合職安規範。"
   }
  ],
  "facts": {
   "products": [
-   "Arancinis – Dried Tomatoes and Basil",
-   "Pladis 乳製品",
-   "Krispy Kreme 乳製品"
+   "Our Arancinis – Dried Tomatoes and Basil"
   ],
   "brands": [
-   "Pladis",
-   "Krispy Kreme"
+   "État Végétal"
   ],
   "batchNumbers": [],
   "expiryDates": [],
@@ -40,18 +35,18 @@
  "actions": [
   {
    "audience": "採購",
-   "title": "比對供應商產品清單",
-   "detail": "請比對所有乳製品供應商的產品名稱與成分表，確認是否包含「Arancinis – Dried Tomatoes and Basil」或Pladis、Krispy Kreme等品牌產品。"
+   "title": "比對供應商清單",
+   "detail": "確認是否採購 État Végétal 的 Our Arancinis – Dried Tomatoes and Basil 產品， 請確認該品項是否仍在供應清單中，並查閱是否有過敏成分申報缺失的紀錄。"
   },
   {
    "audience": "職安／員工",
-   "title": "確認過敏原標示",
-   "detail": "請詢問供應商，所有乳製品是否在標籤上明確標示「牛奶」過敏原，並確認該標示是否符合當地法規。"
+   "title": "檢視員工過敏狀況，確認是否有牛奶過敏者。",
+   "detail": "請與職安單位協調，確認員工中是否有過敏反應個案，以評估供餐風險。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "暫停使用相關產品",
-   "detail": "立即暫停使用上述品牌或品項，並建立替代品清單，以確保供餐安全。"
+   "title": "暫停使用該產品，並檢視供餐單中是否有相關品項。",
+   "detail": "立即停用該品項，並重新評估供餐清單，確保所有食材標示完整且符合過敏管理規範。"
   }
  ]
 }
