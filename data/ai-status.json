@@ -1,82 +1,62 @@
 {
- "runAt": "2026-12-22T14:35:30.188Z",
+ "runAt": "2026-12-22T16:03:32.748Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 7,
+ "pendingBefore": 5,
  "pendingAfter": 0,
- "written": 7,
+ "written": 5,
  "failed": 0,
- "minutes": 14.3,
- "averageSeconds": 123,
+ "minutes": 8.9,
+ "averageSeconds": 107,
  "items": [
   {
    "id": "yahoo-taiwan-news-fhp4l9",
-   "seconds": 171,
+   "seconds": 108,
    "ok": true,
-   "title": "中聯油脂苯駢芘超標後獲准復工 產品轉作非食用用途",
-   "promptTokens": 1690,
-   "outputTokens": 943,
-   "promptPerSecond": 37,
-   "outputPerSecond": 7.6
+   "title": "中聯油脂三度獲准復工 沙拉油苯芘超標事件後產品轉作非食用用途",
+   "promptTokens": 1699,
+   "outputTokens": 839,
+   "promptPerSecond": 67,
+   "outputPerSecond": 10.2
+  },
+  {
+   "id": "tvbs-news-zglpzg",
+   "seconds": 65,
+   "ok": true,
+   "title": "台北市檢出樂家康早安香禾蛋林可黴素超標",
+   "promptTokens": 444,
+   "outputTokens": 674,
+   "promptPerSecond": 70,
+   "outputPerSecond": 11.8
   },
   {
    "id": "tfda-county-health-news-635auj",
-   "seconds": 166,
+   "seconds": 113,
    "ok": true,
    "title": "台中連鎖通路揪出2件農藥超標蔬菜 芥蘭芽與九層塔",
-   "promptTokens": 1422,
-   "outputTokens": 939,
-   "promptPerSecond": 36,
-   "outputPerSecond": 7.6
+   "promptTokens": 1446,
+   "outputTokens": 875,
+   "promptPerSecond": 64,
+   "outputPerSecond": 9.9
   },
   {
-   "id": "food-safety-news-11ix23s",
-   "seconds": 69,
+   "id": "setn-news-1foh52f",
+   "seconds": 147,
    "ok": true,
-   "title": "Organicgirl袋裝沙拉因李斯特菌污染在美國召回",
-   "promptTokens": 102,
-   "outputTokens": 648,
-   "promptPerSecond": 38,
-   "outputPerSecond": 9.8
-  },
-  {
-   "id": "us-fda-food-recalls-95v770",
-   "seconds": 84,
-   "ok": true,
-   "title": "美國organicgirl召回16oz嬰兒春 mix因李斯特菌污染風險",
-   "promptTokens": 247,
-   "outputTokens": 708,
-   "promptPerSecond": 38,
+   "title": "日本鮮草莓農藥殘留超標176公斤遭退運，宮武讃岐烏龍麵進口撈網溶出試驗超標",
+   "promptTokens": 1685,
+   "outputTokens": 1079,
+   "promptPerSecond": 61,
    "outputPerSecond": 9.1
   },
   {
-   "id": "canada-cfia-recalls-x8x1z3",
-   "seconds": 99,
+   "id": "tvbs-news-1wrk33c",
+   "seconds": 103,
    "ok": true,
-   "title": "加拿大與英國乳製品因未標示牛奶過敏原遭回收",
-   "promptTokens": 372,
-   "outputTokens": 777,
-   "promptPerSecond": 39,
-   "outputPerSecond": 8.7
-  },
-  {
-   "id": "us-fda-food-recalls-16sq30c",
-   "seconds": 91,
-   "ok": true,
-   "title": "GoMacro 格蘭諾拉麥片棒因含櫻桃核召回，美國",
-   "promptTokens": 386,
-   "outputTokens": 710,
-   "promptPerSecond": 38,
-   "outputPerSecond": 8.7
-  },
-  {
-   "id": "tfda-county-health-news-3b2ywv",
-   "seconds": 179,
-   "ok": true,
-   "title": "台北市抽驗發現早安香禾蛋林可黴素超標，已下架追查來源",
-   "promptTokens": 1710,
-   "outputTokens": 890,
-   "promptPerSecond": 35,
-   "outputPerSecond": 7
+   "title": "台北市抽驗雞蛋發現林可黴素超標，源於台南台美畜牧場",
+   "promptTokens": 1275,
+   "outputTokens": 784,
+   "promptPerSecond": 64,
+   "outputPerSecond": 9.6
   }
  ]
 }
