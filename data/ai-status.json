@@ -1,32 +1,42 @@
 {
- "runAt": "2026-12-22T20:24:21.808Z",
+ "runAt": "2026-12-22T21:33:22.220Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 2,
+ "pendingBefore": 3,
  "pendingAfter": 0,
- "written": 2,
+ "written": 3,
  "failed": 0,
- "minutes": 3,
- "averageSeconds": 89,
+ "minutes": 3.3,
+ "averageSeconds": 65,
  "items": [
   {
-   "id": "uk-fsa-alerts-zrilz",
-   "seconds": 88,
+   "id": "uk-fsa-alerts-j24q9k",
+   "seconds": 63,
    "ok": true,
-   "title": "英國蛋類產品未標示過敏原宣布回收",
-   "promptTokens": 460,
-   "outputTokens": 763,
+   "title": "英國調查食源性疾病群聚感染事件",
+   "promptTokens": 440,
+   "outputTokens": 533,
    "promptPerSecond": 41,
-   "outputPerSecond": 9.9
+   "outputPerSecond": 10.1
   },
   {
    "id": "canada-cfia-recalls-x8x1z3",
-   "seconds": 90,
+   "seconds": 70,
    "ok": true,
-   "title": "加拿大與英國乳製品因未標示牛奶過敏原遭回收",
-   "promptTokens": 372,
-   "outputTokens": 749,
+   "title": "英國Pladis乳製品未標示牛奶過敏原遭回收",
+   "promptTokens": 232,
+   "outputTokens": 617,
    "promptPerSecond": 39,
-   "outputPerSecond": 9.5
+   "outputPerSecond": 9.7
+  },
+  {
+   "id": "uk-fsa-alerts-33g9ie",
+   "seconds": 62,
+   "ok": true,
+   "title": "英國Krispy Kreme因未申報牛奶召回餅乾與甜甜圈",
+   "promptTokens": 132,
+   "outputTokens": 600,
+   "promptPerSecond": 38,
+   "outputPerSecond": 10.2
   }
  ]
 }
