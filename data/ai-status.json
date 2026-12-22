@@ -1,92 +1,42 @@
 {
- "runAt": "2026-12-22T04:38:42.480Z",
+ "runAt": "2026-12-22T06:26:53.003Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 8,
+ "pendingBefore": 3,
  "pendingAfter": 0,
- "written": 8,
+ "written": 3,
  "failed": 0,
- "minutes": 17.2,
- "averageSeconds": 129,
+ "minutes": 5.5,
+ "averageSeconds": 111,
  "items": [
   {
-   "id": "udn-news-run2d7",
-   "seconds": 150,
-   "ok": true,
-   "title": "台北市生鮮蔬果農藥殘留超标 涮乃葉黑美林店產品上榜",
-   "promptTokens": 713,
-   "outputTokens": 1100,
-   "promptPerSecond": 39,
-   "outputPerSecond": 8.4
-  },
-  {
-   "id": "setn-news-6oyfbu",
-   "seconds": 135,
-   "ok": true,
-   "title": "高雄冬至枸杞、豇豆、山藥農藥超標 4件不合格",
-   "promptTokens": 885,
-   "outputTokens": 882,
-   "promptPerSecond": 37,
-   "outputPerSecond": 8
-  },
-  {
-   "id": "udn-news-11x1p4m",
-   "seconds": 95,
-   "ok": true,
-   "title": "高雄春捲攤沙門氏菌中毒208人 被指隱匿食材",
-   "promptTokens": 450,
-   "outputTokens": 740,
-   "promptPerSecond": 39,
-   "outputPerSecond": 8.9
-  },
-  {
-   "id": "cti-news-l8dqb0",
-   "seconds": 103,
-   "ok": true,
-   "title": "日本鮮草莓檢出禁農藥食藥署要求退運銷毀",
-   "promptTokens": 414,
-   "outputTokens": 785,
-   "promptPerSecond": 38,
-   "outputPerSecond": 8.6
-  },
-  {
    "id": "setn-news-1foh52f",
-   "seconds": 155,
+   "seconds": 131,
    "ok": true,
-   "title": "日本鮮草莓農藥殘留超標遭退運，阿國綠小豆蔻檢出環氧乙烷",
-   "promptTokens": 1061,
-   "outputTokens": 987,
-   "promptPerSecond": 36,
-   "outputPerSecond": 7.8
+   "title": "日本鮮草莓農藥超標176公斤退運，宮武讃岐烏龍麵網撈用替換網溶出不合格",
+   "promptTokens": 1628,
+   "outputTokens": 1052,
+   "promptPerSecond": 68,
+   "outputPerSecond": 9.9
   },
   {
-   "id": "tfda-county-health-news-16fse7v",
-   "seconds": 175,
+   "id": "tfda-county-health-news-5t5p5k",
+   "seconds": 119,
    "ok": true,
-   "title": "高雄湯圓及枸杞農藥殘留超標 4件不合格",
-   "promptTokens": 1505,
-   "outputTokens": 947,
-   "promptPerSecond": 36,
-   "outputPerSecond": 7.2
+   "title": "台北生鮮蔬果農藥殘留不符 涮乃葉黑美林上榜",
+   "promptTokens": 667,
+   "outputTokens": 1070,
+   "promptPerSecond": 67,
+   "outputPerSecond": 10.5
   },
   {
-   "id": "international-food-news-zh-1wfz9zg",
-   "seconds": 135,
+   "id": "canada-cfia-recalls-x8x1z3",
+   "seconds": 83,
    "ok": true,
-   "title": "日本鮮草莓農藥超標及讃岐烏龍麵網撈網溶出不合格，全數退運銷毀",
-   "promptTokens": 791,
-   "outputTokens": 931,
-   "promptPerSecond": 37,
-   "outputPerSecond": 8.2
-  },
-  {
-   "id": "us-fda-food-recalls-1glgvpu",
-   "seconds": 85,
-   "ok": true,
-   "title": "Raley's 菸果飲料因含鉛風險召回美國產品",
-   "promptTokens": 346,
-   "outputTokens": 685,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.1
+   "title": "加拿大與美國乳製品未標示牛奶過敏原遭回收",
+   "promptTokens": 524,
+   "outputTokens": 837,
+   "promptPerSecond": 68,
+   "outputPerSecond": 11.2
   }
  ]
 }
