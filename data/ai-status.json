@@ -1,52 +1,32 @@
 {
- "runAt": "2026-12-22T18:27:04.211Z",
+ "runAt": "2026-12-22T20:24:21.808Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 4,
+ "pendingBefore": 2,
  "pendingAfter": 0,
- "written": 4,
+ "written": 2,
  "failed": 0,
- "minutes": 5.8,
- "averageSeconds": 88,
+ "minutes": 3,
+ "averageSeconds": 89,
  "items": [
   {
-   "id": "yahoo-taiwan-news-fhp4l9",
-   "seconds": 111,
+   "id": "uk-fsa-alerts-zrilz",
+   "seconds": 88,
    "ok": true,
-   "title": "中聯油脂苯駢芘超標後獲准復工 產品轉作非食用用途",
-   "promptTokens": 1690,
-   "outputTokens": 899,
-   "promptPerSecond": 68,
-   "outputPerSecond": 10.6
+   "title": "英國蛋類產品未標示過敏原宣布回收",
+   "promptTokens": 460,
+   "outputTokens": 763,
+   "promptPerSecond": 41,
+   "outputPerSecond": 9.9
   },
   {
-   "id": "udn-news-he2q6p",
-   "seconds": 99,
+   "id": "canada-cfia-recalls-x8x1z3",
+   "seconds": 90,
    "ok": true,
-   "title": "高雄正義市場春捲攤販售致208人沙門氏菌中毒 隱匿食材遭重罰",
-   "promptTokens": 1343,
-   "outputTokens": 829,
-   "promptPerSecond": 67,
-   "outputPerSecond": 10.6
-  },
-  {
-   "id": "international-food-news-zh-1lbpafs",
-   "seconds": 74,
-   "ok": true,
-   "title": "哈爾濱瀕死病豬非法屠宰銷售事件",
-   "promptTokens": 741,
-   "outputTokens": 726,
-   "promptPerSecond": 70,
-   "outputPerSecond": 11.6
-  },
-  {
-   "id": "us-fda-food-recalls-16sq30c",
-   "seconds": 66,
-   "ok": true,
-   "title": "美國GoMacro公司召回含櫻桃核麥片棒與早餐組合包",
-   "promptTokens": 386,
-   "outputTokens": 736,
-   "promptPerSecond": 70,
-   "outputPerSecond": 12.2
+   "title": "加拿大與英國乳製品因未標示牛奶過敏原遭回收",
+   "promptTokens": 372,
+   "outputTokens": 749,
+   "promptPerSecond": 39,
+   "outputPerSecond": 9.5
   }
  ]
 }
