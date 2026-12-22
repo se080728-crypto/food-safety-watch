@@ -1,73 +1,51 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-22T06:26:53.002Z",
+ "generatedAt": "2026-12-22T08:51:24.309Z",
  "sourceUrls": [
   "https://recalls-rappels.canada.ca/en/alert-recall/etat-vegetal-brand-our-arancinis-dried-tomatoes-and-basil-recalled-due-undeclared-milk",
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk",
-  "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-56-2026-update-1",
   "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-62-2026"
  ],
- "title": "加拿大與美國乳製品未標示牛奶過敏原遭回收",
- "summary": "多國乳製品因未標示牛奶過敏原被召回，涉及多個品牌與品項，消費者若對牛奶過敏需避免食用。",
+ "title": "加拿大Estado Végétal與英國Krispy Kreme產品因未申報牛奶被召回",
+ "summary": "加拿大與英國兩國分別召回食品，因產品未申報牛奶成分，可能引發過敏反應。消費者應避免食用相關產品。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "加拿大食品檢驗局宣布，部分Arancinis乾番茄與羅勒產品因可能含有未標示的牛奶成分，已啟動回收。美國食品藥品管理局則指出，Amy's Kitchen品牌無麩質早餐豆腐捲包與Rize of Hope巧克力棒因未標示牛奶，可能對乳製品過敏者造成嚴重反應，相關產品已從市場撤下。這些產品在特定時間內被分銷至多個美國州份，且消費者若對牛奶過敏，食用後可能引發嚴重健康風險。"
+   "body": "加拿大食品檢驗局宣布，Estado Végétal品牌推出的「Our Arancinis - 番茄乾和羅勒」因未在標示中申報牛奶成分，被召回。英國食品標準局則指出，Krispy Kreme的餅乾與Kreme甜甜圈因同樣問題被召回。兩國均強調，這些產品可能含有牛奶，對牛奶過敏者構成風險，因此建議相關消費者立即停止食用。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "加拿大方面涉及的產品為Arancinis乾番茄與羅勒，未明確標示牛奶成分。美國方面，Amy's Kitchen品牌341件批次的無麩質早餐豆腐捲包（批號30I1626J）及Rize of Hope六個批次的巧克力棒，均因含未申報牛奶被召回，產品曾銷售至包括加州、德州、華盛頓等多個州，並經由美國現貨零售商與官網直接銷售。官方強調，對牛奶過敏者應避免食用，並建議立即停止使用與消費。"
+   "body": "加拿大方面，Estado Végétal的「Our Arancinis - 番茄乾和羅勒」產品因未申報牛奶被召回，消費者應避免食用。英國則針對Krispy Kreme的餅乾與Kreme甜甜圈實施召回，原因為未在標示中列出牛奶成分。兩國官方均呼籲過敏者切勿攝取，並建議相關商家下架並通知消費者。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "企業供餐單位若使用上述產品，可能對有乳製品過敏的員工造成健康風險，需立即檢查供應清單。餐廳與職安部門應審視現有食材來源，確認是否涉及相關品牌或品項，並加強過敏原標示的稽核。同時，應建立快速反應機制，一旦發現類似召回事件，能迅速停用並通知相關人員，以保障員工安全與營運穩定。"
+   "body": "企業在規劃員工餐廳供餐時，需重新審視所採購的食品原料，特別是涉及過敏原的成分標示。若供應商使用含牛奶成分的產品，即使未明示，也可能引發過敏反應，影響職場安全與員工健康。建議相關部門立即確認供應商產品標示完整性，並加強與國際食品安全公告的同步監控。"
   }
  ],
  "facts": {
-  "products": [
-   "Arancinis – Dried Tomatoes and Basil",
-   "Rize of Hope chocolate bar"
-  ],
+  "products": [],
   "brands": [
-   "Rize of Hope"
+   "Krispy Kreme"
   ],
-  "batchNumbers": [
-   "30I1626J"
-  ],
+  "batchNumbers": [],
   "expiryDates": [],
   "testResults": [],
-  "locations": [
-   "Arizona",
-   "California",
-   "Delaware",
-   "District of Columbia",
-   "Hawaii",
-   "Maryland",
-   "New Jersey",
-   "Nevada",
-   "North Carolina",
-   "Pennsylvania",
-   "Utah",
-   "Virginia",
-   "West Virginia"
-  ]
+  "locations": []
  },
  "actions": [
   {
    "audience": "採購",
-   "title": "比對供應商品項",
-   "detail": "請立即比對Amy's Kitchen與Rize of Hope等品牌是否提供相關乳製品，特別是含豆腐捲包或巧克力棒的品項。"
+   "title": "比對供應商產品標示",
+   "detail": "請確認所有進口食品，特別是來自加拿大與英國的產品，是否明確標示牛奶成分，避免使用未申報過敏原的產品。"
   },
   {
    "audience": "職安／員工",
-   "title": "確認過敏原標示",
-   "detail": "請詢問供應商，所有供應品項是否明確標示牛奶過敏原，並建立過敏原清單以供員工查閱。"
+   "title": "確認過敏原風險",
+   "detail": "請詢問供應商，其產品是否可能含牛奶，並核對是否符合過敏原標示規定。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "審查現有菜單",
-   "detail": "請檢視當前供餐內容，確認是否有涉及上述召回品項，並立即停用與調整。"
+   "title": "暫停相關產品供應",
+   "detail": "立即暫停所有來自Estado Végétal與Krispy Kreme的產品供應，待確認標示完整後再恢復。"
   }
  ]
 }

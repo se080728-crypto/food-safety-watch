@@ -1,42 +1,152 @@
 {
- "runAt": "2026-12-22T06:26:53.003Z",
+ "runAt": "2026-12-22T08:55:20.593Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 3,
+ "pendingBefore": 14,
  "pendingAfter": 0,
- "written": 3,
+ "written": 14,
  "failed": 0,
- "minutes": 5.5,
- "averageSeconds": 111,
+ "minutes": 33.7,
+ "averageSeconds": 145,
  "items": [
   {
-   "id": "setn-news-1foh52f",
-   "seconds": 131,
+   "id": "udn-news-v97t7y",
+   "seconds": 133,
    "ok": true,
-   "title": "日本鮮草莓農藥超標176公斤退運，宮武讃岐烏龍麵網撈用替換網溶出不合格",
-   "promptTokens": 1628,
-   "outputTokens": 1052,
-   "promptPerSecond": 68,
-   "outputPerSecond": 9.9
+   "title": "台中楓康芥蘭芽、大全聯九層塔農藥超標下架",
+   "promptTokens": 646,
+   "outputTokens": 790,
+   "promptPerSecond": 78,
+   "outputPerSecond": 6.4
   },
   {
-   "id": "tfda-county-health-news-5t5p5k",
-   "seconds": 119,
+   "id": "udn-news-run2d7",
+   "seconds": 136,
    "ok": true,
-   "title": "台北生鮮蔬果農藥殘留不符 涮乃葉黑美林上榜",
-   "promptTokens": 667,
-   "outputTokens": 1070,
-   "promptPerSecond": 67,
-   "outputPerSecond": 10.5
+   "title": "台北市生鮮蔬果農藥殘留不符 涮乃葉黑美林產品上榜",
+   "promptTokens": 424,
+   "outputTokens": 813,
+   "promptPerSecond": 78,
+   "outputPerSecond": 6.2
+  },
+  {
+   "id": "udn-news-1b8h7do",
+   "seconds": 184,
+   "ok": true,
+   "title": "高雄春捲沙門氏菌感染事件，70多歲老翁因吃未全熟荷包蛋引發主動脈感染",
+   "promptTokens": 837,
+   "outputTokens": 929,
+   "promptPerSecond": 69,
+   "outputPerSecond": 5.4
+  },
+  {
+   "id": "ebc-news-q6662k",
+   "seconds": 147,
+   "ok": true,
+   "title": "涮乃葉青江菜驗出殺蟲劑，台北市蔬果抽驗不合格",
+   "promptTokens": 418,
+   "outputTokens": 827,
+   "promptPerSecond": 74,
+   "outputPerSecond": 6.2
+  },
+  {
+   "id": "tfda-county-health-news-635auj",
+   "seconds": 209,
+   "ok": true,
+   "title": "台中連鎖超市芥蘭芽與九層塔農藥超標已下架",
+   "promptTokens": 1282,
+   "outputTokens": 895,
+   "promptPerSecond": 65,
+   "outputPerSecond": 4.9
+  },
+  {
+   "id": "udn-news-11x1p4m",
+   "seconds": 197,
+   "ok": true,
+   "title": "高雄正義市場春捲攤食物中毒 70人調解未果 消基會提團訟求償",
+   "promptTokens": 950,
+   "outputTokens": 963,
+   "promptPerSecond": 70,
+   "outputPerSecond": 5.3
+  },
+  {
+   "id": "setn-news-1foh52f",
+   "seconds": 231,
+   "ok": true,
+   "title": "日本鮮草莓農藥殘留超標176公斤遭退運，宮武讃岐烏龍麵撈網溶出試驗超標",
+   "promptTokens": 1457,
+   "outputTokens": 985,
+   "promptPerSecond": 65,
+   "outputPerSecond": 4.7
+  },
+  {
+   "id": "food-safety-news-1upxl6f",
+   "seconds": 123,
+   "ok": true,
+   "title": "美國Taylor Farms冰絲生菜被檢出 Cyclospora 致12,883人感染",
+   "promptTokens": 342,
+   "outputTokens": 767,
+   "promptPerSecond": 79,
+   "outputPerSecond": 6.5
+  },
+  {
+   "id": "food-safety-news-z676bh",
+   "seconds": 105,
+   "ok": true,
+   "title": "奧地利餐廳爆發沙門氏菌疫情，涉受污染雞肉",
+   "promptTokens": 166,
+   "outputTokens": 701,
+   "promptPerSecond": 68,
+   "outputPerSecond": 6.8
+  },
+  {
+   "id": "us-fda-food-recalls-95v770",
+   "seconds": 126,
+   "ok": true,
+   "title": "Organicgirl 16盎司嬰兒春季混合飲料因李斯特菌污染被召回（美國）",
+   "promptTokens": 367,
+   "outputTokens": 770,
+   "promptPerSecond": 76,
+   "outputPerSecond": 6.3
+  },
+  {
+   "id": "uk-fsa-alerts-zspa5t",
+   "seconds": 87,
+   "ok": true,
+   "title": "Pladis 英國召回多種零食因未申報牛奶",
+   "promptTokens": 128,
+   "outputTokens": 597,
+   "promptPerSecond": 75,
+   "outputPerSecond": 7
   },
   {
    "id": "canada-cfia-recalls-x8x1z3",
-   "seconds": 83,
+   "seconds": 109,
    "ok": true,
-   "title": "加拿大與美國乳製品未標示牛奶過敏原遭回收",
-   "promptTokens": 524,
-   "outputTokens": 837,
-   "promptPerSecond": 68,
-   "outputPerSecond": 11.2
+   "title": "加拿大Estado Végétal與英國Krispy Kreme產品因未申報牛奶被召回",
+   "promptTokens": 260,
+   "outputTokens": 698,
+   "promptPerSecond": 73,
+   "outputPerSecond": 6.6
+  },
+  {
+   "id": "us-fda-food-recalls-1nnssfs",
+   "seconds": 138,
+   "ok": true,
+   "title": "Amy's Kitchen無麩質豆腐炒卷因含未申報牛奶召回",
+   "promptTokens": 247,
+   "outputTokens": 875,
+   "promptPerSecond": 77,
+   "outputPerSecond": 6.5
+  },
+  {
+   "id": "us-fda-food-recalls-1g6ixfz",
+   "seconds": 99,
+   "ok": true,
+   "title": "Rize of Hope 巧克力棒召回：含未申報牛奶，美國",
+   "promptTokens": 173,
+   "outputTokens": 658,
+   "promptPerSecond": 77,
+   "outputPerSecond": 6.8
   }
  ]
 }
