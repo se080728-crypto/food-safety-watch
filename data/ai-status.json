@@ -1,52 +1,22 @@
 {
- "runAt": "2026-12-23T12:27:18.009Z",
+ "runAt": "2026-12-23T14:26:08.764Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 4,
+ "pendingBefore": 1,
  "pendingAfter": 0,
- "written": 4,
+ "written": 1,
  "failed": 0,
- "minutes": 5.5,
- "averageSeconds": 83,
+ "minutes": 4.7,
+ "averageSeconds": 283,
  "items": [
   {
-   "id": "canada-cfia-recalls-x8x1z3",
-   "seconds": 78,
+   "id": "setn-news-1foh52f",
+   "seconds": 283,
    "ok": true,
-   "title": "英國Pladis乳製品未標示牛奶過敏原遭回收",
-   "promptTokens": 503,
-   "outputTokens": 581,
-   "promptPerSecond": 40,
-   "outputPerSecond": 8.8
-  },
-  {
-   "id": "uk-fsa-alerts-33g9ie",
-   "seconds": 78,
-   "ok": true,
-   "title": "英國Krispy Kreme因未申報牛奶召回餅乾與甜甜圈",
-   "promptTokens": 145,
-   "outputTokens": 662,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9
-  },
-  {
-   "id": "us-fda-food-recalls-1nnssfs",
-   "seconds": 93,
-   "ok": true,
-   "title": "Amy's Kitchen 無麩質豆腐炒卷含未申報牛奶 回收",
-   "promptTokens": 247,
-   "outputTokens": 742,
-   "promptPerSecond": 39,
-   "outputPerSecond": 8.6
-  },
-  {
-   "id": "us-fda-food-recalls-1g6ixfz",
-   "seconds": 83,
-   "ok": true,
-   "title": "美國Rize of Hope巧克力棒召回：含未申報牛奶",
-   "promptTokens": 173,
-   "outputTokens": 685,
-   "promptPerSecond": 38,
-   "outputPerSecond": 8.7
+   "title": "日本鮮草莓農藥殘留違規176公斤退運，信本烏龍麵店「網撈用替換網」溶出試驗不合格",
+   "promptTokens": 1831,
+   "outputTokens": 1068,
+   "promptPerSecond": 33,
+   "outputPerSecond": 4.7
   }
  ]
 }
