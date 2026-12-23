@@ -1,42 +1,82 @@
 {
- "runAt": "2026-12-23T06:30:24.881Z",
+ "runAt": "2026-12-23T08:33:27.027Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 3,
+ "pendingBefore": 7,
  "pendingAfter": 0,
- "written": 3,
+ "written": 7,
  "failed": 0,
- "minutes": 9,
- "averageSeconds": 179,
+ "minutes": 12,
+ "averageSeconds": 103,
  "items": [
   {
-   "id": "setn-news-1foh52f",
-   "seconds": 247,
+   "id": "setn-news-6oyfbu",
+   "seconds": 148,
    "ok": true,
-   "title": "日本鮮草莓農藥殘留違規176公斤退運 阿國綠小豆蔻及烏龍麵撈網溶出不合格",
-   "promptTokens": 1831,
-   "outputTokens": 1046,
-   "promptPerSecond": 23,
-   "outputPerSecond": 6.3
+   "title": "高雄冬至枸杞、豇豆、山藥農藥超標 4件不合格",
+   "promptTokens": 1156,
+   "outputTokens": 935,
+   "promptPerSecond": 37,
+   "outputPerSecond": 8.1
   },
   {
-   "id": "tfda-county-health-news-773pmf",
-   "seconds": 160,
+   "id": "tfda-county-health-news-16fse7v",
+   "seconds": 173,
    "ok": true,
-   "title": "苗栗7家特色美食餐廳食安查核全數合格",
-   "promptTokens": 504,
-   "outputTokens": 1088,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.9
+   "title": "高雄湯圓及枸杞農藥超標 4件不合格食品已下架",
+   "promptTokens": 1687,
+   "outputTokens": 845,
+   "promptPerSecond": 33,
+   "outputPerSecond": 7.1
+  },
+  {
+   "id": "ebc-news-7081e2",
+   "seconds": 94,
+   "ok": true,
+   "title": "阿國麻辣麵線因長期遭檢舉開罰宣布明年1月30日停業",
+   "promptTokens": 401,
+   "outputTokens": 732,
+   "promptPerSecond": 37,
+   "outputPerSecond": 8.8
   },
   {
    "id": "canada-cfia-recalls-x8x1z3",
-   "seconds": 130,
+   "seconds": 72,
    "ok": true,
-   "title": "美國乳製品未標示牛奶過敏原遭回收，涉及Amy's Kitchen與Rize of Hope產品",
-   "promptTokens": 524,
-   "outputTokens": 870,
-   "promptPerSecond": 23,
-   "outputPerSecond": 8.1
+   "title": "英國Pladis乳製品未標示牛奶過敏原遭回收",
+   "promptTokens": 232,
+   "outputTokens": 621,
+   "promptPerSecond": 38,
+   "outputPerSecond": 9.4
+  },
+  {
+   "id": "uk-fsa-alerts-33g9ie",
+   "seconds": 70,
+   "ok": true,
+   "title": "英國Krispy Kreme因未申報牛奶召回餅乾與甜甜圈",
+   "promptTokens": 145,
+   "outputTokens": 636,
+   "promptPerSecond": 37,
+   "outputPerSecond": 9.7
+  },
+  {
+   "id": "us-fda-food-recalls-1nnssfs",
+   "seconds": 92,
+   "ok": true,
+   "title": "Amy's Kitchen無麩質豆腐炒卷因含未申報牛奶召回",
+   "promptTokens": 247,
+   "outputTokens": 774,
+   "promptPerSecond": 37,
+   "outputPerSecond": 9.1
+  },
+  {
+   "id": "us-fda-food-recalls-1g6ixfz",
+   "seconds": 69,
+   "ok": true,
+   "title": "美國Rize of Hope巧克力棒召回，含未申報牛奶",
+   "promptTokens": 173,
+   "outputTokens": 606,
+   "promptPerSecond": 36,
+   "outputPerSecond": 9.4
   }
  ]
 }
