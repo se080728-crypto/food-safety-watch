@@ -1,32 +1,42 @@
 {
- "runAt": "2026-12-23T18:24:24.238Z",
+ "runAt": "2026-12-23T20:29:56.809Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 2,
+ "pendingBefore": 3,
  "pendingAfter": 0,
- "written": 2,
+ "written": 3,
  "failed": 0,
- "minutes": 2.8,
- "averageSeconds": 84,
+ "minutes": 8.1,
+ "averageSeconds": 161,
  "items": [
   {
-   "id": "canada-cfia-recalls-mktjlw",
-   "seconds": 74,
+   "id": "setn-news-6oyfbu",
+   "seconds": 162,
    "ok": true,
-   "title": "加拿大雞肉產品因未標示過敏原宣布回收",
-   "promptTokens": 452,
-   "outputTokens": 602,
-   "promptPerSecond": 41,
-   "outputPerSecond": 9.6
+   "title": "高雄冬至枸杞、豇豆、山藥農藥超標 4件不合格",
+   "promptTokens": 1156,
+   "outputTokens": 820,
+   "promptPerSecond": 77,
+   "outputPerSecond": 5.6
   },
   {
-   "id": "setn-news-okqeyc",
-   "seconds": 94,
+   "id": "tfda-county-health-news-16fse7v",
+   "seconds": 213,
    "ok": true,
-   "title": "台北捷運禁止飲食區違規飲料事件",
-   "promptTokens": 467,
-   "outputTokens": 714,
-   "promptPerSecond": 39,
-   "outputPerSecond": 8.8
+   "title": "高雄湯圓及枸杞農藥殘留超標 4件不合格",
+   "promptTokens": 1505,
+   "outputTokens": 915,
+   "promptPerSecond": 68,
+   "outputPerSecond": 4.8
+  },
+  {
+   "id": "us-fda-food-recalls-9cq3v0",
+   "seconds": 109,
+   "ok": true,
+   "title": "Cub Foods 二包巧克力榛子酥包標示錯誤致召回",
+   "promptTokens": 253,
+   "outputTokens": 713,
+   "promptPerSecond": 79,
+   "outputPerSecond": 6.8
   }
  ]
 }
