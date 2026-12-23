@@ -1,22 +1,32 @@
 {
- "runAt": "2026-12-23T14:26:08.764Z",
+ "runAt": "2026-12-23T18:24:24.238Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 1,
+ "pendingBefore": 2,
  "pendingAfter": 0,
- "written": 1,
+ "written": 2,
  "failed": 0,
- "minutes": 4.7,
- "averageSeconds": 283,
+ "minutes": 2.8,
+ "averageSeconds": 84,
  "items": [
   {
-   "id": "setn-news-1foh52f",
-   "seconds": 283,
+   "id": "canada-cfia-recalls-mktjlw",
+   "seconds": 74,
    "ok": true,
-   "title": "日本鮮草莓農藥殘留違規176公斤退運，信本烏龍麵店「網撈用替換網」溶出試驗不合格",
-   "promptTokens": 1831,
-   "outputTokens": 1068,
-   "promptPerSecond": 33,
-   "outputPerSecond": 4.7
+   "title": "加拿大雞肉產品因未標示過敏原宣布回收",
+   "promptTokens": 452,
+   "outputTokens": 602,
+   "promptPerSecond": 41,
+   "outputPerSecond": 9.6
+  },
+  {
+   "id": "setn-news-okqeyc",
+   "seconds": 94,
+   "ok": true,
+   "title": "台北捷運禁止飲食區違規飲料事件",
+   "promptTokens": 467,
+   "outputTokens": 714,
+   "promptPerSecond": 39,
+   "outputPerSecond": 8.8
   }
  ]
 }
