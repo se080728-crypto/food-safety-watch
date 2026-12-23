@@ -1,52 +1,22 @@
 {
- "runAt": "2026-12-23T10:29:22.462Z",
+ "runAt": "2026-12-23T11:32:58.142Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 4,
+ "pendingBefore": 1,
  "pendingAfter": 0,
- "written": 4,
+ "written": 1,
  "failed": 0,
- "minutes": 8.2,
- "averageSeconds": 123,
+ "minutes": 2,
+ "averageSeconds": 121,
  "items": [
   {
-   "id": "udn-news-1bwkyog",
-   "seconds": 103,
+   "id": "canada-cfia-recalls-x8x1z3",
+   "seconds": 121,
    "ok": true,
-   "title": "廣東中山廣式臘腸檢出禁用獸藥氯黴素",
-   "promptTokens": 672,
-   "outputTokens": 770,
+   "title": "美國乳製品未標示牛奶過敏原遭回收，涉品牌Amy's Kitchen與Rize of Hope",
+   "promptTokens": 795,
+   "outputTokens": 921,
    "promptPerSecond": 40,
-   "outputPerSecond": 9
-  },
-  {
-   "id": "tfda-county-health-news-16fse7v",
-   "seconds": 182,
-   "ok": true,
-   "title": "高雄湯圓及枸杞農藥超標 4件不合格食材已下架",
-   "promptTokens": 1687,
-   "outputTokens": 933,
-   "promptPerSecond": 33,
-   "outputPerSecond": 7.2
-  },
-  {
-   "id": "setn-news-1qyukew",
-   "seconds": 82,
-   "ok": true,
-   "title": "自助餐茄子便當吸油超標 营养师警告不建议常吃",
-   "promptTokens": 377,
-   "outputTokens": 676,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.4
-  },
-  {
-   "id": "udn-news-119v74d",
-   "seconds": 124,
-   "ok": true,
-   "title": "台中美國學校師生食物中毒 餐飲業者判5月徒刑",
-   "promptTokens": 755,
-   "outputTokens": 862,
-   "promptPerSecond": 37,
-   "outputPerSecond": 8.3
+   "outputPerSecond": 9.1
   }
  ]
 }
