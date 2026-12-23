@@ -1,112 +1,102 @@
 {
- "runAt": "2026-12-23T02:45:38.594Z",
+ "runAt": "2026-12-23T04:44:01.308Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 10,
+ "pendingBefore": 9,
  "pendingAfter": 0,
- "written": 10,
+ "written": 9,
  "failed": 0,
- "minutes": 24.3,
- "averageSeconds": 146,
+ "minutes": 22.6,
+ "averageSeconds": 151,
  "items": [
   {
-   "id": "setn-news-6oyfbu",
-   "seconds": 166,
+   "id": "udn-news-run2d7",
+   "seconds": 190,
    "ok": true,
-   "title": "高雄冬至枸杞、豇豆、山藥農藥超標 4件不合格",
-   "promptTokens": 1156,
-   "outputTokens": 842,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.2
-  },
-  {
-   "id": "setn-news-1foh52f",
-   "seconds": 240,
-   "ok": true,
-   "title": "日本鮮草莓農藥殘留違規176公斤退運 阿國綠小豆蔻及烏龍麵用網溶出不合格",
-   "promptTokens": 1547,
-   "outputTokens": 1061,
-   "promptPerSecond": 22,
-   "outputPerSecond": 6.3
-  },
-  {
-   "id": "tfda-county-health-news-16fse7v",
-   "seconds": 147,
-   "ok": true,
-   "title": "高雄4件湯圓食材農藥超標被下架停售",
-   "promptTokens": 949,
-   "outputTokens": 721,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.2
-  },
-  {
-   "id": "udn-news-119v74d",
-   "seconds": 111,
-   "ok": true,
-   "title": "台中美國學校師生食物中毒 釀出金黃葡萄球菌污染",
-   "promptTokens": 412,
-   "outputTokens": 762,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.2
-  },
-  {
-   "id": "tfda-announcements-1jqf7fr",
-   "seconds": 89,
-   "ok": true,
-   "title": "修正罕見疾病特殊營養食品適應症，適用於台灣",
-   "promptTokens": 161,
-   "outputTokens": 637,
-   "promptPerSecond": 25,
-   "outputPerSecond": 8.5
-  },
-  {
-   "id": "food-safety-news-1buby0d",
-   "seconds": 91,
-   "ok": true,
-   "title": "Trader Joe's 墨西哥捲餅未申報蛋類過敏原被警示",
-   "promptTokens": 195,
-   "outputTokens": 709,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.5
-  },
-  {
-   "id": "tfda-county-health-news-5t5p5k",
-   "seconds": 171,
-   "ok": true,
-   "title": "台中連鎖超市芥蘭芽與九層塔農藥超標事件",
-   "promptTokens": 1063,
-   "outputTokens": 813,
-   "promptPerSecond": 23,
-   "outputPerSecond": 6.9
-  },
-  {
-   "id": "canada-cfia-recalls-x8x1z3",
-   "seconds": 131,
-   "ok": true,
-   "title": "加拿大與美國乳製品因未標示牛奶過敏原遭回收",
-   "promptTokens": 471,
-   "outputTokens": 867,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.8
-  },
-  {
-   "id": "tfda-county-health-news-3b2ywv",
-   "seconds": 219,
-   "ok": true,
-   "title": "台北市抽驗發現早安香禾蛋林可黴素超標，已下架追查來源",
-   "promptTokens": 1710,
-   "outputTokens": 860,
-   "promptPerSecond": 22,
+   "title": "台北生鮮蔬果農藥殘留不符 涮乃葉黑美林遭查",
+   "promptTokens": 713,
+   "outputTokens": 1049,
+   "promptPerSecond": 36,
    "outputPerSecond": 6.2
   },
   {
-   "id": "us-fda-food-recalls-1g6ixfz",
-   "seconds": 90,
+   "id": "tvbs-news-zglpzg",
+   "seconds": 129,
    "ok": true,
-   "title": "美國Rize of Hope巧克力棒召回，含未申報牛奶",
-   "promptTokens": 195,
-   "outputTokens": 685,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.4
+   "title": "台北市檢出樂家康早安香禾蛋林可黴素超標",
+   "promptTokens": 444,
+   "outputTokens": 731,
+   "promptPerSecond": 35,
+   "outputPerSecond": 6.4
+  },
+  {
+   "id": "tfda-county-health-news-16fse7v",
+   "seconds": 244,
+   "ok": true,
+   "title": "高雄湯圓及枸杞農藥超標 4件不合格食品已下架",
+   "promptTokens": 1505,
+   "outputTokens": 941,
+   "promptPerSecond": 32,
+   "outputPerSecond": 4.9
+  },
+  {
+   "id": "tvbs-news-1wrk33c",
+   "seconds": 195,
+   "ok": true,
+   "title": "台北市抽驗雞蛋發現林可黴素超標，來源為台南台美畜牧場官田場",
+   "promptTokens": 1275,
+   "outputTokens": 806,
+   "promptPerSecond": 33,
+   "outputPerSecond": 5.2
+  },
+  {
+   "id": "setn-news-l1w7yv",
+   "seconds": 107,
+   "ok": true,
+   "title": "過期鮮奶誤用引細菌繁殖 南台灣家庭餐廳遭警示",
+   "promptTokens": 399,
+   "outputTokens": 625,
+   "promptPerSecond": 34,
+   "outputPerSecond": 6.6
+  },
+  {
+   "id": "udn-news-18sdr4a",
+   "seconds": 138,
+   "ok": true,
+   "title": "天成飯店翠庭中餐廳餐盤發現蟑螂引恐嚇案",
+   "promptTokens": 360,
+   "outputTokens": 823,
+   "promptPerSecond": 35,
+   "outputPerSecond": 6.4
+  },
+  {
+   "id": "international-food-news-zh-wpayvo",
+   "seconds": 140,
+   "ok": true,
+   "title": "加拿大亞伯達省實施嚴格食安新制 打擊違規累犯",
+   "promptTokens": 476,
+   "outputTokens": 790,
+   "promptPerSecond": 35,
+   "outputPerSecond": 6.3
+  },
+  {
+   "id": "canada-cfia-recalls-x8x1z3",
+   "seconds": 92,
+   "ok": true,
+   "title": "英國Pladis乳製品未標示牛奶過敏原遭回收",
+   "promptTokens": 232,
+   "outputTokens": 583,
+   "promptPerSecond": 35,
+   "outputPerSecond": 6.9
+  },
+  {
+   "id": "us-fda-food-recalls-1nnssfs",
+   "seconds": 124,
+   "ok": true,
+   "title": "Amy's Kitchen無麩質豆腐炒卷含未申報牛奶 回收",
+   "promptTokens": 247,
+   "outputTokens": 778,
+   "promptPerSecond": 34,
+   "outputPerSecond": 6.7
   }
  ]
 }

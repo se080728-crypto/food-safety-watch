@@ -1,39 +1,32 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-23T02:40:29.883Z",
+ "generatedAt": "2026-12-23T04:41:57.403Z",
  "sourceUrls": [
   "https://recalls-rappels.canada.ca/en/alert-recall/etat-vegetal-brand-our-arancinis-dried-tomatoes-and-basil-recalled-due-undeclared-milk",
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
   "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-56-2026-update-1"
  ],
- "title": "加拿大與美國乳製品因未標示牛奶過敏原遭回收",
- "summary": "多國乳製品因未標示牛奶過敏原被召回，可能引發嚴重過敏反應，消費者應避免食用。事件涉及多個品牌與地區，企業需加強原料管控與標示稽核。",
+ "title": "英國Pladis乳製品未標示牛奶過敏原遭回收",
+ "summary": "英國Pladis乳製品因未標示牛奶過敏原被召回，可能引發過敏反應。相關產品已從市場下架並停止銷售。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "加拿大食品檢驗局宣布，部分乳製品「Arancinis – Dried Tomatoes and Basil」因未標示牛奶過敏原而遭回收，可能對過敏者造成嚴重健康風險。美國食品藥品管理局則指出，Amy’s Kitchen品牌「Gluten Free Breakfast Tofu Scramble Wraps」因可能含有未申報的牛奶，自2026年10月21日至12月14日間在多個州銷售，涉及消費者有過敏風險。英國食品標準局亦確認Pladis乳製品因相同問題被召回，但未提供具體產品資訊。"
+   "body": "英國食品標準局宣布，Pladis生產的乳製品因未在標籤上標示牛奶過敏原而遭召回。此類產品可能含有牛奶成分，卻未依規定聲明，對過敏者構成潛在風險。消費者被明確警告不得食用，尤其對牛奶過敏者應特別注意。事件反映產品標示流程存在疏漏，可能影響消費者安全。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "加拿大召回的Arancinis產品因未標示牛奶過敏原而下架，美國召回的Amy’s Kitchen產品批次為30I1626J，銷售範圍涵蓋美國多個州，包括加州、德克薩斯、維吉尼亞等。英國Pladis乳製品亦因相同原因被召回，但具體產品名稱與批次未明確。各主管機關皆強調，過敏者若食用該產品可能引發嚴重反應，並建議消費者勿食用或立即停止使用。"
+   "body": "召回範圍為Pladis所生產的乳製品，具體品項與批次資訊需參考官方公告。英國食品標準局已下令相關產品從市場移除，並要求供應商進行內部檢視與流程改善。官方強調，所有相關產品均不得繼續銷售或分發，以確保過敏者安全。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "企業供餐單位若使用上述產品，可能觸發過敏者健康風險，導致職場安全事件或法律責任。員工餐廳需立即檢視供應清單，確認是否含涉事品項，並加強過敏原標示稽核。職安人員應評估供餐流程，建立過敏原風險評估機制，並與供應商確認原料來源與標示完整性，以確保用餐安全。"
+   "body": "企業供餐單位若使用該類產品，可能面臨過敏風險與法律責任。員工餐廳應立即檢視供應清單，確認是否涉及Pladis乳製品，並暫停相關食材使用。職安單位需加強過敏原標示的審核流程，避免未來類似事件發生。"
   }
  ],
  "facts": {
-  "products": [
-   "Arancinis – Dried Tomatoes and Basil"
-  ],
+  "products": [],
   "brands": [
-   "Arancinis",
-   "Amy’s Kitchen",
    "Pladis"
   ],
-  "batchNumbers": [
-   "30I1626J"
-  ],
+  "batchNumbers": [],
   "expiryDates": [],
   "testResults": [],
   "locations": []
@@ -41,18 +34,18 @@
  "actions": [
   {
    "audience": "採購",
-   "title": "比對供應商產品清單",
-   "detail": "請比對所有乳製品與加工食品的原料清單，確認是否含涉事品項，如Arancinis、Amy’s Kitchen或Pladis產品。"
+   "title": "比對供應商清單",
+   "detail": "請比對所有乳製品供應商，確認是否包含Pladis品牌，並詢問其產品是否涉及牛奶過敏原標示問題。"
   },
   {
    "audience": "職安／員工",
-   "title": "確認過敏原標示完整性",
-   "detail": "請詢問供應商，所有供應品項是否明確標示牛奶過敏原，並建立過敏原風險清單以供餐廳與職安單位查閱。"
+   "title": "檢視過敏原標示",
+   "detail": "請檢查現行供餐食材標籤，確認是否有牛奶過敏原標示，並建立過敏原清單以供員工參考。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "暫停使用涉事產品",
-   "detail": "立即停止使用已知召回品項，並檢視供餐單中是否有類似風險產品，進行全面清查與替代方案規劃。"
+   "title": "暫停使用相關產品",
+   "detail": "立即暫停所有來自Pladis的乳製品使用，並確認替代品是否符合過敏原標示規定。"
   }
  ]
 }
