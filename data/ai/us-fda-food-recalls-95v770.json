@@ -1,50 +1,60 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-22T14:29:20.559Z",
+ "generatedAt": "2026-12-23T22:31:16.786Z",
  "sourceUrls": [
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk"
+  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk",
+  "https://www.foodsafetynews.com/2026/12/organicgirl-bagged-salads-recalled-because-of-listeria-contamination/"
  ],
- "title": "美國organicgirl召回16oz嬰兒春 mix因李斯特菌污染風險",
- "summary": "美國organicgirl公司因潛在李斯特菌污染，召回16oz嬰兒春mix產品，分布於加州等地六州。產品可能對免疫力低下者造成嚴重健康風險。",
+ "title": "Organicgirl 16盎司嬰兒春季混合飲料因李斯特菌污染召回（美國）",
+ "summary": "美國Organicgirl公司因產品檢測發現李斯特菌污染，召回部分嬰兒春季混合飲料，涉六州市場。產品可能對免疫力低下者造成嚴重健康風險。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "美國食品藥物管理局（FDA）於2026年12月19日宣布，organicgirl公司因潛在李斯特菌污染風險，主動召回其16oz嬰兒春mix產品。此舉是出於謹慎考量，以避免對特定高風險族群造成健康危害。李斯特菌可導致年輕兒童、長者及免疫力低下者出現嚴重甚至致命感染，症狀包括高燒、頭痛、腹痛與腸胃不適，孕期婦女亦可能因此引發流產或早產。"
+   "body": "美國食品藥物管理局（FDA）於2026年12月19日公告，Organicgirl公司因謹慎起見，召回部分16盎司嬰兒春季混合飲料，原因是產品檢測發現可能含有李斯特菌（Listeria monocytogenes）。該細菌可導致幼童、老人及免疫力低下者出現嚴重甚至致命感染，健康成人則可能出現發燒、頭痛、腹痛與腹泻等症狀。公司表示此為初步風險評估，並未確認所有批次皆受污染。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "召回產品為organicgirl品牌16oz裝的Baby Spring Mix，共400箱，分銷範圍涵蓋美國加州、華盛頓州、俄勒岡州、愛荷華州、愛達荷州及賓夕法尼亞州。FDA已將此召回資訊公開，並提醒消費者若持有相關產品應立即停止食用，並聯繫供應商或零售商退貨。公司未提供具體批次或有效日期資訊，僅說明為全面性召回。"
+   "body": "召回範圍為16盎司的organicgirl嬰兒春季混合飲料，共400箱，產品分銷至美國加州、華盛頓州、俄勒岡州、愛奧瓦州、愛達荷州及賓夕法尼亞州。根據FDA公告，該產品可於包裝背面識別。相關單位已通知消費者停止使用並退回產品，並由公司負責處理回收與補償事宜。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "若企業採購該產品作為員工餐廳或學生餐食供應，將面臨食品安全風險與法規責任。相關供應鏈若涉及上述地區，可能需立即停用該品項，並檢視供應商的品質控管流程。企業應加強對供應商產品的風險評估，特別針對高風險食品如生食混合蔬菜，並建立更嚴格的來源驗證與檢測機制。"
+   "body": "若企業採購該產品作為員工餐廳或兒童餐飲供應，將面臨產品停供風險，需立即停止使用並檢視供應商來源。相關單位應評估供應鏈中是否存在其他潛在污染風險，並加強對進口食品的檢測與驗證流程，以確保供餐安全。"
   }
  ],
  "facts": {
-  "products": [],
+  "products": [
+   "organicgirl 16 oz. Baby Spring Mix"
+  ],
   "brands": [
    "organicgirl"
   ],
   "batchNumbers": [],
   "expiryDates": [],
   "testResults": [],
-  "locations": []
+  "locations": [
+   "California",
+   "Washington",
+   "Oregon",
+   "Iowa",
+   "Idaho",
+   "Pennsylvania"
+  ]
  },
  "actions": [
   {
    "audience": "採購",
-   "title": "比對供應商產品清單",
-   "detail": "請立即比對所有供應商提供的「organicgirl Baby Spring Mix」品項，確認是否為本次召回範圍，並查閱其分銷地區與批次資訊。"
+   "title": "立即比對供應商提供的產品名稱與包裝資訊",
+   "detail": "確認所有進貨單據中是否出現 'organicgirl 16 oz. Baby Spring Mix'，並核對包裝背面標示是否與召回資訊相符。"
   },
   {
    "audience": "職安／員工",
-   "title": "確認員工餐廳使用品項",
-   "detail": "請檢查員工餐廳或餐飲部門是否使用該產品，若使用應立即停用，並通知相關部門進行替代方案規劃。"
+   "title": "確認供餐中是否使用該產品",
+   "detail": "檢查員工餐廳或兒童餐飲供應清單，確認是否曾採購或使用該產品，並立即中止相關供應。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "詢問供應商風險說明",
-   "detail": "請向organicgirl供應商確認該產品的生產批次、檢測報告與是否曾出現李斯特菌污染紀錄，以評估風險程度。"
+   "title": "向供應商詢問產品來源與檢測紀錄",
+   "detail": "要求供應商提供該品項的檢測報告與分銷紀錄，確認是否屬於召回範圍，並評估未來供應風險。"
   }
  ]
 }
