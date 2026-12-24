@@ -1,122 +1,112 @@
 {
- "runAt": "2026-12-24T04:44:39.312Z",
+ "runAt": "2026-12-24T06:45:11.881Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 11,
+ "pendingBefore": 10,
  "pendingAfter": 0,
- "written": 11,
+ "written": 10,
  "failed": 0,
- "minutes": 23.4,
- "averageSeconds": 128,
+ "minutes": 23.9,
+ "averageSeconds": 143,
  "items": [
   {
    "id": "yahoo-taiwan-news-fhp4l9",
-   "seconds": 205,
+   "seconds": 195,
    "ok": true,
    "title": "中聯油脂苯駢芘超標後獲准復工 產品轉作非食用用途",
    "promptTokens": 1690,
-   "outputTokens": 906,
-   "promptPerSecond": 22,
-   "outputPerSecond": 7.1
+   "outputTokens": 840,
+   "promptPerSecond": 72,
+   "outputPerSecond": 4.9
   },
   {
    "id": "yahoo-taiwan-news-93lkj9",
-   "seconds": 134,
+   "seconds": 185,
    "ok": true,
-   "title": "高雄春捲攤沙門氏菌中毒 208人食用受影響",
-   "promptTokens": 768,
-   "outputTokens": 798,
-   "promptPerSecond": 23,
-   "outputPerSecond": 8
+   "title": "高雄正義市場春捲販售致208人沙門氏菌中毒",
+   "promptTokens": 1200,
+   "outputTokens": 858,
+   "promptPerSecond": 69,
+   "outputPerSecond": 5.1
   },
   {
    "id": "udn-news-he2q6p",
-   "seconds": 200,
+   "seconds": 205,
    "ok": true,
-   "title": "高雄正義市場春捲攤清明節致208人中毒 涉隱匿食材遭罰144萬元",
+   "title": "高雄正義市場春捲攤清明節致208人中毒 涉隱匿食材遭罰144萬",
    "promptTokens": 1565,
-   "outputTokens": 861,
-   "promptPerSecond": 21,
-   "outputPerSecond": 6.9
+   "outputTokens": 856,
+   "promptPerSecond": 64,
+   "outputPerSecond": 4.8
   },
   {
-   "id": "udn-news-1egdbhc",
-   "seconds": 101,
+   "id": "food-safety-news-11ix23s",
+   "seconds": 90,
    "ok": true,
-   "title": "玉山國家公園PAC裝備遭塞腐敗蔬果致發霉",
-   "promptTokens": 434,
-   "outputTokens": 702,
-   "promptPerSecond": 23,
-   "outputPerSecond": 8.6
-  },
-  {
-   "id": "tfda-county-health-news-16fse7v",
-   "seconds": 213,
-   "ok": true,
-   "title": "高雄湯圓及枸杞農藥殘留超標事件",
-   "promptTokens": 1687,
-   "outputTokens": 855,
-   "promptPerSecond": 21,
-   "outputPerSecond": 6.7
-  },
-  {
-   "id": "us-fda-food-recalls-1nhhd0k",
-   "seconds": 98,
-   "ok": true,
-   "title": "Church Brothers Farms 回收含未申報雞蛋的 Little Gems 沙拉套裝與香檳",
-   "promptTokens": 367,
-   "outputTokens": 714,
-   "promptPerSecond": 23,
-   "outputPerSecond": 8.7
-  },
-  {
-   "id": "food-safety-news-4mg573",
-   "seconds": 83,
-   "ok": true,
-   "title": "GoMacro 格蘭諾拉麥片棒因含櫻桃核召回",
-   "promptTokens": 170,
-   "outputTokens": 688,
-   "promptPerSecond": 23,
-   "outputPerSecond": 9.1
+   "title": "Organicgirl袋裝沙拉因李斯特菌污染在美國召回",
+   "promptTokens": 102,
+   "outputTokens": 623,
+   "promptPerSecond": 64,
+   "outputPerSecond": 7
   },
   {
    "id": "us-fda-food-recalls-95v770",
-   "seconds": 103,
+   "seconds": 141,
    "ok": true,
-   "title": "Organicgirl 嬰兒春季混合飲料因李斯特菌污染召回",
-   "promptTokens": 367,
-   "outputTokens": 752,
-   "promptPerSecond": 23,
-   "outputPerSecond": 8.6
+   "title": "美國organicgirl召回16oz嬰兒春混菜因李斯特菌污染風險",
+   "promptTokens": 247,
+   "outputTokens": 881,
+   "promptPerSecond": 75,
+   "outputPerSecond": 6.4
   },
   {
-   "id": "uk-fsa-alerts-zspa5t",
-   "seconds": 83,
+   "id": "us-fda-food-recalls-1nhhd0k",
+   "seconds": 94,
    "ok": true,
-   "title": "Pladis乳製品未標示牛奶過敏原遭回收（英國）",
-   "promptTokens": 134,
-   "outputTokens": 699,
-   "promptPerSecond": 22,
-   "outputPerSecond": 9.1
+   "title": "美國Church Brothers Farms蛋類產品未標示過敏原回收",
+   "promptTokens": 183,
+   "outputTokens": 627,
+   "promptPerSecond": 73,
+   "outputPerSecond": 6.8
   },
   {
    "id": "canada-cfia-recalls-x8x1z3",
-   "seconds": 99,
+   "seconds": 143,
    "ok": true,
-   "title": "加拿大Estado Végétal與英國Krispy Kreme因未申報牛奶召回番茄乾與甜甜圈",
-   "promptTokens": 260,
-   "outputTokens": 770,
-   "promptPerSecond": 23,
-   "outputPerSecond": 8.8
+   "title": "加拿大與美國乳製品因未標示牛奶過敏原遭回收",
+   "promptTokens": 471,
+   "outputTokens": 834,
+   "promptPerSecond": 76,
+   "outputPerSecond": 6.1
   },
   {
-   "id": "us-fda-food-recalls-16sq30c",
-   "seconds": 85,
+   "id": "uk-fsa-alerts-33g9ie",
+   "seconds": 91,
    "ok": true,
-   "title": "美國GoMacro召回含櫻桃核風險的宏量棒與早餐包",
-   "promptTokens": 239,
-   "outputTokens": 661,
-   "promptPerSecond": 23,
-   "outputPerSecond": 8.8
+   "title": "英國Krispy Kreme因未申報牛奶召回餅乾與甜甜圈",
+   "promptTokens": 145,
+   "outputTokens": 625,
+   "promptPerSecond": 73,
+   "outputPerSecond": 7
+  },
+  {
+   "id": "food-safety-news-i1pidd",
+   "seconds": 159,
+   "ok": true,
+   "title": "美國召回含未申報雞蛋的冷凍軟糖三明治與沙拉套組",
+   "promptTokens": 320,
+   "outputTokens": 973,
+   "promptPerSecond": 79,
+   "outputPerSecond": 6.3
+  },
+  {
+   "id": "food-safety-news-1eplwm1",
+   "seconds": 129,
+   "ok": true,
+   "title": "美國Sun Noodle麵條湯底因未申報魚粉遭召回",
+   "promptTokens": 206,
+   "outputTokens": 832,
+   "promptPerSecond": 76,
+   "outputPerSecond": 6.6
   }
  ]
 }

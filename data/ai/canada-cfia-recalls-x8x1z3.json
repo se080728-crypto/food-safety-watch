@@ -1,51 +1,71 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-24T04:43:13.907Z",
+ "generatedAt": "2026-12-24T06:38:52.800Z",
  "sourceUrls": [
   "https://recalls-rappels.canada.ca/en/alert-recall/etat-vegetal-brand-our-arancinis-dried-tomatoes-and-basil-recalled-due-undeclared-milk",
-  "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-62-2026"
+  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
+  "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-56-2026-update-1"
  ],
- "title": "加拿大Estado Végétal與英國Krispy Kreme因未申報牛奶召回番茄乾與甜甜圈",
- "summary": "加拿大與英國兩國分別召回蔬食產品與甜點，因未申報牛奶成分，可能引發過敏反應，消費者應避免食用。",
+ "title": "加拿大與美國乳製品因未標示牛奶過敏原遭回收",
+ "summary": "多國乳製品因未標示牛奶過敏原被召回，可能導致過敏者嚴重反應。產品涵蓋義大利風味小食及無麩質早餐捲，涉及美國及加拿大市場。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "加拿大食品檢驗局宣布，Estado Végétal品牌的Our Arancinis（番茄乾與羅勒）因未在標籤上申報牛奶成分，被召回。相關產品可能含有牛奶，對牛奶過敏者構成風險。英國食品標準局亦確認，Krispy Kreme的餅乾與Kreme甜甜圈因未申報牛奶成分，被要求下架與召回。兩國均強調，此類產品若對牛奶過敏，應立即停止食用，以避免過敏反應。"
+   "body": "加拿大食品檢驗局宣布，部分乳製品因未標示牛奶過敏原而回收，消費者若對牛奶過敏應避免食用。美國食品藥物管理局則指出，Amy's Kitchen品牌無麩質早餐豆腐捲因可能含未申報牛奶，自2026年10月21日至12月14日間在多個州銷售，存在過敏風險。此類事件凸顯產品標示不完整可能對敏感族群造成嚴重健康威脅。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "加拿大方面，Estado Végétal品牌的Our Arancinis（番茄乾與羅勒）被召回，原因為未申報牛奶成分。英國方面，Krispy Kreme的餅乾與Kreme甜甜圈亦因相同原因遭召回。兩國官方均建議消費者勿食用相關產品，並要求商家立即下架。目前尚未提供具體批次或有效日期資訊，相關處置以官方公告為準。"
+   "body": "加拿大方面涉及「Arancinis – Dried Tomatoes and Basil」產品，未標示牛奶成分。美國則針對Amy's Kitchen品牌「Gluten Free Breakfast Tofu Scramble Wraps」，批號30I1626J，於2026年10月21日至12月14日期間在加州、德州、馬里蘭等13州銷售。相關產品已由官方公告召回，並建議消費者停止食用。國際機構強調，所有資訊應以原始公告為準，未提供其他細節。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "企業在規劃員工餐廳供餐時，須重新審視所採購的蔬食與甜點產品，特別是標示成分是否完整，避免使用未申報牛奶的過敏風險產品。若供應商提供類似產品，應立即要求其確認成分表，並核對過敏原標示規範。此事件提醒供餐單位需加強對國際供應鏈的風險管控，並建立過敏原標示的稽核機制，以確保食品安全與員工健康。"
+   "body": "企業供餐單位若使用上述產品，可能觸發過敏者健康風險，需立即停用並重新評估供應商。員工餐廳應檢視菜單中是否含相關乳製品，並加強過敏原標示確認。職安單位應評估現有供餐流程，確保所有食品符合過敏原標示規範，避免發生類似事件造成傷害或法律責任。"
   }
  ],
  "facts": {
-  "products": [],
-  "brands": [
-   "Krispy Kreme"
+  "products": [
+   "Arancinis – Dried Tomatoes and Basil",
+   "Gluten Free Breakfast Tofu Scramble Wraps"
   ],
-  "batchNumbers": [],
+  "brands": [
+   "Pladis"
+  ],
+  "batchNumbers": [
+   "30I1626J"
+  ],
   "expiryDates": [],
   "testResults": [],
-  "locations": []
+  "locations": [
+   "Arizona",
+   "California",
+   "Delaware",
+   "District of Columbia",
+   "Hawaii",
+   "Maryland",
+   "New Jersey",
+   "Nevada",
+   "North Carolina",
+   "Pennsylvania",
+   "Utah",
+   "Virginia",
+   "West Virginia"
+  ]
  },
  "actions": [
   {
    "audience": "採購",
-   "title": "比對供應商產品成分表",
-   "detail": "請比對所有國際供應商提供的蔬菜與甜點產品，確認是否明確標示牛奶等過敏原，特別是來自加拿大與英國的產品。"
+   "title": "比對供應商產品清單",
+   "detail": "請比對所有進口乳製品與加工食品，確認是否含牛奶成分，並查閱其過敏原標示是否完整。"
   },
   {
    "audience": "職安／員工",
-   "title": "確認過敏原標示完整性",
-   "detail": "請詢問供應商，所有供應給員工餐廳的產品是否符合過敏原標示規範，並確認是否曾出現未申報牛奶的案例。"
+   "title": "確認過敏原標示",
+   "detail": "請向供應商詢問所有供餐產品是否明確標示牛奶過敏原，特別是含植物性蛋白或加工成分的產品。"
   },
   {
    "audience": "餐廳／團膳",
    "title": "暫停使用相關產品",
-   "detail": "暫停使用Estado Végétal與Krispy Kreme相關產品，待確認其成分標示完整後，再重新評估採購。"
+   "detail": "立即停止使用涉及加拿大或美國召回產品的供餐項目，並檢視菜單中是否含未標示牛奶的加工品。"
   }
  ]
 }
