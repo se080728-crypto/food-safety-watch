@@ -1,82 +1,52 @@
 {
- "runAt": "2026-12-23T22:33:30.468Z",
+ "runAt": "2026-12-24T00:28:36.497Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 7,
+ "pendingBefore": 4,
  "pendingAfter": 0,
- "written": 7,
+ "written": 4,
  "failed": 0,
- "minutes": 12.4,
- "averageSeconds": 106,
+ "minutes": 7,
+ "averageSeconds": 105,
  "items": [
   {
-   "id": "yahoo-taiwan-news-1eyp4tz",
-   "seconds": 103,
+   "id": "international-food-news-zh-1q8e0m5",
+   "seconds": 123,
    "ok": true,
-   "title": "台中查獲6家藥局違規販售抗生素",
-   "promptTokens": 680,
-   "outputTokens": 725,
-   "promptPerSecond": 36,
-   "outputPerSecond": 8.7
+   "title": "雀巢Walnut Whip巧克力點心英國召回漏標雞蛋過敏原",
+   "promptTokens": 661,
+   "outputTokens": 734,
+   "promptPerSecond": 82,
+   "outputPerSecond": 6.4
   },
   {
-   "id": "tfda-county-health-news-16fse7v",
-   "seconds": 178,
+   "id": "food-safety-news-4mg573",
+   "seconds": 95,
    "ok": true,
-   "title": "高雄湯圓及枸杞農藥殘留超標 4件不合格",
-   "promptTokens": 1687,
-   "outputTokens": 884,
-   "promptPerSecond": 32,
-   "outputPerSecond": 7.2
-  },
-  {
-   "id": "yahoo-taiwan-news-1rkfnuz",
-   "seconds": 158,
-   "ok": true,
-   "title": "台中美國學校49師生食物中毒 釀因金黃色葡萄球菌污染",
-   "promptTokens": 1167,
-   "outputTokens": 931,
-   "promptPerSecond": 33,
-   "outputPerSecond": 7.7
-  },
-  {
-   "id": "food-safety-news-kp87qp",
-   "seconds": 75,
-   "ok": true,
-   "title": "Tufts大學餐飲中心懷疑引發大腸桿菌感染",
-   "promptTokens": 161,
-   "outputTokens": 651,
-   "promptPerSecond": 36,
-   "outputPerSecond": 9.3
-  },
-  {
-   "id": "us-fda-food-recalls-95v770",
-   "seconds": 94,
-   "ok": true,
-   "title": "Organicgirl 16盎司嬰兒春季混合飲料因李斯特菌污染召回（美國）",
-   "promptTokens": 367,
-   "outputTokens": 739,
-   "promptPerSecond": 36,
-   "outputPerSecond": 8.8
-  },
-  {
-   "id": "uk-fsa-alerts-zspa5t",
-   "seconds": 63,
-   "ok": true,
-   "title": "Pladis 英國召回多種零食因未申報牛奶",
-   "promptTokens": 128,
-   "outputTokens": 577,
-   "promptPerSecond": 37,
-   "outputPerSecond": 9.6
+   "title": "GoMacro 格蘭諾拉麥片棒因含櫻桃核召回",
+   "promptTokens": 170,
+   "outputTokens": 647,
+   "promptPerSecond": 76,
+   "outputPerSecond": 7
   },
   {
    "id": "canada-cfia-recalls-x8x1z3",
-   "seconds": 70,
+   "seconds": 99,
    "ok": true,
-   "title": "加拿大乳製品未標示牛奶過敏原回收",
-   "promptTokens": 97,
-   "outputTokens": 655,
-   "promptPerSecond": 38,
-   "outputPerSecond": 9.7
+   "title": "加拿大Pladis乳製品未標示牛奶過敏原遭回收",
+   "promptTokens": 232,
+   "outputTokens": 662,
+   "promptPerSecond": 75,
+   "outputPerSecond": 6.9
+  },
+  {
+   "id": "us-fda-food-recalls-16sq30c",
+   "seconds": 102,
+   "ok": true,
+   "title": "GoMacro 櫻桃+莓果MacroBar因含櫻桃核召回美國市場",
+   "promptTokens": 239,
+   "outputTokens": 665,
+   "promptPerSecond": 78,
+   "outputPerSecond": 6.8
   }
  ]
 }
