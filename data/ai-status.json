@@ -1,52 +1,22 @@
 {
- "runAt": "2026-12-24T10:29:11.854Z",
+ "runAt": "2026-12-24T12:22:59.949Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 4,
+ "pendingBefore": 1,
  "pendingAfter": 0,
- "written": 4,
+ "written": 1,
  "failed": 0,
- "minutes": 7.7,
- "averageSeconds": 116,
+ "minutes": 1.5,
+ "averageSeconds": 88,
  "items": [
   {
-   "id": "food-safety-news-i17hjk",
-   "seconds": 134,
-   "ok": true,
-   "title": "美國召回乾魚因未去內臟致肉毒桿菌風險",
-   "promptTokens": 532,
-   "outputTokens": 768,
-   "promptPerSecond": 68,
-   "outputPerSecond": 6.1
-  },
-  {
-   "id": "us-fda-food-recalls-1nhhd0k",
-   "seconds": 110,
-   "ok": true,
-   "title": "Church Brothers Farms 蛋類產品未標示過敏原回收",
-   "promptTokens": 199,
-   "outputTokens": 658,
-   "promptPerSecond": 59,
-   "outputPerSecond": 6.2
-  },
-  {
    "id": "canada-cfia-recalls-x8x1z3",
-   "seconds": 111,
+   "seconds": 88,
    "ok": true,
-   "title": "加拿大Pladis乳製品未標示牛奶過敏原遭回收",
-   "promptTokens": 232,
-   "outputTokens": 662,
-   "promptPerSecond": 60,
-   "outputPerSecond": 6.2
-  },
-  {
-   "id": "uk-fsa-alerts-33g9ie",
-   "seconds": 107,
-   "ok": true,
-   "title": "英國Krispy Kreme因未申報牛奶召回餅乾與甜甜圈",
-   "promptTokens": 145,
-   "outputTokens": 667,
-   "promptPerSecond": 59,
-   "outputPerSecond": 6.4
+   "title": "美國乳製品未標示牛奶過敏原遭回收，涉及Amy's Kitchen與Rize of Hope產品",
+   "promptTokens": 795,
+   "outputTokens": 868,
+   "promptPerSecond": 72,
+   "outputPerSecond": 11.2
   }
  ]
 }
