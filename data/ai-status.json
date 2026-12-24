@@ -1,22 +1,42 @@
 {
- "runAt": "2026-12-24T18:22:14.596Z",
+ "runAt": "2026-12-24T20:24:30.885Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 1,
+ "pendingBefore": 3,
  "pendingAfter": 0,
- "written": 1,
+ "written": 3,
  "failed": 0,
- "minutes": 1.1,
- "averageSeconds": 65,
+ "minutes": 3.4,
+ "averageSeconds": 67,
  "items": [
   {
-   "id": "us-fda-food-recalls-95v770",
-   "seconds": 65,
+   "id": "food-safety-news-11ix23s",
+   "seconds": 57,
    "ok": true,
-   "title": "Organicgirl 16盎司嬰兒春季混合飲料因李斯特菌污染召回",
-   "promptTokens": 638,
-   "outputTokens": 656,
-   "promptPerSecond": 73,
-   "outputPerSecond": 11.6
+   "title": "Organicgirl袋裝沙拉因李斯特菌污染在美國召回",
+   "promptTokens": 373,
+   "outputTokens": 660,
+   "promptPerSecond": 77,
+   "outputPerSecond": 12.7
+  },
+  {
+   "id": "us-fda-food-recalls-95v770",
+   "seconds": 62,
+   "ok": true,
+   "title": "美國organicgirl召回16oz嬰兒春混沙拉因李斯特菌污染風險",
+   "promptTokens": 247,
+   "outputTokens": 741,
+   "promptPerSecond": 70,
+   "outputPerSecond": 12.6
+  },
+  {
+   "id": "international-food-news-zh-wpayvo",
+   "seconds": 82,
+   "ok": true,
+   "title": "加拿大亞伯達省實施新食安規範 重罰違規累犯",
+   "promptTokens": 951,
+   "outputTokens": 768,
+   "promptPerSecond": 69,
+   "outputPerSecond": 11.3
   }
  ]
 }
