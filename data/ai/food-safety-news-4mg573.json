@@ -1,23 +1,23 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-24T00:25:15.464Z",
+ "generatedAt": "2026-12-24T04:38:28.321Z",
  "sourceUrls": [
   "https://www.foodsafetynews.com/2026/12/gomacro-recalls-granola-bars-after-numerous-consumer-complaints/"
  ],
  "title": "GoMacro 格蘭諾拉麥片棒因含櫻桃核召回",
- "summary": "GoMacro 因產品可能含櫻桃核，存在窒息或牙齒傷害風險，宣布召回多款麥片棒，產品售於官網及全國零售商。",
+ "summary": "GoMacro 因產品可能含櫻桃核，存在窒息或牙齒傷害風險，宣布召回多款麥片棒，產品銷售遍及全美。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "GoMacro 公司因接獲大量消費者投訴，發現其「Cherries + Berries MacroBar」及「Breakfast Variety Packs」產品中可能含有櫻桃核或核碎片，存在窒息或牙齒受傷風險。該產品自2026年8月12日起透過官網及全國零售商銷售。消費者可透過產品外盒或 trays 上的批號與最佳食用日期確認是否為受影響批次。"
+   "body": "GoMacro 公司因收到大量消費者投訴，發現其「Cherries + Berries MacroBar」及「Breakfast Variety Packs」產品中可能含有櫻桃核或核碎片，存在窒息或牙齒受傷風險。該問題產品自2026年8月12日起透過其官網及全國零售商銷售，消費者可透過包裝背面的批次號碼與最佳食用日期確認是否涉事。公司已啟動召回程序，並主動提醒消費者停止使用並退回產品。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "召回範圍涵蓋所有「Cherries + Berries MacroBar」及包含此項產品的「Breakfast Variety Packs」。消費者可依產品外盒背面或 trays 說明上的批號與最佳食用日期辨識是否屬召回範圍。公司已啟動召回程序，並建議消費者立即停止食用並退回產品。"
+   "body": "召回範圍涵蓋所有「Cherries + Berries MacroBar」及包含此產品的「Breakfast Variety Packs」，消費者可依包裝背面的批次號碼與最佳食用日期辨識。公司已通知銷售通路，並要求退回或換貨。目前尚未有官方公布具體的檢測結果或進一步的健康影響，但已強調產品可能造成兒童或敏感族群的窒息或口腔傷害風險。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "若公司採購該產品作為員工餐或供餐用途，可能面臨食品安全風險與法律責任。建議立即檢查供應商是否提供此類產品，並評估是否需暫停相關品項的使用，以避免員工食用含有櫻桃核的產品造成意外傷害。"
+   "body": "若該產品曾被用於企業員工餐廳或供餐系統，相關單位需立即檢視供應清單，確認是否使用此產品。建議立即停用並檢查歷史供應紀錄，同時與供應商確認批次資訊與風險程度。員工餐廳應加強對高風險食品的風險評估，並建立更嚴謹的品控與標示檢查機制。"
   }
  ],
  "facts": {
@@ -32,25 +32,24 @@
   "expiryDates": [],
   "testResults": [],
   "locations": [
-   "Viola, WI",
-   "GoMacro.com"
+   "Viola, WI"
   ]
  },
  "actions": [
   {
    "audience": "採購",
-   "title": "比對供應商提供的產品清單",
-   "detail": "確認是否含 'Cherries + Berries MacroBar' 或 'Breakfast Variety Packs'， 請確認所有供應商產品目錄中是否有上述品項，並標註其批次與來源。"
+   "title": "比對供應商清單",
+   "detail": "確認是否採購 GoMacro 的 Cherries + Berries MacroBar 或 Breakfast Variety Packs， 請核對近期採購單中是否出現上述產品，並立即停止新訂購。"
   },
   {
    "audience": "職安／員工",
-   "title": "詢問供應商，確認所有供餐產品是否來自受召回批次。",
-   "detail": "請向供應商確認當前供餐品項是否包含召回產品，並取得相關批次資訊。"
+   "title": "檢查員工餐廳供餐記錄，確認是否曾使用該產品。",
+   "detail": "請查閱過去供餐單，確認是否有相關品項，並通知相關部門立即停用。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "立即停用並下架所有相關產品，並通知員工勿食用。",
-   "detail": "若已使用該產品，應立即停止供應，並通知員工停止食用，以避免安全風險。"
+   "title": "詢問供應商，確認產品批次與是否涉及召回範圍。",
+   "detail": "請向 GoMacro 供應商確認所供應產品的批次與最佳食用日期，以判斷是否在召回範圍內。"
   }
  ]
 }

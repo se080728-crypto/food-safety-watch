@@ -1,30 +1,28 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-24T02:32:20.782Z",
+ "generatedAt": "2026-12-24T04:44:39.312Z",
  "sourceUrls": [
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due",
-  "https://www.foodsafetynews.com/2026/12/gomacro-recalls-granola-bars-after-numerous-consumer-complaints/"
+  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due"
  ],
- "title": "美國GoMacro格蘭諾拉麥片棒因含櫻桃核召回",
- "summary": "美國GoMacro公司因產品可能含櫻桃核，導致窒息或牙齒傷害風險，主動召回多批Cherries + Berries MacroBar及Breakfast Variety Packs。",
+ "title": "美國GoMacro召回含櫻桃核風險的宏量棒與早餐包",
+ "summary": "美國GoMacro公司因產品可能含櫻桃核或碎片，存在窒息或牙齒傷害風險，自願召回多批宏量棒與早餐組合包。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "美國GoMacro公司於2026年12月17日宣布，因消費者投訴產品中可能含有櫻桃核或核碎片，存在窒息或牙齒傷害風險，主動召回多批次的Cherries + Berries MacroBar與Breakfast Variety Packs。公司表示，這些產品自2026年8月12日起透過GoMacro.com及全國零售商銷售，目前已與零售夥伴合作將涉事商品從货架撤下。"
+   "body": "美國GoMacro公司於2026年12月17日宣布，其生產的「精選大量櫻桃+漿果MacroBar」及「早餐品種包」因可能含有櫻桃核或碎片，存在窒息或牙齒傷害風險，因而自願召回。公司表示，這些產品自2026年8月12日起透過GoMacro.com及全國零售商銷售，目前已與零售夥伴合作將受影響批次下架。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "召回範圍涵蓋四批Cherries + Berries MacroBar（2盎司）及五批Breakfast Variety Packs，所有涉事產品均可能含有櫻桃核或碎片，消費者可透過查看包裝背面的批號與最佳食用日期確認是否受影響。公司已與零售商協調下架，並透過官方渠道提供消費者退換貨協助。"
+   "body": "召回範圍包括四批「櫻桃+漿果MacroBar（2盎司）」及五批「早餐品種包」。產品可能因含有櫻桃核或碎片，對兒童或吞嚥能力較弱者構成潛在危險。GoMacro已與零售商協調，將所有受影響批次從櫃檯移除，並持續監控相關安全風險。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "若公司員工餐廳或供餐單位曾採購或使用GoMacro的Cherries + Berries MacroBar或Breakfast Variety Packs，應立即停止使用並通知相關人員。建議全面檢視供應清單，確認是否涉及召回品項，並主動與供應商確認批次與進貨紀錄，以避免食品安全風險擴散。"
+   "body": "若企業採購該產品作為員工餐食或食堂供應，可能涉及食品安全風險，特別是針對兒童或有吞嚥困難的員工。建議立即檢視供應商清單，確認是否採購該品項，並評估替代方案以確保用餐安全。"
   }
  ],
  "facts": {
   "products": [
-   "Cherries + Berries MacroBar (2 oz)",
-   "Breakfast Variety Packs"
+   "早餐品種包"
   ],
   "brands": [
    "GoMacro"
@@ -32,25 +30,23 @@
   "batchNumbers": [],
   "expiryDates": [],
   "testResults": [],
-  "locations": [
-   "Viola, WI"
-  ]
+  "locations": []
  },
  "actions": [
   {
    "audience": "採購",
-   "title": "比對進貨單",
-   "detail": "請比對所有進貨單，確認是否包含GoMacro的Cherries + Berries MacroBar或Breakfast Variety Packs，並查閱批次與日期資訊。"
-  },
-  {
-   "audience": "餐廳／團膳",
-   "title": "檢視供餐清單",
-   "detail": "請檢查當前供餐品項，確認是否有受召回產品，並立即停止使用並通知員工。"
+   "title": "比對供應商清單",
+   "detail": "確認是否採購GoMacro的櫻桃+漿果MacroBar或早餐品種包， 請檢查所有供應商提供的產品名稱與規格，確認是否有上述受召回品項。"
   },
   {
    "audience": "職安／員工",
-   "title": "詢問供應商",
-   "detail": "請向供應商確認其進貨批次是否屬於召回範圍，並索取相關批次與產品資訊以備查證。"
+   "title": "詢問職安單位與員工餐廳",
+   "detail": "是否有使用該產品作為餐食或零食， 確認員工是否曾接觸或食用受召回品項，並評估是否需調整供餐內容。"
+  },
+  {
+   "audience": "餐廳／團膳",
+   "title": "立即停用並下架所有該品項",
+   "detail": "並通知供應商確認批次與來源， 若已使用，應立即停止使用，並要求供應商提供批次資訊與替代方案。"
   }
  ]
 }

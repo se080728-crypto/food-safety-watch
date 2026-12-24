@@ -1,72 +1,122 @@
 {
- "runAt": "2026-12-24T02:32:20.783Z",
+ "runAt": "2026-12-24T04:44:39.312Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 6,
+ "pendingBefore": 11,
  "pendingAfter": 0,
- "written": 6,
+ "written": 11,
  "failed": 0,
- "minutes": 11.1,
- "averageSeconds": 111,
+ "minutes": 23.4,
+ "averageSeconds": 128,
  "items": [
   {
-   "id": "setn-news-6oyfbu",
-   "seconds": 160,
+   "id": "yahoo-taiwan-news-fhp4l9",
+   "seconds": 205,
    "ok": true,
-   "title": "高雄冬至枸杞、豇豆、山藥農藥超標 4件不合格",
-   "promptTokens": 1156,
-   "outputTokens": 826,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.4
+   "title": "中聯油脂苯駢芘超標後獲准復工 產品轉作非食用用途",
+   "promptTokens": 1690,
+   "outputTokens": 906,
+   "promptPerSecond": 22,
+   "outputPerSecond": 7.1
   },
   {
-   "id": "food-safety-news-11ix23s",
-   "seconds": 85,
+   "id": "yahoo-taiwan-news-93lkj9",
+   "seconds": 134,
    "ok": true,
-   "title": "Organicgirl袋裝沙拉因李斯特菌污染在美國召回",
-   "promptTokens": 102,
-   "outputTokens": 701,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.8
+   "title": "高雄春捲攤沙門氏菌中毒 208人食用受影響",
+   "promptTokens": 768,
+   "outputTokens": 798,
+   "promptPerSecond": 23,
+   "outputPerSecond": 8
   },
   {
-   "id": "us-fda-food-recalls-95v770",
-   "seconds": 100,
+   "id": "udn-news-he2q6p",
+   "seconds": 200,
    "ok": true,
-   "title": "美國organicgirl召回16oz嬰兒春混菜因李斯特菌污染風險",
-   "promptTokens": 247,
-   "outputTokens": 768,
-   "promptPerSecond": 24,
+   "title": "高雄正義市場春捲攤清明節致208人中毒 涉隱匿食材遭罰144萬元",
+   "promptTokens": 1565,
+   "outputTokens": 861,
+   "promptPerSecond": 21,
+   "outputPerSecond": 6.9
+  },
+  {
+   "id": "udn-news-1egdbhc",
+   "seconds": 101,
+   "ok": true,
+   "title": "玉山國家公園PAC裝備遭塞腐敗蔬果致發霉",
+   "promptTokens": 434,
+   "outputTokens": 702,
+   "promptPerSecond": 23,
    "outputPerSecond": 8.6
   },
   {
    "id": "tfda-county-health-news-16fse7v",
-   "seconds": 124,
+   "seconds": 213,
    "ok": true,
-   "title": "高雄湯圓食材農藥超標4件已下架停售",
-   "promptTokens": 776,
-   "outputTokens": 643,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.7
+   "title": "高雄湯圓及枸杞農藥殘留超標事件",
+   "promptTokens": 1687,
+   "outputTokens": 855,
+   "promptPerSecond": 21,
+   "outputPerSecond": 6.7
   },
   {
-   "id": "international-food-news-zh-drj1ku",
-   "seconds": 103,
+   "id": "us-fda-food-recalls-1nhhd0k",
+   "seconds": 98,
    "ok": true,
-   "title": "英國Bad Manners伏特加含工業溶劑異丙醇全面召回",
-   "promptTokens": 392,
+   "title": "Church Brothers Farms 回收含未申報雞蛋的 Little Gems 沙拉套裝與香檳",
+   "promptTokens": 367,
    "outputTokens": 714,
    "promptPerSecond": 23,
-   "outputPerSecond": 8.3
+   "outputPerSecond": 8.7
+  },
+  {
+   "id": "food-safety-news-4mg573",
+   "seconds": 83,
+   "ok": true,
+   "title": "GoMacro 格蘭諾拉麥片棒因含櫻桃核召回",
+   "promptTokens": 170,
+   "outputTokens": 688,
+   "promptPerSecond": 23,
+   "outputPerSecond": 9.1
+  },
+  {
+   "id": "us-fda-food-recalls-95v770",
+   "seconds": 103,
+   "ok": true,
+   "title": "Organicgirl 嬰兒春季混合飲料因李斯特菌污染召回",
+   "promptTokens": 367,
+   "outputTokens": 752,
+   "promptPerSecond": 23,
+   "outputPerSecond": 8.6
+  },
+  {
+   "id": "uk-fsa-alerts-zspa5t",
+   "seconds": 83,
+   "ok": true,
+   "title": "Pladis乳製品未標示牛奶過敏原遭回收（英國）",
+   "promptTokens": 134,
+   "outputTokens": 699,
+   "promptPerSecond": 22,
+   "outputPerSecond": 9.1
+  },
+  {
+   "id": "canada-cfia-recalls-x8x1z3",
+   "seconds": 99,
+   "ok": true,
+   "title": "加拿大Estado Végétal與英國Krispy Kreme因未申報牛奶召回番茄乾與甜甜圈",
+   "promptTokens": 260,
+   "outputTokens": 770,
+   "promptPerSecond": 23,
+   "outputPerSecond": 8.8
   },
   {
    "id": "us-fda-food-recalls-16sq30c",
-   "seconds": 95,
+   "seconds": 85,
    "ok": true,
-   "title": "美國GoMacro格蘭諾拉麥片棒因含櫻桃核召回",
-   "promptTokens": 386,
-   "outputTokens": 650,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.2
+   "title": "美國GoMacro召回含櫻桃核風險的宏量棒與早餐包",
+   "promptTokens": 239,
+   "outputTokens": 661,
+   "promptPerSecond": 23,
+   "outputPerSecond": 8.8
   }
  ]
 }
