@@ -1,22 +1,42 @@
 {
- "runAt": "2026-12-24T12:22:59.949Z",
+ "runAt": "2026-12-24T14:26:55.327Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 1,
+ "pendingBefore": 3,
  "pendingAfter": 0,
- "written": 1,
+ "written": 3,
  "failed": 0,
- "minutes": 1.5,
- "averageSeconds": 88,
+ "minutes": 5.7,
+ "averageSeconds": 115,
  "items": [
   {
+   "id": "us-fda-food-recalls-1nhhd0k",
+   "seconds": 110,
+   "ok": true,
+   "title": "Church Brothers Farms 蛋類產品未標示過敏原宣布回收",
+   "promptTokens": 626,
+   "outputTokens": 728,
+   "promptPerSecond": 34,
+   "outputPerSecond": 7.9
+  },
+  {
    "id": "canada-cfia-recalls-x8x1z3",
-   "seconds": 88,
+   "seconds": 131,
    "ok": true,
    "title": "美國乳製品未標示牛奶過敏原遭回收，涉及Amy's Kitchen與Rize of Hope產品",
-   "promptTokens": 795,
-   "outputTokens": 868,
-   "promptPerSecond": 72,
-   "outputPerSecond": 11.2
+   "promptTokens": 524,
+   "outputTokens": 854,
+   "promptPerSecond": 31,
+   "outputPerSecond": 7.5
+  },
+  {
+   "id": "us-fda-food-recalls-16sq30c",
+   "seconds": 103,
+   "ok": true,
+   "title": "美國GoMacro公司召回含櫻桃核麥片棒致窒息風險",
+   "promptTokens": 386,
+   "outputTokens": 709,
+   "promptPerSecond": 32,
+   "outputPerSecond": 7.8
   }
  ]
 }
