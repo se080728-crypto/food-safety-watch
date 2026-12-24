@@ -1,72 +1,52 @@
 {
- "runAt": "2026-12-24T08:28:19.978Z",
+ "runAt": "2026-12-24T10:29:11.854Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 6,
+ "pendingBefore": 4,
  "pendingAfter": 0,
- "written": 6,
+ "written": 4,
  "failed": 0,
- "minutes": 7.1,
- "averageSeconds": 71,
+ "minutes": 7.7,
+ "averageSeconds": 116,
  "items": [
   {
-   "id": "udn-news-144eo2d",
-   "seconds": 83,
+   "id": "food-safety-news-i17hjk",
+   "seconds": 134,
    "ok": true,
-   "title": "玉山國家公園白洋金礦山屋PAC桶內發現腐敗糧食",
-   "promptTokens": 670,
-   "outputTokens": 811,
-   "promptPerSecond": 75,
-   "outputPerSecond": 12.1
-  },
-  {
-   "id": "tvbs-news-1ut0m60",
-   "seconds": 67,
-   "ok": true,
-   "title": "北投好市多客人在啤酒箱換尿布引議，場內急回收受污染商品",
-   "promptTokens": 474,
-   "outputTokens": 706,
-   "promptPerSecond": 72,
-   "outputPerSecond": 11.8
-  },
-  {
-   "id": "international-food-news-zh-bq8er2",
-   "seconds": 77,
-   "ok": true,
-   "title": "雀巢Walnut Whip點心英國召回漏標雞蛋過敏原",
-   "promptTokens": 779,
-   "outputTokens": 728,
-   "promptPerSecond": 69,
-   "outputPerSecond": 11.2
+   "title": "美國召回乾魚因未去內臟致肉毒桿菌風險",
+   "promptTokens": 532,
+   "outputTokens": 768,
+   "promptPerSecond": 68,
+   "outputPerSecond": 6.1
   },
   {
    "id": "us-fda-food-recalls-1nhhd0k",
-   "seconds": 66,
+   "seconds": 110,
    "ok": true,
-   "title": "Church Brothers Farms 蛋類產品未標示過敏原回收，美國六州發售",
-   "promptTokens": 355,
-   "outputTokens": 740,
-   "promptPerSecond": 72,
-   "outputPerSecond": 12.2
+   "title": "Church Brothers Farms 蛋類產品未標示過敏原回收",
+   "promptTokens": 199,
+   "outputTokens": 658,
+   "promptPerSecond": 59,
+   "outputPerSecond": 6.2
   },
   {
    "id": "canada-cfia-recalls-x8x1z3",
-   "seconds": 65,
+   "seconds": 111,
    "ok": true,
-   "title": "加拿大與英國乳製品因未標示牛奶過敏原遭回收",
-   "promptTokens": 372,
-   "outputTokens": 722,
-   "promptPerSecond": 71,
-   "outputPerSecond": 12
+   "title": "加拿大Pladis乳製品未標示牛奶過敏原遭回收",
+   "promptTokens": 232,
+   "outputTokens": 662,
+   "promptPerSecond": 60,
+   "outputPerSecond": 6.2
   },
   {
-   "id": "us-fda-food-recalls-1nnssfs",
-   "seconds": 66,
+   "id": "uk-fsa-alerts-33g9ie",
+   "seconds": 107,
    "ok": true,
-   "title": "Amy's Kitchen無麩質豆腐炒卷含未申報牛奶 回收",
-   "promptTokens": 247,
-   "outputTokens": 747,
-   "promptPerSecond": 70,
-   "outputPerSecond": 12
+   "title": "英國Krispy Kreme因未申報牛奶召回餅乾與甜甜圈",
+   "promptTokens": 145,
+   "outputTokens": 667,
+   "promptPerSecond": 59,
+   "outputPerSecond": 6.4
   }
  ]
 }
