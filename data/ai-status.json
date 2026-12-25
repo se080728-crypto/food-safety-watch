@@ -1,42 +1,42 @@
 {
- "runAt": "2026-12-25T14:28:36.270Z",
+ "runAt": "2026-12-25T16:23:53.860Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
  "pendingBefore": 3,
  "pendingAfter": 0,
  "written": 3,
  "failed": 0,
- "minutes": 7.4,
- "averageSeconds": 148,
+ "minutes": 2.7,
+ "averageSeconds": 55,
  "items": [
   {
-   "id": "setn-news-6oyfbu",
-   "seconds": 182,
+   "id": "food-safety-news-11ix23s",
+   "seconds": 60,
    "ok": true,
-   "title": "高雄冬至枸杞、豇豆、山藥農藥超標 4件不合格",
-   "promptTokens": 1156,
-   "outputTokens": 822,
-   "promptPerSecond": 63,
-   "outputPerSecond": 5.1
+   "title": "Organicgirl袋裝沙拉因李斯特菌污染在美國召回",
+   "promptTokens": 373,
+   "outputTokens": 703,
+   "promptPerSecond": 79,
+   "outputPerSecond": 12.7
   },
   {
-   "id": "tfda-county-health-news-16fse7v",
-   "seconds": 146,
+   "id": "us-fda-food-recalls-95v770",
+   "seconds": 56,
    "ok": true,
-   "title": "高雄湯圓食材農藥殘留超標4件已下架停售",
-   "promptTokens": 776,
-   "outputTokens": 658,
-   "promptPerSecond": 59,
-   "outputPerSecond": 5.2
+   "title": "美國organicgirl召回16oz嬰兒春混菜因李斯特菌污染風險",
+   "promptTokens": 247,
+   "outputTokens": 659,
+   "promptPerSecond": 70,
+   "outputPerSecond": 12.6
   },
   {
    "id": "us-fda-food-recalls-1nhhd0k",
-   "seconds": 117,
+   "seconds": 48,
    "ok": true,
-   "title": "Church Brothers Farms 回收含未申報雞蛋的 Little Gems 沙拉套裝與香檳",
-   "promptTokens": 367,
-   "outputTokens": 662,
-   "promptPerSecond": 64,
-   "outputPerSecond": 6
+   "title": "美國Church Brothers Farms蛋類產品未標示過敏原回收",
+   "promptTokens": 183,
+   "outputTokens": 598,
+   "promptPerSecond": 73,
+   "outputPerSecond": 13.1
   }
  ]
 }
