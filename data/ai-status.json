@@ -1,42 +1,62 @@
 {
- "runAt": "2026-12-25T04:25:47.010Z",
+ "runAt": "2026-12-25T06:12:23.615Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 3,
+ "pendingBefore": 5,
  "pendingAfter": 0,
- "written": 3,
+ "written": 5,
  "failed": 0,
- "minutes": 4.6,
- "averageSeconds": 93,
+ "minutes": 8.1,
+ "averageSeconds": 97,
  "items": [
   {
-   "id": "us-fda-food-recalls-1nhhd0k",
-   "seconds": 94,
+   "id": "us-fda-food-recalls-12541n2",
+   "seconds": 117,
    "ok": true,
-   "title": "美國Church Brothers Farms蛋類產品未標示過敏原回收",
-   "promptTokens": 470,
-   "outputTokens": 652,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.7
+   "title": "美國芭蕾舞農場召回番茄醬與梨蘋果醬因可能含肉毒桿菌",
+   "promptTokens": 559,
+   "outputTokens": 769,
+   "promptPerSecond": 25,
+   "outputPerSecond": 8.2
   },
   {
-   "id": "food-safety-news-4mg573",
-   "seconds": 88,
+   "id": "uk-fsa-alerts-zspa5t",
+   "seconds": 74,
    "ok": true,
-   "title": "GoMacro 格蘭諾拉麥片棒因含櫻桃核召回，美國市場",
-   "promptTokens": 170,
-   "outputTokens": 694,
+   "title": "英國Pladis乳製品未標示牛奶過敏原宣布回收",
+   "promptTokens": 134,
+   "outputTokens": 611,
    "promptPerSecond": 24,
-   "outputPerSecond": 8.6
+   "outputPerSecond": 8.9
   },
   {
-   "id": "us-fda-food-recalls-16sq30c",
-   "seconds": 96,
+   "id": "canada-cfia-recalls-x8x1z3",
+   "seconds": 101,
    "ok": true,
-   "title": "GoMacro 櫻桃+莓果 MacroBar 召回，因可能含櫻桃核致窒息風險",
-   "promptTokens": 223,
-   "outputTokens": 728,
-   "promptPerSecond": 23,
-   "outputPerSecond": 8.4
+   "title": "加拿大Estado Végétal與英國Krispy Kreme因未申報牛奶召回番茄乾與甜甜圈",
+   "promptTokens": 260,
+   "outputTokens": 745,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.2
+  },
+  {
+   "id": "us-fda-food-recalls-1nnssfs",
+   "seconds": 103,
+   "ok": true,
+   "title": "Amy's Kitchen無麩質豆腐炒卷含未申報牛奶，美國召回",
+   "promptTokens": 247,
+   "outputTokens": 770,
+   "promptPerSecond": 25,
+   "outputPerSecond": 8.3
+  },
+  {
+   "id": "us-fda-food-recalls-1g6ixfz",
+   "seconds": 90,
+   "ok": true,
+   "title": "美國Rize of Hope巧克力棒召回，含未申報牛奶",
+   "promptTokens": 173,
+   "outputTokens": 702,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.5
   }
  ]
 }

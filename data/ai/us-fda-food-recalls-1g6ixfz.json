@@ -1,6 +1,6 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-24T16:34:18.257Z",
+ "generatedAt": "2026-12-25T06:12:23.614Z",
  "sourceUrls": [
   "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk"
  ],
@@ -9,21 +9,24 @@
  "sections": [
   {
    "heading": "事件經過",
-   "body": "美國食品藥物管理局（FDA）宣布，南普里姆企業（South Prime Enterprises）旗下Rize of Hope品牌召回三種口味的巧克力棒，原因是產品中含有未申報的牛奶成分。此問題對有牛奶過敏者構成嚴重風險，可能引發嚴重或危及生命的過敏反應。相關產品已透過美國Cash and Carry通路配送，並直接銷售至Rize of Hope官網消費者。"
+   "body": "美國食品藥物管理局（FDA）宣布，南普里姆企業（South Prime Enterprises）以Rize of Hope為商標的巧克力棒出現問題，產品含有未申報的牛奶成分。此問題對乳糖過敏或嚴重牛奶敏感者構成嚴重健康風險，可能引發過敏性休克等危及生命的反應。相關產品已透過美國Cash and Carry通路發售，並直接經由Rize of Hope官網銷售給消費者。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "召回範圍涵蓋六個批次的巧克力棒，所有批次均經由美國Cash and Carry供應商發送，並經由Rize of Hope官網直接銷售給消費者。FDA已公告此召回資訊，並提醒過敏患者避免食用。公司尚未公布具體批次編號或產品規格，也未說明是否已進行成分檢測或追蹤。"
+   "body": "召回範圍涵蓋三種口味的巧克力棒，共六個批次，均由南普里姆企業生產。所有批次產品均已從市場撤銷，並由FDA公告提醒消費者注意。相關商品透過美國Cash and Carry及Rize of Hope官網銷售，消費者應立即停止食用並退回或聯繫供應商處理。官方已要求相關通路下架並停止銷售，以防止進一步風險擴散。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "若企業採購此品牌產品作為員工餐或供餐用途，將面臨食品安全風險，尤其對有牛奶過敏的員工可能造成健康危害。建議相關單位立即查核供應商來源，並暫停使用該產品，避免在供餐中出現。同時應評估替代品，確保供餐安全與符合過敏管理要求。"
+   "body": "若企業採購或供應此品牌巧克力作為員工餐點或福利品，將面臨食品安全與過敏風險的嚴重挑戰。相關供應商若未事先通知，可能導致員工出現過敏反應，違反職業安全與健康規範。建議企業立即檢視供餐清單，確認是否涉及此產品，並立即停止使用或替代其他安全品項。"
   }
  ],
  "facts": {
-  "products": [],
+  "products": [
+   "三種口味"
+  ],
   "brands": [
-   "Rize of Hope"
+   "Rize of Hope",
+   "South Prime Enterprises"
   ],
   "batchNumbers": [],
   "expiryDates": [],
@@ -33,18 +36,18 @@
  "actions": [
   {
    "audience": "採購",
-   "title": "比對供應商來源",
-   "detail": "請立即確認所有Rize of Hope巧克力棒的來源批次與成分標示，特別是是否含有牛奶。"
+   "title": "立即比對供應商清單",
+   "detail": "請比對所有供應商提供的產品清單，確認是否包含Rize of Hope巧克力棒，並確認批次與口味是否在召回範圍內。"
   },
   {
    "audience": "職安／員工",
-   "title": "檢視過敏風險",
-   "detail": "請確認員工是否有牛奶過敏史，並評估供餐中是否使用該產品。"
+   "title": "檢查供餐內容",
+   "detail": "請核實員工餐廳供餐單，確認是否有使用Rize of Hope巧克力棒，若有，應立即停用並通知相關部門。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "暫停使用並替代",
-   "detail": "立即暫停使用該產品，並尋找安全替代品，確保供餐符合過敏管理與食品安全標準。"
+   "title": "詢問供應商是否已知召回",
+   "detail": "請向Rize of Hope或其供應商確認，是否已收到FDA召回公告，並取得其對應的產品替代方案。"
   }
  ]
 }
