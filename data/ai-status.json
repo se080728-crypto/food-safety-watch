@@ -1,62 +1,42 @@
 {
- "runAt": "2026-12-25T06:12:23.615Z",
+ "runAt": "2026-12-25T06:28:12.837Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 5,
+ "pendingBefore": 3,
  "pendingAfter": 0,
- "written": 5,
+ "written": 3,
  "failed": 0,
- "minutes": 8.1,
- "averageSeconds": 97,
+ "minutes": 7.1,
+ "averageSeconds": 142,
  "items": [
   {
-   "id": "us-fda-food-recalls-12541n2",
-   "seconds": 117,
+   "id": "udn-news-cygnfx",
+   "seconds": 167,
    "ok": true,
-   "title": "美國芭蕾舞農場召回番茄醬與梨蘋果醬因可能含肉毒桿菌",
-   "promptTokens": 559,
-   "outputTokens": 769,
-   "promptPerSecond": 25,
-   "outputPerSecond": 8.2
+   "title": "西班牙DANI綜合胡椒粒鹽摻雞母珠種子 回收警示",
+   "promptTokens": 874,
+   "outputTokens": 867,
+   "promptPerSecond": 24,
+   "outputPerSecond": 6.6
   },
   {
-   "id": "uk-fsa-alerts-zspa5t",
-   "seconds": 74,
+   "id": "us-fda-food-recalls-1nhhd0k",
+   "seconds": 120,
    "ok": true,
-   "title": "英國Pladis乳製品未標示牛奶過敏原宣布回收",
-   "promptTokens": 134,
-   "outputTokens": 611,
+   "title": "Church Brothers Farms 蛋類產品未標示過敏原宣布回收",
+   "promptTokens": 355,
+   "outputTokens": 691,
    "promptPerSecond": 24,
-   "outputPerSecond": 8.9
-  },
-  {
-   "id": "canada-cfia-recalls-x8x1z3",
-   "seconds": 101,
-   "ok": true,
-   "title": "加拿大Estado Végétal與英國Krispy Kreme因未申報牛奶召回番茄乾與甜甜圈",
-   "promptTokens": 260,
-   "outputTokens": 745,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.2
+   "outputPerSecond": 6.6
   },
   {
    "id": "us-fda-food-recalls-1nnssfs",
-   "seconds": 103,
+   "seconds": 139,
    "ok": true,
-   "title": "Amy's Kitchen無麩質豆腐炒卷含未申報牛奶，美國召回",
-   "promptTokens": 247,
-   "outputTokens": 770,
-   "promptPerSecond": 25,
-   "outputPerSecond": 8.3
-  },
-  {
-   "id": "us-fda-food-recalls-1g6ixfz",
-   "seconds": 90,
-   "ok": true,
-   "title": "美國Rize of Hope巧克力棒召回，含未申報牛奶",
-   "promptTokens": 173,
-   "outputTokens": 702,
+   "title": "美國Amy's Kitchen乳製品未標示牛奶過敏原回收",
+   "promptTokens": 357,
+   "outputTokens": 796,
    "promptPerSecond": 24,
-   "outputPerSecond": 8.5
+   "outputPerSecond": 6.4
   }
  ]
 }
