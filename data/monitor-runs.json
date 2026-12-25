@@ -1,5 +1,183 @@
 [
  {
+  "id": "2026-12-25-1000-2026-12-25T02:06:02.104Z",
+  "slotKeys": [
+   "2026-12-23-0600",
+   "2026-12-25-1000"
+  ],
+  "scheduledAt": "2026-12-25T02:00:00.000Z",
+  "startedAt": "2026-12-25T02:06:02.104Z",
+  "finishedAt": "2026-12-25T02:06:42.533Z",
+  "recovered": true,
+  "trigger": "manual",
+  "sourceCount": 25,
+  "successfulSources": 19,
+  "failedSources": 6,
+  "foundCount": 106,
+  "savedCount": 105,
+  "status": "partial",
+  "summary": "本輪完成 25 個監測管道，成功 19 個、6 個監測管道需複查；取得 106 則候選報導，完成 105 則資料比對與更新。",
+  "newsSummary": "本輪統計到 78 個事件、106 則來源報導，高風險以上 7 則，主題集中在 食品中毒／微生物、產品下架／回收，主要涉及 台灣、美國。代表事件包括 「中市食安處抽驗連鎖通路食品 揪2件農藥超標蔬菜」、「抽驗連鎖通路331件食品 中市食安處揪出2件農藥超標蔬菜立即下架、追查源頭」、「中市抽驗連鎖通路331件食品 2件生鮮蔬果農藥超標已下架」。",
+  "sources": [
+   {
+    "source": "tfda-news-rss",
+    "ok": false,
+    "foundCount": 0,
+    "savedCount": 0,
+    "message": "This operation was aborted"
+   },
+   {
+    "source": "tfda-county-health-news",
+    "ok": false,
+    "foundCount": 0,
+    "savedCount": 0,
+    "message": "tfda-county-health-news could not retrieve any feed"
+   },
+   {
+    "source": "tfda-food-law",
+    "ok": false,
+    "foundCount": 0,
+    "savedCount": 0,
+    "message": "tfda-food-law could not retrieve any feed"
+   },
+   {
+    "source": "tfda-announcements",
+    "ok": false,
+    "foundCount": 0,
+    "savedCount": 0,
+    "message": "tfda-announcements could not retrieve any feed"
+   },
+   {
+    "source": "taipei-health-food-safety",
+    "ok": true,
+    "foundCount": 7,
+    "savedCount": 7
+   },
+   {
+    "source": "taichung-health-news",
+    "ok": false,
+    "foundCount": 0,
+    "savedCount": 0,
+    "message": "taichung-health-news could not retrieve any feed"
+   },
+   {
+    "source": "hsinchu-city-health-news",
+    "ok": true,
+    "foundCount": 0,
+    "savedCount": 0
+   },
+   {
+    "source": "afa-agriculture-news",
+    "ok": false,
+    "foundCount": 0,
+    "savedCount": 0,
+    "message": "afa-agriculture-news could not retrieve any feed"
+   },
+   {
+    "source": "aphia-news",
+    "ok": true,
+    "foundCount": 1,
+    "savedCount": 1
+   },
+   {
+    "source": "hong-kong-cfs-food-alerts",
+    "ok": true,
+    "foundCount": 2,
+    "savedCount": 2
+   },
+   {
+    "source": "us-fda-food-recalls",
+    "ok": true,
+    "foundCount": 16,
+    "savedCount": 16
+   },
+   {
+    "source": "us-fda-food-outbreaks",
+    "ok": true,
+    "foundCount": 0,
+    "savedCount": 0
+   },
+   {
+    "source": "uk-fsa-alerts",
+    "ok": true,
+    "foundCount": 17,
+    "savedCount": 17
+   },
+   {
+    "source": "canada-cfia-recalls",
+    "ok": true,
+    "foundCount": 3,
+    "savedCount": 3
+   },
+   {
+    "source": "who-news",
+    "ok": true,
+    "foundCount": 0,
+    "savedCount": 0
+   },
+   {
+    "source": "eu-food-safety-news",
+    "ok": true,
+    "foundCount": 0,
+    "savedCount": 0
+   },
+   {
+    "source": "food-safety-news",
+    "ok": true,
+    "foundCount": 10,
+    "savedCount": 10
+   },
+   {
+    "source": "setn-news",
+    "ok": true,
+    "foundCount": 0,
+    "savedCount": 0
+   },
+   {
+    "source": "ebc-news",
+    "ok": true,
+    "foundCount": 0,
+    "savedCount": 0
+   },
+   {
+    "source": "cti-news",
+    "ok": true,
+    "foundCount": 0,
+    "savedCount": 0
+   },
+   {
+    "source": "tvbs-news",
+    "ok": true,
+    "foundCount": 2,
+    "savedCount": 2
+   },
+   {
+    "source": "msn-taiwan-news",
+    "ok": true,
+    "foundCount": 5,
+    "savedCount": 5
+   },
+   {
+    "source": "udn-news",
+    "ok": true,
+    "foundCount": 0,
+    "savedCount": 0
+   },
+   {
+    "source": "yahoo-taiwan-news",
+    "ok": true,
+    "foundCount": 27,
+    "savedCount": 26
+   },
+   {
+    "source": "international-food-news-zh",
+    "ok": true,
+    "foundCount": 16,
+    "savedCount": 16
+   }
+  ]
+ },
+ {
   "id": "2026-12-25-0900-2026-12-25T01:05:37.798Z",
   "slotKeys": [
    "2026-12-23-0500",
@@ -10267,181 +10445,6 @@
     "ok": true,
     "foundCount": 20,
     "savedCount": 20
-   }
-  ]
- },
- {
-  "id": "2026-12-21-0000-2026-12-22T22:24:57.764Z",
-  "slotKeys": [
-   "2026-12-21-0000"
-  ],
-  "scheduledAt": "2026-12-20T16:00:00.000Z",
-  "startedAt": "2026-12-22T22:24:57.764Z",
-  "finishedAt": "2026-12-22T22:25:19.366Z",
-  "recovered": true,
-  "trigger": "github-schedule",
-  "sourceCount": 25,
-  "successfulSources": 21,
-  "failedSources": 4,
-  "foundCount": 148,
-  "savedCount": 143,
-  "status": "partial",
-  "summary": "本輪完成 25 個監測管道，成功 21 個、4 個監測管道需複查；取得 148 則候選報導，完成 143 則資料比對與更新。",
-  "newsSummary": "本輪統計到 119 個事件、147 則來源報導，高風險以上 9 則，主題集中在 食品中毒／微生物、農藥殘留，主要涉及 台灣、臺北市。代表事件包括 「中市稽查連鎖通路食安 蔬果農藥超標下架追源頭」、「中市食安處抽驗連鎖通路 揪出2件農藥超標蔬菜立即下架追查源頭」、「曾紅遍台灣！韓國延世生乳包驗出毒菌 緊急全面回收」。",
-  "sources": [
-   {
-    "source": "tfda-news-rss",
-    "ok": true,
-    "foundCount": 3,
-    "savedCount": 1
-   },
-   {
-    "source": "tfda-county-health-news",
-    "ok": true,
-    "foundCount": 20,
-    "savedCount": 20
-   },
-   {
-    "source": "tfda-food-law",
-    "ok": true,
-    "foundCount": 9,
-    "savedCount": 9
-   },
-   {
-    "source": "tfda-announcements",
-    "ok": true,
-    "foundCount": 6,
-    "savedCount": 6
-   },
-   {
-    "source": "taipei-health-food-safety",
-    "ok": true,
-    "foundCount": 11,
-    "savedCount": 10
-   },
-   {
-    "source": "taichung-health-news",
-    "ok": false,
-    "foundCount": 0,
-    "savedCount": 0,
-    "message": "taichung-health-news could not retrieve any feed"
-   },
-   {
-    "source": "hsinchu-city-health-news",
-    "ok": true,
-    "foundCount": 0,
-    "savedCount": 0
-   },
-   {
-    "source": "afa-agriculture-news",
-    "ok": false,
-    "foundCount": 0,
-    "savedCount": 0,
-    "message": "afa-agriculture-news could not retrieve any feed"
-   },
-   {
-    "source": "aphia-news",
-    "ok": true,
-    "foundCount": 1,
-    "savedCount": 1
-   },
-   {
-    "source": "hong-kong-cfs-food-alerts",
-    "ok": true,
-    "foundCount": 2,
-    "savedCount": 2
-   },
-   {
-    "source": "us-fda-food-recalls",
-    "ok": false,
-    "foundCount": 0,
-    "savedCount": 0,
-    "message": "us-fda-food-recalls could not retrieve any feed"
-   },
-   {
-    "source": "us-fda-food-outbreaks",
-    "ok": false,
-    "foundCount": 0,
-    "savedCount": 0,
-    "message": "us-fda-food-outbreaks could not retrieve any feed"
-   },
-   {
-    "source": "uk-fsa-alerts",
-    "ok": true,
-    "foundCount": 17,
-    "savedCount": 17
-   },
-   {
-    "source": "canada-cfia-recalls",
-    "ok": true,
-    "foundCount": 3,
-    "savedCount": 3
-   },
-   {
-    "source": "who-news",
-    "ok": true,
-    "foundCount": 0,
-    "savedCount": 0
-   },
-   {
-    "source": "eu-food-safety-news",
-    "ok": true,
-    "foundCount": 0,
-    "savedCount": 0
-   },
-   {
-    "source": "food-safety-news",
-    "ok": true,
-    "foundCount": 7,
-    "savedCount": 7
-   },
-   {
-    "source": "setn-news",
-    "ok": true,
-    "foundCount": 3,
-    "savedCount": 3
-   },
-   {
-    "source": "ebc-news",
-    "ok": true,
-    "foundCount": 3,
-    "savedCount": 3
-   },
-   {
-    "source": "cti-news",
-    "ok": true,
-    "foundCount": 1,
-    "savedCount": 1
-   },
-   {
-    "source": "tvbs-news",
-    "ok": true,
-    "foundCount": 2,
-    "savedCount": 1
-   },
-   {
-    "source": "msn-taiwan-news",
-    "ok": true,
-    "foundCount": 7,
-    "savedCount": 7
-   },
-   {
-    "source": "udn-news",
-    "ok": true,
-    "foundCount": 4,
-    "savedCount": 4
-   },
-   {
-    "source": "yahoo-taiwan-news",
-    "ok": true,
-    "foundCount": 30,
-    "savedCount": 29
-   },
-   {
-    "source": "international-food-news-zh",
-    "ok": true,
-    "foundCount": 19,
-    "savedCount": 19
    }
   ]
  }
