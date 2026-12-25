@@ -1,32 +1,72 @@
 {
- "runAt": "2026-12-25T20:23:06.011Z",
+ "runAt": "2026-12-25T22:36:29.409Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 2,
+ "pendingBefore": 6,
  "pendingAfter": 0,
- "written": 2,
+ "written": 6,
  "failed": 0,
- "minutes": 1.9,
- "averageSeconds": 57,
+ "minutes": 15.3,
+ "averageSeconds": 153,
  "items": [
   {
-   "id": "food-safety-news-11ix23s",
-   "seconds": 53,
+   "id": "yahoo-taiwan-news-fhp4l9",
+   "seconds": 214,
    "ok": true,
-   "title": "Organicgirl袋裝沙拉因李斯特菌污染在美國召回",
-   "promptTokens": 373,
-   "outputTokens": 625,
-   "promptPerSecond": 77,
-   "outputPerSecond": 13.1
+   "title": "中聯油脂苯駢芘超標後獲准復工 非立即上市",
+   "promptTokens": 1690,
+   "outputTokens": 894,
+   "promptPerSecond": 23,
+   "outputPerSecond": 6.4
   },
   {
-   "id": "us-fda-food-recalls-95v770",
-   "seconds": 61,
+   "id": "yahoo-taiwan-news-93lkj9",
+   "seconds": 147,
    "ok": true,
-   "title": "美國organicgirl召回16oz嬰兒春混合菜因李斯特菌污染風險",
-   "promptTokens": 247,
-   "outputTokens": 696,
-   "promptPerSecond": 69,
-   "outputPerSecond": 12.2
+   "title": "高雄春捲攤沙門氏菌中毒 208人食用後出現症狀",
+   "promptTokens": 768,
+   "outputTokens": 793,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.4
+  },
+  {
+   "id": "udn-news-he2q6p",
+   "seconds": 209,
+   "ok": true,
+   "title": "高雄正義市場春捲攤清明節致208人中毒 涉隱匿食材遭罰144萬",
+   "promptTokens": 1565,
+   "outputTokens": 877,
+   "promptPerSecond": 22,
+   "outputPerSecond": 6.4
+  },
+  {
+   "id": "yahoo-taiwan-news-1r3u33v",
+   "seconds": 165,
+   "ok": true,
+   "title": "西班牙DANI胡椒粒鹽含劇毒雞母珠種子 食藥署啟動回收",
+   "promptTokens": 990,
+   "outputTokens": 872,
+   "promptPerSecond": 23,
+   "outputPerSecond": 7.2
+  },
+  {
+   "id": "yahoo-taiwan-news-2duu0r",
+   "seconds": 86,
+   "ok": true,
+   "title": "桃園吃到飽餐廳疑似食物中毒 顧客控零留樣逼簽保密",
+   "promptTokens": 224,
+   "outputTokens": 664,
+   "promptPerSecond": 25,
+   "outputPerSecond": 8.7
+  },
+  {
+   "id": "us-fda-food-recalls-16sq30c",
+   "seconds": 99,
+   "ok": true,
+   "title": "美國GoMacro公司召回含櫻桃核的Cherries + Berries MacroBar與Breakfast Variety Packs",
+   "promptTokens": 386,
+   "outputTokens": 684,
+   "promptPerSecond": 23,
+   "outputPerSecond": 8.3
   }
  ]
 }
