@@ -1,32 +1,30 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-25T06:12:23.614Z",
+ "generatedAt": "2026-12-25T08:31:34.513Z",
  "sourceUrls": [
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk"
+  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk",
+  "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-56-2026-update-1"
  ],
- "title": "美國Rize of Hope巧克力棒召回，含未申報牛奶",
- "summary": "美國南普里姆企業旗下Rize of Hope品牌召回三種口味巧克力棒，因含未申報牛奶，可能引發嚴重過敏反應。",
+ "title": "美國Rize of Hope巧克力因未標示牛奶過敏原召回",
+ "summary": "美國南普里姆企業旗下Rize of Hope巧克力因未標示牛奶過敏原被召回，可能引發嚴重過敏反應。產品已透過線上銷售及零售商渠道銷售，涉及六個批次。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "美國食品藥物管理局（FDA）宣布，南普里姆企業（South Prime Enterprises）以Rize of Hope為商標的巧克力棒出現問題，產品含有未申報的牛奶成分。此問題對乳糖過敏或嚴重牛奶敏感者構成嚴重健康風險，可能引發過敏性休克等危及生命的反應。相關產品已透過美國Cash and Carry通路發售，並直接經由Rize of Hope官網銷售給消費者。"
+   "body": "美國南普里姆企業（South Prime Enterprises）以Rize of Hope品牌銷售的巧克力條被發現含有未申報的牛奶成分，對有牛奶過敏者可能造成嚴重甚至危及生命的過敏反應。公司已宣布召回所有相關批次產品，並在FDA平台上公開此資訊。這些產品曾透過美國Cash and Carry零售網絡銷售，也直接透過Rize of Hope官網銷售給消費者。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "召回範圍涵蓋三種口味的巧克力棒，共六個批次，均由南普里姆企業生產。所有批次產品均已從市場撤銷，並由FDA公告提醒消費者注意。相關商品透過美國Cash and Carry及Rize of Hope官網銷售，消費者應立即停止食用並退回或聯繫供應商處理。官方已要求相關通路下架並停止銷售，以防止進一步風險擴散。"
+   "body": "召回範圍涵蓋六個批次的Rize of Hope巧克力條，所有批次均經由美國Cash and Carry及官網銷售。美國食品藥物管理局（FDA）已將此召回公告列為公共服務資訊，並強調不對產品或公司本身進行背書。目前尚無提及具體批次號碼或生產日期，但所有涉事產品均因未標示牛奶過敏原而被撤銷。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "若企業採購或供應此品牌巧克力作為員工餐點或福利品，將面臨食品安全與過敏風險的嚴重挑戰。相關供應商若未事先通知，可能導致員工出現過敏反應，違反職業安全與健康規範。建議企業立即檢視供餐清單，確認是否涉及此產品，並立即停止使用或替代其他安全品項。"
+   "body": "若企業採購或供應此類巧克力作為員工餐點或餐飲服務，將面臨法律與健康風險，尤其對有過敏史的員工可能造成安全威脅。建議立即檢視供應商清單，確認是否有類似產品，並加強過敏原標示稽核，避免供應含未申報牛奶成分的食品。"
   }
  ],
  "facts": {
-  "products": [
-   "三種口味"
-  ],
+  "products": [],
   "brands": [
-   "Rize of Hope",
-   "South Prime Enterprises"
+   "Rize of Hope"
   ],
   "batchNumbers": [],
   "expiryDates": [],
@@ -36,18 +34,18 @@
  "actions": [
   {
    "audience": "採購",
-   "title": "立即比對供應商清單",
-   "detail": "請比對所有供應商提供的產品清單，確認是否包含Rize of Hope巧克力棒，並確認批次與口味是否在召回範圍內。"
+   "title": "比對供應商品項",
+   "detail": "請比對所有巧克力類產品，確認是否來自Rize of Hope或其關聯品牌，並查證其過敏原標示是否完整，特別是牛奶是否明確標示。"
   },
   {
    "audience": "職安／員工",
-   "title": "檢查供餐內容",
-   "detail": "請核實員工餐廳供餐單，確認是否有使用Rize of Hope巧克力棒，若有，應立即停用並通知相關部門。"
+   "title": "確認過敏員工需求",
+   "detail": "請詢問職安單位，是否有員工對牛奶過敏，並確認現有供餐中是否包含未標示牛奶的產品。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "詢問供應商是否已知召回",
-   "detail": "請向Rize of Hope或其供應商確認，是否已收到FDA召回公告，並取得其對應的產品替代方案。"
+   "title": "查核供應商公告",
+   "detail": "請立即查閱供應商最新公告，確認其產品是否涉及未標示過敏原，並要求提供完整成分清單與批次資訊。"
   }
  ]
 }
