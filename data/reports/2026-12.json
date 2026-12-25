@@ -1,5 +1,66 @@
 [
  {
+  "id": "yahoo-taiwan-news-1r3u33v",
+  "title": "產品曝光！西班牙胡椒粒鹽含劇毒「雞母珠種子」 食藥署急回收",
+  "source": "Yahoo 奇摩新聞",
+  "sourceUrl": "https://tw.news.yahoo.com/%E7%94%A2%E5%93%81%E6%9B%9D%E5%85%89-%E8%A5%BF%E7%8F%AD%E7%89%99%E8%83%A1%E6%A4%92%E7%B2%92%E9%B9%BD%E5%90%AB%E5%8A%87%E6%AF%92-%E9%9B%9E%E6%AF%8D%E7%8F%A0%E7%A8%AE%E5%AD%90-%E9%A3%9F%E8%97%A5%E7%BD%B2%E6%80%A5%E5%9B%9E%E6%94%B6-091524231.html",
+  "sourceType": "國內媒體",
+  "publishedAt": "2026-12-25T09:15:24.000Z",
+  "risk": "medium",
+  "riskScore": 49,
+  "relevance": 33,
+  "category": "食品中毒／微生物",
+  "region": "台灣",
+  "summary": "將 Yahoo 設為首選來源，在 Google 上查看更多我們的精彩報導 食藥署接獲歐盟歐盟食品和飼料快速預警（RASFF）系統通報，西班牙多款調味料因摻入劇毒「雞母珠種子」啟動回收，輸入台灣的產品為「DANI綜合胡椒粒鹽」。",
+  "details": "農業部指出，「雞母珠種子」含毒蛋白為劇毒，可導致噁心、嘔吐、腹瀉、流冷汗、肺、心、胃、小腸及腎出血。西班牙食品安全局也提到，雞母珠種子只要每公斤0.1至1微克的劑量就有毒性，不管是誤食或接觸傷口，都有可能中毒，症狀在6小時後開始出現，且症狀持續1至3天，可能會有意識衰退、全身顫抖抽搐等狀況。我國食藥署表示，經查，相關產品疑有輸入國內查驗紀錄，產品名稱為「DANI綜合胡椒粒鹽」，產地為西班牙，效期標註至2030年4月為止，已請輸入相關產品業者啟動自主回收，依目前案情初判，在國外消費紅綠燈中屬「黃燈」，提醒民眾無論在國內外都應避免購買及食用。",
+  "titleIsFallback": false,
+  "eventKey": "event-1p4hrzb",
+  "facts": {
+   "products": [],
+   "brands": [
+    "稱為「DANI綜合胡椒粒鹽"
+   ],
+   "batchNumbers": [],
+   "expiryDates": [],
+   "testResults": [],
+   "locations": [
+    "歐盟"
+   ]
+  },
+  "riskBreakdown": {
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 2,
+    "label": "化學或長期風險",
+    "reason": "內文提及「嘔吐」"
+   },
+   "exposure": {
+    "level": 1,
+    "label": "間接關聯",
+    "reason": "國外事件，國內可能有相同品項"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 49,
+   "notes": [
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
+   ]
+  },
+  "whyItMatters": "病原菌、群聚或餐飲場所事件與大量供餐流程高度相關，需留意相同原料與製程風險。",
+  "suggestedAction": "複核供餐留樣、溫度紀錄與共同飲食名冊；若出現群聚症狀，立即啟動通報與就醫流程。",
+  "tags": [
+   "回收"
+  ],
+  "image": "/news/meal-microbiology-test.jpg",
+  "imageAlt": "餐食微生物檢驗的生成示意圖",
+  "fetchedAt": "2026-12-25T10:06:15.197Z"
+ },
+ {
   "id": "ebc-news-l2wj86",
   "title": "快檢查廚房！胡椒粒鹽含劇毒 食藥署急公告下架回收",
   "source": "東森新聞",
@@ -60,7 +121,7 @@
   ],
   "image": "/news/frozen-blueberries-recall.jpg",
   "imageAlt": "食品回收與採樣檢測的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.759Z"
+  "fetchedAt": "2026-12-25T10:06:15.071Z"
  },
  {
   "id": "yahoo-taiwan-news-jeri8l",
@@ -123,7 +184,70 @@
   ],
   "image": "/news/frozen-blueberries-recall.jpg",
   "imageAlt": "食品回收與採樣檢測的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.879Z"
+  "fetchedAt": "2026-12-25T10:06:15.197Z"
+ },
+ {
+  "id": "yahoo-taiwan-news-zurg5y",
+  "title": "西班牙胡椒粒摻劇毒種子！台灣也有進口 食藥署急公告回收",
+  "source": "Yahoo 奇摩新聞",
+  "sourceUrl": "https://tw.news.yahoo.com/%E8%A5%BF%E7%8F%AD%E7%89%99%E8%83%A1%E6%A4%92%E7%B2%92%E6%91%BB%E5%8A%87%E6%AF%92%E7%A8%AE%E5%AD%90-%E5%8F%B0%E7%81%A3%E4%B9%9F%E6%9C%89%E9%80%B2%E5%8F%A3-%E9%A3%9F%E8%97%A5%E7%BD%B2%E6%80%A5%E5%85%AC%E5%91%8A%E5%9B%9E%E6%94%B6-082622366.html",
+  "sourceType": "國內媒體",
+  "publishedAt": "2026-12-25T08:26:22.000Z",
+  "risk": "low",
+  "riskScore": 17,
+  "relevance": 100,
+  "category": "產品下架／回收",
+  "region": "台灣",
+  "summary": "將 Yahoo 設為首選來源，在 Google 上查看更多我們的精彩報導 家中有使用進口胡椒粒調味的民眾注意！西班牙近日發生食品安全事件，多個品牌含有粉紅胡椒的調味料因可能混入劇毒「雞母珠種子」遭到回收，台灣也有相關產品輸入。",
+  "details": "西班牙近日發生食品安全事件，多個品牌含有粉紅胡椒的調味料因可能混入劇毒「雞母珠種子」遭到回收，台灣也有相關產品輸入。衛福部食藥署昨（24日）發布公告，國內疑慮產品為西班牙DANI品牌的「綜合胡椒粒鹽」，已請輸入業者辦理自主回收，初步研判本案為中度風險的「黃燈」。食藥署表示，本案由歐盟食品和飼料快速預警系統（RASFF）通報我國，西班牙食品安全與營養局（AESAN）發布多個品牌調味料等產品的回收警訊，原因為產品可能含有劇毒雞母珠種子，國內疑有輸入查驗紀錄。食藥署也公布查獲輸入我國的胡椒產品照片，提醒民眾避免購買及食用問題食品。西班牙食品安全與營養局（AESAN）21日指出，接獲加泰隆尼亞衛生主管機關通報，多個品牌、不同批次含有粉紅胡椒的調味料發現雞母珠種子。",
+  "titleIsFallback": false,
+  "eventKey": "event-ivmx3y",
+  "facts": {
+   "products": [],
+   "brands": [
+    "含有粉紅胡椒的調味料因可能混入劇毒「雞母珠種子",
+    "的「綜合胡椒粒鹽",
+    "調味料等產品的回收警訊"
+   ],
+   "batchNumbers": [],
+   "expiryDates": [],
+   "testResults": [],
+   "locations": [
+    "歐盟"
+   ]
+  },
+  "riskBreakdown": {
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 0,
+    "label": "無具體危害",
+    "reason": "未提及具體危害"
+   },
+   "exposure": {
+    "level": 3,
+    "label": "可能已在供應鏈",
+    "reason": "常用餐飲原料，且「回收」"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 17,
+   "notes": [
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
+   ]
+  },
+  "whyItMatters": "產品回收可能涉及跨區域供應鏈，企業餐飲應確認是否使用相同品牌、批號或進口商。",
+  "suggestedAction": "比對品牌、批號、產地與供應商；相符品項先隔離停用，並保存進貨與庫存紀錄。",
+  "tags": [
+   "回收"
+  ],
+  "image": "/news/cold-chain-meal-inspection.jpg",
+  "imageAlt": "冷鏈餐食批號與品質稽查的生成示意圖",
+  "fetchedAt": "2026-12-25T10:06:15.197Z"
  },
  {
   "id": "yahoo-taiwan-news-1fz4ezo",
@@ -184,7 +308,7 @@
   ],
   "image": "/news/frozen-blueberries-recall.jpg",
   "imageAlt": "食品回收與採樣檢測的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.879Z"
+  "fetchedAt": "2026-12-25T10:06:15.197Z"
  },
  {
   "id": "yahoo-taiwan-news-1necvgf",
@@ -243,7 +367,7 @@
   ],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.879Z"
+  "fetchedAt": "2026-12-25T10:06:15.197Z"
  },
  {
   "id": "cti-news-1igqrq3",
@@ -302,7 +426,7 @@
   ],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.789Z"
+  "fetchedAt": "2026-12-25T10:06:15.103Z"
  },
  {
   "id": "yahoo-taiwan-news-b42vv7",
@@ -361,7 +485,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.879Z"
+  "fetchedAt": "2026-12-25T10:06:15.197Z"
  },
  {
   "id": "msn-taiwan-news-vqji20",
@@ -482,7 +606,7 @@
   ],
   "image": "/news/allergen-label-review.jpg",
   "imageAlt": "包裝食品標示與回收查核的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.879Z"
+  "fetchedAt": "2026-12-25T10:06:15.197Z"
  },
  {
   "id": "yahoo-taiwan-news-fskfcl",
@@ -543,7 +667,7 @@
   ],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.879Z"
+  "fetchedAt": "2026-12-25T10:06:15.197Z"
  },
  {
   "id": "msn-taiwan-news-1n78sq7",
@@ -665,7 +789,7 @@
   ],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.729Z"
+  "fetchedAt": "2026-12-25T10:06:15.036Z"
  },
  {
   "id": "yahoo-taiwan-news-1xvmqli",
@@ -726,7 +850,7 @@
   ],
   "image": "/news/frozen-blueberries-recall.jpg",
   "imageAlt": "食品回收與採樣檢測的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.879Z"
+  "fetchedAt": "2026-12-25T10:06:15.197Z"
  },
  {
   "id": "msn-taiwan-news-1n3ix3j",
@@ -848,7 +972,7 @@
   ],
   "image": "/news/allergen-label-review.jpg",
   "imageAlt": "包裝食品標示與回收查核的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.818Z"
+  "fetchedAt": "2026-12-25T10:06:15.134Z"
  },
  {
   "id": "yahoo-taiwan-news-1r2nhys",
@@ -907,7 +1031,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.879Z"
+  "fetchedAt": "2026-12-25T10:06:15.197Z"
  },
  {
   "id": "msn-taiwan-news-jnzzrv",
@@ -966,7 +1090,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.849Z"
+  "fetchedAt": "2026-12-25T10:06:15.166Z"
  },
  {
   "id": "udn-news-cygnfx",
@@ -1033,7 +1157,7 @@
  },
  {
   "id": "food-safety-news-km53x9",
-  "title": "透過剩餘食品安全確保節日後一天的膳食安全",
+  "title": "雞肉產品出現食品安全風險",
   "source": "Food Safety News",
   "sourceUrl": "https://www.foodsafetynews.com/2026/12/keep-the-holiday-meal-safe-for-the-day-after-with-leftover-food-safety/",
   "sourceType": "國際媒體",
@@ -1043,13 +1167,17 @@
   "relevance": 0,
   "category": "食品安全資訊",
   "region": "國際",
-  "summary": "透過剩餘食品安全確保節日後一天的膳食安全。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
-  "details": "透過剩餘食品安全確保節日後一天的膳食安全。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
+  "summary": "雞肉產品出現食品安全風險。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
+  "details": "雞肉產品出現食品安全風險。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。 目前可確認的事件分類為「雞肉產品出現食品安全風險」所述食品安全議題；涉及品牌、批號、流向、檢驗數值與後續處置時，仍應以原始文章持續更新的內容為準。",
   "titleIsFallback": false,
-  "eventKey": "event-rpovpa",
+  "eventKey": "event-ak5i3e",
   "facts": {
-   "products": [],
-   "brands": [],
+   "products": [
+    "雞肉"
+   ],
+   "brands": [
+    "雞肉產品出現食品安全風險"
+   ],
    "batchNumbers": [],
    "expiryDates": [],
    "testResults": [],
@@ -1086,7 +1214,7 @@
   "tags": [],
   "image": "/news/cold-chain-meal-inspection.jpg",
   "imageAlt": "食品供應鏈品質查核的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.700Z"
+  "fetchedAt": "2026-12-25T10:06:15.004Z"
  },
  {
   "id": "us-fda-food-recalls-12541n2",
@@ -1203,6 +1331,67 @@
   "fetchedAt": "2026-12-24T23:05:55.939Z"
  },
  {
+  "id": "international-food-news-zh-1wzuh5n",
+  "title": "澳洲緊急召回日本罐裝咖啡 包裝漏標牛奶恐引發過敏",
+  "source": "life",
+  "sourceUrl": "https://life.tw/article/%E6%BE%B3%E6%B4%B2%E7%B7%8A%E6%80%A5%E5%8F%AC%E5%9B%9E%E6%97%A5%E6%9C%AC%E7%BD%90%E8%A3%9D%E5%92%96%E5%95%A1-%E5%8C%85%E8%A3%9D%E6%BC%8F%E6%A8%99%E7%89%9B%E5%A5%B6%E6%81%90%E5%BC%95%E7%99%BC%E9%81%8E%E6%95%8F-3282665",
+  "sourceType": "國際媒體",
+  "publishedAt": "2026-12-24T16:00:00.000Z",
+  "risk": "low",
+  "riskScore": 14,
+  "relevance": 0,
+  "category": "過敏原／標示",
+  "region": "日本",
+  "summary": "澳洲食品監管機構日前針對一款進口罐裝咖啡發布緊急召回公告。進口商 Daiwa Food Corporation (Syd) Pty. Ltd. 宣布召回規格 185 克的「KIRIN FIRE Jikabi Blend Coffee w。",
+  "details": "進口商 Daiwa Food Corporation (Syd) Pty. Ltd. 宣布召回規格 185 克的「KIRIN FIRE Jikabi Blend Coffee with milk」，主因是產品包裝上未依法標示含有牛奶過敏原。澳洲紐西蘭食品標準局 （FSANZ）於週二發布召回通知，指出這款產品對於患有牛奶過敏或乳糖不耐症的消費者構成安全威脅。若對牛奶成分過敏者誤食，可能誘發不同程度的過敏反應。外媒報導提到，受影響的咖啡主要在澳洲維多利亞州的亞洲超市，以及包含連鎖超市 IGA 在內的獨立食品零售店販售。受影響批次的有效日期標記為「+JC/OD2125 2027年02月」。",
+  "titleIsFallback": false,
+  "eventKey": "event-17cmt4l",
+  "facts": {
+   "products": [
+    "牛奶"
+   ],
+   "brands": [],
+   "batchNumbers": [],
+   "expiryDates": [],
+   "testResults": [],
+   "locations": [
+    "日本"
+   ]
+  },
+  "riskBreakdown": {
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 2,
+    "label": "化學或長期風險",
+    "reason": "內文提及「過敏原」"
+   },
+   "exposure": {
+    "level": 0,
+    "label": "未進入國內市場",
+    "reason": "國外事件，未見國內流通資訊"
+   },
+   "status": {
+    "key": "official_confirmed",
+    "label": "官方已確認"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 14,
+   "notes": [
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
+   ]
+  },
+  "whyItMatters": "未揭露過敏原可能直接影響特殊飲食員工，需確認進口品與供應商規格。",
+  "suggestedAction": "查核產品標示與供應商過敏原聲明，必要時暫停使用並更新菜單資訊。",
+  "tags": [
+   "過敏原"
+  ],
+  "image": "/news/allergen-label-review.jpg",
+  "imageAlt": "食品成分與過敏原標示查核的生成示意圖",
+  "fetchedAt": "2026-12-25T10:06:15.229Z"
+ },
+ {
   "id": "canada-cfia-recalls-nwxzfb",
   "title": "乳酪產品因李斯特菌污染風險宣布回收",
   "source": "Canadian Food Inspection Agency",
@@ -1264,7 +1453,7 @@
   ],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.671Z"
+  "fetchedAt": "2026-12-25T10:06:14.973Z"
  },
  {
   "id": "canada-cfia-recalls-1263z9r",
@@ -1327,7 +1516,7 @@
   ],
   "image": "/news/frozen-blueberries-recall.jpg",
   "imageAlt": "食品回收與採樣檢測的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.671Z"
+  "fetchedAt": "2026-12-25T10:06:14.973Z"
  },
  {
   "id": "canada-cfia-recalls-o2x910",
@@ -1390,7 +1579,7 @@
   ],
   "image": "/news/frozen-blueberries-recall.jpg",
   "imageAlt": "食品回收與採樣檢測的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.671Z"
+  "fetchedAt": "2026-12-25T10:06:14.973Z"
  },
  {
   "id": "tvbs-news-1unhner",
@@ -1447,7 +1636,7 @@
   "tags": [],
   "image": "/news/zhonglian-oil-traceability.jpg",
   "imageAlt": "食品原料品質檢測的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.818Z"
+  "fetchedAt": "2026-12-25T10:06:15.134Z"
  },
  {
   "id": "international-food-news-zh-8228ts",
@@ -1621,11 +1810,11 @@
   ],
   "image": "/news/frozen-blueberries-recall.jpg",
   "imageAlt": "食品回收與採樣檢測的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.818Z"
+  "fetchedAt": "2026-12-25T10:06:15.134Z"
  },
  {
   "id": "food-safety-news-d1zeer",
-  "title": "出版商平台：這就是今年阻止前 5 名召回的措施",
+  "title": "相關食品產品因食品安全風險宣布回收",
   "source": "Food Safety News",
   "sourceUrl": "https://www.foodsafetynews.com/2026/12/publishers-platform-heres-what-would-have-stopped-the-top-5-recalls-this-year/",
   "sourceType": "國際媒體",
@@ -1635,13 +1824,17 @@
   "relevance": 0,
   "category": "食品中毒／微生物",
   "region": "國際",
-  "summary": "出版商平台：這就是今年阻止前 5 名召回的措施。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
-  "details": "出版商平台：這就是今年阻止前 5 名召回的措施。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
+  "summary": "相關食品產品因食品安全風險宣布回收。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
+  "details": "相關食品產品因食品安全風險宣布回收。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。 目前可確認的事件分類為「相關食品產品因食品安全風險宣布回收」所述食品安全議題；涉及品牌、批號、流向、檢驗數值與後續處置時，仍應以原始文章持續更新的內容為準。",
   "titleIsFallback": false,
-  "eventKey": "event-1p1wqko",
+  "eventKey": "event-137rrum",
   "facts": {
-   "products": [],
-   "brands": [],
+   "products": [
+    "食品產品"
+   ],
+   "brands": [
+    "相關食品產品因食品安全風險宣布回收"
+   ],
    "batchNumbers": [],
    "expiryDates": [],
    "testResults": [],
@@ -1681,11 +1874,11 @@
   ],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.700Z"
+  "fetchedAt": "2026-12-25T10:06:15.004Z"
  },
  {
   "id": "food-safety-news-c146qd",
-  "title": "FDA 正在調查新的沙門氏菌疫情；其他疫情爆發的工作仍在繼續",
+  "title": "沙門氏菌群聚感染事件持續調查",
   "source": "Food Safety News",
   "sourceUrl": "https://www.foodsafetynews.com/2026/12/fda-investigating-new-salmonella-outbreak-work-on-other-outbreaks-continues/",
   "sourceType": "國際媒體",
@@ -1695,10 +1888,10 @@
   "relevance": 0,
   "category": "食品中毒／微生物",
   "region": "國際",
-  "summary": "FDA 正在調查新的沙門氏菌疫情；其他疫情爆發的工作仍在繼續。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
-  "details": "FDA 正在調查新的沙門氏菌疫情；其他疫情爆發的工作仍在繼續。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
+  "summary": "沙門氏菌群聚感染事件持續調查。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
+  "details": "沙門氏菌群聚感染事件持續調查。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。 目前可確認的事件分類為「沙門氏菌群聚感染事件持續調查」所述食品安全議題；涉及品牌、批號、流向、檢驗數值與後續處置時，仍應以原始文章持續更新的內容為準。",
   "titleIsFallback": false,
-  "eventKey": "event-rm199v",
+  "eventKey": "event-1oaortr",
   "facts": {
    "products": [],
    "brands": [],
@@ -1742,11 +1935,11 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.700Z"
+  "fetchedAt": "2026-12-25T10:06:15.004Z"
  },
  {
   "id": "food-safety-news-104h0wf",
-  "title": "英國在芒果沙門氏菌爆發中記錄一例死亡",
+  "title": "沙門氏菌群聚感染事件持續調查",
   "source": "Food Safety News",
   "sourceUrl": "https://www.foodsafetynews.com/2026/12/uk-records-one-death-in-mango-salmonella-outbreak/",
   "sourceType": "國際媒體",
@@ -1756,10 +1949,10 @@
   "relevance": 0,
   "category": "食品中毒／微生物",
   "region": "國際",
-  "summary": "英國在芒果沙門氏菌爆發中記錄一例死亡。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
-  "details": "英國在芒果沙門氏菌爆發中記錄一例死亡。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。 目前可確認的事件分類為「英國在芒果沙門氏菌爆發中記錄一例死亡」所述食品安全議題；涉及品牌、批號、流向、檢驗數值與後續處置時，仍應以原始文章持續更新的內容為準。",
+  "summary": "沙門氏菌群聚感染事件持續調查。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
+  "details": "沙門氏菌群聚感染事件持續調查。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。 目前可確認的事件分類為「沙門氏菌群聚感染事件持續調查」所述食品安全議題；涉及品牌、批號、流向、檢驗數值與後續處置時，仍應以原始文章持續更新的內容為準。",
   "titleIsFallback": false,
-  "eventKey": "event-nhiw6x",
+  "eventKey": "event-1oaortr",
   "facts": {
    "products": [],
    "brands": [],
@@ -1802,7 +1995,7 @@
   ],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.700Z"
+  "fetchedAt": "2026-12-25T10:06:15.004Z"
  },
  {
   "id": "food-safety-news-4170oh",
@@ -1861,7 +2054,7 @@
   ],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.700Z"
+  "fetchedAt": "2026-12-25T10:06:15.004Z"
  },
  {
   "id": "food-safety-news-1o7dgtc",
@@ -1922,7 +2115,7 @@
   ],
   "image": "/news/yam-allergen-recall.jpg",
   "imageAlt": "食品過敏原檢測的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.700Z"
+  "fetchedAt": "2026-12-25T10:06:15.004Z"
  },
  {
   "id": "udn-news-1egdbhc",
@@ -2036,7 +2229,7 @@
   ],
   "image": "/news/allergen-label-review.jpg",
   "imageAlt": "包裝食品標示與回收查核的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.700Z"
+  "fetchedAt": "2026-12-25T10:06:15.004Z"
  },
  {
   "id": "yahoo-taiwan-news-1rkfnuz",
@@ -2219,7 +2412,7 @@
   ],
   "image": "/news/yam-allergen-recall.jpg",
   "imageAlt": "食品過敏原檢測的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.911Z"
+  "fetchedAt": "2026-12-25T10:06:15.229Z"
  },
  {
   "id": "international-food-news-zh-ieeb4n",
@@ -2278,7 +2471,7 @@
   ],
   "image": "/news/produce-residue-testing.jpg",
   "imageAlt": "生鮮蔬菜農藥殘留採樣的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.911Z"
+  "fetchedAt": "2026-12-25T10:06:15.229Z"
  },
  {
   "id": "canada-cfia-recalls-mktjlw",
@@ -2400,7 +2593,7 @@
  },
  {
   "id": "uk-fsa-alerts-j24q9k",
-  "title": "「採取行動」食品警報：致購買和銷售不禮貌伏特加的食品企業和消費者",
+  "title": "食源性疾病群聚感染事件持續調查",
   "source": "UK Food Standards Agency",
   "sourceUrl": "https://alerts.food.gov.uk/news-alerts/alert/fsa-fafa-04-2026",
   "sourceType": "國際機構",
@@ -2410,10 +2603,10 @@
   "relevance": 0,
   "category": "食品安全資訊",
   "region": "英國",
-  "summary": "「採取行動」食品警報：致購買和銷售不禮貌伏特加的食品企業和消費者。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
-  "details": "「採取行動」食品警報：致購買和銷售不禮貌伏特加的食品企業和消費者。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
+  "summary": "食源性疾病群聚感染事件持續調查。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
+  "details": "食源性疾病群聚感染事件持續調查。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。 目前可確認的事件分類為「食源性疾病群聚感染事件持續調查」所述食品安全議題；涉及品牌、批號、流向、檢驗數值與後續處置時，仍應以原始文章持續更新的內容為準。",
   "titleIsFallback": false,
-  "eventKey": "event-im4oth",
+  "eventKey": "event-noimaa",
   "facts": {
    "products": [],
    "brands": [],
@@ -2453,7 +2646,7 @@
   "tags": [],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "食品實驗室檢測的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.642Z"
+  "fetchedAt": "2026-12-25T10:06:14.941Z"
  },
  {
   "id": "international-food-news-zh-1q8e0m5",
@@ -2800,7 +2993,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.700Z"
+  "fetchedAt": "2026-12-25T10:06:15.004Z"
  },
  {
   "id": "tfda-county-health-news-773pmf",
@@ -3269,7 +3462,7 @@
   ],
   "image": "/news/allergen-label-review.jpg",
   "imageAlt": "食品成分與過敏原標示查核的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.700Z"
+  "fetchedAt": "2026-12-25T10:06:15.004Z"
  },
  {
   "id": "yahoo-taiwan-news-93lkj9",
@@ -3332,7 +3525,7 @@
  },
  {
   "id": "us-fda-food-recalls-1nhhd0k",
-  "title": "Church Brothers Farms 回收數量有限的 Little Gems 沙拉套裝、香檳，原因是含有未申報的雞蛋",
+  "title": "Church Brothers Farms 蛋類產品因未標示蛋類過敏原宣布回收",
   "source": "U.S. Food & Drug Administration",
   "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
   "sourceType": "國際機構",
@@ -3342,14 +3535,12 @@
   "relevance": 0,
   "category": "過敏原／標示",
   "region": "美國",
-  "summary": "Church Brothers Farms 回收數量有限的 Little Gems 沙拉套裝、香檳，原因是含有未申報的雞蛋。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
-  "details": "Church Brothers Farms 回收數量有限的 Little Gems 沙拉套裝、香檳，原因是含有未申報的雞蛋。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
+  "summary": "Church Brothers Farms 蛋類產品因未標示蛋類過敏原宣布回收。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
+  "details": "Church Brothers Farms 蛋類產品因未標示蛋類過敏原宣布回收。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
   "titleIsFallback": false,
-  "eventKey": "event-zo2fxc",
+  "eventKey": "event-1u7jdm3",
   "facts": {
-   "products": [
-    "雞蛋"
-   ],
+   "products": [],
    "brands": [],
    "batchNumbers": [],
    "expiryDates": [],
@@ -3389,7 +3580,7 @@
   ],
   "image": "/news/yam-allergen-recall.jpg",
   "imageAlt": "食品過敏原檢測的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.612Z"
+  "fetchedAt": "2026-12-25T10:06:14.909Z"
  },
  {
   "id": "yahoo-taiwan-news-18ss509",
@@ -3448,7 +3639,7 @@
   "tags": [],
   "image": "/news/oil-factory-inspection.jpg",
   "imageAlt": "食品工廠油品稽查的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.879Z"
+  "fetchedAt": "2026-12-25T10:06:15.197Z"
  },
  {
   "id": "yahoo-taiwan-news-1tyi6al",
@@ -3513,7 +3704,7 @@
  },
  {
   "id": "uk-fsa-alerts-zrilz",
-  "title": "雀巢因未申報蛋召回 6 件裝核桃鞭",
+  "title": "蛋類產品因未標示蛋類過敏原宣布回收",
   "source": "UK Food Standards Agency",
   "sourceUrl": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-63-2026",
   "sourceType": "國際機構",
@@ -3523,10 +3714,10 @@
   "relevance": 0,
   "category": "過敏原／標示",
   "region": "英國",
-  "summary": "雀巢因未申報蛋召回 6 件裝核桃鞭。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
-  "details": "雀巢因未申報蛋召回 6 件裝核桃鞭。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。 目前可確認的事件分類為「雀巢因未申報蛋召回 6 件裝核桃鞭」所述食品安全議題；涉及品牌、批號、流向、檢驗數值與後續處置時，仍應以原始文章持續更新的內容為準。",
+  "summary": "蛋類產品因未標示蛋類過敏原宣布回收。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
+  "details": "蛋類產品因未標示蛋類過敏原宣布回收。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。 目前可確認的事件分類為「蛋類產品因未標示蛋類過敏原宣布回收」所述食品安全議題；涉及品牌、批號、流向、檢驗數值與後續處置時，仍應以原始文章持續更新的內容為準。",
   "titleIsFallback": false,
-  "eventKey": "event-1usma0n",
+  "eventKey": "event-1n0eyad",
   "facts": {
    "products": [],
    "brands": [],
@@ -3568,11 +3759,11 @@
   ],
   "image": "/news/allergen-label-review.jpg",
   "imageAlt": "食品成分與過敏原標示查核的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.642Z"
+  "fetchedAt": "2026-12-25T10:06:14.941Z"
  },
  {
   "id": "us-fda-food-recalls-9cq3v0",
-  "title": "Cub Foods 發表兩片夾心巧克力羊角麵包過敏警報",
+  "title": "Cub Foods 對兩片夾心巧克力羊角麵包發出過敏警報",
   "source": "U.S. Food & Drug Administration",
   "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants",
   "sourceType": "國際機構",
@@ -3582,10 +3773,10 @@
   "relevance": 0,
   "category": "產品下架／回收",
   "region": "美國",
-  "summary": "Cub Foods 發表兩片夾心巧克力羊角麵包過敏警報。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
-  "details": "Cub Foods 發表兩片夾心巧克力羊角麵包過敏警報。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
+  "summary": "Cub Foods 對兩片夾心巧克力羊角麵包發出過敏警報。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
+  "details": "Cub Foods 對兩片夾心巧克力羊角麵包發出過敏警報。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
   "titleIsFallback": false,
-  "eventKey": "event-rambg4",
+  "eventKey": "event-34yq8t",
   "facts": {
    "products": [],
    "brands": [],
@@ -3627,7 +3818,7 @@
   ],
   "image": "/news/frozen-blueberries-recall.jpg",
   "imageAlt": "食品回收與採樣檢測的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.612Z"
+  "fetchedAt": "2026-12-25T10:06:14.909Z"
  },
  {
   "id": "international-food-news-zh-1wmajlx",
@@ -4169,7 +4360,7 @@
   ],
   "image": "/news/global-food-safety.jpg",
   "imageAlt": "蔬果食品安全實驗室檢測的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.879Z"
+  "fetchedAt": "2026-12-25T10:06:15.197Z"
  },
  {
   "id": "yahoo-taiwan-news-16jqwxz",
@@ -4607,7 +4798,7 @@
   ],
   "image": "/news/produce-residue-testing.jpg",
   "imageAlt": "生鮮蔬菜農藥殘留採樣的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.879Z"
+  "fetchedAt": "2026-12-25T10:06:15.197Z"
  },
  {
   "id": "yahoo-taiwan-news-1meole2",
@@ -4794,7 +4985,7 @@
   ],
   "image": "/news/produce-residue-testing.jpg",
   "imageAlt": "生鮮蔬菜農藥殘留採樣的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.879Z"
+  "fetchedAt": "2026-12-25T10:06:15.197Z"
  },
  {
   "id": "yahoo-taiwan-news-1yrfxoq",
@@ -4857,7 +5048,7 @@
   ],
   "image": "/news/global-food-safety.jpg",
   "imageAlt": "蔬果食品安全實驗室檢測的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.879Z"
+  "fetchedAt": "2026-12-25T10:06:15.197Z"
  },
  {
   "id": "msn-taiwan-news-19ueltk",
@@ -4983,7 +5174,7 @@
   ],
   "image": "/news/global-food-safety.jpg",
   "imageAlt": "蔬果食品安全實驗室檢測的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.879Z"
+  "fetchedAt": "2026-12-25T10:06:15.197Z"
  },
  {
   "id": "msn-taiwan-news-lpqfm6",
@@ -5045,7 +5236,7 @@
   ],
   "image": "/news/global-food-safety.jpg",
   "imageAlt": "蔬果食品安全實驗室檢測的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.849Z"
+  "fetchedAt": "2026-12-25T10:06:15.166Z"
  },
  {
   "id": "international-food-news-zh-1x6x1l5",
@@ -5193,7 +5384,7 @@
   ],
   "image": "/news/global-food-safety.jpg",
   "imageAlt": "蔬果食品安全實驗室檢測的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.911Z"
+  "fetchedAt": "2026-12-25T10:06:15.229Z"
  },
  {
   "id": "udn-news-1j150je",
@@ -5390,7 +5581,7 @@
   ],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.879Z"
+  "fetchedAt": "2026-12-25T10:06:15.197Z"
  },
  {
   "id": "yahoo-taiwan-news-3pzfqt",
@@ -5449,7 +5640,7 @@
   ],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.879Z"
+  "fetchedAt": "2026-12-25T10:06:15.197Z"
  },
  {
   "id": "food-safety-news-1upxl6f",
@@ -5510,7 +5701,7 @@
   ],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.700Z"
+  "fetchedAt": "2026-12-25T10:06:15.004Z"
  },
  {
   "id": "food-safety-news-z676bh",
@@ -5570,7 +5761,7 @@
   ],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.700Z"
+  "fetchedAt": "2026-12-25T10:06:15.004Z"
  },
  {
   "id": "ebc-news-1sqb9e0",
@@ -6596,7 +6787,7 @@
   ],
   "image": "/news/produce-residue-testing.jpg",
   "imageAlt": "生鮮蔬菜農藥殘留採樣的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.446Z"
+  "fetchedAt": "2026-12-25T10:06:14.732Z"
  },
  {
   "id": "yahoo-taiwan-news-r2u2ay",
@@ -6657,7 +6848,7 @@
   ],
   "image": "/news/cold-chain-meal-inspection.jpg",
   "imageAlt": "冷鏈餐食批號與品質稽查的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.879Z"
+  "fetchedAt": "2026-12-25T10:06:15.197Z"
  },
  {
   "id": "tfda-announcements-uqkgnh",
@@ -6952,7 +7143,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.849Z"
+  "fetchedAt": "2026-12-25T10:06:15.166Z"
  },
  {
   "id": "udn-news-1n5p1ry",
@@ -7070,7 +7261,7 @@
   "tags": [],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.879Z"
+  "fetchedAt": "2026-12-25T10:06:15.197Z"
  },
  {
   "id": "international-food-news-zh-19ou9y4",
@@ -7189,7 +7380,7 @@
   "tags": [],
   "image": "/news/cooking-oil-sampling.jpg",
   "imageAlt": "食用油採樣檢測的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.879Z"
+  "fetchedAt": "2026-12-25T10:06:15.197Z"
  },
  {
   "id": "yahoo-taiwan-news-1mi9671",
@@ -7251,7 +7442,7 @@
   ],
   "image": "/news/cold-chain-meal-inspection.jpg",
   "imageAlt": "冷鏈餐食批號與品質稽查的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.879Z"
+  "fetchedAt": "2026-12-25T10:06:15.197Z"
  },
  {
   "id": "msn-taiwan-news-1xeo2w5",
@@ -7370,7 +7561,7 @@
   ],
   "image": "/news/global-food-safety.jpg",
   "imageAlt": "蔬果食品安全實驗室檢測的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.879Z"
+  "fetchedAt": "2026-12-25T10:06:15.197Z"
  },
  {
   "id": "yahoo-taiwan-news-1kizlro",
@@ -7847,7 +8038,7 @@
   ],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.911Z"
+  "fetchedAt": "2026-12-25T10:06:15.229Z"
  },
  {
   "id": "international-food-news-zh-saquwe",
@@ -8660,7 +8851,7 @@
   ],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.612Z"
+  "fetchedAt": "2026-12-25T10:06:14.909Z"
  },
  {
   "id": "international-food-news-zh-1idpq2s",
@@ -8724,7 +8915,7 @@
   ],
   "image": "/news/yam-allergen-recall.jpg",
   "imageAlt": "食品過敏原檢測的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.911Z"
+  "fetchedAt": "2026-12-25T10:06:15.229Z"
  },
  {
   "id": "udn-news-33u3h9",
@@ -8844,7 +9035,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "食品實驗室檢測的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.911Z"
+  "fetchedAt": "2026-12-25T10:06:15.229Z"
  },
  {
   "id": "international-food-news-zh-1n92tqi",
@@ -9140,7 +9331,7 @@
  },
  {
   "id": "uk-fsa-alerts-zspa5t",
-  "title": "Pladis 因未申報牛奶而召回多種零食產品",
+  "title": "Pladis 乳製品因未標示牛奶過敏原宣布回收",
   "source": "UK Food Standards Agency",
   "sourceUrl": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-56-2026-update-1",
   "sourceType": "國際機構",
@@ -9150,10 +9341,10 @@
   "relevance": 0,
   "category": "過敏原／標示",
   "region": "英國",
-  "summary": "Pladis 因未申報牛奶而召回多種零食產品。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
-  "details": "Pladis 因未申報牛奶而召回多種零食產品。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
+  "summary": "Pladis 乳製品因未標示牛奶過敏原宣布回收。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
+  "details": "Pladis 乳製品因未標示牛奶過敏原宣布回收。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
   "titleIsFallback": false,
-  "eventKey": "event-p6p3n4",
+  "eventKey": "event-zomb8q",
   "facts": {
    "products": [
     "牛奶"
@@ -9198,7 +9389,7 @@
   ],
   "image": "/news/allergen-label-review.jpg",
   "imageAlt": "食品成分與過敏原標示查核的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.642Z"
+  "fetchedAt": "2026-12-25T10:06:14.941Z"
  },
  {
   "id": "international-food-news-zh-1biaii3",
@@ -10494,7 +10685,7 @@
   ],
   "image": "/news/zhonglian-oil-traceability.jpg",
   "imageAlt": "食用油品質與流向追查的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.879Z"
+  "fetchedAt": "2026-12-25T10:06:15.197Z"
  },
  {
   "id": "yahoo-taiwan-news-xxfy7n",
@@ -11029,7 +11220,7 @@
   ],
   "image": "/news/frozen-blueberries-recall.jpg",
   "imageAlt": "食品回收與採樣檢測的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.612Z"
+  "fetchedAt": "2026-12-25T10:06:14.909Z"
  },
  {
   "id": "tfda-county-health-news-16fse7v",
@@ -11690,7 +11881,7 @@
   ],
   "image": "/news/frozen-blueberries-recall.jpg",
   "imageAlt": "食品回收與採樣檢測的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.612Z"
+  "fetchedAt": "2026-12-25T10:06:14.909Z"
  },
  {
   "id": "uk-fsa-alerts-33g9ie",
@@ -11751,11 +11942,11 @@
   ],
   "image": "/news/yam-allergen-recall.jpg",
   "imageAlt": "食品過敏原檢測的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.642Z"
+  "fetchedAt": "2026-12-25T10:06:14.941Z"
  },
  {
   "id": "uk-fsa-alerts-1i6zh8x",
-  "title": "TK Maxx 因未申報亞硫酸鹽召回 Madam Hong 軟乾木瓜",
+  "title": "TK Maxx 相關食品產品因未標示過敏原宣布回收",
   "source": "UK Food Standards Agency",
   "sourceUrl": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-61-2026",
   "sourceType": "國際機構",
@@ -11765,12 +11956,14 @@
   "relevance": 0,
   "category": "產品下架／回收",
   "region": "英國",
-  "summary": "TK Maxx 因未申報亞硫酸鹽召回 Madam Hong 軟乾木瓜。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
-  "details": "TK Maxx 因未申報亞硫酸鹽召回 Madam Hong 軟乾木瓜。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
+  "summary": "TK Maxx 相關食品產品因未標示過敏原宣布回收。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
+  "details": "TK Maxx 相關食品產品因未標示過敏原宣布回收。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
   "titleIsFallback": false,
-  "eventKey": "event-jd24rc",
+  "eventKey": "event-1n06may",
   "facts": {
-   "products": [],
+   "products": [
+    "食品產品"
+   ],
    "brands": [],
    "batchNumbers": [],
    "expiryDates": [],
@@ -11810,7 +12003,7 @@
   ],
   "image": "/news/frozen-blueberries-recall.jpg",
   "imageAlt": "食品回收與採樣檢測的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.642Z"
+  "fetchedAt": "2026-12-25T10:06:14.941Z"
  },
  {
   "id": "setn-news-1i4f2qh",
@@ -12100,7 +12293,7 @@
   ],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.582Z"
+  "fetchedAt": "2026-12-25T10:06:14.877Z"
  },
  {
   "id": "canada-cfia-recalls-1hrqxo3",
@@ -13139,7 +13332,7 @@
   "tags": [],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.879Z"
+  "fetchedAt": "2026-12-25T10:06:15.197Z"
  },
  {
   "id": "international-food-news-zh-1pb5wwm",
@@ -13316,7 +13509,7 @@
   ],
   "image": "/news/allergen-label-review.jpg",
   "imageAlt": "食品成分與過敏原標示查核的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.612Z"
+  "fetchedAt": "2026-12-25T10:06:14.909Z"
  },
  {
   "id": "uk-fsa-alerts-um8wzc",
@@ -13376,7 +13569,7 @@
   ],
   "image": "/news/yam-allergen-recall.jpg",
   "imageAlt": "食品過敏原檢測的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.642Z"
+  "fetchedAt": "2026-12-25T10:06:14.941Z"
  },
  {
   "id": "international-food-news-zh-1o3focr",
@@ -15106,7 +15299,7 @@
   "tags": [],
   "image": "/news/cold-chain-meal-inspection.jpg",
   "imageAlt": "冷鏈即食餐點稽查的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.849Z"
+  "fetchedAt": "2026-12-25T10:06:15.166Z"
  },
  {
   "id": "taipei-health-food-safety-ds9ee6",
@@ -15175,7 +15368,7 @@
   ],
   "image": "/news/global-food-safety.jpg",
   "imageAlt": "蔬果食品安全實驗室檢測的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.446Z"
+  "fetchedAt": "2026-12-25T10:06:14.732Z"
  },
  {
   "id": "tvbs-news-1oc2y4u",
@@ -15548,7 +15741,7 @@
   ],
   "image": "/news/yam-allergen-recall.jpg",
   "imageAlt": "食品過敏原檢測的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.612Z"
+  "fetchedAt": "2026-12-25T10:06:14.909Z"
  },
  {
   "id": "international-food-news-zh-1dzemsb",
@@ -15730,7 +15923,7 @@
   ],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.911Z"
+  "fetchedAt": "2026-12-25T10:06:15.229Z"
  },
  {
   "id": "hong-kong-cfs-food-alerts-1klgwin",
@@ -15846,7 +16039,7 @@
   ],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.582Z"
+  "fetchedAt": "2026-12-25T10:06:14.877Z"
  },
  {
   "id": "ebc-news-354zfh",
@@ -16331,7 +16524,7 @@
   "tags": [],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.446Z"
+  "fetchedAt": "2026-12-25T10:06:14.732Z"
  },
  {
   "id": "international-food-news-zh-h6a49d",
@@ -17301,7 +17494,7 @@
   ],
   "image": "/news/cold-chain-meal-inspection.jpg",
   "imageAlt": "冷鏈餐食批號與品質稽查的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.911Z"
+  "fetchedAt": "2026-12-25T10:06:15.229Z"
  },
  {
   "id": "taipei-health-food-safety-1szgwha",
@@ -17362,7 +17555,7 @@
   "tags": [],
   "image": "/news/cooking-oil-sampling.jpg",
   "imageAlt": "食用油採樣檢測的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.446Z"
+  "fetchedAt": "2026-12-25T10:06:14.732Z"
  },
  {
   "id": "us-fda-food-recalls-1g6ixfz",
@@ -17423,7 +17616,7 @@
   ],
   "image": "/news/allergen-label-review.jpg",
   "imageAlt": "食品成分與過敏原標示查核的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.612Z"
+  "fetchedAt": "2026-12-25T10:06:14.909Z"
  },
  {
   "id": "cti-news-k8lzwm",
@@ -17599,7 +17792,7 @@
   ],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.911Z"
+  "fetchedAt": "2026-12-25T10:06:15.229Z"
  },
  {
   "id": "international-food-news-zh-m2ufjf",
@@ -17913,7 +18106,7 @@
   ],
   "image": "/news/frozen-blueberries-recall.jpg",
   "imageAlt": "食品回收與採樣檢測的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.612Z"
+  "fetchedAt": "2026-12-25T10:06:14.909Z"
  },
  {
   "id": "uk-fsa-alerts-z3bz7t",
@@ -17972,7 +18165,7 @@
   ],
   "image": "/news/allergen-label-review.jpg",
   "imageAlt": "包裝食品標示與回收查核的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.642Z"
+  "fetchedAt": "2026-12-25T10:06:14.941Z"
  },
  {
   "id": "international-food-news-zh-16m8tmb",
@@ -18569,7 +18762,7 @@
   ],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.911Z"
+  "fetchedAt": "2026-12-25T10:06:15.229Z"
  },
  {
   "id": "international-food-news-zh-1i9rctf",
@@ -18875,7 +19068,7 @@
   ],
   "image": "/news/cold-chain-meal-inspection.jpg",
   "imageAlt": "冷鏈餐食批號與品質稽查的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.849Z"
+  "fetchedAt": "2026-12-25T10:06:15.166Z"
  },
  {
   "id": "setn-news-1rnoa89",
@@ -19740,7 +19933,7 @@
   ],
   "image": "/news/produce-residue-testing.jpg",
   "imageAlt": "生鮮蔬菜農藥殘留採樣的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.446Z"
+  "fetchedAt": "2026-12-25T10:06:14.732Z"
  },
  {
   "id": "setn-news-1gj8ti4",
@@ -20269,7 +20462,7 @@
   "tags": [],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.879Z"
+  "fetchedAt": "2026-12-25T10:06:15.197Z"
  },
  {
   "id": "udn-news-n5l3fb",
@@ -21020,7 +21213,7 @@
   ],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.911Z"
+  "fetchedAt": "2026-12-25T10:06:15.229Z"
  },
  {
   "id": "food-safety-news-nr5cuk",
@@ -21264,7 +21457,7 @@
   ],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.911Z"
+  "fetchedAt": "2026-12-25T10:06:15.229Z"
  },
  {
   "id": "international-food-news-zh-lvobsr",
@@ -21326,7 +21519,7 @@
   ],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.911Z"
+  "fetchedAt": "2026-12-25T10:06:15.229Z"
  },
  {
   "id": "us-fda-food-recalls-v98ivr",
@@ -21390,7 +21583,7 @@
   ],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.612Z"
+  "fetchedAt": "2026-12-25T10:06:14.909Z"
  },
  {
   "id": "international-food-news-zh-1auqm8r",
@@ -23901,7 +24094,7 @@
   ],
   "image": "/news/cold-chain-meal-inspection.jpg",
   "imageAlt": "冷鏈餐食批號與品質稽查的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.879Z"
+  "fetchedAt": "2026-12-25T10:06:15.197Z"
  },
  {
   "id": "setn-news-19jmrs4",
@@ -24402,7 +24595,7 @@
   ],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.879Z"
+  "fetchedAt": "2026-12-25T10:06:15.197Z"
  },
  {
   "id": "yahoo-taiwan-news-1h94mcb",
@@ -24640,7 +24833,7 @@
   ],
   "image": "/news/frozen-blueberries-recall.jpg",
   "imageAlt": "食品回收與採樣檢測的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.642Z"
+  "fetchedAt": "2026-12-25T10:06:14.941Z"
  },
  {
   "id": "uk-fsa-alerts-hqyfkh",
@@ -24699,7 +24892,7 @@
   ],
   "image": "/news/allergen-label-review.jpg",
   "imageAlt": "包裝食品標示與回收查核的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.642Z"
+  "fetchedAt": "2026-12-25T10:06:14.941Z"
  },
  {
   "id": "uk-fsa-alerts-1d3r9pu",
@@ -24759,7 +24952,7 @@
   ],
   "image": "/news/yam-allergen-recall.jpg",
   "imageAlt": "食品過敏原檢測的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.642Z"
+  "fetchedAt": "2026-12-25T10:06:14.941Z"
  },
  {
   "id": "international-food-news-zh-1eiecqd",
@@ -25184,7 +25377,7 @@
   "tags": [],
   "image": "/news/meal-microbiology-test.jpg",
   "imageAlt": "餐食微生物檢驗的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.879Z"
+  "fetchedAt": "2026-12-25T10:06:15.197Z"
  },
  {
   "id": "msn-taiwan-news-12pzcqk",
@@ -26025,7 +26218,7 @@
   ],
   "image": "/news/frozen-blueberries-recall.jpg",
   "imageAlt": "食品回收與採樣檢測的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.612Z"
+  "fetchedAt": "2026-12-25T10:06:14.909Z"
  },
  {
   "id": "us-fda-food-recalls-ugyj2p",
@@ -26084,7 +26277,7 @@
   ],
   "image": "/news/cold-chain-meal-inspection.jpg",
   "imageAlt": "冷鏈餐食批號與品質稽查的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.612Z"
+  "fetchedAt": "2026-12-25T10:06:14.909Z"
  },
  {
   "id": "cti-news-vmgd75",
@@ -26731,7 +26924,7 @@
   ],
   "image": "/news/frozen-blueberries-recall.jpg",
   "imageAlt": "食品回收與採樣檢測的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.642Z"
+  "fetchedAt": "2026-12-25T10:06:14.941Z"
  },
  {
   "id": "udn-news-1crzapw",
@@ -29144,7 +29337,7 @@
   ],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.879Z"
+  "fetchedAt": "2026-12-25T10:06:15.197Z"
  },
  {
   "id": "international-food-news-zh-25qjh8",
@@ -29207,7 +29400,7 @@
   ],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-25T08:06:18.340Z"
+  "fetchedAt": "2026-12-25T10:06:15.229Z"
  },
  {
   "id": "tvbs-news-8idvof",
@@ -29691,7 +29884,7 @@
  },
  {
   "id": "us-fda-food-recalls-qaxj3d",
-  "title": "由於潛在的健康風險，後消費品牌召回部分穀物產品",
+  "title": "由於潛在的健康風險，郵政消費品牌召回部分穀物產品",
   "source": "U.S. Food & Drug Administration",
   "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/post-consumer-brands-recalls-select-cereal-products-due-potential-health-risk",
   "sourceType": "國際機構",
@@ -29701,10 +29894,10 @@
   "relevance": 0,
   "category": "產品下架／回收",
   "region": "美國",
-  "summary": "由於潛在的健康風險，後消費品牌召回部分穀物產品。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
-  "details": "由於潛在的健康風險，後消費品牌召回部分穀物產品。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
+  "summary": "由於潛在的健康風險，郵政消費品牌召回部分穀物產品。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
+  "details": "由於潛在的健康風險，郵政消費品牌召回部分穀物產品。國際來源已發布食品安全事件資訊，產品範圍、危害原因與處置進度請以原始公告為準。",
   "titleIsFallback": false,
-  "eventKey": "event-1gk4l19",
+  "eventKey": "event-14vv4vv",
   "facts": {
    "products": [],
    "brands": [
@@ -29749,7 +29942,7 @@
   ],
   "image": "/news/cold-chain-meal-inspection.jpg",
   "imageAlt": "冷鏈餐食批號與品質稽查的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.612Z"
+  "fetchedAt": "2026-12-25T10:06:14.909Z"
  },
  {
   "id": "tvbs-news-172l0r1",
@@ -30520,7 +30713,7 @@
   ],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.446Z"
+  "fetchedAt": "2026-12-25T10:06:14.732Z"
  },
  {
   "id": "taipei-health-food-safety-f6p0n9",
@@ -30578,7 +30771,7 @@
   "tags": [],
   "image": "/news/vending-machine-inspection.jpg",
   "imageAlt": "食品保存溫度與衛生稽查的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.446Z"
+  "fetchedAt": "2026-12-25T10:06:14.732Z"
  },
  {
   "id": "yahoo-taiwan-news-dumx0g",
@@ -31293,7 +31486,7 @@
   ],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.612Z"
+  "fetchedAt": "2026-12-25T10:06:14.909Z"
  },
  {
   "id": "international-food-news-zh-190i9me",
@@ -31519,7 +31712,7 @@
   ],
   "image": "/news/allergen-label-review.jpg",
   "imageAlt": "食品成分與過敏原標示查核的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.642Z"
+  "fetchedAt": "2026-12-25T10:06:14.941Z"
  },
  {
   "id": "canada-cfia-recalls-swj6kq",
@@ -31747,7 +31940,7 @@
   "tags": [],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.879Z"
+  "fetchedAt": "2026-12-25T10:06:15.197Z"
  },
  {
   "id": "international-food-news-zh-13s8x7s",
@@ -32217,7 +32410,7 @@
   ],
   "image": "/news/allergen-label-review.jpg",
   "imageAlt": "包裝食品標示與回收查核的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.612Z"
+  "fetchedAt": "2026-12-25T10:06:14.909Z"
  },
  {
   "id": "yahoo-taiwan-news-12xqvj8",
@@ -32909,7 +33102,7 @@
   ],
   "image": "/news/allergen-label-review.jpg",
   "imageAlt": "包裝食品標示與回收查核的生成示意圖",
-  "fetchedAt": "2026-12-25T06:53:59.926Z"
+  "fetchedAt": "2026-12-25T10:06:14.909Z"
  },
  {
   "id": "uk-fsa-alerts-1ctro0v",
@@ -32968,7 +33161,7 @@
   ],
   "image": "/news/cold-chain-meal-inspection.jpg",
   "imageAlt": "冷鏈餐食批號與品質稽查的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.642Z"
+  "fetchedAt": "2026-12-25T10:06:14.941Z"
  },
  {
   "id": "yahoo-taiwan-news-irlmhr",
@@ -34781,7 +34974,7 @@
   ],
   "image": "/news/seafood-temperature-inspection.jpg",
   "imageAlt": "水產品冷鏈溫度稽查的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.879Z"
+  "fetchedAt": "2026-12-25T10:06:15.197Z"
  },
  {
   "id": "yahoo-taiwan-news-1lrzn5h",
@@ -35772,7 +35965,7 @@
   ],
   "image": "/news/cold-chain-meal-inspection.jpg",
   "imageAlt": "冷鏈餐食批號與品質稽查的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.642Z"
+  "fetchedAt": "2026-12-25T10:06:14.941Z"
  },
  {
   "id": "international-food-news-zh-11jkvz9",
@@ -35952,7 +36145,7 @@
   "tags": [],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2026-12-25T09:06:31.879Z"
+  "fetchedAt": "2026-12-25T10:06:15.197Z"
  },
  {
   "id": "international-food-news-zh-11gsdtk",
