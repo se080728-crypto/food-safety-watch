@@ -1,42 +1,32 @@
 {
- "runAt": "2026-12-25T10:24:22.752Z",
+ "runAt": "2026-12-25T12:26:24.485Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 3,
+ "pendingBefore": 2,
  "pendingAfter": 0,
- "written": 3,
+ "written": 2,
  "failed": 0,
- "minutes": 3.1,
- "averageSeconds": 63,
+ "minutes": 5.1,
+ "averageSeconds": 152,
  "items": [
   {
    "id": "yahoo-taiwan-news-1r3u33v",
-   "seconds": 90,
+   "seconds": 206,
    "ok": true,
    "title": "西班牙DANI胡椒粒鹽含劇毒雞母珠種子 食藥署啟動回收",
    "promptTokens": 1261,
-   "outputTokens": 865,
-   "promptPerSecond": 76,
-   "outputPerSecond": 11.8
+   "outputTokens": 897,
+   "promptPerSecond": 62,
+   "outputPerSecond": 4.9
   },
   {
-   "id": "uk-fsa-alerts-zspa5t",
-   "seconds": 47,
+   "id": "food-safety-news-km53x9",
+   "seconds": 97,
    "ok": true,
-   "title": "英國Pladis乳製品未標示牛奶過敏原宣布回收",
-   "promptTokens": 134,
-   "outputTokens": 608,
-   "promptPerSecond": 72,
-   "outputPerSecond": 13.6
-  },
-  {
-   "id": "us-fda-food-recalls-1g6ixfz",
-   "seconds": 52,
-   "ok": true,
-   "title": "美國Rize of Hope巧克力棒召回，含未申報牛奶",
-   "promptTokens": 195,
-   "outputTokens": 652,
-   "promptPerSecond": 73,
-   "outputPerSecond": 13.4
+   "title": "節日剩菜妥善保存防食安風險",
+   "promptTokens": 179,
+   "outputTokens": 611,
+   "promptPerSecond": 65,
+   "outputPerSecond": 6.5
   }
  ]
 }
