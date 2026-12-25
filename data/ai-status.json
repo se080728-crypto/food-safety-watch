@@ -1,72 +1,42 @@
 {
- "runAt": "2026-12-25T02:30:52.886Z",
+ "runAt": "2026-12-25T04:25:47.010Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 6,
+ "pendingBefore": 3,
  "pendingAfter": 0,
- "written": 6,
+ "written": 3,
  "failed": 0,
- "minutes": 9.8,
- "averageSeconds": 98,
+ "minutes": 4.6,
+ "averageSeconds": 93,
  "items": [
   {
-   "id": "food-safety-news-11ix23s",
-   "seconds": 87,
+   "id": "us-fda-food-recalls-1nhhd0k",
+   "seconds": 94,
    "ok": true,
-   "title": "Organicgirl袋裝沙拉因李斯特菌污染在美國召回",
-   "promptTokens": 373,
-   "outputTokens": 628,
-   "promptPerSecond": 25,
+   "title": "美國Church Brothers Farms蛋類產品未標示過敏原回收",
+   "promptTokens": 470,
+   "outputTokens": 652,
+   "promptPerSecond": 24,
    "outputPerSecond": 8.7
   },
   {
-   "id": "us-fda-food-recalls-95v770",
-   "seconds": 95,
+   "id": "food-safety-news-4mg573",
+   "seconds": 88,
    "ok": true,
-   "title": "美國organicgirl召回16oz嬰兒春 mix因李斯特菌污染風險",
-   "promptTokens": 247,
-   "outputTokens": 728,
+   "title": "GoMacro 格蘭諾拉麥片棒因含櫻桃核召回，美國市場",
+   "promptTokens": 170,
+   "outputTokens": 694,
    "promptPerSecond": 24,
-   "outputPerSecond": 8.5
-  },
-  {
-   "id": "us-fda-food-recalls-1nhhd0k",
-   "seconds": 92,
-   "ok": true,
-   "title": "Church Brothers Farms 蛋類產品未標示過敏原回收，美國六州販售",
-   "promptTokens": 339,
-   "outputTokens": 644,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.3
-  },
-  {
-   "id": "canada-cfia-recalls-x8x1z3",
-   "seconds": 76,
-   "ok": true,
-   "title": "加拿大召回 État Végétal 品牌番茄乾羅勒因未申報牛奶",
-   "promptTokens": 114,
-   "outputTokens": 637,
-   "promptPerSecond": 24,
-   "outputPerSecond": 9
+   "outputPerSecond": 8.6
   },
   {
    "id": "us-fda-food-recalls-16sq30c",
-   "seconds": 101,
+   "seconds": 96,
    "ok": true,
-   "title": "美國GoMacro格蘭諾拉麥片棒因含櫻桃核召回",
-   "promptTokens": 386,
-   "outputTokens": 705,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.3
-  },
-  {
-   "id": "us-fda-food-recalls-1nnssfs",
-   "seconds": 136,
-   "ok": true,
-   "title": "美國兩品牌乳製品因未標示牛奶過敏原回收",
-   "promptTokens": 544,
-   "outputTokens": 899,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8
+   "title": "GoMacro 櫻桃+莓果 MacroBar 召回，因可能含櫻桃核致窒息風險",
+   "promptTokens": 223,
+   "outputTokens": 728,
+   "promptPerSecond": 23,
+   "outputPerSecond": 8.4
   }
  ]
 }
