@@ -1,42 +1,22 @@
 {
- "runAt": "2026-12-25T16:23:53.860Z",
+ "runAt": "2026-12-25T18:23:04.923Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 3,
+ "pendingBefore": 1,
  "pendingAfter": 0,
- "written": 3,
+ "written": 1,
  "failed": 0,
- "minutes": 2.7,
- "averageSeconds": 55,
+ "minutes": 1.9,
+ "averageSeconds": 113,
  "items": [
   {
-   "id": "food-safety-news-11ix23s",
-   "seconds": 60,
-   "ok": true,
-   "title": "Organicgirl袋裝沙拉因李斯特菌污染在美國召回",
-   "promptTokens": 373,
-   "outputTokens": 703,
-   "promptPerSecond": 79,
-   "outputPerSecond": 12.7
-  },
-  {
    "id": "us-fda-food-recalls-95v770",
-   "seconds": 56,
+   "seconds": 113,
    "ok": true,
-   "title": "美國organicgirl召回16oz嬰兒春混菜因李斯特菌污染風險",
-   "promptTokens": 247,
-   "outputTokens": 659,
-   "promptPerSecond": 70,
-   "outputPerSecond": 12.6
-  },
-  {
-   "id": "us-fda-food-recalls-1nhhd0k",
-   "seconds": 48,
-   "ok": true,
-   "title": "美國Church Brothers Farms蛋類產品未標示過敏原回收",
-   "promptTokens": 183,
-   "outputTokens": 598,
-   "promptPerSecond": 73,
-   "outputPerSecond": 13.1
+   "title": "Organicgirl 婴兒春季混合飲料因李斯特菌污染召回",
+   "promptTokens": 638,
+   "outputTokens": 752,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.8
   }
  ]
 }
