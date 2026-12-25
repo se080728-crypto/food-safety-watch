@@ -1,30 +1,31 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-24T16:29:05.227Z",
+ "generatedAt": "2026-12-25T02:26:56.216Z",
  "sourceUrls": [
-  "https://recalls-rappels.canada.ca/en/alert-recall/etat-vegetal-brand-our-arancinis-dried-tomatoes-and-basil-recalled-due-undeclared-milk",
-  "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-62-2026"
+  "https://recalls-rappels.canada.ca/en/alert-recall/etat-vegetal-brand-our-arancinis-dried-tomatoes-and-basil-recalled-due-undeclared-milk"
  ],
- "title": "加拿大Estado Végétal與英國Krispy Kreme因未申報牛奶召回番茄乾與甜甜圈",
- "summary": "加拿大與英國兩國分別召回食品，因產品未申報牛奶成分，可能引發過敏反應。相關品項已下架並停止銷售。",
+ "title": "加拿大召回 État Végétal 品牌番茄乾羅勒因未申報牛奶",
+ "summary": "加拿大食品檢驗局召回 État Végétal 品牌番茄乾和羅勒，因產品可能含牛奶但未於標示。消費者若對牛奶過敏應避免食用。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "加拿大食品檢驗局宣布，Estado Végétal品牌推出的「Our Arancinis - 番茄乾和羅勒」因未在標示中申報牛奶成分，被發出召回通知。消費者若對牛奶過敏或敏感，應避免食用。英國食品標準局亦公告，Krispy Kreme的餅乾與Kreme甜甜圈因同樣未申報牛奶，被要求停止銷售與消費。兩國均強調，此類成分隱藏可能對過敏者造成嚴重健康風險，因此立即採取召回措施。"
+   "body": "加拿大食品檢驗局宣布召回 État Végétal 品牌的「番茄乾和羅勒」產品，原因是產品可能含有牛奶成分，卻未在標籤上申報。此問題涉及過敏風險，對牛奶敏感的消費者可能引發健康風險。官方已明確警告，相關產品不得食用，並建議消費者立即停止使用與消費。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "加拿大方面，Estado Végétal的「Our Arancinis - 番茄乾和羅勒」產品因未申報牛奶被召回，所有市場銷售版本均需下架。英國則針對Krispy Kreme的餅乾與Kreme甜甜圈發出召回，相關產品在零售與供應鏈中全面停止銷售。兩國官方均指出，此類事件屬標示不實，違反過敏食品標示規定，並要求業者主動通知消費者與相關供應鏈。"
+   "body": "召回範圍為 État Végétal 品牌的「Our Arancinis – Dried Tomatoes and Basil」產品，因未依法申報牛奶成分而被正式召回。加拿大食品檢驗局已要求市場停止銷售並回收相關商品，消費者需避免食用，尤其對牛奶過敏者更應謹慎。目前官方尚未公布具體批次或生產日期，僅確認成分申報缺失為問題核心。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "企業採購與員工餐廳若使用上述產品，可能面臨過敏風險與法律責任。建議立即檢視供應商清單，確認是否涉及被召回品項。職安人員應加強過敏風險評估，並更新供餐清單，避免使用未申報牛奶成分的食品。同時，需建立更嚴格的供應商標示審核機制，以預防類似事件重演。"
+   "body": "此事件可能影響企業採購流程，特別是涉及植物性食品的供應鏈。若公司員工中有牛奶過敏者，則相關產品需被排除於供餐選項之外。建議供餐單位立即檢視現有菜單中是否包含此品牌品項，並與供應商確認成分標示完整性，以避免潛在過敏風險與法律責任。"
   }
  ],
  "facts": {
-  "products": [],
+  "products": [
+   "Our Arancinis – Dried Tomatoes and Basil"
+  ],
   "brands": [
-   "Krispy Kreme"
+   "État Végétal"
   ],
   "batchNumbers": [],
   "expiryDates": [],
@@ -34,18 +35,18 @@
  "actions": [
   {
    "audience": "採購",
-   "title": "比對供應商產品清單",
-   "detail": "立即比對所有供應商提供的食品品項，確認是否包含Estado Végétal或Krispy Kreme的被召回產品，特別是含番茄乾、餅乾或甜甜圈類品項。"
+   "title": "比對供應商提供之產品成分表",
+   "detail": "確認是否申報牛奶成分， 請確認所有植物性產品是否標示所有潛在過敏原，特別是牛奶。"
   },
   {
    "audience": "職安／員工",
-   "title": "確認過敏風險與標示完整性",
-   "detail": "詢問供應商，確認所有食品是否完整標示所有潛在過敏原，特別是牛奶，並建立過敏原標示查核表。"
+   "title": "檢視現有供餐菜單，排除含該產品的項目。",
+   "detail": "確認是否有員工對牛奶過敏，並調整供餐內容以符合過敏安全標準。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "暫停使用相關品項",
-   "detail": "立即暫停所有包含被召回品項的供餐計畫，並通知員工餐廳重新評估供應清單。"
+   "title": "向供應商詢問該產品的完整成分與標示規範。",
+   "detail": "要求供應商提供該品項的成分說明與過敏原申報紀錄，以確保符合當地法規。"
   }
  ]
 }

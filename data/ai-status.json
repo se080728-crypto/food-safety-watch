@@ -1,82 +1,72 @@
 {
- "runAt": "2026-12-24T22:35:32.693Z",
+ "runAt": "2026-12-25T02:30:52.886Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 7,
+ "pendingBefore": 6,
  "pendingAfter": 0,
- "written": 7,
+ "written": 6,
  "failed": 0,
- "minutes": 14.3,
- "averageSeconds": 123,
+ "minutes": 9.8,
+ "averageSeconds": 98,
  "items": [
   {
-   "id": "food-safety-news-104h0wf",
-   "seconds": 113,
+   "id": "food-safety-news-11ix23s",
+   "seconds": 87,
    "ok": true,
-   "title": "英國芒果沙門氏菌疫情致1人死亡",
-   "promptTokens": 425,
-   "outputTokens": 662,
-   "promptPerSecond": 64,
-   "outputPerSecond": 6.2
-  },
-  {
-   "id": "canada-cfia-recalls-1263z9r",
-   "seconds": 93,
-   "ok": true,
-   "title": "加拿大召回含未標示穀物食品",
-   "promptTokens": 98,
-   "outputTokens": 583,
-   "promptPerSecond": 48,
-   "outputPerSecond": 6.4
-  },
-  {
-   "id": "canada-cfia-recalls-o2x910",
-   "seconds": 104,
-   "ok": true,
-   "title": "加拿大食品產品未標示過敏原宣布回收",
-   "promptTokens": 147,
-   "outputTokens": 632,
-   "promptPerSecond": 55,
-   "outputPerSecond": 6.2
-  },
-  {
-   "id": "food-safety-news-d1zeer",
-   "seconds": 146,
-   "ok": true,
-   "title": "美國塔利爾農場生菜召回：12,883人感染，水源檢測發現寄生蟲",
-   "promptTokens": 312,
-   "outputTokens": 815,
-   "promptPerSecond": 59,
-   "outputPerSecond": 5.8
-  },
-  {
-   "id": "food-safety-news-c146qd",
-   "seconds": 147,
-   "ok": true,
-   "title": "美國FDA調查沙門氏菌Muenster疫情，未公開食品與檢測細節",
-   "promptTokens": 279,
-   "outputTokens": 828,
-   "promptPerSecond": 58,
-   "outputPerSecond": 5.8
-  },
-  {
-   "id": "food-safety-news-4170oh",
-   "seconds": 122,
-   "ok": true,
-   "title": "烤火雞烹調溫度不足致細菌風險，美國警告",
-   "promptTokens": 254,
-   "outputTokens": 703,
-   "promptPerSecond": 59,
-   "outputPerSecond": 6
+   "title": "Organicgirl袋裝沙拉因李斯特菌污染在美國召回",
+   "promptTokens": 373,
+   "outputTokens": 628,
+   "promptPerSecond": 25,
+   "outputPerSecond": 8.7
   },
   {
    "id": "us-fda-food-recalls-95v770",
-   "seconds": 135,
+   "seconds": 95,
    "ok": true,
-   "title": "Organicgirl 嬰兒春季混合飲料因李斯特菌污染召回",
-   "promptTokens": 367,
-   "outputTokens": 745,
-   "promptPerSecond": 57,
-   "outputPerSecond": 5.8
+   "title": "美國organicgirl召回16oz嬰兒春 mix因李斯特菌污染風險",
+   "promptTokens": 247,
+   "outputTokens": 728,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.5
+  },
+  {
+   "id": "us-fda-food-recalls-1nhhd0k",
+   "seconds": 92,
+   "ok": true,
+   "title": "Church Brothers Farms 蛋類產品未標示過敏原回收，美國六州販售",
+   "promptTokens": 339,
+   "outputTokens": 644,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.3
+  },
+  {
+   "id": "canada-cfia-recalls-x8x1z3",
+   "seconds": 76,
+   "ok": true,
+   "title": "加拿大召回 État Végétal 品牌番茄乾羅勒因未申報牛奶",
+   "promptTokens": 114,
+   "outputTokens": 637,
+   "promptPerSecond": 24,
+   "outputPerSecond": 9
+  },
+  {
+   "id": "us-fda-food-recalls-16sq30c",
+   "seconds": 101,
+   "ok": true,
+   "title": "美國GoMacro格蘭諾拉麥片棒因含櫻桃核召回",
+   "promptTokens": 386,
+   "outputTokens": 705,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.3
+  },
+  {
+   "id": "us-fda-food-recalls-1nnssfs",
+   "seconds": 136,
+   "ok": true,
+   "title": "美國兩品牌乳製品因未標示牛奶過敏原回收",
+   "promptTokens": 544,
+   "outputTokens": 899,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8
   }
  ]
 }
