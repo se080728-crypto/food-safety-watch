@@ -1,28 +1,30 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-25T08:26:12.163Z",
+ "generatedAt": "2026-12-25T14:28:36.269Z",
  "sourceUrls": [
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg"
+  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
+  "https://www.foodsafetynews.com/2026/12/church-brothers-recalls-bagged-salad-because-of-undeclared-egg/"
  ],
- "title": "美國Church Brothers Farms召回含未申報雞蛋的Little Gems沙拉套裝與香檳",
- "summary": "美國Church Brothers Farms因產品含未申報雞蛋， voluntarily 回收部分Little Gems沙拉套裝與香檳，涉六州零售渠道。",
+ "title": "Church Brothers Farms 回收含未申報雞蛋的 Little Gems 沙拉套裝與香檳",
+ "summary": "美國Church Brothers Farms因沙拉套裝與香檳可能含未申報雞蛋，宣布回收，涉六州零售渠道。過敏者有嚴重甚至致命風險。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "美國食品藥物管理局（FDA）公布，Church Brothers Farms公司主動召回部分Little Gems沙拉套裝與香檳產品，原因是產品中可能含有未申報的雞蛋。該問題對有嚴重雞蛋過敏者可能引發嚴重甚至危及生命的過敏反應。公司已通知相關零售商並協調執行召回，以確保消費者安全。"
+   "body": "美國Church Brothers Farms公司於2026年12月宣布，其生產的Little Gems沙拉套裝與香檳產品可能含有未申報的雞蛋。此問題對蛋類過敏者構成嚴重風險，可能引發嚴重或危及生命的過敏反應。公司主動發起召回，並已通知相關零售商與消費者，協助進行產品撤除與替代處理。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "召回範圍為295個貨櫃的Little Gems沙拉套裝與香檳，產品分銷至加州、路易斯安那、內布拉斯加、俄亥俄、猶他及華盛頓六州的零售商。Church Brothers Farms已主動通知相關渠道並與之合作，推動產品下架與消費者警示，確保召回措施迅速落實。"
+   "body": "召回範圍為Little Gems Salad Kit與Champagne產品，分銷至加州、路易斯安那、內布拉斯加、俄亥俄、猶他及華盛頓六州的零售商。公司已主動聯絡相關渠道，協調產品下架與消費者資訊傳遞，並提供消費者可查詢產品資訊以確認是否涉召回。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "若企業採購或供應此類產品用於員工餐廳或外送餐點，可能面臨消費者過敏風險，需立即檢視供應商產品清單與成分標示。建議相關單位暫停使用該品牌產品，並確認其他替代品是否符合安全標準，以避免過敏事件發生。"
+   "body": "供餐單位若使用該產品，可能導致過敏患者出現健康風險，應立即停止相關供應，並檢視供應商產品清單。建議對所有沙拉或飲料套裝進行過敏原標示審查，確保符合食品安全法規，避免類似事件發生。"
   }
  ],
  "facts": {
   "products": [
-   "香檳"
+   "Little Gems Salad Kit",
+   "Champagne"
   ],
   "brands": [
    "Church Brothers Farms"
@@ -30,23 +32,30 @@
   "batchNumbers": [],
   "expiryDates": [],
   "testResults": [],
-  "locations": []
+  "locations": [
+   "California",
+   "Louisiana",
+   "Nebraska",
+   "Ohio",
+   "Utah",
+   "Washington"
+  ]
  },
  "actions": [
   {
    "audience": "採購",
    "title": "比對供應商產品清單",
-   "detail": "確認是否有Little Gems沙拉套裝或香檳產品，並查其成分標示是否含雞蛋， 需特別注意是否標示「含雞蛋」或「未申報雞蛋」。"
+   "detail": "確認是否有Little Gems Salad Kit或Champagne產品，並查閱其過敏原標示是否標註雞蛋， 重點檢查是否含有未申報的蛋類成分。"
   },
   {
    "audience": "職安／員工",
-   "title": "詢問供應商是否曾有類似召回紀錄",
-   "detail": "並確認所有供應品項是否符合過敏物質管理規範， 尤其針對蛋類過敏者，應建立過敏食材的風險評估機制。"
+   "title": "詢問供應商",
+   "detail": "確認所有供餐產品是否經過過敏原標示審核，特別是沙拉與飲料類， 確保過敏者安全，避免使用含未申報蛋類的產品。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "立即停用該品牌產品",
-   "detail": "並檢視當前供餐單中是否有相關品項， 應建立產品來源追蹤與成分審核流程，避免未來類似事件發生。"
+   "title": "立即停止使用該產品",
+   "detail": "並檢視現有供餐單中是否有相關品項， 建立過敏原標示查核流程，避免未來風險。"
   }
  ]
 }

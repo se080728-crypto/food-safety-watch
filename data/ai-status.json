@@ -1,32 +1,42 @@
 {
- "runAt": "2026-12-25T12:26:24.485Z",
+ "runAt": "2026-12-25T14:28:36.270Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 2,
+ "pendingBefore": 3,
  "pendingAfter": 0,
- "written": 2,
+ "written": 3,
  "failed": 0,
- "minutes": 5.1,
- "averageSeconds": 152,
+ "minutes": 7.4,
+ "averageSeconds": 148,
  "items": [
   {
-   "id": "yahoo-taiwan-news-1r3u33v",
-   "seconds": 206,
+   "id": "setn-news-6oyfbu",
+   "seconds": 182,
    "ok": true,
-   "title": "西班牙DANI胡椒粒鹽含劇毒雞母珠種子 食藥署啟動回收",
-   "promptTokens": 1261,
-   "outputTokens": 897,
-   "promptPerSecond": 62,
-   "outputPerSecond": 4.9
+   "title": "高雄冬至枸杞、豇豆、山藥農藥超標 4件不合格",
+   "promptTokens": 1156,
+   "outputTokens": 822,
+   "promptPerSecond": 63,
+   "outputPerSecond": 5.1
   },
   {
-   "id": "food-safety-news-km53x9",
-   "seconds": 97,
+   "id": "tfda-county-health-news-16fse7v",
+   "seconds": 146,
    "ok": true,
-   "title": "節日剩菜妥善保存防食安風險",
-   "promptTokens": 179,
-   "outputTokens": 611,
-   "promptPerSecond": 65,
-   "outputPerSecond": 6.5
+   "title": "高雄湯圓食材農藥殘留超標4件已下架停售",
+   "promptTokens": 776,
+   "outputTokens": 658,
+   "promptPerSecond": 59,
+   "outputPerSecond": 5.2
+  },
+  {
+   "id": "us-fda-food-recalls-1nhhd0k",
+   "seconds": 117,
+   "ok": true,
+   "title": "Church Brothers Farms 回收含未申報雞蛋的 Little Gems 沙拉套裝與香檳",
+   "promptTokens": 367,
+   "outputTokens": 662,
+   "promptPerSecond": 64,
+   "outputPerSecond": 6
   }
  ]
 }
