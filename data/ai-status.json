@@ -1,62 +1,42 @@
 {
- "runAt": "2026-12-25T08:31:34.514Z",
+ "runAt": "2026-12-25T10:24:22.752Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 5,
+ "pendingBefore": 3,
  "pendingAfter": 0,
- "written": 5,
+ "written": 3,
  "failed": 0,
- "minutes": 10.5,
- "averageSeconds": 125,
+ "minutes": 3.1,
+ "averageSeconds": 63,
  "items": [
   {
-   "id": "yahoo-taiwan-news-fskfcl",
-   "seconds": 209,
+   "id": "yahoo-taiwan-news-1r3u33v",
+   "seconds": 90,
    "ok": true,
-   "title": "西班牙進口調味料含劇毒雞母珠種子 食藥署啟動回收",
-   "promptTokens": 1663,
-   "outputTokens": 858,
-   "promptPerSecond": 23,
-   "outputPerSecond": 6.3
+   "title": "西班牙DANI胡椒粒鹽含劇毒雞母珠種子 食藥署啟動回收",
+   "promptTokens": 1261,
+   "outputTokens": 865,
+   "promptPerSecond": 76,
+   "outputPerSecond": 11.8
   },
   {
-   "id": "us-fda-food-recalls-1nhhd0k",
-   "seconds": 96,
+   "id": "uk-fsa-alerts-zspa5t",
+   "seconds": 47,
    "ok": true,
-   "title": "美國Church Brothers Farms召回含未申報雞蛋的Little Gems沙拉套裝與香檳",
-   "promptTokens": 211,
-   "outputTokens": 686,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.8
-  },
-  {
-   "id": "us-fda-food-recalls-95v770",
-   "seconds": 111,
-   "ok": true,
-   "title": "Organicgirl 16盎司嬰兒春季混合飲料因李斯特菌污染召回（美國）",
-   "promptTokens": 351,
-   "outputTokens": 743,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.7
-  },
-  {
-   "id": "us-fda-food-recalls-1nnssfs",
-   "seconds": 115,
-   "ok": true,
-   "title": "Amy's Kitchen 回收含未申報牛奶無麩質豆腐炒卷",
-   "promptTokens": 230,
-   "outputTokens": 798,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.6
+   "title": "英國Pladis乳製品未標示牛奶過敏原宣布回收",
+   "promptTokens": 134,
+   "outputTokens": 608,
+   "promptPerSecond": 72,
+   "outputPerSecond": 13.6
   },
   {
    "id": "us-fda-food-recalls-1g6ixfz",
-   "seconds": 96,
+   "seconds": 52,
    "ok": true,
-   "title": "美國Rize of Hope巧克力因未標示牛奶過敏原召回",
-   "promptTokens": 300,
-   "outputTokens": 637,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.7
+   "title": "美國Rize of Hope巧克力棒召回，含未申報牛奶",
+   "promptTokens": 195,
+   "outputTokens": 652,
+   "promptPerSecond": 73,
+   "outputPerSecond": 13.4
   }
  ]
 }
