@@ -1,29 +1,31 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-26T13:13:10.250Z",
+ "generatedAt": "2026-12-26T23:46:05.374Z",
  "sourceUrls": [
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ballerina-farm-issues-voluntary-recall-tomato-relish-and-chunky-pear-apple-sauce-because-possible"
+  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ballerina-farm-issues-voluntary-recall-tomato-relish-and-chunky-pear-apple-sauce-because-possible",
+  "https://www.foodsafetynews.com/2026/12/pear-and-apple-sauce-and-tomato-relish-recalled-because-of-botulism-risk/",
+  "https://www.foodsafetynews.com/2026/12/dried-fish-recalled-because-of-botulism-risk-2/"
  ],
- "title": "美國Ballarina Farm番茄醬與蘋果梨醬因可能含肉毒桿菌召回",
- "summary": "美國Ballarina Farm公司主動召回所有番茄醬與蘋果梨醬產品，因有潛在肉毒桿菌污染風險，可能導致嚴重食中毒。消費者應避免使用，即使產品外觀與氣味正常。",
+ "title": "美國芭蕾舞農場番茄醬與梨蘋果醬因肉毒桿菌風險召回",
+ "summary": "美國芭蕾舞農場因產品可能受肉毒桿菌污染，自願召回所有番茄醬與梨蘋果醬。消費者即使產品無異味或外觀異常也應避免使用。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "美國Ballarina Farm公司位於猶他州卡馬斯，主動宣布召回所有番茄醬與蘋果梨醬產品，原因是這些產品可能受到肉毒桿菌（Clostridium botulinum）污染。該細菌可導致嚴重甚至致命的食中毒，即使產品未出現變質或異味，也應避免食用。FDA指出，此風險來自產品生產過程中的潛在污染，並強調消費者需提高警覺。"
+   "body": "美國芭蕾舞農場（Ballerina Farm）位於猶他州卡馬斯，因產品可能受到肉毒桿菌（Clostridium botulinum）污染，自願召回所有番茄醬與梨蘋果醬。該細菌可導致嚴重食物中毒，甚至致命，症狀包括疲憊、視力模糊、吞嚥困難及呼吸困難，嬰兒則可能出現便秘與進食減少。FDA已公告此召回，並提醒消費者即使產品外觀或氣味正常，也不應使用。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "召回範圍涵蓋所有Ballerina Farm品牌的番茄醬與塊狀蘋果與梨醬產品，均為罐裝形式，未明確指出具體批次或生產日期。公司已主動執行市場撤銷，並提醒消費者切勿使用，即使產品外觀與氣味正常。FDA已將此資訊公開，作為食品安全警示，但未提供進一步的批次或批次追蹤資訊。"
+   "body": "召回範圍涵蓋所有16盎司的玻璃瓶裝番茄醬與梨蘋果醬，皆為透明玻璃罐，配以金色螺紋蓋，標籤為深棕色紙張，標示品牌與產品名稱，部分標籤設計不同，包含粗體或細體字，且部分標籤有黑色筆跡覆蓋線。所有批次、標籤設計或生產日期的產品均包含在內，銷售期間為2026年11月30日至12月23日，僅限於猶他州內兩家零售店銷售。官方已確認此為自願召回，並強調消費者應立即停止使用。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "此事件可能影響企業採購部門對外國食品供應商的風險評估，特別是對來自美國猶他州的罐裝調味品。員工餐廳需重新檢視當前供應品項，並確認是否涉及該品牌產品。職安人員應加強對食物中毒症狀的宣導，並建立更嚴謹的供應品審核機制，以降低潛在風險。"
+   "body": "若公司採購或供應此類產品，將面臨食品安全風險，尤其在員工餐廳供餐中，若未及時檢視供應商資訊，可能導致員工暴露於潛在中毒風險。建議立即檢查所有供應商的產品清單，並確認是否涉及此批次。同時，應加強對供應商的檢驗與標示要求，以避免類似事件重複發生。"
   }
  ],
  "facts": {
   "products": [
-   "Ballerina Farm Tomato Relish",
-   "Chunky Pear & Apple Sauce"
+   "番茄醬",
+   "梨蘋果醬"
   ],
   "brands": [
    "Ballerina Farm"
@@ -31,25 +33,23 @@
   "batchNumbers": [],
   "expiryDates": [],
   "testResults": [],
-  "locations": [
-   "Kamas, Utah"
-  ]
+  "locations": []
  },
  "actions": [
   {
    "audience": "採購",
    "title": "比對供應商產品清單",
-   "detail": "請比對目前採購的調味品清單，確認是否有Ballerina Farm生產的番茄醬或蘋果梨醬產品。"
+   "detail": "請比對所有供應商提供的產品名稱與規格，確認是否包含「Ballerina Farm 番茄醬」或「梨蘋果醬」，特別留意16盎司玻璃罐、金色蓋與標籤設計。"
   },
   {
    "audience": "職安／員工",
-   "title": "詢問供應商是否涉及召回",
-   "detail": "請向供應商確認其產品是否包含Ballerina Farm品牌之番茄醬或蘋關梨醬，並取得最新安全聲明。"
+   "title": "確認供餐產品來源",
+   "detail": "請詢問供應商，確認當前供應的番茄醬與梨蘋果醬是否來自猶他州芭蕾舞農場，並取得批次與標籤資訊以供查核。"
   },
   {
    "audience": "餐廳／團膳",
-   "title": "檢查當前供餐品項",
-   "detail": "請即刻檢查員工餐廳或團體餐使用的食品，確認是否使用該品牌產品，並立即更換為安全替代品。"
+   "title": "暫停使用相關產品",
+   "detail": "立即暫停所有使用芭蕾舞農場番茄醬或梨蘋果醬的供餐計畫，並建立替代品清單以確保供餐安全。"
   }
  ]
 }

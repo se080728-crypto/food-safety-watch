@@ -1,32 +1,32 @@
 {
- "runAt": "2026-12-26T22:24:05.602Z",
+ "runAt": "2026-12-26T23:46:05.375Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
  "pendingBefore": 2,
  "pendingAfter": 0,
  "written": 2,
  "failed": 0,
- "minutes": 2.9,
- "averageSeconds": 88,
+ "minutes": 3.5,
+ "averageSeconds": 104,
  "items": [
   {
-   "id": "us-fda-food-recalls-1x10mq5",
-   "seconds": 87,
+   "id": "food-safety-news-127sujr",
+   "seconds": 85,
    "ok": true,
-   "title": "Abbott 嬰兒配方奶粉無涉，僅回收醫療用營養品",
-   "promptTokens": 524,
-   "outputTokens": 681,
-   "promptPerSecond": 41,
-   "outputPerSecond": 9.2
+   "title": "巧克力羊角麵包未標示堅果成分，美國Cub Foods召回",
+   "promptTokens": 448,
+   "outputTokens": 694,
+   "promptPerSecond": 42,
+   "outputPerSecond": 9.3
   },
   {
-   "id": "us-fda-food-recalls-95v770",
-   "seconds": 88,
+   "id": "us-fda-food-recalls-12541n2",
+   "seconds": 123,
    "ok": true,
-   "title": "Organicgirl 嬰兒春季混合飲料因李斯特菌污染召回",
-   "promptTokens": 351,
-   "outputTokens": 702,
+   "title": "美國芭蕾舞農場番茄醬與梨蘋果醬因肉毒桿菌風險召回",
+   "promptTokens": 814,
+   "outputTokens": 816,
    "promptPerSecond": 38,
-   "outputPerSecond": 9
+   "outputPerSecond": 8.1
   }
  ]
 }
