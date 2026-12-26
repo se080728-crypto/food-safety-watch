@@ -1,72 +1,52 @@
 {
- "runAt": "2026-12-25T22:36:29.409Z",
+ "runAt": "2026-12-26T00:13:47.454Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 6,
+ "pendingBefore": 4,
  "pendingAfter": 0,
- "written": 6,
+ "written": 4,
  "failed": 0,
- "minutes": 15.3,
- "averageSeconds": 153,
+ "minutes": 12.5,
+ "averageSeconds": 188,
  "items": [
   {
    "id": "yahoo-taiwan-news-fhp4l9",
-   "seconds": 214,
+   "seconds": 232,
    "ok": true,
-   "title": "中聯油脂苯駢芘超標後獲准復工 非立即上市",
+   "title": "中聯油脂苯駢芘超標後獲准復工 產油轉作非食用用途",
    "promptTokens": 1690,
-   "outputTokens": 894,
-   "promptPerSecond": 23,
-   "outputPerSecond": 6.4
+   "outputTokens": 927,
+   "promptPerSecond": 34,
+   "outputPerSecond": 5.1
   },
   {
    "id": "yahoo-taiwan-news-93lkj9",
-   "seconds": 147,
+   "seconds": 191,
    "ok": true,
-   "title": "高雄春捲攤沙門氏菌中毒 208人食用後出現症狀",
-   "promptTokens": 768,
-   "outputTokens": 793,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.4
+   "title": "高雄正義市場春捲販售致208人沙門氏菌中毒",
+   "promptTokens": 1200,
+   "outputTokens": 832,
+   "promptPerSecond": 34,
+   "outputPerSecond": 5.4
   },
   {
    "id": "udn-news-he2q6p",
-   "seconds": 209,
+   "seconds": 225,
    "ok": true,
-   "title": "高雄正義市場春捲攤清明節致208人中毒 涉隱匿食材遭罰144萬",
+   "title": "高雄正義市場春捲攤清明節致208人中毒 涉沙門氏菌隱匿食材",
    "promptTokens": 1565,
-   "outputTokens": 877,
-   "promptPerSecond": 22,
-   "outputPerSecond": 6.4
+   "outputTokens": 881,
+   "promptPerSecond": 32,
+   "outputPerSecond": 5
   },
   {
-   "id": "yahoo-taiwan-news-1r3u33v",
-   "seconds": 165,
+   "id": "us-fda-food-recalls-1nhhd0k",
+   "seconds": 103,
    "ok": true,
-   "title": "西班牙DANI胡椒粒鹽含劇毒雞母珠種子 食藥署啟動回收",
-   "promptTokens": 990,
-   "outputTokens": 872,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.2
-  },
-  {
-   "id": "yahoo-taiwan-news-2duu0r",
-   "seconds": 86,
-   "ok": true,
-   "title": "桃園吃到飽餐廳疑似食物中毒 顧客控零留樣逼簽保密",
-   "promptTokens": 224,
-   "outputTokens": 664,
-   "promptPerSecond": 25,
-   "outputPerSecond": 8.7
-  },
-  {
-   "id": "us-fda-food-recalls-16sq30c",
-   "seconds": 99,
-   "ok": true,
-   "title": "美國GoMacro公司召回含櫻桃核的Cherries + Berries MacroBar與Breakfast Variety Packs",
-   "promptTokens": 386,
-   "outputTokens": 684,
-   "promptPerSecond": 23,
-   "outputPerSecond": 8.3
+   "title": "Church Brothers Farms 蛋類產品未標示過敏原宣布回收",
+   "promptTokens": 355,
+   "outputTokens": 640,
+   "promptPerSecond": 36,
+   "outputPerSecond": 6.9
   }
  ]
 }
