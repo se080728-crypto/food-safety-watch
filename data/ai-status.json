@@ -1,32 +1,32 @@
 {
- "runAt": "2026-12-26T16:25:03.726Z",
+ "runAt": "2026-12-26T22:24:05.602Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
  "pendingBefore": 2,
  "pendingAfter": 0,
  "written": 2,
  "failed": 0,
- "minutes": 3.8,
- "averageSeconds": 114,
+ "minutes": 2.9,
+ "averageSeconds": 88,
  "items": [
   {
-   "id": "food-safety-news-4mg573",
-   "seconds": 115,
+   "id": "us-fda-food-recalls-1x10mq5",
+   "seconds": 87,
    "ok": true,
-   "title": "GoMacro 格蘭諾拉麥片棒因含櫻桃核召回",
-   "promptTokens": 441,
-   "outputTokens": 677,
-   "promptPerSecond": 36,
-   "outputPerSecond": 6.6
+   "title": "Abbott 嬰兒配方奶粉無涉，僅回收醫療用營養品",
+   "promptTokens": 524,
+   "outputTokens": 681,
+   "promptPerSecond": 41,
+   "outputPerSecond": 9.2
   },
   {
-   "id": "us-fda-food-recalls-16sq30c",
-   "seconds": 113,
+   "id": "us-fda-food-recalls-95v770",
+   "seconds": 88,
    "ok": true,
-   "title": "GoMacro 櫻桃+莓果MacroBar因含櫻桃核召回美國市場",
-   "promptTokens": 239,
-   "outputTokens": 680,
-   "promptPerSecond": 34,
-   "outputPerSecond": 6.4
+   "title": "Organicgirl 嬰兒春季混合飲料因李斯特菌污染召回",
+   "promptTokens": 351,
+   "outputTokens": 702,
+   "promptPerSecond": 38,
+   "outputPerSecond": 9
   }
  ]
 }
