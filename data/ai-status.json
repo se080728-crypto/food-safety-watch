@@ -1,32 +1,22 @@
 {
- "runAt": "2026-12-26T04:24:21.004Z",
+ "runAt": "2026-12-26T05:58:08.954Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 2,
+ "pendingBefore": 1,
  "pendingAfter": 0,
- "written": 2,
+ "written": 1,
  "failed": 0,
- "minutes": 3.1,
- "averageSeconds": 93,
+ "minutes": 1.6,
+ "averageSeconds": 98,
  "items": [
   {
-   "id": "food-safety-news-804rwd",
-   "seconds": 94,
+   "id": "food-safety-news-ybhwqs",
+   "seconds": 98,
    "ok": true,
-   "title": "美國Home Run Inn Pizza召回含塑料異物的冷冻比薩",
-   "promptTokens": 484,
-   "outputTokens": 691,
-   "promptPerSecond": 24,
-   "outputPerSecond": 9.4
-  },
-  {
-   "id": "food-safety-news-1ns47d1",
-   "seconds": 92,
-   "ok": true,
-   "title": "美國兩家生乳廠因大腸桿菌污染召回生牛奶",
-   "promptTokens": 230,
-   "outputTokens": 761,
-   "promptPerSecond": 23,
-   "outputPerSecond": 9.3
+   "title": "美國梨蘋果醬與番茄醬因肉毒桿菌風險被召回",
+   "promptTokens": 796,
+   "outputTokens": 988,
+   "promptPerSecond": 72,
+   "outputPerSecond": 11.3
   }
  ]
 }
