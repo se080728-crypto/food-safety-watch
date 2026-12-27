@@ -1,32 +1,62 @@
 {
- "runAt": "2026-12-26T23:46:05.375Z",
+ "runAt": "2026-12-27T00:32:09.820Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 2,
+ "pendingBefore": 5,
  "pendingAfter": 0,
- "written": 2,
+ "written": 5,
  "failed": 0,
- "minutes": 3.5,
- "averageSeconds": 104,
+ "minutes": 10.8,
+ "averageSeconds": 130,
  "items": [
   {
-   "id": "food-safety-news-127sujr",
-   "seconds": 85,
+   "id": "food-safety-news-ybhwqs",
+   "seconds": 171,
    "ok": true,
-   "title": "巧克力羊角麵包未標示堅果成分，美國Cub Foods召回",
-   "promptTokens": 448,
-   "outputTokens": 694,
-   "promptPerSecond": 42,
-   "outputPerSecond": 9.3
+   "title": "美國梨蘋果醬與番茄醬因肉毒桿菌風險被召回",
+   "promptTokens": 796,
+   "outputTokens": 886,
+   "promptPerSecond": 30,
+   "outputPerSecond": 6.1
+  },
+  {
+   "id": "food-safety-news-11ix23s",
+   "seconds": 98,
+   "ok": true,
+   "title": "Organicgirl袋裝沙拉因李斯特菌污染在美國召回",
+   "promptTokens": 89,
+   "outputTokens": 658,
+   "promptPerSecond": 28,
+   "outputPerSecond": 7
+  },
+  {
+   "id": "us-fda-food-recalls-95v770",
+   "seconds": 123,
+   "ok": true,
+   "title": "美國organicgirl召回16oz嬰兒春 mix因李斯特菌污染風險",
+   "promptTokens": 247,
+   "outputTokens": 766,
+   "promptPerSecond": 30,
+   "outputPerSecond": 6.7
   },
   {
    "id": "us-fda-food-recalls-12541n2",
-   "seconds": 123,
+   "seconds": 125,
    "ok": true,
-   "title": "美國芭蕾舞農場番茄醬與梨蘋果醬因肉毒桿菌風險召回",
-   "promptTokens": 814,
-   "outputTokens": 816,
-   "promptPerSecond": 38,
-   "outputPerSecond": 8.1
+   "title": "美國 Ballerina Farm 豆製番茄醬與蘋果梨醬因可能含肉毒桿菌召回",
+   "promptTokens": 257,
+   "outputTokens": 772,
+   "promptPerSecond": 29,
+   "outputPerSecond": 6.7
+  },
+  {
+   "id": "us-fda-food-recalls-16sq30c",
+   "seconds": 132,
+   "ok": true,
+   "title": "美國GoMacro公司召回含櫻桃核麥片棒與早餐組合包",
+   "promptTokens": 370,
+   "outputTokens": 774,
+   "promptPerSecond": 29,
+   "outputPerSecond": 6.5
   }
  ]
 }
