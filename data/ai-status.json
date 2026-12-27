@@ -1,52 +1,22 @@
 {
- "runAt": "2026-12-27T06:27:39.780Z",
+ "runAt": "2026-12-27T08:24:35.951Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 4,
+ "pendingBefore": 1,
  "pendingAfter": 0,
- "written": 4,
+ "written": 1,
  "failed": 0,
- "minutes": 6.4,
- "averageSeconds": 97,
+ "minutes": 2.9,
+ "averageSeconds": 175,
  "items": [
   {
-   "id": "setn-news-8sjtn0",
-   "seconds": 129,
+   "id": "yahoo-taiwan-news-1r3u33v",
+   "seconds": 175,
    "ok": true,
-   "title": "新北養豬場違規載運廚餘餵雞遭重罰100萬",
-   "promptTokens": 872,
-   "outputTokens": 891,
-   "promptPerSecond": 35,
-   "outputPerSecond": 8.5
-  },
-  {
-   "id": "us-fda-food-recalls-12541n2",
-   "seconds": 89,
-   "ok": true,
-   "title": "美國芭蕾舞農場召回番茄醬與梨蘋果醬，疑含肉毒桿菌",
-   "promptTokens": 288,
-   "outputTokens": 737,
-   "promptPerSecond": 35,
-   "outputPerSecond": 9.2
-  },
-  {
-   "id": "us-fda-food-recalls-1nhhd0k",
-   "seconds": 80,
-   "ok": true,
-   "title": "Church Brothers Farms 回收含未申報雞蛋的 Little Gems 沙拉套裝與香檳",
-   "promptTokens": 350,
-   "outputTokens": 621,
-   "promptPerSecond": 35,
-   "outputPerSecond": 8.9
-  },
-  {
-   "id": "us-fda-food-recalls-9cq3v0",
-   "seconds": 88,
-   "ok": true,
-   "title": "Cub Foods 美國三店販售夾心巧克力羊角麵包未標示榛子成分",
-   "promptTokens": 239,
-   "outputTokens": 720,
-   "promptPerSecond": 33,
-   "outputPerSecond": 8.9
+   "title": "西班牙DANI胡椒粒鹽含劇毒雞母珠種子 食藥署啟動回收",
+   "promptTokens": 1261,
+   "outputTokens": 857,
+   "promptPerSecond": 79,
+   "outputPerSecond": 5.4
   }
  ]
 }
