@@ -1,52 +1,52 @@
 {
- "runAt": "2026-12-27T16:27:39.924Z",
+ "runAt": "2026-12-27T18:30:50.820Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
  "pendingBefore": 4,
  "pendingAfter": 0,
  "written": 4,
  "failed": 0,
- "minutes": 6.6,
- "averageSeconds": 99,
+ "minutes": 9.6,
+ "averageSeconds": 144,
  "items": [
   {
    "id": "yahoo-taiwan-news-fhp4l9",
-   "seconds": 116,
+   "seconds": 165,
    "ok": true,
    "title": "中聯油脂苯駢芘超標後獲准復工 產油轉作非食用用途",
    "promptTokens": 1690,
-   "outputTokens": 937,
-   "promptPerSecond": 68,
-   "outputPerSecond": 10.4
+   "outputTokens": 921,
+   "promptPerSecond": 37,
+   "outputPerSecond": 7.7
   },
   {
    "id": "yahoo-taiwan-news-93lkj9",
-   "seconds": 76,
+   "seconds": 156,
    "ok": true,
-   "title": "高雄春捲攤沙門氏菌中毒 208人受影響",
-   "promptTokens": 768,
-   "outputTokens": 721,
-   "promptPerSecond": 69,
-   "outputPerSecond": 11.2
+   "title": "高雄清明春捲中毒案：沙門氏菌感染致208人不适，業者隱匿食材遭重罰",
+   "promptTokens": 1200,
+   "outputTokens": 961,
+   "promptPerSecond": 36,
+   "outputPerSecond": 7.9
   },
   {
    "id": "udn-news-he2q6p",
-   "seconds": 111,
+   "seconds": 155,
    "ok": true,
-   "title": "高雄正義市場春捲攤清明節致208人中毒 涉隱匿食材遭罰144萬",
+   "title": "高雄正義市場春捲攤清明節致208人中毒 涉沙門氏菌隱匿食材",
    "promptTokens": 1565,
-   "outputTokens": 843,
-   "promptPerSecond": 62,
-   "outputPerSecond": 9.9
+   "outputTokens": 809,
+   "promptPerSecond": 35,
+   "outputPerSecond": 7.4
   },
   {
-   "id": "setn-news-zt70y0",
-   "seconds": 92,
+   "id": "us-fda-food-recalls-9cq3v0",
+   "seconds": 101,
    "ok": true,
-   "title": "西班牙DANI胡椒粒鹽疑含劇毒雞母珠種子 台北台中下架回收",
-   "promptTokens": 1114,
-   "outputTokens": 779,
-   "promptPerSecond": 66,
-   "outputPerSecond": 10.5
+   "title": "Cub Foods 巧克力羊角麵包未標示榛子成分致過敏警報",
+   "promptTokens": 438,
+   "outputTokens": 783,
+   "promptPerSecond": 39,
+   "outputPerSecond": 8.8
   }
  ]
 }
