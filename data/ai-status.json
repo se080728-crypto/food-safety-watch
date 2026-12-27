@@ -1,22 +1,52 @@
 {
- "runAt": "2026-12-27T08:24:35.951Z",
+ "runAt": "2026-12-27T10:27:39.874Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 1,
+ "pendingBefore": 4,
  "pendingAfter": 0,
- "written": 1,
+ "written": 4,
  "failed": 0,
- "minutes": 2.9,
- "averageSeconds": 175,
+ "minutes": 6.5,
+ "averageSeconds": 98,
  "items": [
   {
    "id": "yahoo-taiwan-news-1r3u33v",
-   "seconds": 175,
+   "seconds": 143,
    "ok": true,
-   "title": "西班牙DANI胡椒粒鹽含劇毒雞母珠種子 食藥署啟動回收",
-   "promptTokens": 1261,
-   "outputTokens": 857,
-   "promptPerSecond": 79,
-   "outputPerSecond": 5.4
+   "title": "西班牙DANI胡椒粒鹽含劇毒雞母珠種子 台灣啟動回收",
+   "promptTokens": 1362,
+   "outputTokens": 854,
+   "promptPerSecond": 38,
+   "outputPerSecond": 8
+  },
+  {
+   "id": "food-safety-news-i17hjk",
+   "seconds": 97,
+   "ok": true,
+   "title": "美國召回未去內臟乾魚產品，因肉毒桿菌風險",
+   "promptTokens": 261,
+   "outputTokens": 827,
+   "promptPerSecond": 38,
+   "outputPerSecond": 9.2
+  },
+  {
+   "id": "food-safety-news-11ix23s",
+   "seconds": 69,
+   "ok": true,
+   "title": "Organicgirl袋裝沙拉因李斯特菌污染在美國召回",
+   "promptTokens": 89,
+   "outputTokens": 629,
+   "promptPerSecond": 36,
+   "outputPerSecond": 9.5
+  },
+  {
+   "id": "us-fda-food-recalls-95v770",
+   "seconds": 82,
+   "ok": true,
+   "title": "美國organicgirl召回16oz嬰兒春混菜因李斯特菌污染風險",
+   "promptTokens": 247,
+   "outputTokens": 698,
+   "promptPerSecond": 39,
+   "outputPerSecond": 9.2
   }
  ]
 }
