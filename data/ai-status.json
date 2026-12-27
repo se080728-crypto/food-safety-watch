@@ -1,32 +1,52 @@
 {
- "runAt": "2026-12-27T14:25:54.102Z",
+ "runAt": "2026-12-27T16:27:39.924Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 2,
+ "pendingBefore": 4,
  "pendingAfter": 0,
- "written": 2,
+ "written": 4,
  "failed": 0,
- "minutes": 4.2,
- "averageSeconds": 125,
+ "minutes": 6.6,
+ "averageSeconds": 99,
  "items": [
   {
-   "id": "food-safety-news-i17hjk",
-   "seconds": 128,
+   "id": "yahoo-taiwan-news-fhp4l9",
+   "seconds": 116,
    "ok": true,
-   "title": "美國召回未去內臟乾魚產品，因肉毒桿菌風險",
-   "promptTokens": 532,
-   "outputTokens": 797,
-   "promptPerSecond": 84,
-   "outputPerSecond": 6.5
+   "title": "中聯油脂苯駢芘超標後獲准復工 產油轉作非食用用途",
+   "promptTokens": 1690,
+   "outputTokens": 937,
+   "promptPerSecond": 68,
+   "outputPerSecond": 10.4
   },
   {
-   "id": "yahoo-taiwan-news-zkfop8",
-   "seconds": 122,
+   "id": "yahoo-taiwan-news-93lkj9",
+   "seconds": 76,
    "ok": true,
-   "title": "西班牙DANI胡椒鹽混入劇毒雞母珠種子 北市79瓶已售出",
-   "promptTokens": 373,
-   "outputTokens": 749,
-   "promptPerSecond": 78,
-   "outputPerSecond": 6.4
+   "title": "高雄春捲攤沙門氏菌中毒 208人受影響",
+   "promptTokens": 768,
+   "outputTokens": 721,
+   "promptPerSecond": 69,
+   "outputPerSecond": 11.2
+  },
+  {
+   "id": "udn-news-he2q6p",
+   "seconds": 111,
+   "ok": true,
+   "title": "高雄正義市場春捲攤清明節致208人中毒 涉隱匿食材遭罰144萬",
+   "promptTokens": 1565,
+   "outputTokens": 843,
+   "promptPerSecond": 62,
+   "outputPerSecond": 9.9
+  },
+  {
+   "id": "setn-news-zt70y0",
+   "seconds": 92,
+   "ok": true,
+   "title": "西班牙DANI胡椒粒鹽疑含劇毒雞母珠種子 台北台中下架回收",
+   "promptTokens": 1114,
+   "outputTokens": 779,
+   "promptPerSecond": 66,
+   "outputPerSecond": 10.5
   }
  ]
 }

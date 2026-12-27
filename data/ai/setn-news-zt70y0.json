@@ -1,0 +1,95 @@
+{
+ "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+ "generatedAt": "2026-12-27T16:27:39.924Z",
+ "sourceUrls": [
+  "https://www.setn.com/news/1962540",
+  "https://tw.news.yahoo.com/dani%E7%B6%9C%E5%90%88%E8%83%A1%E6%A4%92%E7%B2%92%E9%B9%BD%E7%96%91%E9%81%AD%E6%B1%A1%E6%9F%93-%E5%8F%B0%E4%B8%AD2%E6%A5%AD%E8%80%85%E5%85%A8%E9%9D%A2%E4%B8%8B%E6%9E%B6-105026959.html",
+  "https://news.ebc.net.tw/news/living/587523",
+  "https://tw.news.yahoo.com/%E5%BF%AB%E6%AA%A2%E6%9F%A5%E5%BB%9A%E6%88%BF-%E8%83%A1%E6%A4%92%E7%B2%92%E9%B9%BD%E5%90%AB%E5%8A%87%E6%AF%92-%E9%A3%9F%E8%97%A5%E7%BD%B2%E6%80%A5%E5%85%AC%E5%91%8A%E4%B8%8B%E6%9E%B6%E5%9B%9E%E6%94%B6-084200850.html",
+  "https://www.msn.com/zh-tw/news/other/%E5%BF%AB%E6%AA%A2%E6%9F%A5%E5%BB%9A%E6%88%BF-%E8%83%A1%E6%A4%92%E7%B2%92%E9%B9%BD%E5%90%AB%E5%8A%87%E6%AF%92-%E9%A3%9F%E8%97%A5%E7%BD%B2%E6%80%A5%E5%85%AC%E5%91%8A%E4%B8%8B%E6%9E%B6%E5%9B%9E%E6%94%B6/ar-AA2kjoQV",
+  "https://tw.news.yahoo.com/%E8%A5%BF%E7%8F%AD%E7%89%99%E8%83%A1%E6%A4%92%E7%B2%92%E6%91%BB%E5%8A%87%E6%AF%92%E7%A8%AE%E5%AD%90-%E5%8F%B0%E7%81%A3%E4%B9%9F%E6%9C%89%E9%80%B2%E5%8F%A3-%E9%A3%9F%E8%97%A5%E7%BD%B2%E6%80%A5%E5%85%AC%E5%91%8A%E5%9B%9E%E6%94%B6-082622366.html",
+  "https://www.msn.com/zh-tw/news/other/%E8%A5%BF%E7%8F%AD%E7%89%99%E8%83%A1%E6%A4%92%E7%B2%92%E6%91%BB%E5%8A%87%E6%AF%92%E7%A8%AE%E5%AD%90-%E5%8F%B0%E7%81%A3%E4%B9%9F%E6%9C%89%E9%80%B2%E5%8F%A3-%E9%A3%9F%E8%97%A5%E7%BD%B2%E6%80%A5%E5%85%AC%E5%91%8A%E5%9B%9E%E6%94%B6/ar-AA2kjFPZ",
+  "https://www.setn.com/news/1961555",
+  "https://news.tvbs.com.tw/life/4070545",
+  "https://tw.news.yahoo.com/%E8%A5%BF%E7%8F%AD%E7%89%99%E9%80%B2%E5%8F%A3%E8%AA%BF%E5%91%B3%E6%96%99%E5%90%AB%E5%8A%87%E6%AF%92%E7%A8%AE%E5%AD%90-%E5%8F%B0%E7%81%A3%E4%B9%9F%E6%9C%89%E9%80%B2%E5%8F%A3-%E9%A3%9F%E8%97%A5%E7%BD%B2%E6%80%A5%E4%BB%A4%E5%9B%9E%E6%94%B6-081214417.html",
+  "https://tw.news.yahoo.com/%E5%8F%B0%E7%81%A3%E6%9C%89%E9%80%B2%E5%8F%A3-%E8%A5%BF%E7%8F%AD%E7%89%99%E8%AA%BF%E5%91%B3%E6%96%99%E8%97%8F-%E5%8A%87%E6%AF%92%E7%A8%AE%E5%AD%90-%E9%A3%9F%E8%97%A5%E7%BD%B2%E6%80%A5%E5%95%9F%E5%8B%95%E5%9B%9E%E6%94%B6-073800442.html",
+  "https://www.msn.com/zh-tw/%E9%A3%9F%E7%89%A9%E8%88%87%E9%A3%B2%E6%96%99-/%E9%A3%9F%E8%AD%9C/%E5%8F%B0%E7%81%A3%E6%9C%89%E9%80%B2%E5%8F%A3-%E8%A5%BF%E7%8F%AD%E7%89%99%E8%AA%BF%E5%91%B3%E6%96%99%E8%97%8F-%E5%8A%87%E6%AF%92%E7%A8%AE%E5%AD%90-%E9%A3%9F%E8%97%A5%E7%BD%B2%E6%80%A5%E5%95%9F%E5%8B%95%E5%9B%9E%E6%94%B6/ar-AA2kiPkO",
+  "https://www.msn.com/zh-tw/%E9%A3%9F%E7%89%A9%E8%88%87%E9%A3%B2%E6%96%99-/%E4%B8%80%E8%88%AC/%E8%A5%BF%E7%8F%AD%E7%89%99%E8%AA%BF%E5%91%B3%E6%96%99%E8%97%8F%E5%8A%87%E6%AF%92%E7%A8%AE%E5%AD%90-%E5%8F%B0%E7%81%A3%E6%9C%89%E9%80%B2%E5%8F%A3-%E9%A3%9F%E8%97%A5%E7%BD%B2%E6%80%A5%E9%80%9A%E7%9F%A5%E5%9B%9E%E6%94%B6/ar-AA2kiTTZ",
+  "https://udn.com/news/story/7266/9964944",
+  "https://tw.news.yahoo.com/%E8%A5%BF%E7%8F%AD%E7%89%99%E8%AA%BF%E5%91%B3%E6%96%99%E7%96%91%E6%91%BB%E5%8A%87%E6%AF%92%E4%B8%94-%E6%9C%89%E8%BC%B8%E5%85%A5%E5%9C%8B%E5%85%A7%E7%B4%80%E9%8C%84-%E9%A3%9F%E8%97%A5%E7%BD%B2%E6%9B%9D%E7%94%A2%E5%93%81%E5%A4%96%E8%A7%80-073947810.html",
+  "https://udn.com/news/story/7266/9962178",
+  "https://tw.news.yahoo.com/%E8%A5%BF%E7%8F%AD%E7%89%99%E8%83%A1%E6%A4%92%E7%B2%92%E9%B9%BD-%E7%96%91%E5%90%AB%E5%8A%87%E6%AF%92%E7%A8%AE%E5%AD%90-%E9%A3%9F%E8%97%A5%E7%BD%B2%E5%91%BD%E6%A5%AD%E8%80%85%E5%9B%9E%E6%94%B6-082000034.html",
+  "https://www.msn.com/zh-tw/%E9%A3%9F%E7%89%A9%E8%88%87%E9%A3%B2%E6%96%99-/%E4%B8%80%E8%88%AC/%E8%A5%BF%E7%8F%AD%E7%89%99%E8%83%A1%E6%A4%92%E7%B2%92%E9%B9%BD-%E7%96%91%E5%90%AB%E5%8A%87%E6%AF%92%E7%A8%AE%E5%AD%90-%E9%A3%9F%E8%97%A5%E7%BD%B2%E5%91%BD%E6%A5%AD%E8%80%85%E5%9B%9E%E6%94%B6/ar-AA2kjVg8",
+  "https://ctinews.com/news/items/gzaeGm8ynm",
+  "https://tw.news.yahoo.com/%E8%A5%BF%E7%8F%AD%E7%89%99%E8%AA%BF%E5%91%B3%E6%96%99%E6%81%90%E5%90%AB%E5%8A%87%E6%AF%92-%E9%9B%9E%E6%AF%8D%E7%8F%A0%E7%A8%AE%E5%AD%90-%E5%8F%B0%E7%81%A3%E4%B9%9F%E6%9C%89%E9%80%B2%E5%8F%A3-%E9%A3%9F%E8%97%A5%E7%BD%B2%E6%80%A5%E5%88%97%E9%BB%83%E7%87%88-%E5%8B%BF%E8%B3%BC%E8%B2%B7%E9%A3%9F%E7%94%A8-064300564.html",
+  "https://tw.news.yahoo.com/%E5%8E%9F%E6%96%99%E6%AA%A2%E5%87%BA%E5%8A%87%E6%AF%92-%E9%9B%9E%E6%AF%8D%E7%8F%A0%E7%A8%AE%E5%AD%90-%E5%8F%B0%E4%B8%AD2%E6%A5%AD%E8%80%85%E4%B8%8B%E6%9E%B6136%E7%BD%90%E8%A5%BF%E7%8F%AD%E7%89%99%E8%83%A1%E6%A4%92%E7%B2%92%E9%B9%BD-084700457.html",
+  "https://tw.news.yahoo.com/%E8%A5%BF%E7%8F%AD%E7%89%99%E8%83%A1%E6%A4%92%E9%B9%BD%E7%96%91%E5%90%AB%E5%8A%87%E6%AF%92%E9%9B%9E%E6%AF%8D%E7%8F%A0%E7%A8%AE%E5%AD%90-%E5%8C%97%E5%B8%82%E5%9B%9E%E6%94%B6%E4%B8%8B%E6%9E%B646%E7%93%B6-%E5%B7%B2%E5%94%AE%E5%87%BA79%E7%93%B6-121346829.html",
+  "https://www.msn.com/zh-tw/%E9%A3%9F%E7%89%A9%E8%88%87%E9%A3%B2%E6%96%99-/%E4%B8%80%E8%88%AC/%E8%A5%BF%E7%8F%AD%E7%89%99%E8%83%A1%E6%A4%92%E9%B9%BD%E7%96%91%E6%B7%B7%E9%9B%9E%E6%AF%8D%E7%8F%A0-%E5%8C%97%E5%B8%82%E8%BF%BD%E5%9B%9E46%E7%93%B6-%E5%8F%B0%E4%B8%AD%E5%85%A8%E4%B8%8B%E6%9E%B6/ar-AA2kp45N",
+  "https://tw.news.yahoo.com/%E8%A5%BF%E7%8F%AD%E7%89%99%E8%83%A1%E6%A4%92%E7%B2%92%E9%B9%BD%E7%96%91%E6%B7%B7%E5%8A%87%E6%AF%92%E9%9B%9E%E6%AF%8D%E7%8F%A0-268-8%E5%85%AC%E6%96%A4%E8%BC%B8%E5%8F%B0-%E5%8F%B0%E5%8C%9746%E7%93%B6%E5%9B%9E%E6%94%B6%E4%B8%8B%E6%9E%B6-082101343.html",
+  "https://www.msn.com/zh-tw/%E9%A3%9F%E7%89%A9%E8%88%87%E9%A3%B2%E6%96%99-/%E9%A3%9F%E8%AD%9C/%E8%A5%BF%E7%8F%AD%E7%89%99%E8%83%A1%E6%A4%92%E7%B2%92%E9%B9%BD%E7%96%91%E6%B7%B7%E5%8A%87%E6%AF%92%E9%9B%9E%E6%AF%8D%E7%8F%A0-268-8%E5%85%AC%E6%96%A4%E8%BC%B8%E5%8F%B0-%E5%8F%B0%E5%8C%9746%E7%93%B6%E5%9B%9E%E6%94%B6%E4%B8%8B%E6%9E%B6/ar-AA2kpdYl",
+  "https://tw.news.yahoo.com/%E8%A5%BF%E7%8F%AD%E7%89%99%E8%83%A1%E6%A4%92%E9%B9%BD%E7%96%91%E6%B7%B7%E5%8A%87%E6%AF%92%E9%9B%9E%E6%AF%8D%E7%8F%A0-%E5%8F%B0%E4%B8%AD136%E7%BD%90%E5%85%A8%E6%95%B8%E4%B8%8B%E6%9E%B6-081541919.html",
+  "https://news.tvbs.com.tw/life/4071248",
+  "https://tw.news.yahoo.com/%E8%A5%BF%E7%8F%AD%E7%89%99%E8%83%A1%E6%A4%92%E9%B9%BD%E7%96%91%E5%90%AB%E5%8A%87%E6%AF%92%E9%9B%9E%E6%AF%8D%E7%8F%A0%E7%A8%AE%E5%AD%90-%E9%A3%9F%E8%97%A5%E7%BD%B2%E7%A4%BA%E8%AD%A6%E5%88%97%E5%9B%9E%E6%94%B6-073240646.html",
+  "https://ctinews.com/news/items/bKxrMDqAa9",
+  "https://www.msn.com/zh-tw/%E9%A3%9F%E7%89%A9%E8%88%87%E9%A3%B2%E6%96%99-/%E9%A3%9F%E8%AD%9C/%E8%A5%BF%E7%8F%AD%E7%89%99%E8%AA%BF%E5%91%B3%E6%96%99%E7%96%91%E6%B7%B7%E5%8A%87%E6%AF%92-%E9%9B%9E%E6%AF%8D%E7%8F%A0-1%E6%AC%BE%E8%83%A1%E6%A4%92%E9%B9%BD%E6%9C%89%E8%BC%B8%E5%8F%B0-%E9%A3%9F%E8%97%A5%E7%BD%B2%E7%B1%B2%E5%8B%BF%E8%B3%BC%E8%B2%B7/ar-AA2kjtW9",
+  "https://tw.news.yahoo.com/%E7%94%A2%E5%93%81%E6%9B%9D%E5%85%89-%E8%A5%BF%E7%8F%AD%E7%89%99%E8%83%A1%E6%A4%92%E7%B2%92%E9%B9%BD%E5%90%AB%E5%8A%87%E6%AF%92-%E9%9B%9E%E6%AF%8D%E7%8F%A0%E7%A8%AE%E5%AD%90-%E9%A3%9F%E8%97%A5%E7%BD%B2%E6%80%A5%E5%9B%9E%E6%94%B6-091524231.html",
+  "https://tw.news.yahoo.com/%E8%A5%BF%E7%8F%AD%E7%89%99%E8%83%A1%E6%A4%92%E7%B2%92%E9%B9%BD%E7%96%91%E6%B7%B7%E5%85%A5%E5%8A%87%E6%AF%92-%E9%9B%9E%E6%AF%8D%E7%8F%A0-%E9%A3%9F%E8%97%A5%E7%BD%B2%E8%A6%81%E6%B1%82%E6%A5%AD%E8%80%85%E5%9B%9E%E6%94%B6-074118275.html",
+  "https://www.msn.com/zh-tw/%E9%A3%9F%E7%89%A9%E8%88%87%E9%A3%B2%E6%96%99-/%E9%A3%9F%E8%AD%9C/%E8%A5%BF%E7%8F%AD%E7%89%99%E8%83%A1%E6%A4%92%E7%B2%92%E9%B9%BD%E7%96%91%E6%B7%B7%E5%85%A5%E5%8A%87%E6%AF%92-%E9%9B%9E%E6%AF%8D%E7%8F%A0-%E9%A3%9F%E8%97%A5%E7%BD%B2%E8%A6%81%E6%B1%82%E6%A5%AD%E8%80%85%E5%9B%9E%E6%94%B6/ar-AA2kj3Su",
+  "https://www.msn.com/zh-tw/%E9%A3%9F%E7%89%A9%E8%88%87%E9%A3%B2%E6%96%99-/%E9%A3%9F%E8%AD%9C/%E8%A5%BF%E7%8F%AD%E7%89%99%E8%83%A1%E6%A4%92%E9%B9%BD%E7%96%91%E5%90%AB%E5%8A%87%E6%AF%92%E9%9B%9E%E6%AF%8D%E7%8F%A0%E7%A8%AE%E5%AD%90-%E9%A3%9F%E8%97%A5%E7%BD%B2%E7%A4%BA%E8%AD%A6%E5%88%97%E5%9B%9E%E6%94%B6/ar-AA2kjgRk",
+  "https://tw.news.yahoo.com/%E7%96%91%E6%B7%B7%E9%9B%9E%E6%AF%8D%E7%8F%A0-dani%E8%83%A1%E6%A4%92%E7%B2%92%E9%B9%BD%E4%B8%AD%E5%B8%82%E5%B0%81%E5%AD%98136%E7%BD%90-055704366.html",
+  "https://tw.news.yahoo.com/%E8%A5%BF%E7%8F%AD%E7%89%99%E8%83%A1%E6%A4%92%E9%B9%BD%E7%96%91%E5%90%AB%E5%8A%87%E6%AF%92%E9%9B%9E%E6%AF%8D%E7%8F%A0%E7%A8%AE%E5%AD%90-%E5%9B%9E%E6%94%B6-220029041.html"
+ ],
+ "title": "西班牙DANI胡椒粒鹽疑含劇毒雞母珠種子 台北台中下架回收",
+ "summary": "西班牙輸入的DANI綜合胡椒粒鹽因疑似混入劇毒雞母珠種子被食藥署警示，台北與台中兩地業者已全面下架並回收相關產品。",
+ "sections": [
+  {
+   "heading": "事件經過",
+   "body": "台灣食藥署接獲歐盟RASFF系統通報，西班牙多款調味料因疑似含有劇毒雞母珠種子遭當地回收，其中「DANI綜合胡椒粒鹽」被列為疑涉品項。台灣衛生單位迅速反應，台北市衛生局於24日完成轄內5家下游業者查核，共進貨125瓶，其中13瓶由上游廠商回收，33瓶下架待退貨。台中市食安處接獲通報後，追查發現兩家業者進貨同批號產品共136罐，均未販售，已全數下架管控。"
+  },
+  {
+   "heading": "產品範圍與官方處置",
+   "body": "問題產品為來自西班牙的「DANI綜合胡椒粒鹽」，有效期限至2030年4月，批號為20300430。台灣食藥署已將此案列於國外消費紅綠燈黃燈，提醒民眾避免購用，並要求輸入業者自主回收。上游廠商已回收13瓶，下架待退貨33瓶，合計46瓶；台中兩家業者進貨同批號共136罐，均未銷售，已集中存放於退貨區，並要求業者主動通知消費者退貨。"
+  },
+  {
+   "heading": "對企業供餐的影響",
+   "body": "企業供餐單位若曾採購或使用該品項，可能面臨食品安全風險與消費者退貨壓力。建議立即檢視供應鏈中是否涉及此批號產品，並主動與供應商確認產品來源與批次。若發現使用疑涉品項，應立即下架、通知消費者退換，並通報當地衛生單位，以符合食安法規與風險防範要求。"
+  }
+ ],
+ "facts": {
+  "products": [
+   "DANI綜合胡椒粒鹽"
+  ],
+  "brands": [
+   "DANI"
+  ],
+  "batchNumbers": [
+   "20300430"
+  ],
+  "expiryDates": [
+   "2030年4月"
+  ],
+  "testResults": [],
+  "locations": [
+   "西班牙",
+   "台北市",
+   "台中市"
+  ]
+ },
+ "actions": [
+  {
+   "audience": "採購",
+   "title": "比對供應商進貨記錄",
+   "detail": "請比對近期進貨單中是否出現「DANI綜合胡椒粒鹽」，特別是批號20300430，並確認是否為該問題批次。"
+  },
+  {
+   "audience": "餐廳／團膳",
+   "title": "檢查使用品項與批次",
+   "detail": "請立即查核員工餐廳或供餐系統中是否使用該品項，若有，應立即下架並通知消費者退換。"
+  },
+  {
+   "audience": "職安／員工",
+   "title": "確認員工使用紀錄",
+   "detail": "請詢問職安人員或廚房主管，是否有員工在調味或烹調中使用該品項，以評估潛在風險。"
+  }
+ ]
+}
