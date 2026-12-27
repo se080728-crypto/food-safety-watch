@@ -1,82 +1,32 @@
 {
- "runAt": "2026-12-27T13:40:39.596Z",
+ "runAt": "2026-12-27T14:25:54.102Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 7,
+ "pendingBefore": 2,
  "pendingAfter": 0,
- "written": 7,
+ "written": 2,
  "failed": 0,
- "minutes": 18.5,
- "averageSeconds": 159,
+ "minutes": 4.2,
+ "averageSeconds": 125,
  "items": [
   {
-   "id": "yahoo-taiwan-news-fhp4l9",
-   "seconds": 208,
+   "id": "food-safety-news-i17hjk",
+   "seconds": 128,
    "ok": true,
-   "title": "中聯油脂苯駢芘超標後獲准復工 產品轉作非食用用途",
-   "promptTokens": 1690,
-   "outputTokens": 891,
-   "promptPerSecond": 23,
-   "outputPerSecond": 6.6
+   "title": "美國召回未去內臟乾魚產品，因肉毒桿菌風險",
+   "promptTokens": 532,
+   "outputTokens": 797,
+   "promptPerSecond": 84,
+   "outputPerSecond": 6.5
   },
   {
-   "id": "yahoo-taiwan-news-93lkj9",
-   "seconds": 172,
+   "id": "yahoo-taiwan-news-zkfop8",
+   "seconds": 122,
    "ok": true,
-   "title": "高雄正義市場春捲販售沙門氏菌感染事件",
-   "promptTokens": 1200,
-   "outputTokens": 828,
-   "promptPerSecond": 23,
-   "outputPerSecond": 6.9
-  },
-  {
-   "id": "udn-news-he2q6p",
-   "seconds": 219,
-   "ok": true,
-   "title": "高雄正義市場春捲攤清明節致208人中毒 涉隱匿食材遭罰144萬元",
-   "promptTokens": 1565,
-   "outputTokens": 881,
-   "promptPerSecond": 22,
-   "outputPerSecond": 6
-  },
-  {
-   "id": "food-safety-news-ybhwqs",
-   "seconds": 133,
-   "ok": true,
-   "title": "美國梨蘋果醬與番茄醬因肉毒桿菌風險被召回",
-   "promptTokens": 525,
-   "outputTokens": 876,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.9
-  },
-  {
-   "id": "yahoo-taiwan-news-1r3u33v",
-   "seconds": 174,
-   "ok": true,
-   "title": "西班牙DANI胡椒粒鹽疑含劇毒雞母珠種子 台灣啟動回收",
-   "promptTokens": 1010,
-   "outputTokens": 926,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.1
-  },
-  {
-   "id": "us-fda-food-recalls-12541n2",
-   "seconds": 107,
-   "ok": true,
-   "title": "美國Ballarina Farm番茄醬與蘋果梨醬因可能含肉毒桿菌宣布回收",
-   "promptTokens": 273,
-   "outputTokens": 780,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.2
-  },
-  {
-   "id": "us-fda-food-recalls-9cq3v0",
-   "seconds": 99,
-   "ok": true,
-   "title": "Cub Foods 二包巧克力榛子填充可麗餅標示錯誤致召回",
-   "promptTokens": 236,
-   "outputTokens": 735,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.3
+   "title": "西班牙DANI胡椒鹽混入劇毒雞母珠種子 北市79瓶已售出",
+   "promptTokens": 373,
+   "outputTokens": 749,
+   "promptPerSecond": 78,
+   "outputPerSecond": 6.4
   }
  ]
 }
