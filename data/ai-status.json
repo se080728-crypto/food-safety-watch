@@ -1,52 +1,32 @@
 {
- "runAt": "2026-12-27T18:30:50.820Z",
+ "runAt": "2026-12-27T20:22:57.951Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 4,
+ "pendingBefore": 2,
  "pendingAfter": 0,
- "written": 4,
+ "written": 2,
  "failed": 0,
- "minutes": 9.6,
- "averageSeconds": 144,
+ "minutes": 1.9,
+ "averageSeconds": 58,
  "items": [
   {
-   "id": "yahoo-taiwan-news-fhp4l9",
-   "seconds": 165,
+   "id": "us-fda-food-recalls-1nhhd0k",
+   "seconds": 58,
    "ok": true,
-   "title": "中聯油脂苯駢芘超標後獲准復工 產油轉作非食用用途",
-   "promptTokens": 1690,
-   "outputTokens": 921,
-   "promptPerSecond": 37,
-   "outputPerSecond": 7.7
-  },
-  {
-   "id": "yahoo-taiwan-news-93lkj9",
-   "seconds": 156,
-   "ok": true,
-   "title": "高雄清明春捲中毒案：沙門氏菌感染致208人不适，業者隱匿食材遭重罰",
-   "promptTokens": 1200,
-   "outputTokens": 961,
-   "promptPerSecond": 36,
-   "outputPerSecond": 7.9
-  },
-  {
-   "id": "udn-news-he2q6p",
-   "seconds": 155,
-   "ok": true,
-   "title": "高雄正義市場春捲攤清明節致208人中毒 涉沙門氏菌隱匿食材",
-   "promptTokens": 1565,
-   "outputTokens": 809,
-   "promptPerSecond": 35,
-   "outputPerSecond": 7.4
+   "title": "Church Brothers Farms 蛋類產品未標示過敏原回收，美國",
+   "promptTokens": 626,
+   "outputTokens": 642,
+   "promptPerSecond": 78,
+   "outputPerSecond": 12.9
   },
   {
    "id": "us-fda-food-recalls-9cq3v0",
-   "seconds": 101,
+   "seconds": 57,
    "ok": true,
-   "title": "Cub Foods 巧克力羊角麵包未標示榛子成分致過敏警報",
-   "promptTokens": 438,
-   "outputTokens": 783,
-   "promptPerSecond": 39,
-   "outputPerSecond": 8.8
+   "title": "Cub Foods 二包巧克力榛子填充可麗餅標示錯誤致召回",
+   "promptTokens": 231,
+   "outputTokens": 705,
+   "promptPerSecond": 69,
+   "outputPerSecond": 13.2
   }
  ]
 }
