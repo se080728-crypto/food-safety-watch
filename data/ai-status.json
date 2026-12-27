@@ -1,42 +1,32 @@
 {
- "runAt": "2026-12-27T02:26:45.707Z",
+ "runAt": "2026-12-27T04:27:08.270Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 3,
+ "pendingBefore": 2,
  "pendingAfter": 0,
- "written": 3,
+ "written": 2,
  "failed": 0,
- "minutes": 5.1,
- "averageSeconds": 102,
+ "minutes": 5.9,
+ "averageSeconds": 178,
  "items": [
   {
-   "id": "food-safety-news-4mg573",
-   "seconds": 98,
+   "id": "setn-news-20up5l",
+   "seconds": 217,
    "ok": true,
-   "title": "GoMacro 格蘭諾拉麥片棒因含櫻桃核召回",
-   "promptTokens": 441,
-   "outputTokens": 659,
-   "promptPerSecond": 90,
-   "outputPerSecond": 7.1
+   "title": "火鍋吃蛤蜊與半熟蛋恐染沙門氏菌與E型肝炎",
+   "promptTokens": 1780,
+   "outputTokens": 841,
+   "promptPerSecond": 62,
+   "outputPerSecond": 4.5
   },
   {
-   "id": "us-fda-food-recalls-95v770",
-   "seconds": 108,
+   "id": "us-fda-food-recalls-9cq3v0",
+   "seconds": 139,
    "ok": true,
-   "title": "Organicgirl 16盎司嬰兒春季混合飲料因李斯特菌污染召回",
-   "promptTokens": 367,
-   "outputTokens": 686,
-   "promptPerSecond": 79,
-   "outputPerSecond": 6.7
-  },
-  {
-   "id": "us-fda-food-recalls-16sq30c",
-   "seconds": 100,
-   "ok": true,
-   "title": "GoMacro 櫻桃+莓果 MacroBar 及早餐包因含櫻桃核召回",
-   "promptTokens": 222,
-   "outputTokens": 672,
-   "promptPerSecond": 81,
-   "outputPerSecond": 6.9
+   "title": "Cub Foods 巧克力羊角麵包未標示榛子成分致過敏警報",
+   "promptTokens": 438,
+   "outputTokens": 777,
+   "promptPerSecond": 71,
+   "outputPerSecond": 5.9
   }
  ]
 }
