@@ -1,32 +1,22 @@
 {
- "runAt": "2026-12-27T04:27:08.270Z",
+ "runAt": "2026-12-27T05:51:03.752Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 2,
+ "pendingBefore": 1,
  "pendingAfter": 0,
- "written": 2,
+ "written": 1,
  "failed": 0,
- "minutes": 5.9,
- "averageSeconds": 178,
+ "minutes": 1.5,
+ "averageSeconds": 90,
  "items": [
   {
-   "id": "setn-news-20up5l",
-   "seconds": 217,
+   "id": "us-fda-food-recalls-12541n2",
+   "seconds": 90,
    "ok": true,
-   "title": "火鍋吃蛤蜊與半熟蛋恐染沙門氏菌與E型肝炎",
-   "promptTokens": 1780,
-   "outputTokens": 841,
-   "promptPerSecond": 62,
-   "outputPerSecond": 4.5
-  },
-  {
-   "id": "us-fda-food-recalls-9cq3v0",
-   "seconds": 139,
-   "ok": true,
-   "title": "Cub Foods 巧克力羊角麵包未標示榛子成分致過敏警報",
-   "promptTokens": 438,
-   "outputTokens": 777,
-   "promptPerSecond": 71,
-   "outputPerSecond": 5.9
+   "title": "美國芭蕾舞農場番茄醬與梨蘋果醬因肉毒桿菌風險召回",
+   "promptTokens": 1085,
+   "outputTokens": 826,
+   "promptPerSecond": 70,
+   "outputPerSecond": 11.1
   }
  ]
 }
