@@ -1,32 +1,22 @@
 {
- "runAt": "2026-12-28T06:24:04.545Z",
+ "runAt": "2026-12-28T10:24:29.600Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 2,
+ "pendingBefore": 1,
  "pendingAfter": 0,
- "written": 2,
+ "written": 1,
  "failed": 0,
- "minutes": 2.9,
- "averageSeconds": 88,
+ "minutes": 3.3,
+ "averageSeconds": 197,
  "items": [
   {
-   "id": "food-safety-news-i17hjk",
-   "seconds": 68,
+   "id": "yahoo-taiwan-news-1r3u33v",
+   "seconds": 197,
    "ok": true,
-   "title": "美國召回未去內臟乾魚產品，因肉毒桿菌風險",
-   "promptTokens": 532,
-   "outputTokens": 766,
-   "promptPerSecond": 79,
-   "outputPerSecond": 12.6
-  },
-  {
-   "id": "tfda-county-health-news-635auj",
-   "seconds": 107,
-   "ok": true,
-   "title": "台中連鎖超市揪出2件農藥超標蔬菜立即下架",
-   "promptTokens": 1263,
-   "outputTokens": 925,
-   "promptPerSecond": 66,
-   "outputPerSecond": 10.6
+   "title": "西班牙DANI胡椒粒鹽疑含劇毒雞母珠種子 台灣啟動回收",
+   "promptTokens": 1281,
+   "outputTokens": 903,
+   "promptPerSecond": 38,
+   "outputPerSecond": 5.6
   }
  ]
 }
