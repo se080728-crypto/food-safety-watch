@@ -1,32 +1,52 @@
 {
- "runAt": "2026-12-28T00:24:37.584Z",
+ "runAt": "2026-12-28T02:29:07.171Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 2,
+ "pendingBefore": 4,
  "pendingAfter": 0,
- "written": 2,
+ "written": 4,
  "failed": 0,
- "minutes": 3.4,
- "averageSeconds": 101,
+ "minutes": 7.8,
+ "averageSeconds": 117,
  "items": [
   {
-   "id": "us-fda-food-recalls-12541n2",
-   "seconds": 114,
+   "id": "tfda-announcements-7p9zqw",
+   "seconds": 121,
    "ok": true,
-   "title": "美國芭蕾舞農場番茄醬與梨蘋果醬因肉毒桿菌風險召回",
-   "promptTokens": 1085,
-   "outputTokens": 744,
-   "promptPerSecond": 38,
-   "outputPerSecond": 8.7
+   "title": "台灣修正嬰兒配方食品標示規定，預計118年1月1日施行",
+   "promptTokens": 723,
+   "outputTokens": 725,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.1
   },
   {
-   "id": "us-fda-food-recalls-9cq3v0",
-   "seconds": 87,
+   "id": "tfda-announcements-lvd7s3",
+   "seconds": 120,
    "ok": true,
-   "title": "Cub Foods 巧克力羊角麵包未標示榛子成分致過敏警報",
-   "promptTokens": 421,
-   "outputTokens": 713,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.4
+   "title": "台灣預告嬰幼兒食品標示規範草案，明確宣稱標示要求",
+   "promptTokens": 433,
+   "outputTokens": 798,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.9
+  },
+  {
+   "id": "tfda-announcements-p4ga6w",
+   "seconds": 88,
+   "ok": true,
+   "title": "食藥署預告修訂嬰幼兒穀物輔食製造業衛生規範指引",
+   "promptTokens": 155,
+   "outputTokens": 644,
+   "promptPerSecond": 23,
+   "outputPerSecond": 8.5
+  },
+  {
+   "id": "tfda-announcements-kumiej",
+   "seconds": 138,
+   "ok": true,
+   "title": "台灣廢止液態乳製品保存期限標示規定",
+   "promptTokens": 625,
+   "outputTokens": 806,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.5
   }
  ]
 }
