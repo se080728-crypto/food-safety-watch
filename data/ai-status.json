@@ -1,22 +1,32 @@
 {
- "runAt": "2026-12-27T22:22:39.936Z",
+ "runAt": "2026-12-28T00:02:56.038Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 1,
+ "pendingBefore": 2,
  "pendingAfter": 0,
- "written": 1,
+ "written": 2,
  "failed": 0,
- "minutes": 1.3,
- "averageSeconds": 76,
+ "minutes": 5.2,
+ "averageSeconds": 157,
  "items": [
   {
-   "id": "us-fda-food-recalls-1nhhd0k",
-   "seconds": 76,
+   "id": "international-food-news-zh-wpjzk3",
+   "seconds": 141,
    "ok": true,
-   "title": "美國Church Brothers Farms蛋類產品未標示過敏原回收",
-   "promptTokens": 470,
-   "outputTokens": 613,
-   "promptPerSecond": 41,
-   "outputPerSecond": 9.6
+   "title": "加拿大召回多款烤肉粉與熱可可 未標示小麥大豆恐致過敏",
+   "promptTokens": 1094,
+   "outputTokens": 938,
+   "promptPerSecond": 39,
+   "outputPerSecond": 8.3
+  },
+  {
+   "id": "international-food-news-zh-c8krf5",
+   "seconds": 172,
+   "ok": true,
+   "title": "愛爾蘭召回微波熟食與粉紅胡椒香料 標錯效期並疑混入劇毒種子",
+   "promptTokens": 1028,
+   "outputTokens": 1145,
+   "promptPerSecond": 37,
+   "outputPerSecond": 7.9
   }
  ]
 }
