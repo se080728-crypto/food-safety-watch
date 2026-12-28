@@ -1,32 +1,32 @@
 {
- "runAt": "2026-12-28T00:02:56.038Z",
+ "runAt": "2026-12-28T00:24:37.584Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
  "pendingBefore": 2,
  "pendingAfter": 0,
  "written": 2,
  "failed": 0,
- "minutes": 5.2,
- "averageSeconds": 157,
+ "minutes": 3.4,
+ "averageSeconds": 101,
  "items": [
   {
-   "id": "international-food-news-zh-wpjzk3",
-   "seconds": 141,
+   "id": "us-fda-food-recalls-12541n2",
+   "seconds": 114,
    "ok": true,
-   "title": "加拿大召回多款烤肉粉與熱可可 未標示小麥大豆恐致過敏",
-   "promptTokens": 1094,
-   "outputTokens": 938,
-   "promptPerSecond": 39,
-   "outputPerSecond": 8.3
+   "title": "美國芭蕾舞農場番茄醬與梨蘋果醬因肉毒桿菌風險召回",
+   "promptTokens": 1085,
+   "outputTokens": 744,
+   "promptPerSecond": 38,
+   "outputPerSecond": 8.7
   },
   {
-   "id": "international-food-news-zh-c8krf5",
-   "seconds": 172,
+   "id": "us-fda-food-recalls-9cq3v0",
+   "seconds": 87,
    "ok": true,
-   "title": "愛爾蘭召回微波熟食與粉紅胡椒香料 標錯效期並疑混入劇毒種子",
-   "promptTokens": 1028,
-   "outputTokens": 1145,
-   "promptPerSecond": 37,
-   "outputPerSecond": 7.9
+   "title": "Cub Foods 巧克力羊角麵包未標示榛子成分致過敏警報",
+   "promptTokens": 421,
+   "outputTokens": 713,
+   "promptPerSecond": 39,
+   "outputPerSecond": 9.4
   }
  ]
 }
