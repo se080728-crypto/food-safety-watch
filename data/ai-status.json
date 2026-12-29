@@ -1,42 +1,42 @@
 {
- "runAt": "2026-12-29T14:27:45.448Z",
+ "runAt": "2026-12-29T16:30:27.019Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
  "pendingBefore": 3,
  "pendingAfter": 0,
  "written": 3,
  "failed": 0,
- "minutes": 6.4,
- "averageSeconds": 127,
+ "minutes": 8.4,
+ "averageSeconds": 168,
  "items": [
   {
-   "id": "canada-cfia-recalls-o9nxwh",
-   "seconds": 104,
+   "id": "yahoo-taiwan-news-2u7at2",
+   "seconds": 210,
    "ok": true,
-   "title": "加拿大乳製品未標示過敏原回收：Dairy Milk Oreo糖果",
-   "promptTokens": 388,
-   "outputTokens": 678,
-   "promptPerSecond": 38,
-   "outputPerSecond": 7.2
+   "title": "台中連鎖超市芥蘭芽與九層塔農藥超標下架追源",
+   "promptTokens": 1522,
+   "outputTokens": 961,
+   "promptPerSecond": 77,
+   "outputPerSecond": 5.1
   },
   {
-   "id": "canada-cfia-recalls-rh8ukx",
-   "seconds": 108,
+   "id": "food-safety-news-ybhwqs",
+   "seconds": 171,
    "ok": true,
-   "title": "加拿大召回 Farm Boy 及 King's Vegetarian 菜品因未標示花生與芝麻過敏原",
-   "promptTokens": 94,
-   "outputTokens": 745,
-   "promptPerSecond": 34,
-   "outputPerSecond": 7.1
+   "title": "美國梨蘋果醬與番茄醬因肉毒桿菌風險被召回",
+   "promptTokens": 525,
+   "outputTokens": 985,
+   "promptPerSecond": 79,
+   "outputPerSecond": 6
   },
   {
    "id": "us-fda-food-recalls-12541n2",
-   "seconds": 170,
+   "seconds": 124,
    "ok": true,
-   "title": "美國芭蕾舞農場番茄醬與梨蘋果醬因肉毒桿菌風險召回",
-   "promptTokens": 814,
-   "outputTokens": 844,
-   "promptPerSecond": 35,
-   "outputPerSecond": 5.7
+   "title": "美國Ballarina Farm番茄醬與蘋果梨醬因疑似肉毒桿菌污染召回",
+   "promptTokens": 273,
+   "outputTokens": 795,
+   "promptPerSecond": 80,
+   "outputPerSecond": 6.6
   }
  ]
 }
