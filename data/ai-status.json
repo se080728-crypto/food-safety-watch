@@ -1,52 +1,92 @@
 {
- "runAt": "2026-12-29T08:27:17.627Z",
+ "runAt": "2026-12-29T10:44:01.900Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 4,
+ "pendingBefore": 8,
  "pendingAfter": 0,
- "written": 4,
+ "written": 8,
  "failed": 0,
- "minutes": 5.9,
- "averageSeconds": 89,
+ "minutes": 22.5,
+ "averageSeconds": 168,
  "items": [
   {
-   "id": "yahoo-taiwan-news-2u7at2",
-   "seconds": 107,
+   "id": "setn-news-12juevi",
+   "seconds": 116,
    "ok": true,
-   "title": "台中連鎖超市芥蘭芽與九層塔農藥超標下架追查源頭",
-   "promptTokens": 1522,
-   "outputTokens": 877,
-   "promptPerSecond": 68,
-   "outputPerSecond": 10.5
+   "title": "台灣全家人冬季生火爐致一氧化碳中毒，出現遲發性腦病變",
+   "promptTokens": 676,
+   "outputTokens": 712,
+   "promptPerSecond": 25,
+   "outputPerSecond": 8
   },
   {
-   "id": "yahoo-taiwan-news-1ryibnl",
-   "seconds": 67,
+   "id": "cti-news-113a9xf",
+   "seconds": 116,
    "ok": true,
-   "title": "宜蘭羊舖子羊肉湯混入報紙 引發食安爭議",
-   "promptTokens": 426,
-   "outputTokens": 726,
-   "promptPerSecond": 69,
-   "outputPerSecond": 12
+   "title": "元旦起全面禁用廚餘養豬 餐飲業去化成本恐暴增",
+   "promptTokens": 471,
+   "outputTokens": 763,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.9
   },
   {
-   "id": "yahoo-taiwan-news-45i0wo",
-   "seconds": 104,
+   "id": "tfda-county-health-news-635auj",
+   "seconds": 233,
    "ok": true,
-   "title": "台北校園午餐鼠糞污染與內湖生肉暴露引食安疑慮",
-   "promptTokens": 844,
-   "outputTokens": 937,
-   "promptPerSecond": 66,
-   "outputPerSecond": 10.3
+   "title": "台中連鎖通路揪出2件農藥超標蔬菜 芥蘭芽與九層塔",
+   "promptTokens": 1446,
+   "outputTokens": 1000,
+   "promptPerSecond": 22,
+   "outputPerSecond": 6
   },
   {
-   "id": "msn-taiwan-news-19nza0c",
-   "seconds": 78,
+   "id": "msn-taiwan-news-4mvxov",
+   "seconds": 96,
    "ok": true,
-   "title": "台北11家火鍋店食材違規 青江菜與花生粉問題突出",
-   "promptTokens": 281,
-   "outputTokens": 835,
-   "promptPerSecond": 66,
-   "outputPerSecond": 11.4
+   "title": "羅東夜市羊舖子羊肉湯發現混入報紙",
+   "promptTokens": 248,
+   "outputTokens": 652,
+   "promptPerSecond": 23,
+   "outputPerSecond": 7.7
+  },
+  {
+   "id": "msn-taiwan-news-ndykfl",
+   "seconds": 88,
+   "ok": true,
+   "title": "內湖燒臘店生肉露天放置遭鳥啄食 食安引議",
+   "promptTokens": 201,
+   "outputTokens": 621,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.8
+  },
+  {
+   "id": "tfda-county-health-news-15l8gjc",
+   "seconds": 237,
+   "ok": true,
+   "title": "台中進口食品標示違規 23件涉4業者依法處辦",
+   "promptTokens": 1556,
+   "outputTokens": 965,
+   "promptPerSecond": 22,
+   "outputPerSecond": 5.9
+  },
+  {
+   "id": "tfda-county-health-news-17962p6",
+   "seconds": 266,
+   "ok": true,
+   "title": "台北火鍋料農藥與毒素超標 藥品及花生粉違規",
+   "promptTokens": 2015,
+   "outputTokens": 967,
+   "promptPerSecond": 21,
+   "outputPerSecond": 5.7
+  },
+  {
+   "id": "tfda-county-health-news-17j5oe5",
+   "seconds": 195,
+   "ok": true,
+   "title": "宜蘭羊舖子當歸羊肉湯混入報紙 被衛生局查出3衛生缺失",
+   "promptTokens": 1256,
+   "outputTokens": 911,
+   "promptPerSecond": 23,
+   "outputPerSecond": 6.6
   }
  ]
 }
