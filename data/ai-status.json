@@ -1,22 +1,72 @@
 {
- "runAt": "2026-12-29T00:24:11.260Z",
+ "runAt": "2026-12-29T02:56:23.327Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 1,
+ "pendingBefore": 6,
  "pendingAfter": 0,
- "written": 1,
+ "written": 6,
  "failed": 0,
- "minutes": 2.8,
- "averageSeconds": 169,
+ "minutes": 11.5,
+ "averageSeconds": 115,
  "items": [
   {
-   "id": "tfda-county-health-news-15l8gjc",
-   "seconds": 169,
+   "id": "taipei-health-food-safety-1f57wvp",
+   "seconds": 196,
    "ok": true,
-   "title": "台中進口食品抽驗463件全合格，23件標示違規依法處辦",
-   "promptTokens": 1041,
-   "outputTokens": 919,
+   "title": "台北火鍋料農藥超標及防腐劑違規事件",
+   "promptTokens": 1528,
+   "outputTokens": 912,
+   "promptPerSecond": 23,
+   "outputPerSecond": 7
+  },
+  {
+   "id": "us-fda-food-recalls-1slu641",
+   "seconds": 88,
+   "ok": true,
+   "title": "美國南亞食品公司召回乾製銀鯡魚，因未去內臟",
+   "promptTokens": 200,
+   "outputTokens": 716,
+   "promptPerSecond": 24,
+   "outputPerSecond": 9
+  },
+  {
+   "id": "food-safety-news-7ob195",
+   "seconds": 67,
+   "ok": true,
+   "title": "FDA列舉四家進口商對果汁零食進行安全驗證",
+   "promptTokens": 148,
+   "outputTokens": 553,
+   "promptPerSecond": 22,
+   "outputPerSecond": 9.2
+  },
+  {
+   "id": "food-safety-news-1uq3jyg",
+   "seconds": 86,
+   "ok": true,
+   "title": "冰箱內剩飯存放超四天引發食物中毒風險",
+   "promptTokens": 248,
+   "outputTokens": 663,
+   "promptPerSecond": 25,
+   "outputPerSecond": 8.8
+  },
+  {
+   "id": "us-fda-food-recalls-12541n2",
+   "seconds": 148,
+   "ok": true,
+   "title": "美國芭蕾舞農場番茄醬與梨蘋果醬因肉毒桿菌風險召回",
+   "promptTokens": 814,
+   "outputTokens": 867,
    "promptPerSecond": 23,
    "outputPerSecond": 7.7
+  },
+  {
+   "id": "us-fda-food-recalls-9cq3v0",
+   "seconds": 106,
+   "ok": true,
+   "title": "Cub Foods 巧克力羊角麵包未標示榛子成分致過敏警報",
+   "promptTokens": 422,
+   "outputTokens": 734,
+   "promptPerSecond": 23,
+   "outputPerSecond": 8.5
   }
  ]
 }
