@@ -1,72 +1,92 @@
 {
- "runAt": "2026-12-29T02:56:23.327Z",
+ "runAt": "2026-12-29T04:47:15.939Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 6,
+ "pendingBefore": 8,
  "pendingAfter": 0,
- "written": 6,
+ "written": 8,
  "failed": 0,
- "minutes": 11.5,
- "averageSeconds": 115,
+ "minutes": 25.6,
+ "averageSeconds": 192,
  "items": [
   {
+   "id": "udn-news-1vn0fsu",
+   "seconds": 203,
+   "ok": true,
+   "title": "日光生活矽膠冰盒標示不全遭罰3.9萬 台灣",
+   "promptTokens": 910,
+   "outputTokens": 1084,
+   "promptPerSecond": 80,
+   "outputPerSecond": 5.7
+  },
+  {
+   "id": "food-safety-news-ybhwqs",
+   "seconds": 157,
+   "ok": true,
+   "title": "美國梨蘋果醬與番茄醬因肉毒桿菌風險被召回",
+   "promptTokens": 525,
+   "outputTokens": 895,
+   "promptPerSecond": 74,
+   "outputPerSecond": 6
+  },
+  {
+   "id": "ebc-news-gitnjt",
+   "seconds": 204,
+   "ok": true,
+   "title": "越南榴槤、青花菜及秘魯藍莓農藥超標遭邊境攔截",
+   "promptTokens": 1041,
+   "outputTokens": 990,
+   "promptPerSecond": 71,
+   "outputPerSecond": 5.2
+  },
+  {
+   "id": "tvbs-news-ntpivz",
+   "seconds": 230,
+   "ok": true,
+   "title": "法國杯蓋溶出物超標60公斤遭退運 台中慕溏代理商涉違規",
+   "promptTokens": 1421,
+   "outputTokens": 1002,
+   "promptPerSecond": 68,
+   "outputPerSecond": 4.8
+  },
+  {
+   "id": "udn-news-1ol668w",
+   "seconds": 211,
+   "ok": true,
+   "title": "秘魯藍莓農藥超標遭攔截 台灣對日草莓實施監視查驗",
+   "promptTokens": 1060,
+   "outputTokens": 985,
+   "promptPerSecond": 66,
+   "outputPerSecond": 5.1
+  },
+  {
    "id": "taipei-health-food-safety-1f57wvp",
-   "seconds": 196,
+   "seconds": 234,
    "ok": true,
-   "title": "台北火鍋料農藥超標及防腐劑違規事件",
-   "promptTokens": 1528,
-   "outputTokens": 912,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7
-  },
-  {
-   "id": "us-fda-food-recalls-1slu641",
-   "seconds": 88,
-   "ok": true,
-   "title": "美國南亞食品公司召回乾製銀鯡魚，因未去內臟",
-   "promptTokens": 200,
-   "outputTokens": 716,
-   "promptPerSecond": 24,
-   "outputPerSecond": 9
-  },
-  {
-   "id": "food-safety-news-7ob195",
-   "seconds": 67,
-   "ok": true,
-   "title": "FDA列舉四家進口商對果汁零食進行安全驗證",
-   "promptTokens": 148,
-   "outputTokens": 553,
-   "promptPerSecond": 22,
-   "outputPerSecond": 9.2
-  },
-  {
-   "id": "food-safety-news-1uq3jyg",
-   "seconds": 86,
-   "ok": true,
-   "title": "冰箱內剩飯存放超四天引發食物中毒風險",
-   "promptTokens": 248,
-   "outputTokens": 663,
-   "promptPerSecond": 25,
-   "outputPerSecond": 8.8
+   "title": "台北火鍋料農藥殘留與黃麴毒素超標事件",
+   "promptTokens": 1653,
+   "outputTokens": 959,
+   "promptPerSecond": 65,
+   "outputPerSecond": 4.6
   },
   {
    "id": "us-fda-food-recalls-12541n2",
-   "seconds": 148,
+   "seconds": 104,
    "ok": true,
-   "title": "美國芭蕾舞農場番茄醬與梨蘋果醬因肉毒桿菌風險召回",
-   "promptTokens": 814,
-   "outputTokens": 867,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.7
+   "title": "美國Ballarina Farm番茄醬與蘋果梨醬因可能含肉毒桿菌召回",
+   "promptTokens": 273,
+   "outputTokens": 667,
+   "promptPerSecond": 75,
+   "outputPerSecond": 6.7
   },
   {
-   "id": "us-fda-food-recalls-9cq3v0",
-   "seconds": 106,
+   "id": "international-food-news-zh-1baygiy",
+   "seconds": 195,
    "ok": true,
-   "title": "Cub Foods 巧克力羊角麵包未標示榛子成分致過敏警報",
-   "promptTokens": 422,
-   "outputTokens": 734,
-   "promptPerSecond": 23,
-   "outputPerSecond": 8.5
+   "title": "秘魯藍莓農藥超標4倍、法國杯蓋溶出不合格，雙批產品遭退運銷毀",
+   "promptTokens": 1167,
+   "outputTokens": 907,
+   "promptPerSecond": 69,
+   "outputPerSecond": 5.1
   }
  ]
 }
