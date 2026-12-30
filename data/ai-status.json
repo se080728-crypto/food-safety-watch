@@ -1,32 +1,22 @@
 {
- "runAt": "2026-12-30T12:24:03.349Z",
+ "runAt": "2026-12-30T14:24:19.829Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 2,
+ "pendingBefore": 1,
  "pendingAfter": 0,
- "written": 2,
+ "written": 1,
  "failed": 0,
- "minutes": 2.4,
- "averageSeconds": 73,
+ "minutes": 2.5,
+ "averageSeconds": 148,
  "items": [
   {
-   "id": "tvbs-news-92zuy3",
-   "seconds": 82,
+   "id": "us-fda-food-recalls-12541n2",
+   "seconds": 148,
    "ok": true,
-   "title": "焙蒂絲可麗露烤盤蒸發殘渣超標8倍，台灣食藥署查出違規",
-   "promptTokens": 747,
-   "outputTokens": 892,
-   "promptPerSecond": 77,
-   "outputPerSecond": 12.3
-  },
-  {
-   "id": "us-fda-food-recalls-9cq3v0",
-   "seconds": 64,
-   "ok": true,
-   "title": "Cub Foods 巧克力羊角麵包未標示榛子成分致過敏警報",
-   "promptTokens": 438,
-   "outputTokens": 713,
-   "promptPerSecond": 72,
-   "outputPerSecond": 12.4
+   "title": "芭蕾舞農場番茄醬與梨蘋果醬因肉毒桿菌風險遭召回",
+   "promptTokens": 1085,
+   "outputTokens": 767,
+   "promptPerSecond": 74,
+   "outputPerSecond": 5.7
   }
  ]
 }
