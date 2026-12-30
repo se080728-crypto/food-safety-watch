@@ -1,32 +1,42 @@
 {
- "runAt": "2026-12-30T10:26:19.483Z",
+ "runAt": "2026-12-30T11:58:05.090Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 2,
- "pendingAfter": 1,
- "written": 1,
- "failed": 1,
- "minutes": 4.7,
- "averageSeconds": 144,
+ "pendingBefore": 3,
+ "pendingAfter": 0,
+ "written": 3,
+ "failed": 0,
+ "minutes": 2.8,
+ "averageSeconds": 56,
  "items": [
   {
    "id": "udn-news-tus45l",
-   "seconds": 139,
-   "ok": false,
-   "error": "answer did not pass checks: sections.3.body Too small: expected string to have >=10 characters",
+   "seconds": 67,
+   "ok": true,
+   "title": "德國研究提出納米塑膠污染檢測新方法",
    "promptTokens": 825,
-   "outputTokens": 787,
-   "promptPerSecond": 84,
-   "outputPerSecond": 6.1
+   "outputTokens": 684,
+   "promptPerSecond": 75,
+   "outputPerSecond": 12.3
+  },
+  {
+   "id": "food-safety-news-127sujr",
+   "seconds": 48,
+   "ok": true,
+   "title": "巧克力羊角麵包未標示含堅果，美國Cub Foods召回",
+   "promptTokens": 177,
+   "outputTokens": 582,
+   "promptPerSecond": 72,
+   "outputPerSecond": 12.9
   },
   {
    "id": "us-fda-food-recalls-9cq3v0",
-   "seconds": 144,
+   "seconds": 54,
    "ok": true,
-   "title": "Cub Foods 巧克力羊角麵包未標示榛果成分致過敏警報",
-   "promptTokens": 438,
-   "outputTokens": 863,
-   "promptPerSecond": 80,
-   "outputPerSecond": 6.3
+   "title": "Cub Foods 二包巧克力榛子奶油麵包標示錯誤致召回",
+   "promptTokens": 253,
+   "outputTokens": 641,
+   "promptPerSecond": 72,
+   "outputPerSecond": 12.8
   }
  ]
 }
