@@ -1,42 +1,32 @@
 {
- "runAt": "2026-12-30T11:58:05.090Z",
+ "runAt": "2026-12-30T12:24:03.349Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 3,
+ "pendingBefore": 2,
  "pendingAfter": 0,
- "written": 3,
+ "written": 2,
  "failed": 0,
- "minutes": 2.8,
- "averageSeconds": 56,
+ "minutes": 2.4,
+ "averageSeconds": 73,
  "items": [
   {
-   "id": "udn-news-tus45l",
-   "seconds": 67,
+   "id": "tvbs-news-92zuy3",
+   "seconds": 82,
    "ok": true,
-   "title": "德國研究提出納米塑膠污染檢測新方法",
-   "promptTokens": 825,
-   "outputTokens": 684,
-   "promptPerSecond": 75,
+   "title": "焙蒂絲可麗露烤盤蒸發殘渣超標8倍，台灣食藥署查出違規",
+   "promptTokens": 747,
+   "outputTokens": 892,
+   "promptPerSecond": 77,
    "outputPerSecond": 12.3
   },
   {
-   "id": "food-safety-news-127sujr",
-   "seconds": 48,
-   "ok": true,
-   "title": "巧克力羊角麵包未標示含堅果，美國Cub Foods召回",
-   "promptTokens": 177,
-   "outputTokens": 582,
-   "promptPerSecond": 72,
-   "outputPerSecond": 12.9
-  },
-  {
    "id": "us-fda-food-recalls-9cq3v0",
-   "seconds": 54,
+   "seconds": 64,
    "ok": true,
-   "title": "Cub Foods 二包巧克力榛子奶油麵包標示錯誤致召回",
-   "promptTokens": 253,
-   "outputTokens": 641,
+   "title": "Cub Foods 巧克力羊角麵包未標示榛子成分致過敏警報",
+   "promptTokens": 438,
+   "outputTokens": 713,
    "promptPerSecond": 72,
-   "outputPerSecond": 12.8
+   "outputPerSecond": 12.4
   }
  ]
 }
