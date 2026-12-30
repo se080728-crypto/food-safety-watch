@@ -1,62 +1,22 @@
 {
- "runAt": "2026-12-30T18:30:15.000Z",
+ "runAt": "2026-12-30T19:37:23.355Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 5,
+ "pendingBefore": 1,
  "pendingAfter": 0,
- "written": 5,
+ "written": 1,
  "failed": 0,
- "minutes": 9.1,
- "averageSeconds": 109,
+ "minutes": 1.6,
+ "averageSeconds": 98,
  "items": [
   {
-   "id": "ebc-news-1mhqbnf",
-   "seconds": 201,
+   "id": "uk-fsa-alerts-14qqtjg",
+   "seconds": 98,
    "ok": true,
-   "title": "可麗露烤盤與筷子蒸發殘渣超標，台灣食藥署查出3件違規產品",
-   "promptTokens": 1719,
-   "outputTokens": 1157,
-   "promptPerSecond": 37,
-   "outputPerSecond": 7.5
-  },
-  {
-   "id": "international-food-news-zh-1a9bezt",
-   "seconds": 115,
-   "ok": true,
-   "title": "歐洲魚子醬逾四成違規 仿冒品涉非法盜獵",
-   "promptTokens": 558,
-   "outputTokens": 886,
-   "promptPerSecond": 38,
-   "outputPerSecond": 8.8
-  },
-  {
-   "id": "us-fda-food-recalls-vv6kuf",
-   "seconds": 75,
-   "ok": true,
-   "title": "美國Original Sandwich King蛋類產品未標示過敏原回收",
-   "promptTokens": 191,
-   "outputTokens": 680,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.8
-  },
-  {
-   "id": "food-safety-news-127sujr",
-   "seconds": 75,
-   "ok": true,
-   "title": "巧克力羊角麵包未標示含榛子，美國Cub Foods召回",
-   "promptTokens": 177,
-   "outputTokens": 690,
-   "promptPerSecond": 40,
-   "outputPerSecond": 9.8
-  },
-  {
-   "id": "us-fda-food-recalls-9cq3v0",
-   "seconds": 78,
-   "ok": true,
-   "title": "Cub Foods 二包巧克力榛子酥包標示錯誤致召回",
-   "promptTokens": 236,
-   "outputTokens": 692,
-   "promptPerSecond": 38,
-   "outputPerSecond": 9.6
+   "title": "La Chocolatrice 工廠產品因未標示過敏原遭回收（英國）",
+   "promptTokens": 408,
+   "outputTokens": 687,
+   "promptPerSecond": 25,
+   "outputPerSecond": 8.5
   }
  ]
 }
