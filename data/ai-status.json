@@ -1,22 +1,22 @@
 {
- "runAt": "2026-12-30T02:23:08.864Z",
+ "runAt": "2026-12-30T04:23:16.586Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
  "pendingBefore": 1,
  "pendingAfter": 0,
  "written": 1,
  "failed": 0,
- "minutes": 1.8,
- "averageSeconds": 105,
+ "minutes": 2,
+ "averageSeconds": 121,
  "items": [
   {
-   "id": "us-fda-food-recalls-9cq3v0",
-   "seconds": 105,
+   "id": "food-safety-news-1ui3m20",
+   "seconds": 121,
    "ok": true,
-   "title": "Cub Foods 巧克力羊角麵包未標示榛子成分致過敏警報",
-   "promptTokens": 709,
-   "outputTokens": 635,
-   "promptPerSecond": 25,
-   "outputPerSecond": 8.3
+   "title": "Hy-Vee 奶酪醬未標示蛋類過敏原宣布回收",
+   "promptTokens": 483,
+   "outputTokens": 777,
+   "promptPerSecond": 85,
+   "outputPerSecond": 6.7
   }
  ]
 }
