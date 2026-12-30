@@ -1,32 +1,42 @@
 {
- "runAt": "2026-12-29T20:24:16.675Z",
+ "runAt": "2026-12-30T00:26:08.738Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 2,
+ "pendingBefore": 3,
  "pendingAfter": 0,
- "written": 2,
+ "written": 3,
  "failed": 0,
- "minutes": 2.9,
- "averageSeconds": 87,
+ "minutes": 4.7,
+ "averageSeconds": 94,
  "items": [
   {
-   "id": "international-food-news-zh-1vpbpms",
-   "seconds": 93,
+   "id": "us-fda-food-recalls-11kclie",
+   "seconds": 114,
    "ok": true,
-   "title": "美國雅培召回Ensure及Glucerna治療營養品",
-   "promptTokens": 594,
-   "outputTokens": 772,
-   "promptPerSecond": 41,
-   "outputPerSecond": 9.8
+   "title": "墨西哥Novacab蛋糕因李斯特菌污染擴大召回，美國亞利桑那與加利福尼亞銷售",
+   "promptTokens": 549,
+   "outputTokens": 778,
+   "promptPerSecond": 25,
+   "outputPerSecond": 8.5
+  },
+  {
+   "id": "food-safety-news-127sujr",
+   "seconds": 81,
+   "ok": true,
+   "title": "巧克力羊角麵包未標示含堅果，美國Cub Foods召回",
+   "promptTokens": 177,
+   "outputTokens": 649,
+   "promptPerSecond": 25,
+   "outputPerSecond": 8.9
   },
   {
    "id": "us-fda-food-recalls-9cq3v0",
-   "seconds": 81,
+   "seconds": 86,
    "ok": true,
-   "title": "Cub Foods 三間門店銷售兩片巧克力羊角麵包未標示榛子成分",
-   "promptTokens": 437,
-   "outputTokens": 675,
-   "promptPerSecond": 39,
-   "outputPerSecond": 9.7
+   "title": "Cub Foods 二包巧克力榛子酥包標示錯誤致召回",
+   "promptTokens": 253,
+   "outputTokens": 639,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.5
   }
  ]
 }
