@@ -1,27 +1,30 @@
 {
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "generatedAt": "2026-12-30T00:26:08.738Z",
+ "generatedAt": "2026-12-30T02:23:08.863Z",
  "sourceUrls": [
-  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants"
+  "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants",
+  "https://www.foodsafetynews.com/2026/12/chocolate-filled-croissants-recalled-after-consumer-complaint-of-allergic-reaction-to-nuts/"
  ],
- "title": "Cub Foods 二包巧克力榛子酥包標示錯誤致召回",
- "summary": "Cub Foods 因產品未標示榛子成分，導致樹 nut 飲食者有過敏風險，宣布回收特定期間銷售的產品。",
+ "title": "Cub Foods 巧克力羊角麵包未標示榛子成分致過敏警報",
+ "summary": "Cub Foods 因產品未標示榛子成分，導致過敏風險，於2026年12月發出警報，涉事產品為特定期間內售出的兩片夾心巧克力羊角麵包。",
  "sections": [
   {
    "heading": "事件經過",
-   "body": "Cub Foods 在2026年12月發現，部分銷售於三間門店的兩包裝巧克力榛子酥包，產品標籤未明確標示為「兩包裝巧克力榛子填充酥包」，也未列出榛子作為原料。此問題可能導致對榛子或樹 nut 过敏者食用後引發嚴重甚至危及生命的過敏反應。公司已確認此問題僅涉及有限數量的產品，並主動發出安全警告。"
+   "body": "Cub Foods 在收到消費者過敏反應投訴後，發現其銷售的兩片夾心巧克力羊角麵包產品標籤未明確標示含有榛子成分，也未標示為「榛仁填充」。此問題導致對榛子或樹坚果過敏者食用後可能引發嚴重甚至危及生命的過敏反應。公司於2026年12月22日公開發佈警報，提醒相關消費者停止食用並棄置該產品。"
   },
   {
    "heading": "產品範圍與官方處置",
-   "body": "召回範圍為2026年12月11日至18日期間，於三間Cub Foods門店銷售的兩包裝巧克力榛子填充酥包。該產品未正確標示榛子成分，違反食品標示規範，對過敏者構成風險。FDA已公告此召回事件，並建議相關消費者若家中有人對樹 nut 過敏，應立即停止食用並丟棄該產品。"
+   "body": "問題產品為2026年12月11日至18日期間，在美國三間Cub Foods門店銷售的兩片夾心巧克力榛仁羊角麵包，標籤未正確標示其為「巧克力榛仁填充羊角麵包」，且未列出榛子為成分。消費者若或家人有榛子或樹坚果過敏史，應立即停止食用並丟棄該產品。美國食藥署（FDA）已公告此事件，並建議相關人員加強標示檢查。"
   },
   {
    "heading": "對企業供餐的影響",
-   "body": "此事件提醒企業供餐單位需嚴謹審核供應商產品標示，特別是對過敏原的揭露是否完整。若公司員工或用餐者有過敏史，應加強食材資訊查核，並建立過敏原標示確認機制，避免類似風險發生於職場餐飲或員工食堂。"
+   "body": "此事件可能影響企業採購部門對供應商產品標示的審核標準，尤其在過敏原成分透明度方面。職安與員工餐廳需重新檢視供應品的標示完整性，並建立更嚴格的過敏原追蹤機制，避免類似風險發生於內部供餐中。"
   }
  ],
  "facts": {
-  "products": [],
+  "products": [
+   "兩片夾心巧克力羊角麵包"
+  ],
   "brands": [
    "Cub Foods"
   ],
@@ -34,17 +37,12 @@
   {
    "audience": "採購",
    "title": "比對供應商產品標示",
-   "detail": "請確認所有外購糕點類產品是否明確標示所有過敏原，特別是榛子、樹 nut 等常見過敏成分。"
+   "detail": "請比對所有進口或本地供應的烘焙產品，確認是否明確標示所有過敏原成分，特別是樹坚果類如榛子。"
   },
   {
    "audience": "職安／員工",
-   "title": "查核過敏原風險",
-   "detail": "請詢問供應商是否提供完整成分清單，並確認是否有類似未標示過敏原的產品。"
-  },
-  {
-   "audience": "餐廳／團膳",
-   "title": "建立標示審核流程",
-   "detail": "請在供餐前核對產品標示，確保所有過敏原皆被清楚標示，並建立內部稽核機制。"
+   "title": "檢視現有供餐產品",
+   "detail": "請立即檢查員工餐廳供應的麵包類產品，確認是否含有未標示的過敏原，並與供應商確認成分表與標示完整性。"
   }
  ]
 }
