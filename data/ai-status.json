@@ -1,52 +1,62 @@
 {
- "runAt": "2026-12-30T16:29:24.769Z",
+ "runAt": "2026-12-30T18:30:15.000Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 4,
+ "pendingBefore": 5,
  "pendingAfter": 0,
- "written": 4,
+ "written": 5,
  "failed": 0,
- "minutes": 8.2,
- "averageSeconds": 123,
+ "minutes": 9.1,
+ "averageSeconds": 109,
  "items": [
   {
    "id": "ebc-news-1mhqbnf",
-   "seconds": 225,
+   "seconds": 201,
    "ok": true,
    "title": "可麗露烤盤與筷子蒸發殘渣超標，台灣食藥署查出3件違規產品",
-   "promptTokens": 2028,
-   "outputTokens": 1174,
-   "promptPerSecond": 36,
-   "outputPerSecond": 7
+   "promptTokens": 1719,
+   "outputTokens": 1157,
+   "promptPerSecond": 37,
+   "outputPerSecond": 7.5
   },
   {
-   "id": "food-safety-news-ybhwqs",
-   "seconds": 121,
+   "id": "international-food-news-zh-1a9bezt",
+   "seconds": 115,
    "ok": true,
-   "title": "美國梨蘋果醬與番茄醬因肉毒桿菌風險被召回",
-   "promptTokens": 525,
-   "outputTokens": 923,
+   "title": "歐洲魚子醬逾四成違規 仿冒品涉非法盜獵",
+   "promptTokens": 558,
+   "outputTokens": 886,
    "promptPerSecond": 38,
-   "outputPerSecond": 8.6
+   "outputPerSecond": 8.8
   },
   {
-   "id": "canada-cfia-recalls-1u64uaf",
-   "seconds": 69,
+   "id": "us-fda-food-recalls-vv6kuf",
+   "seconds": 75,
    "ok": true,
-   "title": "加拿大召回La Squick Squick比通醬，未標示大豆過敏原",
-   "promptTokens": 90,
-   "outputTokens": 651,
-   "promptPerSecond": 35,
-   "outputPerSecond": 9.9
-  },
-  {
-   "id": "us-fda-food-recalls-12541n2",
-   "seconds": 76,
-   "ok": true,
-   "title": "美國Ballarina Farm番茄醬與蘋果梨醬因可能含肉毒桿菌召回",
-   "promptTokens": 273,
-   "outputTokens": 650,
+   "title": "美國Original Sandwich King蛋類產品未標示過敏原回收",
+   "promptTokens": 191,
+   "outputTokens": 680,
    "promptPerSecond": 39,
-   "outputPerSecond": 9.4
+   "outputPerSecond": 9.8
+  },
+  {
+   "id": "food-safety-news-127sujr",
+   "seconds": 75,
+   "ok": true,
+   "title": "巧克力羊角麵包未標示含榛子，美國Cub Foods召回",
+   "promptTokens": 177,
+   "outputTokens": 690,
+   "promptPerSecond": 40,
+   "outputPerSecond": 9.8
+  },
+  {
+   "id": "us-fda-food-recalls-9cq3v0",
+   "seconds": 78,
+   "ok": true,
+   "title": "Cub Foods 二包巧克力榛子酥包標示錯誤致召回",
+   "promptTokens": 236,
+   "outputTokens": 692,
+   "promptPerSecond": 38,
+   "outputPerSecond": 9.6
   }
  ]
 }
