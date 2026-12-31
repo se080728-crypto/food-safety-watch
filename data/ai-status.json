@@ -1,32 +1,22 @@
 {
- "runAt": "2026-12-31T08:24:17.354Z",
+ "runAt": "2026-12-31T09:30:14.602Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 2,
+ "pendingBefore": 1,
  "pendingAfter": 0,
- "written": 2,
+ "written": 1,
  "failed": 0,
- "minutes": 3.2,
- "averageSeconds": 95,
+ "minutes": 1.1,
+ "averageSeconds": 64,
  "items": [
   {
-   "id": "us-fda-food-recalls-1slu641",
-   "seconds": 66,
+   "id": "tvbs-news-1ih3gc0",
+   "seconds": 64,
    "ok": true,
-   "title": "南亞食品公司召回未去內臟乾銀鯧魚產品",
-   "promptTokens": 743,
-   "outputTokens": 685,
-   "promptPerSecond": 74,
-   "outputPerSecond": 12.2
-  },
-  {
-   "id": "international-food-news-zh-1qklh8t",
-   "seconds": 123,
-   "ok": true,
-   "title": "加拿大召回多款烤肉香料與熱可可 未標示小麥大豆過敏原",
-   "promptTokens": 1344,
-   "outputTokens": 1048,
-   "promptPerSecond": 67,
-   "outputPerSecond": 10.3
+   "title": "新北抽驗茶包1款標示違規",
+   "promptTokens": 635,
+   "outputTokens": 652,
+   "promptPerSecond": 73,
+   "outputPerSecond": 11.8
   }
  ]
 }
