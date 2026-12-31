@@ -1,22 +1,22 @@
 {
- "runAt": "2026-12-31T09:30:14.602Z",
+ "runAt": "2026-12-31T10:23:54.670Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
  "pendingBefore": 1,
  "pendingAfter": 0,
  "written": 1,
  "failed": 0,
- "minutes": 1.1,
- "averageSeconds": 64,
+ "minutes": 2.6,
+ "averageSeconds": 156,
  "items": [
   {
-   "id": "tvbs-news-1ih3gc0",
-   "seconds": 64,
+   "id": "us-fda-food-recalls-12541n2",
+   "seconds": 156,
    "ok": true,
-   "title": "新北抽驗茶包1款標示違規",
-   "promptTokens": 635,
-   "outputTokens": 652,
-   "promptPerSecond": 73,
-   "outputPerSecond": 11.8
+   "title": "美國芭蕾舞農場番茄醬與梨蘋果醬因肉毒桿菌風險召回",
+   "promptTokens": 1085,
+   "outputTokens": 799,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.3
   }
  ]
 }
