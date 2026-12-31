@@ -1,32 +1,22 @@
 {
- "runAt": "2026-12-31T02:26:38.474Z",
+ "runAt": "2026-12-31T04:23:44.670Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 2,
+ "pendingBefore": 1,
  "pendingAfter": 0,
- "written": 2,
+ "written": 1,
  "failed": 0,
- "minutes": 5.4,
- "averageSeconds": 162,
+ "minutes": 2.4,
+ "averageSeconds": 146,
  "items": [
   {
-   "id": "us-fda-food-recalls-e23h6w",
-   "seconds": 112,
+   "id": "us-fda-food-recalls-12541n2",
+   "seconds": 146,
    "ok": true,
-   "title": "美國點瑞斯農場乳酪因李斯特菌污染召回",
-   "promptTokens": 505,
-   "outputTokens": 688,
-   "promptPerSecond": 76,
-   "outputPerSecond": 6.5
-  },
-  {
-   "id": "international-food-news-zh-jdw3u",
-   "seconds": 211,
-   "ok": true,
-   "title": "歐洲魚子醬逾四成違規 非法仿冒與標示缺失",
-   "promptTokens": 1143,
-   "outputTokens": 969,
-   "promptPerSecond": 61,
-   "outputPerSecond": 5.1
+   "title": "芭蕾舞農場番茄醬與梨蘋果醬因肉毒桿菌風險遭召回",
+   "promptTokens": 1085,
+   "outputTokens": 717,
+   "promptPerSecond": 71,
+   "outputPerSecond": 5.5
   }
  ]
 }
