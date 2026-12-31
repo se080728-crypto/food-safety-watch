@@ -1,52 +1,32 @@
 {
- "runAt": "2026-12-31T06:29:39.086Z",
+ "runAt": "2026-12-31T08:24:17.354Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 4,
+ "pendingBefore": 2,
  "pendingAfter": 0,
- "written": 4,
+ "written": 2,
  "failed": 0,
- "minutes": 8.3,
- "averageSeconds": 125,
+ "minutes": 3.2,
+ "averageSeconds": 95,
  "items": [
   {
-   "id": "food-safety-news-1llwmzu",
+   "id": "us-fda-food-recalls-1slu641",
+   "seconds": 66,
+   "ok": true,
+   "title": "南亞食品公司召回未去內臟乾銀鯧魚產品",
+   "promptTokens": 743,
+   "outputTokens": 685,
+   "promptPerSecond": 74,
+   "outputPerSecond": 12.2
+  },
+  {
+   "id": "international-food-news-zh-1qklh8t",
    "seconds": 123,
    "ok": true,
-   "title": "墨西哥Novacab蛋糕因李斯特菌風險擴大召回",
-   "promptTokens": 455,
-   "outputTokens": 759,
-   "promptPerSecond": 39,
-   "outputPerSecond": 6.8
-  },
-  {
-   "id": "food-safety-news-ybhwqs",
-   "seconds": 158,
-   "ok": true,
-   "title": "美國梨蘋果醬與番茄醬因肉毒桿菌風險被召回",
-   "promptTokens": 513,
-   "outputTokens": 889,
-   "promptPerSecond": 38,
-   "outputPerSecond": 6.2
-  },
-  {
-   "id": "food-safety-news-rdei6f",
-   "seconds": 115,
-   "ok": true,
-   "title": "土耳其輻照食品廠未達標準，歐盟拒批出口",
-   "promptTokens": 90,
-   "outputTokens": 798,
-   "promptPerSecond": 36,
-   "outputPerSecond": 7.1
-  },
-  {
-   "id": "us-fda-food-recalls-12541n2",
-   "seconds": 105,
-   "ok": true,
-   "title": "美國Ballarina Farm番茄醬與蘋果梨醬因可能含肉毒桿菌召回",
-   "promptTokens": 273,
-   "outputTokens": 670,
-   "promptPerSecond": 37,
-   "outputPerSecond": 6.8
+   "title": "加拿大召回多款烤肉香料與熱可可 未標示小麥大豆過敏原",
+   "promptTokens": 1344,
+   "outputTokens": 1048,
+   "promptPerSecond": 67,
+   "outputPerSecond": 10.3
   }
  ]
 }
