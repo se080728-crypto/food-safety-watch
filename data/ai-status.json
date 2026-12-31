@@ -1,72 +1,42 @@
 {
- "runAt": "2026-12-31T12:33:40.602Z",
+ "runAt": "2026-12-31T14:25:15.401Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 6,
+ "pendingBefore": 3,
  "pendingAfter": 0,
- "written": 6,
+ "written": 3,
  "failed": 0,
- "minutes": 12,
- "averageSeconds": 120,
+ "minutes": 4.1,
+ "averageSeconds": 82,
  "items": [
   {
-   "id": "food-safety-news-ybhwqs",
-   "seconds": 180,
+   "id": "hong-kong-cfs-food-alerts-w25gmc",
+   "seconds": 88,
    "ok": true,
-   "title": "美國梨蘋果醬與番茄醬因肉毒桿菌風險遭召回",
-   "promptTokens": 796,
-   "outputTokens": 1043,
-   "promptPerSecond": 86,
-   "outputPerSecond": 6.1
-  },
-  {
-   "id": "udn-news-i46vvk",
-   "seconds": 107,
-   "ok": true,
-   "title": "台灣餐廳廚餘處理費上漲引發違規疑慮",
-   "promptTokens": 374,
-   "outputTokens": 693,
-   "promptPerSecond": 81,
-   "outputPerSecond": 6.8
-  },
-  {
-   "id": "us-fda-food-recalls-1slu641",
-   "seconds": 105,
-   "ok": true,
-   "title": "美國南亞食品公司召回未去內臟乾銀鯧魚",
-   "promptTokens": 213,
-   "outputTokens": 714,
-   "promptPerSecond": 79,
-   "outputPerSecond": 7
-  },
-  {
-   "id": "food-safety-news-127sujr",
-   "seconds": 98,
-   "ok": true,
-   "title": "巧克力羊角麵包未標示含堅果，美國Cub Foods召回",
-   "promptTokens": 177,
-   "outputTokens": 673,
-   "promptPerSecond": 73,
-   "outputPerSecond": 7.1
+   "title": "香港乾螺片及糖椰絲檢出二氧化硫，標籤未標示添加劑名稱",
+   "promptTokens": 824,
+   "outputTokens": 882,
+   "promptPerSecond": 74,
+   "outputPerSecond": 11.8
   },
   {
    "id": "us-fda-food-recalls-12541n2",
-   "seconds": 124,
+   "seconds": 87,
    "ok": true,
-   "title": "美國Ballarina Farm番茄醬與蘋果梨醬因可能含肉毒桿菌宣布回收",
-   "promptTokens": 273,
-   "outputTokens": 796,
-   "promptPerSecond": 77,
-   "outputPerSecond": 6.6
+   "title": "美國芭蕾舞農場番茄醬與梨蘋果醬因肉毒桿菌風險召回",
+   "promptTokens": 814,
+   "outputTokens": 831,
+   "promptPerSecond": 70,
+   "outputPerSecond": 11
   },
   {
    "id": "us-fda-food-recalls-9cq3v0",
-   "seconds": 106,
+   "seconds": 71,
    "ok": true,
-   "title": "Cub Foods 二包巧克力榛子可麗餅標示錯誤致召回",
-   "promptTokens": 236,
-   "outputTokens": 694,
-   "promptPerSecond": 73,
-   "outputPerSecond": 6.7
+   "title": "Cub Foods 巧克力羊角麵包未標示榛子成分致過敏警報",
+   "promptTokens": 421,
+   "outputTokens": 755,
+   "promptPerSecond": 71,
+   "outputPerSecond": 11.7
   }
  ]
 }
