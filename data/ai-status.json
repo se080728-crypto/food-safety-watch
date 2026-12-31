@@ -1,72 +1,22 @@
 {
- "runAt": "2026-12-31T18:02:18.581Z",
+ "runAt": "2026-12-31T18:23:33.208Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 6,
+ "pendingBefore": 1,
  "pendingAfter": 0,
- "written": 6,
+ "written": 1,
  "failed": 0,
- "minutes": 6.4,
- "averageSeconds": 65,
+ "minutes": 2.4,
+ "averageSeconds": 146,
  "items": [
   {
-   "id": "food-safety-news-ybhwqs",
-   "seconds": 98,
+   "id": "udn-news-z10prs",
+   "seconds": 146,
    "ok": true,
-   "title": "美國梨蘋果醬與番茄醬因肉毒桿菌風險被召回",
-   "promptTokens": 796,
-   "outputTokens": 979,
-   "promptPerSecond": 70,
-   "outputPerSecond": 11.3
-  },
-  {
-   "id": "uk-fsa-alerts-1x5x2be",
-   "seconds": 49,
-   "ok": true,
-   "title": "英國宣布回收 Luis Penalva 食品產品，疑受污染",
-   "promptTokens": 127,
-   "outputTokens": 603,
-   "promptPerSecond": 70,
-   "outputPerSecond": 12.9
-  },
-  {
-   "id": "us-fda-food-recalls-1slu641",
-   "seconds": 69,
-   "ok": true,
-   "title": "南亞食品公司召回未去內臟乾銀鯧魚產品",
-   "promptTokens": 472,
-   "outputTokens": 717,
-   "promptPerSecond": 70,
-   "outputPerSecond": 11.6
-  },
-  {
-   "id": "food-safety-news-127sujr",
-   "seconds": 54,
-   "ok": true,
-   "title": "巧克力羊角麵包未標示含堅果，美國Cub Foods召回",
-   "promptTokens": 177,
-   "outputTokens": 651,
-   "promptPerSecond": 66,
-   "outputPerSecond": 12.7
-  },
-  {
-   "id": "us-fda-food-recalls-12541n2",
-   "seconds": 57,
-   "ok": true,
-   "title": "美國Ballarina Farm番茄醬與蘋果梨醬因可能含肉毒桿菌召回",
-   "promptTokens": 273,
-   "outputTokens": 671,
-   "promptPerSecond": 71,
-   "outputPerSecond": 12.6
-  },
-  {
-   "id": "us-fda-food-recalls-9cq3v0",
-   "seconds": 60,
-   "ok": true,
-   "title": "Cub Foods 二包巧克力榛子酥包標示錯誤致召回",
-   "promptTokens": 236,
-   "outputTokens": 712,
-   "promptPerSecond": 72,
-   "outputPerSecond": 12.7
+   "title": "嬰幼兒食品強制標示適用年齡範圍 明年上路",
+   "promptTokens": 822,
+   "outputTokens": 853,
+   "promptPerSecond": 24,
+   "outputPerSecond": 7.6
   }
  ]
 }
