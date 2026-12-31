@@ -1,22 +1,32 @@
 {
- "runAt": "2026-12-31T18:23:33.208Z",
+ "runAt": "2026-12-31T20:23:30.818Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 1,
+ "pendingBefore": 2,
  "pendingAfter": 0,
- "written": 1,
+ "written": 2,
  "failed": 0,
  "minutes": 2.4,
- "averageSeconds": 146,
+ "averageSeconds": 71,
  "items": [
   {
-   "id": "udn-news-z10prs",
-   "seconds": 146,
+   "id": "canada-cfia-recalls-zgrttd",
+   "seconds": 61,
    "ok": true,
-   "title": "嬰幼兒食品強制標示適用年齡範圍 明年上路",
-   "promptTokens": 822,
-   "outputTokens": 853,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.6
+   "title": "加拿大召回含未標示花生的中餐食品",
+   "promptTokens": 361,
+   "outputTokens": 546,
+   "promptPerSecond": 42,
+   "outputPerSecond": 10.5
+  },
+  {
+   "id": "us-fda-food-recalls-1slu641",
+   "seconds": 80,
+   "ok": true,
+   "title": "美國南亞食品公司召回未去內臟乾銀鯧魚",
+   "promptTokens": 213,
+   "outputTokens": 741,
+   "promptPerSecond": 38,
+   "outputPerSecond": 9.9
   }
  ]
 }
