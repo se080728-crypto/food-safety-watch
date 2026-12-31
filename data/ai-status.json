@@ -1,22 +1,32 @@
 {
- "runAt": "2026-12-31T00:23:27.054Z",
+ "runAt": "2026-12-31T02:26:38.474Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 1,
+ "pendingBefore": 2,
  "pendingAfter": 0,
- "written": 1,
+ "written": 2,
  "failed": 0,
- "minutes": 2.1,
- "averageSeconds": 127,
+ "minutes": 5.4,
+ "averageSeconds": 162,
  "items": [
   {
-   "id": "setn-news-aaa13f",
-   "seconds": 127,
+   "id": "us-fda-food-recalls-e23h6w",
+   "seconds": 112,
    "ok": true,
-   "title": "朱銘美術館《來吃奶》雕塑標示含「陰毛」引議論",
-   "promptTokens": 875,
-   "outputTokens": 758,
-   "promptPerSecond": 23,
-   "outputPerSecond": 8.5
+   "title": "美國點瑞斯農場乳酪因李斯特菌污染召回",
+   "promptTokens": 505,
+   "outputTokens": 688,
+   "promptPerSecond": 76,
+   "outputPerSecond": 6.5
+  },
+  {
+   "id": "international-food-news-zh-jdw3u",
+   "seconds": 211,
+   "ok": true,
+   "title": "歐洲魚子醬逾四成違規 非法仿冒與標示缺失",
+   "promptTokens": 1143,
+   "outputTokens": 969,
+   "promptPerSecond": 61,
+   "outputPerSecond": 5.1
   }
  ]
 }
