@@ -1,72 +1,42 @@
 {
- "runAt": "2027-01-01T16:32:52.582Z",
+ "runAt": "2027-01-01T18:28:33.666Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 6,
+ "pendingBefore": 3,
  "pendingAfter": 0,
- "written": 6,
+ "written": 3,
  "failed": 0,
- "minutes": 11.7,
- "averageSeconds": 117,
+ "minutes": 7.3,
+ "averageSeconds": 147,
  "items": [
   {
-   "id": "yahoo-taiwan-news-45i0wo",
-   "seconds": 129,
+   "id": "international-food-news-zh-rdrggf",
+   "seconds": 137,
    "ok": true,
-   "title": "台北校園午餐曝鼠糞污染 新北食品供餐遭家長抗議",
-   "promptTokens": 638,
-   "outputTokens": 765,
-   "promptPerSecond": 40,
-   "outputPerSecond": 6.8
-  },
-  {
-   "id": "food-safety-news-h3rtf3",
-   "seconds": 86,
-   "ok": true,
-   "title": "荷蘭大腸桿菌疫情致26人患病",
-   "promptTokens": 159,
-   "outputTokens": 610,
-   "promptPerSecond": 37,
-   "outputPerSecond": 7.5
-  },
-  {
-   "id": "food-safety-news-p2glw9",
-   "seconds": 92,
-   "ok": true,
-   "title": "立陶宛發現雞肉被偽裝為肉腸 食品局調查",
-   "promptTokens": 118,
-   "outputTokens": 661,
-   "promptPerSecond": 38,
-   "outputPerSecond": 7.4
-  },
-  {
-   "id": "yahoo-taiwan-news-1hmse18",
-   "seconds": 132,
-   "ok": true,
-   "title": "台北內湖燒臘店生肉暴露路邊遭鳥啄食 食安引議",
-   "promptTokens": 711,
-   "outputTokens": 696,
-   "promptPerSecond": 37,
-   "outputPerSecond": 6.2
-  },
-  {
-   "id": "us-fda-food-recalls-12541n2",
-   "seconds": 145,
-   "ok": true,
-   "title": "美國芭蕾舞農場番茄醬與梨蘋果醬因肉毒桿菌風險召回",
-   "promptTokens": 814,
-   "outputTokens": 741,
-   "promptPerSecond": 37,
-   "outputPerSecond": 6
-  },
-  {
-   "id": "us-fda-food-recalls-9cq3v0",
-   "seconds": 118,
-   "ok": true,
-   "title": "Cub Foods 巧克力羊角麵包未標示榛果成分致過敏警報",
-   "promptTokens": 422,
-   "outputTokens": 713,
+   "title": "美FDA查加州Point Reyes布里奶酪李斯特菌污染",
+   "promptTokens": 561,
+   "outputTokens": 811,
    "promptPerSecond": 39,
-   "outputPerSecond": 6.7
+   "outputPerSecond": 6.6
+  },
+  {
+   "id": "yahoo-taiwan-news-45i0wo",
+   "seconds": 195,
+   "ok": true,
+   "title": "台北校園午餐鼠糞污染與內湖燒臘店生肉暴露引食安疑慮",
+   "promptTokens": 859,
+   "outputTokens": 952,
+   "promptPerSecond": 37,
+   "outputPerSecond": 5.6
+  },
+  {
+   "id": "msn-taiwan-news-ndykfl",
+   "seconds": 108,
+   "ok": true,
+   "title": "內湖燒臘店生肉遭鳥啄食 食安保存方式引議",
+   "promptTokens": 219,
+   "outputTokens": 703,
+   "promptPerSecond": 38,
+   "outputPerSecond": 6.9
   }
  ]
 }
