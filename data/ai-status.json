@@ -1,52 +1,42 @@
 {
- "runAt": "2027-01-01T22:29:13.061Z",
+ "runAt": "2027-01-01T23:46:03.699Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 4,
+ "pendingBefore": 3,
  "pendingAfter": 0,
- "written": 4,
+ "written": 3,
  "failed": 0,
- "minutes": 8.2,
- "averageSeconds": 123,
+ "minutes": 4,
+ "averageSeconds": 80,
  "items": [
   {
+   "id": "international-food-news-zh-a5l4js",
+   "seconds": 114,
+   "ok": true,
+   "title": "美國好市多召回Kirkland冷凍牛肉丸疑混入異物",
+   "promptTokens": 709,
+   "outputTokens": 847,
+   "promptPerSecond": 40,
+   "outputPerSecond": 8.8
+  },
+  {
    "id": "canada-cfia-recalls-zgrttd",
-   "seconds": 83,
+   "seconds": 56,
    "ok": true,
-   "title": "純芝麻醬未申報花生遭加拿大召回",
-   "promptTokens": 498,
-   "outputTokens": 570,
-   "promptPerSecond": 26,
-   "outputPerSecond": 9
+   "title": "加拿大召回含未標示花生的中餐食品",
+   "promptTokens": 90,
+   "outputTokens": 514,
+   "promptPerSecond": 37,
+   "outputPerSecond": 9.7
   },
   {
-   "id": "international-food-news-zh-10wvyyi",
-   "seconds": 151,
+   "id": "uk-fsa-alerts-14qqtjg",
+   "seconds": 70,
    "ok": true,
-   "title": "美國RAWR冷凍生貓食檢出沙門氏菌，召回特定批次",
-   "promptTokens": 559,
-   "outputTokens": 973,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.7
-  },
-  {
-   "id": "us-fda-food-recalls-12541n2",
-   "seconds": 156,
-   "ok": true,
-   "title": "美國芭蕾舞農場番茄醬與梨蘋果醬因肉毒桿菌風險召回",
-   "promptTokens": 814,
-   "outputTokens": 892,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.3
-  },
-  {
-   "id": "us-fda-food-recalls-9cq3v0",
-   "seconds": 100,
-   "ok": true,
-   "title": "Cub Foods 巧克力羊角麵包未標示榛子成分致過敏警報",
-   "promptTokens": 422,
-   "outputTokens": 670,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.2
+   "title": "La Chocolatrice 工廠產品因未標示過敏原遭回收（英國）",
+   "promptTokens": 137,
+   "outputTokens": 630,
+   "promptPerSecond": 37,
+   "outputPerSecond": 9.5
   }
  ]
 }
