@@ -1,5 +1,62 @@
 [
  {
+  "id": "setn-news-fmdkhn",
+  "title": "麥當勞漢堡有鐵釘！顧客拍照向食藥署檢舉 店家回收釐清異物來源",
+  "source": "三立新聞網",
+  "sourceUrl": "https://www.setn.com/news/1965171",
+  "sourceType": "國內媒體",
+  "publishedAt": "2027-01-01T06:59:00.000Z",
+  "risk": "low",
+  "riskScore": 13,
+  "relevance": 33,
+  "category": "產品下架／回收",
+  "region": "台灣",
+  "summary": "桃園有民眾在Threads上發文，昨天（31日）以外送平台買麥當勞，發現漢堡裡面有鐵釘，向業者反映後，餐費全退還送了幾張兌換券，但仍向食藥署官網檢舉，希望能好好被處理。麥當勞表示，初步未發現設備異常，將全面釐清異物來源。",
+  "details": "麥當勞表示，初步未發現設備異常，將全面釐清異物來源，並持續強化餐廳食品安全管理。原PO發文指出，2026最後一天吃到大驚喜，在熊貓叫麥當勞，結果我媽的漢堡裡面有鐵釘，第一次遇到這種事不太知道怎麼處理，剛剛打電話給店家了，他們說要退費，然後把東西先帶回去確認。原PO還說，東西麥當勞收走了，餐費全退，然後送了4張兌換券，其中包含小薯，他們收走前有打1919諮詢，並已到食藥署官網檢舉，希望能好好被處理。原PO補充說明，是在肉裡沒錯，麥當勞說他們的作業區不會有釘子，所以帶回去檢查。麥當勞表示，針對此次事件，餐廳經理於接獲反映後，已立即向顧客表達歉意與關懷，並協助辦理退費與後續事宜。",
+  "titleIsFallback": false,
+  "eventKey": "event-mhuogx",
+  "facts": {
+   "products": [],
+   "brands": [],
+   "batchNumbers": [],
+   "expiryDates": [],
+   "testResults": [],
+   "locations": []
+  },
+  "riskBreakdown": {
+   "modelVersion": "gatekeeper-v3",
+   "severity": {
+    "level": 1,
+    "label": "品質、標示或衛生",
+    "reason": "標題提及「異物」"
+   },
+   "exposure": {
+    "level": 1,
+    "label": "間接關聯",
+    "reason": "單一店家或餐飲業者，與公司供應鏈關聯有限"
+   },
+   "status": {
+    "key": "official_investigating",
+    "label": "官方調查中"
+   },
+   "actionable": [],
+   "adjustments": [],
+   "total": 13,
+   "notes": [
+    "缺少品牌、批號等可比對資訊",
+    "嚴重度與供應鏈關聯由規則判讀"
+   ]
+  },
+  "whyItMatters": "產品回收可能涉及跨區域供應鏈，企業餐飲應確認是否使用相同品牌、批號或進口商。",
+  "suggestedAction": "比對品牌、批號、產地與供應商；相符品項先隔離停用，並保存進貨與庫存紀錄。",
+  "tags": [
+   "回收"
+  ],
+  "image": "/news/allergen-label-review.jpg",
+  "imageAlt": "包裝食品標示與回收查核的生成示意圖",
+  "fetchedAt": "2027-01-01T07:06:01.261Z"
+ },
+ {
   "id": "food-safety-news-h3rtf3",
   "title": "大腸桿菌群聚感染事件持續調查",
   "source": "Food Safety News",
@@ -57,7 +114,7 @@
   ],
   "image": "/news/restaurant-investigation.jpg",
   "imageAlt": "餐飲場所食品採樣的生成示意圖",
-  "fetchedAt": "2027-01-01T06:05:57.735Z"
+  "fetchedAt": "2027-01-01T07:06:01.220Z"
  },
  {
   "id": "food-safety-news-p2glw9",
@@ -116,6 +173,6 @@
   "tags": [],
   "image": "/news/cold-chain-meal-inspection.jpg",
   "imageAlt": "食品供應鏈品質查核的生成示意圖",
-  "fetchedAt": "2027-01-01T06:05:57.735Z"
+  "fetchedAt": "2027-01-01T07:06:01.220Z"
  }
 ]
