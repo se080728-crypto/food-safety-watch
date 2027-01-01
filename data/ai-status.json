@@ -1,42 +1,22 @@
 {
- "runAt": "2027-01-01T02:26:53.642Z",
+ "runAt": "2027-01-01T04:22:15.572Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 3,
+ "pendingBefore": 1,
  "pendingAfter": 0,
- "written": 3,
+ "written": 1,
  "failed": 0,
- "minutes": 5.2,
- "averageSeconds": 104,
+ "minutes": 1.2,
+ "averageSeconds": 69,
  "items": [
   {
-   "id": "canada-cfia-recalls-1tvekkw",
-   "seconds": 100,
-   "ok": true,
-   "title": "加拿大召回 Hoof to Mouth 牛肉乾未標示牛奶、芥末及亞硫酸鹽",
-   "promptTokens": 375,
-   "outputTokens": 678,
-   "promptPerSecond": 87,
-   "outputPerSecond": 7.1
-  },
-  {
-   "id": "food-safety-news-127sujr",
-   "seconds": 119,
-   "ok": true,
-   "title": "巧克力羊角麵包未標示含堅果，美國Cub Foods召回",
-   "promptTokens": 177,
-   "outputTokens": 788,
-   "promptPerSecond": 80,
-   "outputPerSecond": 6.7
-  },
-  {
    "id": "us-fda-food-recalls-9cq3v0",
-   "seconds": 93,
+   "seconds": 69,
    "ok": true,
-   "title": "Cub Foods 二包巧克力榛子填充可麗餅標示錯誤致召回",
-   "promptTokens": 253,
-   "outputTokens": 603,
-   "promptPerSecond": 80,
-   "outputPerSecond": 6.7
+   "title": "Cub Foods 巧克力羊角麵包未標示榛子成分致過敏警報",
+   "promptTokens": 709,
+   "outputTokens": 727,
+   "promptPerSecond": 74,
+   "outputPerSecond": 12.2
   }
  ]
 }
