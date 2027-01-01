@@ -1,42 +1,52 @@
 {
- "runAt": "2027-01-01T18:28:33.666Z",
+ "runAt": "2027-01-01T20:28:09.872Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 3,
+ "pendingBefore": 4,
  "pendingAfter": 0,
- "written": 3,
+ "written": 4,
  "failed": 0,
- "minutes": 7.3,
- "averageSeconds": 147,
+ "minutes": 7,
+ "averageSeconds": 105,
  "items": [
   {
-   "id": "international-food-news-zh-rdrggf",
-   "seconds": 137,
+   "id": "food-safety-news-ybhwqs",
+   "seconds": 149,
    "ok": true,
-   "title": "美FDA查加州Point Reyes布里奶酪李斯特菌污染",
-   "promptTokens": 561,
-   "outputTokens": 811,
-   "promptPerSecond": 39,
-   "outputPerSecond": 6.6
+   "title": "美國梨蘋果醬與番茄醬因肉毒桿菌風險遭召回",
+   "promptTokens": 796,
+   "outputTokens": 942,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.1
   },
   {
-   "id": "yahoo-taiwan-news-45i0wo",
-   "seconds": 195,
+   "id": "food-safety-news-127sujr",
+   "seconds": 83,
    "ok": true,
-   "title": "台北校園午餐鼠糞污染與內湖燒臘店生肉暴露引食安疑慮",
-   "promptTokens": 859,
-   "outputTokens": 952,
-   "promptPerSecond": 37,
-   "outputPerSecond": 5.6
+   "title": "巧克力羊角麵包未標示含堅果，美國Cub Foods召回",
+   "promptTokens": 159,
+   "outputTokens": 671,
+   "promptPerSecond": 22,
+   "outputPerSecond": 8.9
   },
   {
-   "id": "msn-taiwan-news-ndykfl",
-   "seconds": 108,
+   "id": "us-fda-food-recalls-12541n2",
+   "seconds": 99,
    "ok": true,
-   "title": "內湖燒臘店生肉遭鳥啄食 食安保存方式引議",
-   "promptTokens": 219,
-   "outputTokens": 703,
-   "promptPerSecond": 38,
-   "outputPerSecond": 6.9
+   "title": "美國Ballarina Farm番茄醬與蘋果梨醬因可能含肉毒桿菌召回",
+   "promptTokens": 273,
+   "outputTokens": 757,
+   "promptPerSecond": 24,
+   "outputPerSecond": 8.6
+  },
+  {
+   "id": "us-fda-food-recalls-9cq3v0",
+   "seconds": 89,
+   "ok": true,
+   "title": "Cub Foods 二包巧克力榛子酥包標示錯誤致召回",
+   "promptTokens": 236,
+   "outputTokens": 676,
+   "promptPerSecond": 23,
+   "outputPerSecond": 8.6
   }
  ]
 }
