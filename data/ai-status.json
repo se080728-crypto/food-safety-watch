@@ -1,82 +1,42 @@
 {
- "runAt": "2027-01-01T00:34:52.804Z",
+ "runAt": "2027-01-01T02:26:53.642Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 7,
+ "pendingBefore": 3,
  "pendingAfter": 0,
- "written": 7,
+ "written": 3,
  "failed": 0,
- "minutes": 13.5,
- "averageSeconds": 116,
+ "minutes": 5.2,
+ "averageSeconds": 104,
  "items": [
   {
-   "id": "food-safety-news-1hdiuf3",
-   "seconds": 83,
+   "id": "canada-cfia-recalls-1tvekkw",
+   "seconds": 100,
    "ok": true,
-   "title": "俄羅斯莫斯科肉毒桿菌中毒事件四人判刑",
-   "promptTokens": 408,
-   "outputTokens": 602,
-   "promptPerSecond": 25,
-   "outputPerSecond": 9.1
+   "title": "加拿大召回 Hoof to Mouth 牛肉乾未標示牛奶、芥末及亞硫酸鹽",
+   "promptTokens": 375,
+   "outputTokens": 678,
+   "promptPerSecond": 87,
+   "outputPerSecond": 7.1
   },
   {
-   "id": "international-food-news-zh-icjfse",
-   "seconds": 131,
+   "id": "food-safety-news-127sujr",
+   "seconds": 119,
    "ok": true,
-   "title": "英國召回進口黑胡椒研磨罐 疑混入劇毒相思豆種子",
-   "promptTokens": 396,
-   "outputTokens": 942,
-   "promptPerSecond": 23,
-   "outputPerSecond": 8.3
-  },
-  {
-   "id": "food-safety-news-1igp8ag",
-   "seconds": 112,
-   "ok": true,
-   "title": "美國2026年多起未命名食安事件致847人感染",
-   "promptTokens": 345,
-   "outputTokens": 825,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.4
-  },
-  {
-   "id": "food-safety-news-11h3y1d",
-   "seconds": 80,
-   "ok": true,
-   "title": "義大利Salmonella疫情升至十年新高",
-   "promptTokens": 110,
-   "outputTokens": 624,
-   "promptPerSecond": 24,
-   "outputPerSecond": 8.4
-  },
-  {
-   "id": "us-fda-food-recalls-1slu641",
-   "seconds": 125,
-   "ok": true,
-   "title": "南亞食品公司召回未去內臟乾銀鯧魚產品",
-   "promptTokens": 472,
-   "outputTokens": 827,
-   "promptPerSecond": 24,
-   "outputPerSecond": 7.9
-  },
-  {
-   "id": "us-fda-food-recalls-12541n2",
-   "seconds": 152,
-   "ok": true,
-   "title": "美國芭蕾舞農場番茄醬與梨蘋果醬因肉毒桿菌風險召回",
-   "promptTokens": 797,
-   "outputTokens": 829,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7
+   "title": "巧克力羊角麵包未標示含堅果，美國Cub Foods召回",
+   "promptTokens": 177,
+   "outputTokens": 788,
+   "promptPerSecond": 80,
+   "outputPerSecond": 6.7
   },
   {
    "id": "us-fda-food-recalls-9cq3v0",
-   "seconds": 127,
+   "seconds": 93,
    "ok": true,
-   "title": "Cub Foods 巧克力羊角麵包未標示榛子成分致過敏警報",
-   "promptTokens": 422,
-   "outputTokens": 856,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.9
+   "title": "Cub Foods 二包巧克力榛子填充可麗餅標示錯誤致召回",
+   "promptTokens": 253,
+   "outputTokens": 603,
+   "promptPerSecond": 80,
+   "outputPerSecond": 6.7
   }
  ]
 }
