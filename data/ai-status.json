@@ -1,72 +1,72 @@
 {
- "runAt": "2027-01-01T12:32:35.368Z",
+ "runAt": "2027-01-01T16:32:52.582Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
  "pendingBefore": 6,
  "pendingAfter": 0,
  "written": 6,
  "failed": 0,
- "minutes": 11.4,
- "averageSeconds": 114,
+ "minutes": 11.7,
+ "averageSeconds": 117,
  "items": [
   {
-   "id": "yahoo-taiwan-news-93lkj9",
-   "seconds": 167,
+   "id": "yahoo-taiwan-news-45i0wo",
+   "seconds": 129,
    "ok": true,
-   "title": "高雄春捲攤沙門氏菌中毒 208人食用後出現症狀",
-   "promptTokens": 1054,
-   "outputTokens": 927,
-   "promptPerSecond": 23,
-   "outputPerSecond": 7.7
+   "title": "台北校園午餐曝鼠糞污染 新北食品供餐遭家長抗議",
+   "promptTokens": 638,
+   "outputTokens": 765,
+   "promptPerSecond": 40,
+   "outputPerSecond": 6.8
   },
   {
-   "id": "yahoo-taiwan-news-19v0fbh",
-   "seconds": 114,
+   "id": "food-safety-news-h3rtf3",
+   "seconds": 86,
    "ok": true,
-   "title": "嬰幼兒海苔重金屬超標事件，強制標示適用年齡範圍上路",
-   "promptTokens": 430,
-   "outputTokens": 788,
-   "promptPerSecond": 23,
-   "outputPerSecond": 8.4
-  },
-  {
-   "id": "food-safety-news-ybhwqs",
-   "seconds": 133,
-   "ok": true,
-   "title": "美國梨蘋果醬與番茄醬因肉毒桿菌風險被召回",
-   "promptTokens": 525,
-   "outputTokens": 893,
-   "promptPerSecond": 23,
-   "outputPerSecond": 8.2
-  },
-  {
-   "id": "food-safety-news-127sujr",
-   "seconds": 85,
-   "ok": true,
-   "title": "巧克力羊角麵包未標示含榛子，美國Cub Foods召回",
+   "title": "荷蘭大腸桿菌疫情致26人患病",
    "promptTokens": 159,
-   "outputTokens": 693,
-   "promptPerSecond": 22,
-   "outputPerSecond": 9
+   "outputTokens": 610,
+   "promptPerSecond": 37,
+   "outputPerSecond": 7.5
+  },
+  {
+   "id": "food-safety-news-p2glw9",
+   "seconds": 92,
+   "ok": true,
+   "title": "立陶宛發現雞肉被偽裝為肉腸 食品局調查",
+   "promptTokens": 118,
+   "outputTokens": 661,
+   "promptPerSecond": 38,
+   "outputPerSecond": 7.4
+  },
+  {
+   "id": "yahoo-taiwan-news-1hmse18",
+   "seconds": 132,
+   "ok": true,
+   "title": "台北內湖燒臘店生肉暴露路邊遭鳥啄食 食安引議",
+   "promptTokens": 711,
+   "outputTokens": 696,
+   "promptPerSecond": 37,
+   "outputPerSecond": 6.2
   },
   {
    "id": "us-fda-food-recalls-12541n2",
-   "seconds": 100,
+   "seconds": 145,
    "ok": true,
-   "title": "美國Ballarina Farm番茄醬與蘋果梨醬因可能含肉毒桿菌召回",
-   "promptTokens": 273,
-   "outputTokens": 765,
-   "promptPerSecond": 23,
-   "outputPerSecond": 8.7
+   "title": "美國芭蕾舞農場番茄醬與梨蘋果醬因肉毒桿菌風險召回",
+   "promptTokens": 814,
+   "outputTokens": 741,
+   "promptPerSecond": 37,
+   "outputPerSecond": 6
   },
   {
    "id": "us-fda-food-recalls-9cq3v0",
-   "seconds": 87,
+   "seconds": 118,
    "ok": true,
-   "title": "Cub Foods 二包巧克力榛子酥包標示錯誤致召回",
-   "promptTokens": 236,
-   "outputTokens": 679,
-   "promptPerSecond": 23,
-   "outputPerSecond": 8.9
+   "title": "Cub Foods 巧克力羊角麵包未標示榛果成分致過敏警報",
+   "promptTokens": 422,
+   "outputTokens": 713,
+   "promptPerSecond": 39,
+   "outputPerSecond": 6.7
   }
  ]
 }
