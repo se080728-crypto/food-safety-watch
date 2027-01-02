@@ -1,42 +1,22 @@
 {
- "runAt": "2027-01-01T23:46:03.699Z",
+ "runAt": "2027-01-02T08:23:24.662Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 3,
+ "pendingBefore": 1,
  "pendingAfter": 0,
- "written": 3,
+ "written": 1,
  "failed": 0,
- "minutes": 4,
- "averageSeconds": 80,
+ "minutes": 2.4,
+ "averageSeconds": 142,
  "items": [
   {
-   "id": "international-food-news-zh-a5l4js",
-   "seconds": 114,
+   "id": "hong-kong-cfs-food-alerts-w25gmc",
+   "seconds": 142,
    "ok": true,
-   "title": "美國好市多召回Kirkland冷凍牛肉丸疑混入異物",
-   "promptTokens": 709,
-   "outputTokens": 847,
-   "promptPerSecond": 40,
-   "outputPerSecond": 8.8
-  },
-  {
-   "id": "canada-cfia-recalls-zgrttd",
-   "seconds": 56,
-   "ok": true,
-   "title": "加拿大召回含未標示花生的中餐食品",
-   "promptTokens": 90,
-   "outputTokens": 514,
-   "promptPerSecond": 37,
-   "outputPerSecond": 9.7
-  },
-  {
-   "id": "uk-fsa-alerts-14qqtjg",
-   "seconds": 70,
-   "ok": true,
-   "title": "La Chocolatrice 工廠產品因未標示過敏原遭回收（英國）",
-   "promptTokens": 137,
-   "outputTokens": 630,
-   "promptPerSecond": 37,
-   "outputPerSecond": 9.5
+   "title": "香港尚品開邊紅螺片乾螺片二氧化硫超標153倍，標籤未註明添加劑",
+   "promptTokens": 1389,
+   "outputTokens": 913,
+   "promptPerSecond": 38,
+   "outputPerSecond": 8.7
   }
  ]
 }
