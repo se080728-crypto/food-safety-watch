@@ -1,22 +1,32 @@
 {
- "runAt": "2027-01-02T15:24:15.327Z",
+ "runAt": "2027-01-02T16:23:26.724Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
- "pendingBefore": 1,
+ "pendingBefore": 2,
  "pendingAfter": 0,
- "written": 1,
+ "written": 2,
  "failed": 0,
- "minutes": 1.6,
- "averageSeconds": 94,
+ "minutes": 2.3,
+ "averageSeconds": 70,
  "items": [
   {
    "id": "canada-cfia-recalls-zgrttd",
-   "seconds": 94,
+   "seconds": 65,
    "ok": true,
-   "title": "純芝麻醬未申報花生遭加拿大召回",
-   "promptTokens": 498,
-   "outputTokens": 641,
-   "promptPerSecond": 25,
-   "outputPerSecond": 8.8
+   "title": "加拿大召回含花生未標示過敏原的食品",
+   "promptTokens": 361,
+   "outputTokens": 564,
+   "promptPerSecond": 42,
+   "outputPerSecond": 10.1
+  },
+  {
+   "id": "uk-fsa-alerts-14qqtjg",
+   "seconds": 74,
+   "ok": true,
+   "title": "La Chocolatrice 工廠產品因未標示過敏原遭回收（英國）",
+   "promptTokens": 137,
+   "outputTokens": 696,
+   "promptPerSecond": 37,
+   "outputPerSecond": 9.9
   }
  ]
 }
