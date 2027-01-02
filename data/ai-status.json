@@ -1,22 +1,22 @@
 {
- "runAt": "2027-01-02T12:22:27.458Z",
+ "runAt": "2027-01-02T14:23:38.403Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
  "pendingBefore": 1,
  "pendingAfter": 0,
  "written": 1,
  "failed": 0,
- "minutes": 1.4,
- "averageSeconds": 82,
+ "minutes": 2.3,
+ "averageSeconds": 136,
  "items": [
   {
    "id": "us-fda-food-recalls-1slu641",
-   "seconds": 82,
+   "seconds": 136,
    "ok": true,
-   "title": "美國南亞食品公司召回未去內臟乾銀鯧魚",
-   "promptTokens": 484,
-   "outputTokens": 688,
-   "promptPerSecond": 42,
-   "outputPerSecond": 9.8
+   "title": "南亞食品公司召回未去內臟乾銀鯧魚產品",
+   "promptTokens": 743,
+   "outputTokens": 818,
+   "promptPerSecond": 25,
+   "outputPerSecond": 7.7
   }
  ]
 }
