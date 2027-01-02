@@ -1,22 +1,22 @@
 {
- "runAt": "2027-01-02T14:23:38.403Z",
+ "runAt": "2027-01-02T15:24:15.327Z",
  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
  "pendingBefore": 1,
  "pendingAfter": 0,
  "written": 1,
  "failed": 0,
- "minutes": 2.3,
- "averageSeconds": 136,
+ "minutes": 1.6,
+ "averageSeconds": 94,
  "items": [
   {
-   "id": "us-fda-food-recalls-1slu641",
-   "seconds": 136,
+   "id": "canada-cfia-recalls-zgrttd",
+   "seconds": 94,
    "ok": true,
-   "title": "南亞食品公司召回未去內臟乾銀鯧魚產品",
-   "promptTokens": 743,
-   "outputTokens": 818,
+   "title": "純芝麻醬未申報花生遭加拿大召回",
+   "promptTokens": 498,
+   "outputTokens": 641,
    "promptPerSecond": 25,
-   "outputPerSecond": 7.7
+   "outputPerSecond": 8.8
   }
  ]
 }
